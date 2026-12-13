@@ -35,6 +35,7 @@ method: derived
 name: Ciena Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Ciena publishes 5 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ciena API on a user''s behalf.
 
 

@@ -13,6 +13,7 @@ method: probed
 name: Tegus Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes advertised by the Tegus identity provider's OIDC discovery document (scopes_supported). They are the standard OpenID Connect / Auth0 identity scopes — Tegus publishes no product API scope reference, because the Tegus developer hub is retired (tegus.readme.io -> /inactive) and the API surface moved to AlphaSense. No API-resource scopes are asserted here; none are published.
+oauth_evidence: true
 overview: 'Tegus publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tegus API on a user''s behalf.
 
 

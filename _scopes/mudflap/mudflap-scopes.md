@@ -12,6 +12,7 @@ method: searched
 name: Mudflap Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Mudflap publishes 3 OAuth 2.0 scopes via the authorizationCode and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Mudflap API on a user''s behalf.
 
 

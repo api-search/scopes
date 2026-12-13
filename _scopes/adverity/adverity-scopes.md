@@ -11,6 +11,7 @@ method: searched
 name: Adverity Scopes
 name_suffix: OAuth Scopes
 note: 'The nine strings in verbatim_scope_strings were read directly out of the published Adverity documentation pages. The remaining entries are the documented UI permission families (Workspace Write, Monitor, User) whose literal scope strings do not appear in the docs; they are flagged spec_string_observed: false rather than being asserted as verbatim. Nothing here is invented.'
+oauth_evidence: true
 overview: 'Adverity publishes 14 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adverity API on a user''s behalf.
 
 

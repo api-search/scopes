@@ -66,6 +66,7 @@ method: searched
 name: Brandtrack Scopes
 name_suffix: OAuth Scopes
 note: Brandtrack's public REST API documents only x-customer-api-key (header) auth. The OAuth surface below was discovered via RFC 8414 authorization-server metadata at api.brandtrack.fm and is not yet documented in the human docs. It exposes a single "mcp" scope, indicating an OAuth-guarded MCP/agent access path distinct from the REST API key.
+oauth_evidence: true
 overview: 'Brandtrack publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Brandtrack API on a user''s behalf.
 
 

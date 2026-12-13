@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: cumbuca-openapi-generated.yml
+  format: yaml
+  label: Cumbuca API
+  slug: cumbuca-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cumbuca/openapi/_ae-authored/cumbuca-openapi-generated.yml
 authorization_urls:
 - https://idc.cumbuca.com/realms/cumbuca-mcp/protocol/openid-connect/auth
 description: ''
@@ -11,6 +18,7 @@ method: searched
 name: Cumbuca Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cumbuca publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cumbuca API on a user''s behalf.
 
 

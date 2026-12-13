@@ -106,6 +106,7 @@ method: searched
 name: Nex Scopes
 name_suffix: OAuth Scopes
 note: 'Nex uses API-key authentication (Authorization: Bearer). Scopes are attached to each API key at generation time in the Nex web UI; there is no OAuth2 flow. This is the published permission/scope reference for API keys.'
+oauth_evidence: true
 overview: 'Nex publishes 18 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nex API on a user''s behalf.
 
 

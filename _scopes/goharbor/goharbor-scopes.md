@@ -238,7 +238,8 @@ method: searched
 name: GoHarbor Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'GoHarbor uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for GoHarbor, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -283,7 +284,7 @@ source_yaml: "generated: '2026-09-12'\nmethod: searched\nsource: https://goharbo
   \  operations:\n  - GET /robots/{robot_id}\n- permission: update:robot-account\n  action: update\n  resource: robot-account\n  label: Update Robot Account\n  level: project\n  operations:\n  - PUT /robots/{robot_id}\n- permission: delete:robot-account\n  action: delete\n  resource: robot-account\n  label: Delete Robot Account\n  level: project\n  operations:\n  - DELETE /robots/{robot_id}\n- permission: add:project-member\n  action: add\n  resource: project-member\n  label: Add Project Member\n  level: project\n  operations:\n  - POST /projects/{project_name_or_id}/members\n- permission: read:project-member\n  action: read\n  resource: project-member\n  label: Read Project Member\n  level: project\n  operations:\n  - GET /projects/{project_name_or_id}/members/{mid}\n- permission: update:project-member\n  action: update\n  resource: project-member\n  label: Update Project Member\n  level: project\n  operations:\n  - PUT /projects/{project_name_or_id}/members/{mid}\n- permission: delete:project-member\n\
   \  action: delete\n  resource: project-member\n  label: Delete Project Member\n  level: project\n  operations:\n  - DELETE /projects/{project_name_or_id}/members/{mid}\nintrospection:\n  operation: getCurrentUserPermissions\n  path: GET /users/current/permissions\n  note: The API can report the caller’s own effective permissions at runtime.\n"
 source_yaml_url: https://artifacts.apis.io/goharbor/scopes/goharbor-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Container Registry
 - Containers

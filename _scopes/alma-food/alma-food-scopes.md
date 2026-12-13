@@ -18,6 +18,7 @@ method: derived
 name: Alma Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Alma publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alma API on a user''s behalf.
 
 
@@ -59,7 +60,7 @@ tags:
 - Nutrition
 - Artificial Intelligence
 - Health
-- FoodTracking
+- Food Tracking
 - Personalization
 - Company
 token_bound: false

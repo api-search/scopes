@@ -352,7 +352,8 @@ method: probed
 name: Chronosphere Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Chronosphere uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Chronosphere, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -371,7 +372,7 @@ source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: >-\n  https://chr
   \ >-\n      The only scope the authorization server advertises. Granted to an MCP client calling the\n      site's MCP adapter. Chronosphere publishes no description or permission breakdown for it.\n    source: scopes_supported in the RFC 8414 metadata document\n- name: Chronosphere MCP server (product)\n  endpoint: https://{org}.chronosphere.io/api/mcp/mcp\n  oauth2: true\n  scopes: []\n  scopes_note: >-\n    The provider's README documents OAuth as an alternative to a bearer API token and says OAuth\n    support is new and untested with all clients. No authorization-server metadata is reachable\n    without a tenant subdomain, so the scope set could not be enumerated. Recorded as unknown\n    rather than guessed.\n  auth_alternative: 'Authorization: Bearer <chronosphere api token>'\ngaps:\n- >-\n  No permission or scope reference page exists in the Chronosphere documentation. The closest\n  published authorization model is the service-account and team-role documentation, which is prose.\n\
   - >-\n  No operation in any of the six published OpenAPI documents declares 401 or 403, so the contract\n  gives no machine-readable signal about which operations are privileged.\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/chronosphere/scopes/chronosphere-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Observability
 - AIOps

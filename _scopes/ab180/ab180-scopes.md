@@ -18,6 +18,7 @@ method: probed
 name: Ab180 Scopes
 name_suffix: OAuth Scopes
 note: The Airbridge REST API uses bearer API tokens with no OAuth scope surface — its only permission granularity is the two token TYPES (API Token, Tracking Link API Token), recorded in authentication/ab180-authentication.yml. The only OAuth surface Airbridge operates is the MCP server, whose scopes are read here from its live RFC 8414 / RFC 9728 / OpenID Connect Discovery documents.
+oauth_evidence: true
 overview: 'Ab180 publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ab180 API on a user''s behalf.
 
 

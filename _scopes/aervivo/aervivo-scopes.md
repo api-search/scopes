@@ -10,6 +10,7 @@ method: probed
 name: Aervivo Scopes
 name_suffix: OAuth Scopes
 note: 'scopes_supported as advertised by the authorization server at issuer https://portal.aervivo.com. IMPORTANT: this is a Salesforce Experience Cloud identity surface running on an Aervivo host - the vocabulary below is the Salesforce platform''s standard scope set (api, web, lightning, pardot_api, cdp_* and so on), not scopes Aervivo defined for an Aervivo API. Recorded verbatim because it is what the server publishes; do not read it as evidence that Aervivo ships a scoped public API.'
+oauth_evidence: true
 overview: 'Aervivo publishes 36 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aervivo API on a user''s behalf.
 
 

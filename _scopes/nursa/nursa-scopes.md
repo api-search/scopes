@@ -91,6 +91,7 @@ method: searched
 name: Nursa Scopes
 name_suffix: OAuth Scopes
 note: 'Nursa''s OpenAPI declares no oauth2 securityScheme, so no scope is derivable from the spec — 0-working/derive-oauth-scopes.py returns "with oauth2: 0". Every scope below was read from the provider''s published Scopes reference. The OIDC discovery document advertises only the seven UserInfo/OIDC scopes in `scopes_supported`; the twenty resource scopes are documented in prose and are NOT advertised in discovery, so an OAuth client cannot enumerate them programmatically.'
+oauth_evidence: true
 overview: 'Nursa publishes 26 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nursa API on a user''s behalf.
 
 

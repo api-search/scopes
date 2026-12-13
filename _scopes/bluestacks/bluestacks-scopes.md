@@ -18,6 +18,7 @@ method: searched
 name: Bluestacks Scopes
 name_suffix: OAuth Scopes
 note: 'now.gg publishes no scopes or permissions reference page. The scope vocabulary below is what the API reference itself documents: the `scope` claim inside a decoded now.gg `token` is described as "Scope of authorization: email/profile/authorization". Those three values are the entire published surface. No per-scope description, no scope-request parameter, and no mapping from scope to endpoint is documented anywhere, so the descriptions below are the docs'' own wording and nothing more.'
+oauth_evidence: true
 overview: 'Bluestacks publishes 3 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bluestacks API on a user''s behalf.
 
 

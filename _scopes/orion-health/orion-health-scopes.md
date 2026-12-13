@@ -205,6 +205,7 @@ method: derived
 name: Orion Health Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Orion Health publishes 24 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Orion Health API on a user''s behalf.
 
 
@@ -374,6 +375,9 @@ summary_line: 24 scopes · authorizationCode/clientCredentials
 tags:
 - Health
 - Public APIs
+- Digital Health
+- Healthcare Platform
+- Interoperability
 token_bound: false
 token_urls:
 - https://auth.orionhealth.com/oauth2/token

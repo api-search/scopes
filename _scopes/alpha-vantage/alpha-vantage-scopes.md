@@ -18,6 +18,7 @@ method: searched
 name: Alpha Vantage Scopes
 name_suffix: OAuth Scopes
 note: The core Alpha Vantage REST API authenticates with an apikey query parameter and has no OAuth scope surface. OAuth applies to the official MCP server (mcp.alphavantage.co), which fronts the API key with an OAuth 2.0 authorization-code + PKCE flow and a single read scope.
+oauth_evidence: true
 overview: 'Alpha Vantage publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alpha Vantage API on a user''s behalf.
 
 

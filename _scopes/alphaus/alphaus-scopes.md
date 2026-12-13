@@ -100,6 +100,7 @@ method: searched
 name: Alphaus Scopes
 name_suffix: OAuth Scopes
 note: Blue API uses OAuth2 client credentials with a single openid scope; authorization granularity is handled by RBAC (Iam service), not a published OAuth scope catalog.
+oauth_evidence: true
 overview: 'Alphaus publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alphaus API on a user''s behalf.
 
 

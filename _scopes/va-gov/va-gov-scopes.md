@@ -192,6 +192,7 @@ method: derived
 name: Department of Veterans Affairs (VA Lighthouse) Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Department of Veterans Affairs (VA Lighthouse) publishes 35 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Department of Veterans Affairs (VA Lighthouse) API on a user''s behalf.
 
 

@@ -5,7 +5,7 @@ api_specs:
   label: Etsy Open API v3 Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/etsy/asyncapi/etsy-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/etsy/refs/heads/main/asyncapi/etsy-webhooks-asyncapi.yml
 - filename: etsy-buyertaxonomy-api-openapi.yml
   format: yaml
   label: Etsy BuyerTaxonomy API
@@ -180,6 +180,7 @@ method: derived
 name: Etsy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Etsy publishes 20 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Etsy API on a user''s behalf.
 
 

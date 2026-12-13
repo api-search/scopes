@@ -18,6 +18,7 @@ method: derived
 name: Register.gy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Register.gy publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Register.gy API on a user''s behalf.
 
 
@@ -57,7 +58,7 @@ summary_line: 2 scopes · authorizationCode
 tags:
 - Domain Registration
 - DNS
-- Customer Support
+- Customer Service
 token_bound: false
 token_urls:
 - https://register.gy/oauth/token

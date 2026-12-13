@@ -11,6 +11,7 @@ method: searched
 name: Jinx Scopes
 name_suffix: OAuth Scopes
 note: OAuth scopes advertised by the store's Shopify Customer Account API OIDC discovery document (scopes_supported). These govern customer-account access on the storefront, including the customer-account MCP surface; there is no first-party Jinx API with its own scope registry.
+oauth_evidence: true
 overview: 'Jinx publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jinx API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Deep Sentinel Scopes
 name_suffix: OAuth Scopes
 note: The complete `scopes_supported` set advertised by Deep Sentinel's own OIDC discovery document. There is no OpenAPI in this repo, so derive-oauth-scopes.py had nothing to read; these scopes come straight off the live discovery metadata. Deep Sentinel publishes no scope reference page of its own — the descriptions below are the standard meanings of these identifiers, not provider prose, and are marked as such.
+oauth_evidence: true
 overview: 'Deep Sentinel publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deep Sentinel API on a user''s behalf.
 
 

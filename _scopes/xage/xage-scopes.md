@@ -9,6 +9,7 @@ method: probed
 name: Xage Scopes
 name_suffix: OAuth Scopes
 note: The only OAuth scope Xage publishes anywhere is the single `mcp` scope advertised in the RFC 8414 authorization server metadata and echoed in the RFC 9728 protected resource metadata for the WordPress MCP server on xage.com. No scope or permission reference exists for the Xage Fabric Platform product API — that documentation is customer-only. Nothing here was derived from a spec; there is no published OpenAPI.
+oauth_evidence: true
 overview: 'Xage publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xage API on a user''s behalf.
 
 

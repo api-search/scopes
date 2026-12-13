@@ -318,6 +318,7 @@ method: searched
 name: Zoom Phone Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zoom Phone publishes 435 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoom Phone API on a user''s behalf.
 
 

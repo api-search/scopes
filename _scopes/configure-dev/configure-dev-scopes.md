@@ -52,6 +52,7 @@ method: searched
 name: Configure Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no oauth2 scheme; scopes come from the OIDC and Sign in with Configure docs. If the authorization request omits scope, the scopes registered for the client apply (a client made with POST /v1/sso/client registers openid, email and profile).
+oauth_evidence: true
 overview: 'Configure publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Configure API on a user''s behalf.
 
 

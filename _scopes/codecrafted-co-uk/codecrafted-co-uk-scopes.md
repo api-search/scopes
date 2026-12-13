@@ -9,6 +9,7 @@ method: probed
 name: CodeCrafted Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported read from the live OAuth protected-resource metadata (HTTP 200). The docs do not publish a scopes reference page.
+oauth_evidence: true
 overview: 'CodeCrafted publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CodeCrafted API on a user''s behalf.
 
 

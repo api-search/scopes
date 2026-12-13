@@ -580,7 +580,8 @@ method: searched
 name: American Financial Group Scopes
 name_suffix: OAuth Scopes
 note: 'Great American secures every Carrier Services API with OAuth 2.0 client_credentials but publishes no named scope vocabulary. Authorization is carried instead by `api_product_list_json` on the token response — an array of granted API product identifiers (documented example: ["issuance-dev","rating-dev"]) — and is further narrowed per consumer at runtime: GET /api/endpoints returns only the endpoints that client is entitled to call, and a call to an unentitled endpoint returns 501 Not Implemented. The published scope list is therefore genuinely empty, not merely unfound; the entitlement surface is per-client and must be read from the live /api/endpoints response.'
-overview: 'American Financial Group uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for American Financial Group, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -597,7 +598,7 @@ source_url: ''
 source_yaml: "generated: '2026-09-02'\nmethod: searched\nsource: https://api-documentation.gaig.com/policy/index.html\ndocs: https://api-documentation.gaig.com/policy/index.html\noauth:\n  flow: clientCredentials\n  token_endpoint_prod: https://prod01.api.gaig.com/oauth/token\nscope_count: 0\nscopes: []\nauthorization_model: api-products\nnote: >-\n  Great American secures every Carrier Services API with OAuth 2.0 client_credentials but publishes no\n  named scope vocabulary. Authorization is carried instead by `api_product_list_json` on the token\n  response — an array of granted API product identifiers (documented example: [\"issuance-dev\",\"rating-dev\"]) —\n  and is further narrowed per consumer at runtime: GET /api/endpoints returns only the endpoints that\n  client is entitled to call, and a call to an unentitled endpoint returns 501 Not Implemented. The\n  published scope list is therefore genuinely empty, not merely unfound; the entitlement surface is\n  per-client and must be read\
   \ from the live /api/endpoints response.\n"
 source_yaml_url: https://artifacts.apis.io/american-financial-group/scopes/american-financial-group-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Insurance
 - Property and Casualty

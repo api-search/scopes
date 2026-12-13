@@ -9,6 +9,7 @@ method: probed
 name: Sensely Scopes
 name_suffix: OAuth Scopes
 note: 'Sensely publishes no scopes or permissions reference. The only authorization vocabulary that can be read without credentials is the scope list advertised by its Cognito user pool, which is the stock OIDC set — Cognito supports custom resource-server scopes and none are declared here. The partner credential flow at apis.sensely.com/authenticate/authenticate is not scope-bearing: it returns an opaque token pair, and any per-partner entitlement is carried by the procedureId and program code rather than by a scope.'
+oauth_evidence: true
 overview: 'Sensely publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sensely API on a user''s behalf.
 
 

@@ -16,7 +16,8 @@ method: none
 name: Lili Scopes
 name_suffix: OAuth Scopes
 note: 'Probed: the OAuth authorization server declares no scopes (scopes_supported absent); recorded as a checked absence.'
-overview: 'Lili uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Lili, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -35,7 +36,7 @@ source_yaml: "generated: '2026-08-25'\nmethod: none\nsource: https://mcp.lili.co
   \  model: user-identity\n  detail: 'Lili''s own documentation states that \"access tokens are scoped to the authenticated user\". The only\n    differentiation is USER TYPE, enforced server-side rather than by scope: a business user reaches their own account\n    without a businessUserId, while an accountant must pass businessUserId (or call select_customer) and is additionally\n    granted the nine Accountant Tools.'\n  revocation: https://mcp.lili.co/oauth/revoke\n  refresh: Refresh tokens are issued automatically; users typically log in once per device.\n  source: https://dev.lili.co/guides/lili-mcp-connect\nrest_api:\n  oauth2: false\n  note: The three partner REST APIs do not use OAuth at all — they authenticate with a static accessKey:secretKey\n    pair in the Authorization header, which carries no scope concept either. See authentication/lili-authentication.yml.\nchecked: '2026-08-25'\nnote: 'Probed: the OAuth authorization server declares no scopes (scopes_supported absent); recorded\
   \ as a checked\n  absence.'\n"
 source_yaml_url: https://artifacts.apis.io/lili/scopes/lili-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Banking
 - Business Banking

@@ -11,6 +11,7 @@ method: probed
 name: Leadpages Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read from the provider's own RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata, both served anonymously from leadpages.com. This is a machine-readable first-party source, not a derivation from an OpenAPI — Leadpages publishes no OpenAPI of its own (see conventions/leadpages-conventions.yml). Descriptions for the three agent scopes are quoted verbatim from the A2A agent card; the remaining eight scopes are published as bare identifiers with no provider-supplied description, and none has been invented here.
+oauth_evidence: true
 overview: 'Leadpages publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Leadpages API on a user''s behalf.
 
 

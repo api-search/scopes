@@ -5,7 +5,7 @@ api_specs:
   label: Pushbullet Realtime Event Stream
   slug: realtime-event-stream
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/pushbullet/openapi/pushbullet-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/pushbullet/refs/heads/main/openapi/pushbullet-asyncapi.yml
 - filename: pushbullet-channels-api-openapi.yml
   format: yaml
   label: Pushbullet Channels API
@@ -72,6 +72,7 @@ method: derived
 name: Pushbullet Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Pushbullet publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Pushbullet API on a user''s behalf.
 
 

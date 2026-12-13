@@ -114,6 +114,7 @@ method: searched
 name: Ada Scopes
 name_suffix: OAuth Scopes
 note: None of Ada's four published OpenAPI documents declares an oauth2 securityScheme — every spec declares only http/bearer. The OAuth surface exists solely for the Integrations API (partner apps installed into a customer's AI Agent) and is documented in prose, not in the machine- readable contract. This artifact is therefore SEARCHED from the docs, not derived from a spec; derive-oauth-scopes.py correctly found zero.
+oauth_evidence: true
 overview: 'Ada publishes 8 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ada API on a user''s behalf.
 
 

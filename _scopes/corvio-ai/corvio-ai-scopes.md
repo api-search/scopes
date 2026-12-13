@@ -40,6 +40,7 @@ method: searched
 name: Corvio Scopes
 name_suffix: OAuth Scopes
 note: The REST OpenAPI declares no oauth2 scheme; scopes are documented for API keys and Remote MCP OAuth. Only the scope names the docs name verbatim are listed — the docs say "The live OpenAPI is the HTTP method, path, field, scope, and error authority", but the OpenAPI publishes none.
+oauth_evidence: true
 overview: 'Corvio publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Corvio API on a user''s behalf.
 
 

@@ -64,7 +64,8 @@ method: probed
 name: University of California, San Diego Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of California, San Diego uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of California, San Diego, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -83,7 +84,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  https://api
   \ subscriptions to published APIs.\n      - name: apim:subscribe\n        description: Subscribe an application to a published API.\n      - name: openid\n        description: OpenID Connect identity scope.\n  - name: TritonAI Developer API (LiteLLM Gateway)\n    host: tritonai-api.ucsd.edu\n    x-operator: institution\n    model: Bearer token — issued TritonAI API key\n    evidence:\n      url: https://tritonai-api.ucsd.edu/openapi.json\n      status: 200\n    notes: >-\n      The gateway declares no OAuth scope vocabulary. Authorization is a single opaque\n      credential; entitlement is expressed server-side through LiteLLM key, team, budget and\n      access-group objects rather than through scopes on the wire. Access is granted to approved\n      UC San Diego faculty, staff, researchers and campus teams.\n    scopes: []\n  - name: UC San Diego Library Digital Collections JSON API\n    host: library.ucsd.edu\n    x-operator: institution\n    model: none — anonymous read\n    evidence:\n\
   \      url: https://library.ucsd.edu/dc/search.json?q=ocean\n      status: 200\n    notes: >-\n      No authorization layer. Entitlement is enforced server-side by a fixed Solr filter query\n      (discover_access_group_ssim:public OR discover_access_group_ssim:unknown), so restricted\n      and embargoed material is never returned to an anonymous client.\n    scopes: []\n"
 source_yaml_url: https://artifacts.apis.io/ucsd/scopes/ucsd-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Education
 - Higher Education

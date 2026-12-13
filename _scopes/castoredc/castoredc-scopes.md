@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: castoredc-metadata-api-openapi.yml
-  format: yaml
-  label: Castor Metadata API
-  slug: castoredc-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 - filename: castoredc-beta-api-openapi.yml
   format: yaml
   label: Castor Beta API
@@ -270,6 +264,12 @@ api_specs:
   slug: castoredc-visit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/castoredc/openapi/castoredc-visit-api-openapi.yml
+- filename: castoredc-metadata-api-openapi.yml
+  format: yaml
+  label: Castor Metadata API
+  slug: castoredc-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://data.castoredc.com/api
@@ -281,6 +281,7 @@ method: searched
 name: Castor Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Castor publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Castor API on a user''s behalf.
 
 

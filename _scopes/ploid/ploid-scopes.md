@@ -64,6 +64,7 @@ method: searched
 name: Ploid Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI document declares bearer and x-api-key schemes with no oauth2 scheme, so scopes are documented rather than derived. API keys are permissioned with these scopes; the hosted MCP server is an OAuth 2.1 protected resource whose metadata lists agent:chat, people:enrich, people:search and account:read. An endpoint called without its required permission returns 403 insufficient_scope. auth.ploid.com is a separate OpenID Connect issuer for workspace login (scopes openid, profile, email, offline_access) and is not the API authorization server.
+oauth_evidence: true
 overview: 'Ploid publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ploid API on a user''s behalf.
 
 

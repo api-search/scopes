@@ -53,6 +53,7 @@ method: searched
 name: Great Southern Bank Scopes
 name_suffix: OAuth Scopes
 note: These OAuth2 scopes govern AUTHENTICATED CDR banking resource sharing and apply only to ACCC-accredited data recipients (ADRs). The public Product Reference Data endpoints (listBankingProducts / getBankingProductDetail) require NO scope. The full scopes_supported list below was confirmed live from the bank's CDR InfoSec OpenID discovery document (secure.open-banking.greatsouthernbank.com.au); the banking:* scopes are also annotated per-operation in the shared DSB CDS Banking spec. Scopes are standardised nationally by the Data Standards Body.
+oauth_evidence: true
 overview: 'Great Southern Bank publishes 13 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Great Southern Bank API on a user''s behalf.
 
 

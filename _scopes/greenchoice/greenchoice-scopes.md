@@ -13,6 +13,7 @@ method: probed
 name: Greenchoice Scopes
 name_suffix: OAuth Scopes
 note: The scopes below are the complete scopes_supported array Greenchoice's own OpenID Connect discovery document advertises, read live on 2026-09-12. Greenchoice publishes no scope or permission reference page, so the descriptions for the two non-standard scopes record what can honestly be said about them and nothing more. No scope here was invented or inferred.
+oauth_evidence: true
 overview: 'Greenchoice publishes 6 OAuth 2.0 scopes via the authorization_code, client_credentials, and device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Greenchoice API on a user''s behalf.
 
 

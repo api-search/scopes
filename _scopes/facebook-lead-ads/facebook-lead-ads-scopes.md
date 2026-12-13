@@ -48,6 +48,7 @@ method: searched
 name: Facebook Lead Ads Scopes
 name_suffix: OAuth Scopes
 note: 'Upgraded from derived to searched. The OpenAPI in this repo declares three scopes; Meta''s lead-ads retrieval guide documents six, and which subset you need depends on WHICH lead fields you read — ad-level fields (ad_id, campaign_id) require a different permission set than the lead body. The three the spec omits are recorded below with in_spec: false so the gap stays visible. Meta calls these "permissions", not "scopes"; they are OAuth 2.0 scope strings on the wire. Every permission is additionally gated by an ACCESS LEVEL (Standard vs Advanced) — see plans/facebook-lead-ads-plans-pricing.yml — so being granted a scope and being able to use it against arbitrary users are two different things.'
+oauth_evidence: true
 overview: 'Facebook Lead Ads publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Facebook Lead Ads API on a user''s behalf.
 
 

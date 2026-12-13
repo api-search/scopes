@@ -30,6 +30,7 @@ method: derived
 name: Microsoft Bicep Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Bicep publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Bicep API on a user''s behalf.
 
 
@@ -65,7 +66,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/microsof
 source_yaml_url: https://artifacts.apis.io/microsoft-bicep/scopes/microsoft-bicep-scopes.yml
 summary_line: 1 scope · implicit
 tags:
-- ArmTemplates
+- ARM Templates
 - Microsoft Azure
 - Cloud
 - Deployment

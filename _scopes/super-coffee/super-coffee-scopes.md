@@ -11,6 +11,7 @@ method: searched
 name: Super Coffee Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from the storefront's live OIDC/OAuth discovery documents (scopes_supported). No OpenAPI exists for this provider, so nothing here is derived from a spec. The authorization server is Shopify's customer account service for shop id 14905858.
+oauth_evidence: true
 overview: 'Super Coffee publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Super Coffee API on a user''s behalf.
 
 

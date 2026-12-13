@@ -12,6 +12,7 @@ method: searched
 name: Kroger Scopes
 name_suffix: OAuth Scopes
 note: Kroger does NOT publish a consolidated scope reference page. There is no OpenAPI in this repo to derive a securitySchemes.oauth2.scopes block from, and the portal's own API-catalog endpoints (/api/v1/developer/apis, /contracts/document/...) return 401 anonymously. Every scope listed below is a literal string quoted in a public Kroger doc page; nothing here is inferred from a naming pattern. Treat the list as incomplete by construction — the authoritative set is the one Kroger assigns to an application at registration.
+oauth_evidence: true
 overview: 'Kroger publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kroger API on a user''s behalf.
 
 

@@ -42,6 +42,7 @@ method: searched
 name: Podio Scopes
 name_suffix: OAuth Scopes
 note: Podio scopes are parameterized as [scope]:[permission] pairs passed in the OAuth scope query parameter. Scope types are global, user, org_[id], space_[id], and app_[id]; permissions are read, write, delete, and all. Scopes are hierarchical (e.g. space access implies equivalent app access; user scope is decoupled). Omitting the scope parameter defaults to global:all.
+oauth_evidence: true
 overview: 'Podio publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Podio API on a user''s behalf.
 
 

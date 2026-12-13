@@ -11,6 +11,7 @@ method: probed
 name: Droplet Biosciences Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from the live authorization-server metadata document, not from documentation — the provider publishes no scope reference page. The scope surface is a single scope emitted by the Events Manager WordPress plugin, not a Droplet product permission model. derive-oauth-scopes.py was not the source here because there is no OpenAPI in this repo to derive from.
+oauth_evidence: true
 overview: 'Droplet Biosciences publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Droplet Biosciences API on a user''s behalf.
 
 

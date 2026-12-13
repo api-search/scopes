@@ -48,12 +48,6 @@ api_specs:
   slug: bringg-delivery-slots-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-delivery-slots-api-openapi.yml
-- filename: bringg-drivers-api-openapi.yml
-  format: yaml
-  label: Bringg Drivers API
-  slug: bringg-drivers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-drivers-api-openapi.yml
 - filename: bringg-floating-inventory-api-openapi.yml
   format: yaml
   label: Bringg Floating Inventory API
@@ -66,12 +60,6 @@ api_specs:
   slug: bringg-inventory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-inventory-api-openapi.yml
-- filename: bringg-notes-api-openapi.yml
-  format: yaml
-  label: Bringg Notes API
-  slug: bringg-notes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-notes-api-openapi.yml
 - filename: bringg-operations-api-openapi.yml
   format: yaml
   label: Bringg Operations API
@@ -84,12 +72,6 @@ api_specs:
   slug: bringg-order-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-order-configurations-api-openapi.yml
-- filename: bringg-orders-api-openapi.yml
-  format: yaml
-  label: Bringg Orders API
-  slug: bringg-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-orders-api-openapi.yml
 - filename: bringg-packages-api-openapi.yml
   format: yaml
   label: Bringg Packages API
@@ -162,6 +144,24 @@ api_specs:
   slug: bringg-vehicle-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-vehicle-profiles-api-openapi.yml
+- filename: bringg-drivers-api-openapi.yml
+  format: yaml
+  label: Bringg Drivers API
+  slug: bringg-drivers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-drivers-api-openapi.yml
+- filename: bringg-notes-api-openapi.yml
+  format: yaml
+  label: Bringg Notes API
+  slug: bringg-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-notes-api-openapi.yml
+- filename: bringg-orders-api-openapi.yml
+  format: yaml
+  label: Bringg Orders API
+  slug: bringg-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-orders-api-openapi.yml
 - filename: bringg-vehicles-api-openapi.yml
   format: yaml
   label: Bringg Vehicles API
@@ -191,6 +191,7 @@ method: derived
 name: Bringg Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Bringg publishes 25 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bringg API on a user''s behalf.
 
 

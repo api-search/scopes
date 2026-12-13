@@ -9,6 +9,7 @@ method: probed
 name: Tamara Mellon Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes advertised by the Shopify-operated Customer Account authorization server mounted at Tamara Mellon's storefront host. They are Shopify platform scopes, not scopes Tamara Mellon defined, and they are listed here because they are the complete set of OAuth scopes obtainable against any host this company controls. Read verbatim from `scopes_supported`; none were inferred.
+oauth_evidence: true
 overview: 'Tamara Mellon publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tamara Mellon API on a user''s behalf.
 
 

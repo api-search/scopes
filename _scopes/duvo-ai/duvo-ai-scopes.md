@@ -220,6 +220,7 @@ method: searched
 name: Duvo Ai Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Duvo Ai publishes 8 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Duvo Ai API on a user''s behalf.
 
 

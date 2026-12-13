@@ -54,6 +54,7 @@ method: searched
 name: Australian Unity Bank Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Australian Unity Bank publishes 9 OAuth 2.0 scopes via the authorizationCode and hybrid flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Australian Unity Bank API on a user''s behalf.
 
 

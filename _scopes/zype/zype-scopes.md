@@ -389,6 +389,7 @@ method: probed
 name: Zype Scopes
 name_suffix: OAuth Scopes
 note: The 148 scopes below are read verbatim from the scopes_supported array of Zype's RFC 8414 metadata document. The published OpenAPI files declare only apiKey and http bearer securitySchemes and carry no oauth2 flows object, so the scope list exists ONLY at the well-known endpoint — deriving it from the specs alone would have produced nothing. Descriptions are ours, expanded from the resource.action naming convention Zype uses; they are not provider prose.
+oauth_evidence: true
 overview: 'Zype publishes 148 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zype API on a user''s behalf.
 
 

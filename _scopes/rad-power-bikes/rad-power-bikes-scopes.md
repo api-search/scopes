@@ -12,6 +12,7 @@ method: probed
 name: Rad Power Bikes Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from the store's own OpenID Connect discovery document (scopes_supported). Shopify Customer Accounts uses coarse full-access scopes rather than a granular per-resource scope catalog; there is no published scope reference page for this merchant because there is no public developer program.
+oauth_evidence: true
 overview: 'Rad Power Bikes publishes 4 OAuth 2.0 scopes via the authorization_code and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Rad Power Bikes API on a user''s behalf.
 
 

@@ -30,6 +30,7 @@ method: searched
 name: Litmus Hiring Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Litmus Hiring publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Litmus Hiring API on a user''s behalf.
 
 

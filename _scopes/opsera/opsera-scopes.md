@@ -9,6 +9,7 @@ method: searched
 name: Opsera Scopes
 name_suffix: OAuth Scopes
 note: Opsera Personal Access Tokens carry a single predefined scope selected at creation time. The scope limits which family of APIs the token may call (a pipeline-scoped token can ONLY perform pipeline actions). Scope match is combined with the token owner's RBAC before access is granted; a mismatch or insufficient permission returns 403 Forbidden. These are token scopes on a JWT bearer model, not OAuth2 authorization flows.
+oauth_evidence: true
 overview: 'Opsera publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Opsera API on a user''s behalf.
 
 

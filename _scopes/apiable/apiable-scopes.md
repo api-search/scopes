@@ -83,6 +83,7 @@ method: searched
 name: Apiable Scopes
 name_suffix: OAuth Scopes
 note: Two scopes appear in the spec's per-operation security requirements; the clientCredentials flow declares an EMPTY scopes map, so the spec alone does not enumerate them. The docs name a third, apiable/admin, which no operation in the published spec requires. Apiable's own scope docs at /docs/access-control/scopes/ describe scopes CUSTOMERS define for THEIR APIs (Resource Groups, Active/Optional/Restricted plan states, Keycloak and Auth0 as issuers) — that is a product feature, not the Platform API's own scope reference, and is recorded here only as context.
+oauth_evidence: true
 overview: 'Apiable publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apiable API on a user''s behalf.
 
 

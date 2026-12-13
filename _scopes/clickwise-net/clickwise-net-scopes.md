@@ -100,6 +100,7 @@ method: searched
 name: Clickwise Scopes
 name_suffix: OAuth Scopes
 note: Access tokens 1 h, rotating refresh tokens 30 days; revoke at https://partners.clickwise.net/oauth/connections/. get_product_feed needs an API key.
+oauth_evidence: true
 overview: 'Clickwise publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clickwise API on a user''s behalf.
 
 
@@ -130,7 +131,7 @@ tags:
 - Affiliate Marketing
 - Affiliate Network
 - Performance Marketing
-- tracked-links
+- Tracked Links
 - Publishers
 - E-Commerce
 - MCP

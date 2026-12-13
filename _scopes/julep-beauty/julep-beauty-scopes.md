@@ -32,6 +32,7 @@ method: searched
 name: Julep Beauty Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Julep Beauty publishes 4 OAuth 2.0 scopes via the authorization_code, refresh_token, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Julep Beauty API on a user''s behalf.
 
 

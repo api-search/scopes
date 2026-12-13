@@ -118,7 +118,8 @@ method: probed
 name: Princeton University Scopes
 name_suffix: OAuth Scopes
 note: Princeton publishes no OAuth scope catalog. This file records that as a measured absence rather than leaving the slot empty and unexplained.
-overview: 'Princeton University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Princeton University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -135,7 +136,7 @@ source_url: ''
 source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  https://allsearch-api.princeton.edu/api-docs/v1/swagger.yaml and probes against\n  api.princeton.edu, 2026-08-19\nx-operator: institution\nnote: >-\n  Princeton publishes no OAuth scope catalog. This file records that as a measured absence rather\n  than leaving the slot empty and unexplained.\nsummary:\n  scopes_published: false\n  oauth2_flows_documented: []\n  authorization_model: >-\n    Two-state, not scoped. The Library's public APIs require nothing; the OIT gateway requires a\n    NetID or service-account subscription per API. Access is granted at the API-subscription level\n    inside WSO2 API Manager, so entitlement is per-API rather than per-scope, and the subscription\n    catalog is not published outside the campus network.\nscopes: []\nevidence:\n- url: https://allsearch-api.princeton.edu/api-docs/v1/swagger.yaml\n  status: 200\n  note: OpenAPI 3.1.1 with no components and no securitySchemes — nothing to scope.\n\
   - url: https://api.princeton.edu/active-directory/1.0.6/users\n  status: 401\n  note: Gateway rejects anonymous calls with an empty body and no WWW-Authenticate scope hint.\n"
 source_yaml_url: https://artifacts.apis.io/princeton/scopes/princeton-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

@@ -526,6 +526,7 @@ method: probed
 name: Recurly Scopes
 name_suffix: OAuth Scopes
 note: 'The REST APIs (v3, v2, Recover, RevRec, Commerce, Engage) do not use OAuth or scopes: an API key grants full account access. Scopes exist only for the Compass MCP server.'
+oauth_evidence: true
 overview: 'Recurly publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Recurly API on a user''s behalf.
 
 

@@ -310,7 +310,8 @@ method: searched
 name: Indian Institute of Technology Bombay Scopes
 name_suffix: OAuth Scopes
 note: Two of IIT Bombay's three institution-operated auth surfaces declare scopes. The Gymkhana Profiles list below is transcribed verbatim from the institution's own published documentation (searched, not inferred); the IITB Central SSO list is read from its live OIDC discovery document (probed). The InstiApp API declares no scopes at all — its specification carries a single HTTP Basic scheme and no oauth2 flow — so no scope set is asserted for it.
-overview: 'Indian Institute of Technology Bombay uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Indian Institute of Technology Bombay, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -329,7 +330,7 @@ source_yaml: "generated: '2026-08-30'\nmethod: searched\nsource: https://gymkhan
   \ for a student-operated service — ten scopes with\n    contact, directory identity and student-record data each separated rather than bundled into\n    a single \"profile\" grant. It is also the only place in IIT Bombay's public footprint where\n    student-record fields (roll number, department, graduation year) are exposed under explicit\n    user consent, which is the fact that matters for the education regime.\n\n- api: IITB Central SSO (OpenID Connect)\n  x-operator: institution\n  base: https://sso.iitb.ac.in\n  method: probed\n  source: https://sso.iitb.ac.in/.well-known/openid-configuration\n  probe_status: 200\n  count: 1\n  scopes:\n  - name: openid\n    grants: >-\n      Authentication only. The discovery document advertises scopes_supported: [\"openid\"] and\n      nothing further — no profile, email or offline_access. Claims beyond the subject are\n      obtained from the userinfo endpoint (https://sso.iitb.ac.in/user, probed 401\n      unauthenticated) rather than requested\
   \ by scope.\n  observations: >-\n    A single-scope OIDC provider. Correct and minimal for a campus identity broker, and worth\n    noting that the institution's central SSO deliberately exposes LESS through scopes than the\n    student body's Profiles service does.\n\n- api: InstiApp API\n  x-operator: institution\n  base: https://gymkhana.iitb.ac.in/instiapp/api\n  method: derived\n  source: openapi/iit-bombay-instiapp-api-openapi.yml\n  count: 0\n  scopes: []\n  observations: >-\n    No scopes are declared. components.securitySchemes holds one entry, Basic (http/basic),\n    applied globally. Authorisation in this API is enforced by per-body roles inside the\n    application (see the roles tag and the BodyRole schema), not by OAuth scope.\n"
 source_yaml_url: https://artifacts.apis.io/iit-bombay/scopes/iit-bombay-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

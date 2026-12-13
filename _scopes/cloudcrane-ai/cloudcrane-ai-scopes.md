@@ -9,6 +9,7 @@ method: probed
 name: CloudCrane Scopes
 name_suffix: OAuth Scopes
 note: Scope names from scopes_supported in both discovery documents. The docs publish no per-scope reference; descriptions below are our reading of the scope names against what the docs say an assistant may do; they are not provider-published per-scope text. The troubleshooting page notes a read-only connection ("This connection can only read apps") is a legacy choice that must be reconnected.
+oauth_evidence: true
 overview: 'CloudCrane publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CloudCrane API on a user''s behalf.
 
 

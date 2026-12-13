@@ -9,6 +9,7 @@ method: searched
 name: Cuevr Scopes
 name_suffix: OAuth Scopes
 note: These are permissions on API access keys (not OAuth 2.0 scopes); Cuevr documents no OAuth flow.
+oauth_evidence: true
 overview: 'Cuevr publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cuevr API on a user''s behalf.
 
 

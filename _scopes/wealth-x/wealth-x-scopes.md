@@ -28,7 +28,8 @@ method: probed
 name: Wealth-X Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Wealth-X uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Wealth-X, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -47,7 +48,7 @@ source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: https://mcp.altra
   \ token endpoint did not answer an anonymous probe.\n    docs: https://docs.altrata.com/service-user-credentials\n  - name: Wealth-X Connect REST API (legacy)\n    endpoint: https://connect.wealthx.com/rest/v1\n    flow: none\n    scopes_published: false\n    scopes: []\n    note: Static `username`, `password` and `apikey` request headers. No OAuth, no scopes.\nauthorization_model:\n  type: entitlement-based\n  description: >-\n    Access is governed by subscription entitlements rather than OAuth scopes.\n    Requesting a field outside the entitlement returns an error block with\n    errorType `unauthorized` while the rest of the response payload remains\n    valid and consumable.\n  source: https://docs.altrata.com/errors-warnings-and-limits\nevidence:\n  - url: https://mcp.altrata.com/.well-known/oauth-protected-resource\n    status: 200\n  - url: https://mcp.altrata.com/.well-known/oauth-authorization-server\n    status: 200\n  - url: https://mcp.altrata.com/mcp\n    status: 401\n \
   \   note: 'WWW-Authenticate: Bearer realm=\"Altrata MCP\" ... scope=\"openid email\"'\n  - url: https://api.auth.altrata.com/oauth2/token\n    status: 0\n    note: No anonymous response.\n"
 source_yaml_url: https://artifacts.apis.io/wealth-x/scopes/wealth-x-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Wealth Intelligence

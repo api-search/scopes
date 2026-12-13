@@ -34,7 +34,8 @@ method: searched
 name: Express Gateway Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Express Gateway uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Express Gateway, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -53,7 +54,7 @@ source_yaml: "generated: '2026-09-07'\nmethod: searched\nsource: https://www.exp
   \ >-\n      An API endpoint is marked with the scopes it requires; a request carrying a\n      credential without a matching scope is rejected by the authorization policy.\n      Scopes work across all three credential types, so the same tag governs key\n      auth and OAuth 2.0 alike.\n    docs: https://www.express-gateway.io/docs/core-concepts/\noauth2:\n  standard: RFC 6749\n  authorization_endpoint: /oauth2/authorize\n  token_endpoint: /oauth2/token\n  method_note: >-\n    Both endpoints accept POST only. Express Gateway acts as both authorization\n    server and resource server.\n  grants:\n  - authorization_code\n  - implicit\n  - client_credentials\n  - password\n  scope_parameter: >-\n    The client passes `scope` in the authorization request; the consent UI prompts\n    the user to allow the client access to those scopes, and the resulting token\n    carries them.\n  docs: https://www.express-gateway.io/docs/policies/oauth2/\n  discovery:\n    oauth_authorization_server_metadata:\
   \ false\n    openid_configuration: false\n    detail: >-\n      No RFC 8414 authorization-server metadata and no OpenID configuration\n      document. Probed on www.express-gateway.io and express-gateway.io — both\n      /.well-known/oauth-authorization-server and\n      /.well-known/openid-configuration returned 404. This is expected: the\n      authorization server is the operator's own gateway instance, not a host\n      Express Gateway runs.\n  openid_connect:\n    supported: false\n    detail: \"\\\"OpenID 1.0 Policy\\\" is listed on the project roadmap as short-term work that never shipped.\"\n    docs: https://www.express-gateway.io/docs/roadmap/\nscopes: []\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/express-gateway/scopes/express-gateway-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - API Composition
 - API Gateway

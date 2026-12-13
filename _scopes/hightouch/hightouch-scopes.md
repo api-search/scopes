@@ -84,6 +84,7 @@ method: probed
 name: Hightouch Scopes
 name_suffix: OAuth Scopes
 note: 'The management REST API is API-key only and has no scope surface. OAuth exists on Hightouch''s agent surface: the A2A agent card and the workspace MCP server authenticate against https://mcp-auth.hightouch.com. The scopes below are exactly those the authorization server advertises in its RFC 8414 metadata — Hightouch publishes no per-resource scope reference page, and the agent card declares an empty scopes map, so no product-specific scopes are recorded.'
+oauth_evidence: true
 overview: 'Hightouch publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hightouch API on a user''s behalf.
 
 

@@ -24,6 +24,7 @@ method: derived
 name: Google AdSense Management Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google AdSense Management publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google AdSense Management API on a user''s behalf.
 
 
@@ -101,7 +102,7 @@ source_yaml_url: https://artifacts.apis.io/google-adsense/scopes/google-adsense-
 summary_line: 2 scopes · authorizationCode
 tags:
 - Ad Units
-- AdSense
+- AD Sense
 - Advertising
 - Monetization
 - Publishers

@@ -9,6 +9,7 @@ method: probed
 name: Zartico Scopes
 name_suffix: OAuth Scopes
 note: 'IMPORTANT READING NOTE. Zartico authors NO product scopes. Both authorization servers are Okta tenants, and everything advertised in scopes_supported is an Okta platform default: the seven standard OpenID Connect scopes, plus 78 okta.* org-management scopes that govern the Okta tenant itself (users, groups, apps, policies, logs, brands, domains), not Zartico destination data. There is no Zartico resource server behind these scopes that a third party can call, and Zartico publishes no scopes/permissions reference page - repeated searching of www.zartico.com and support.zartico.com found none. The okta.* list is recorded once, compressed, so a reader can see WHAT it is rather than mistaking 85 entries for a rich Zartico permission model.'
+oauth_evidence: true
 overview: 'Zartico publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zartico API on a user''s behalf.
 
 

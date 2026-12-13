@@ -79,6 +79,7 @@ method: searched
 name: Ping Identity Scopes
 name_suffix: OAuth Scopes
 note: PingOne documents OIDC scopes and PingOne API self-management scopes (user-only); administrative access to the PingOne platform APIs is granted through roles assigned to worker applications rather than OAuth scopes.
+oauth_evidence: true
 overview: 'Ping Identity publishes 26 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ping Identity API on a user''s behalf.
 
 

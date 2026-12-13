@@ -16,7 +16,8 @@ method: probed
 name: Columbia University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Columbia University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Columbia University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -34,7 +35,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  Live probes
   \ there is nothing to scope. An absent scope model is\n    the correct design here, not a gap.\n- surface: Columbia Shibboleth Identity Provider\n  baseURL: https://shibboleth.columbia.edu/idp\n  x-operator: institution\n  scopes_declared: 0\n  assessment: >-\n    SAML 2.0, which uses attribute release policy rather than OAuth scopes. The published metadata\n    declares a shibmd:Scope of columbia.edu — that is the SAML security-domain scope, an entirely\n    different concept from an authorization scope, and it is deliberately not counted here. No\n    attribute release policy or entity category (REFEDS R&S, CoCo) is declared in the published\n    metadata.\n- surface: Columbia Open Data Service\n  baseURL: https://opendataservice.columbia.edu/\n  x-operator: institution\n  scopes_declared: 0\n  assessment: >-\n    Access is binary: a Columbia UNI grants it, anything else does not. There are no tiers,\n    no per-feed permissions published, and no scope vocabulary.\n- surface: CourseWorks\
   \ (Instructure Canvas)\n  baseURL: https://courseworks2.columbia.edu/api/v1\n  x-operator: tenant\n  scopes_declared: 0\n  assessment: >-\n    Canvas does implement a developer-key scope model, but it is Instructure's vocabulary and is\n    not published by Columbia. Deliberately not credited to the institution.\nsummary:\n  total_scopes: 0\n  oauth_authorization_server: false\n  openid_connect: false\n  api_key_programme: false\nnotes: >-\n  Zero is the true number. This file exists so that the zero is legible and sourced, rather than\n  being read as an artifact that was never generated.\n"
 source_yaml_url: https://artifacts.apis.io/columbia/scopes/columbia-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

@@ -9,6 +9,7 @@ method: searched
 name: Google Sites Scopes
 name_suffix: OAuth Scopes
 note: 'Authored from the API''s own protocol guide, not derived - there is no OpenAPI or discovery document to read oauth2 securitySchemes from. The guide states a single scope for the whole API: "Here''s the OAuth 2.0 scope information for the Google Sites Data API: https://sites.google.com/feeds/". The Sites Data API predates the granular per-method scopes Google ships on its modern Workspace APIs; one coarse scope grants read AND write across all five feeds.'
+oauth_evidence: true
 overview: 'Google Sites publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Sites API on a user''s behalf.
 
 

@@ -46,6 +46,7 @@ method: searched
 name: Hookpie Scopes
 name_suffix: OAuth Scopes
 note: Scopes are published in the RFC 8414 metadata (scopes_supported) and the api-onboarding descriptor; the OpenAPI declares only bearer API-key auth. The descriptor says "API keys are not scoped. OAuth tokens carry these scopes and work only on this site." No per-scope descriptions are published.
+oauth_evidence: true
 overview: 'Hookpie publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hookpie API on a user''s behalf.
 
 

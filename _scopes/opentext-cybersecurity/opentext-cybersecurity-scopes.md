@@ -178,7 +178,8 @@ method: derived
 name: OpenText Cybersecurity Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py returns nothing for this provider because the Swagger document declares no oauth2 securityDefinition to read the scopes from (see authentication/). The scopes are nevertheless fully published — one per operation, in the operation's own description — so they are recovered here by parsing those descriptions. Counts are operation counts, not guesses.
-overview: 'OpenText Cybersecurity uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for OpenText Cybersecurity, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -199,7 +200,7 @@ source_yaml: "generated: '2026-09-13'\nmethod: derived\nsource: >-\n  openapi/op
   \   description: Agent and license status across a Global Site Manager console.\n  - name: SkyStatus.Site\n    path_prefix: /service/api/status/site\n    description: Agent and license status for a single site.\n  - name: SkyStatus.Reporting\n    path_prefix: /service/api/status/reporting\n    description: Usage reporting across endpoint, DNS Protection, WSAT, Pillr, Detection and Response, OTSB and CloudAlly.\n  - name: Console.Access\n    path_prefix: /service/api/console/access\n    description: Console access operations.\n  - name: Console.GSM\n    path_prefix: /service/api/console/gsm\n    description: >-\n      Site, user, policy, endpoint, endpoint-group and endpoint-command management on a GSM console.\n      Granted by default to every GSM console user; some operations additionally require the GSM Super\n      Admin account type.\n  - name: Notifications.Subscriptions\n    path_prefix: /service/api/notifications/subscriptions\n    description: >-\n      Event-notification subscriptions.\
   \ NOT granted automatically — it must be enabled on the client\n      credentials in the GSM console (Settings -> API Access) or requested from a Webroot representative.\n  - name: SecureCloud.Platform\n    path_prefix: /service/api/securecloud/customers\n    description: OpenText Secure Cloud customer records.\n  - name: SecureCloud.Usage\n    path_prefix: /service/api/securecloud/usage/charges\n    description: OpenText Secure Cloud usage and charges.\n  guidance: >-\n    The documentation advises requesting the minimum set of scopes, because there is a per-scope\n    performance overhead on token issuance.\n"
 source_yaml_url: https://artifacts.apis.io/opentext-cybersecurity/scopes/opentext-cybersecurity-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Cybersecurity
 - Application Security

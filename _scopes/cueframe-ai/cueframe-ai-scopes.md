@@ -192,6 +192,7 @@ method: searched
 name: CueFrame Scopes
 name_suffix: OAuth Scopes
 note: 'Policies page: "Request explicit resource scopes such as projects:read and media:read for least privilege. Read and write are separate grants; write does not imply read. Supported resources are media, sessions, projects, renders, webhooks, and billing. Existing identity-only OAuth grants retain account-level access." The 12 spec scopes match those six resources x read/write.'
+oauth_evidence: true
 overview: 'CueFrame publishes 12 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CueFrame API on a user''s behalf.
 
 

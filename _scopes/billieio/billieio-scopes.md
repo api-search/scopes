@@ -41,6 +41,7 @@ method: derived
 name: Billieio Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Billieio publishes 1 OAuth 2.0 scope via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Billieio API on a user''s behalf.
 
 

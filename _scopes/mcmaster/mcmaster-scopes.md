@@ -28,7 +28,8 @@ method: probed
 name: McMaster University Scopes
 name_suffix: OAuth Scopes
 note: No OAuth scopes exist on any McMaster-operated surface. This file records that absence with evidence rather than leaving the artifact unwritten, and records the SAML attribute release that stands in place of scopes on the federation surface.
-overview: 'McMaster University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for McMaster University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -45,14 +46,13 @@ source_url: ''
 source_yaml: "# x-method is the AUTHORSHIP vocabulary build-provenance-manifest.py reads (who wrote the\n# file: we did). `method: probed` below is the university-pipeline PROVENANCE vocabulary\n# (how we came to hold it: live probe). Two axes, two keys, neither guessed.\nx-method: generated\nversion: '0.1'\ngenerated: '2026-09-01'\nmethod: probed\nsource: https://experts.mcmaster.ca/api/search\nnote: >-\n  No OAuth scopes exist on any McMaster-operated surface. This file records that absence with\n  evidence rather than leaving the artifact unwritten, and records the SAML attribute release that\n  stands in place of scopes on the federation surface.\noauth_scopes: []\noauth_scopes_detail: >-\n  The McMaster Experts API is unauthenticated and declares no securitySchemes, so there is nothing\n  to scope. The Azure API Management portal at developer.api.mcmaster.ca issues subscription keys\n  per product after MacID sign-in, but the product list is gated and no scope or product name could\n\
   \  be read anonymously.\nfederation_attribute_release:\n  surface: https://sso.mcmaster.ca/idp/shibboleth\n  x-operator: federation\n  detail: >-\n    A Shibboleth IdP's equivalent of scopes is its attribute release policy, which is negotiated per\n    service provider and is not published in the entity metadata. The metadata does assert\n    shibmd:Scope mcmaster.ca, which bounds every scoped attribute (eduPersonPrincipalName,\n    eduPersonScopedAffiliation) the IdP may assert.\n  evidence:\n    - url: https://sso.mcmaster.ca/idp/shibboleth\n      status: 200\n      locator: Extensions/shibmd:Scope regexp=\"false\" = \"mcmaster.ca\"\n"
 source_yaml_url: https://artifacts.apis.io/mcmaster/scopes/mcmaster-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education
 - Education
 - Canada
 - Ontario
-- U15 Group of Canadian Research Universities
 - Research
 - Research Data
 - Research Repository

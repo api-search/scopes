@@ -2,6 +2,12 @@
 api_specs:
 - filename: 75f-openapi-generated.yml
   format: yaml
+  label: 75F Special Schedules API
+  slug: 75f-special-schedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/75f/openapi/_ae-authored/75f-openapi-generated.yml
+- filename: 75f-openapi-generated.yml
+  format: yaml
   label: 75F API
   slug: 75f-api
   spec_type: OpenAPI
@@ -17,6 +23,7 @@ method: searched
 name: 75F Scopes
 name_suffix: OAuth Scopes
 note: 75F publishes no public OpenAPI, so this was read from the provider's own documentation rather than derived by 0-working/derive-oauth-scopes.py (which requires openapi/ files). The only named OAuth scopes 75F documents are on the v2 Special Schedules API; the Project Haystack surface is authorized by Facilisight site membership (Secondary Manager role) rather than by scope strings.
+oauth_evidence: true
 overview: '75F publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 75F API on a user''s behalf.
 
 

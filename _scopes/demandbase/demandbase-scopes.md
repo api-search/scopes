@@ -108,6 +108,7 @@ method: searched
 name: Demandbase Scopes
 name_suffix: OAuth Scopes
 note: The REST platform APIs declare NO oauth2 security scheme and NO scopes — they use an opaque bearer token minted by a client-credentials exchange, with authorization decided server-side by the API Key Set's assigned permissions and the tenant's Export Collection. `python3 0-working/derive-oauth-scopes.py demandbase` therefore finds zero scopes in the OpenAPI, which is correct. The only real scope surface Demandbase publishes belongs to the MCP gateway, and it is recorded here from that server's own RFC 8414 / RFC 9728 metadata.
+oauth_evidence: true
 overview: 'Demandbase publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Demandbase API on a user''s behalf.
 
 

@@ -122,17 +122,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: derived
-name: Nacelle Scopes
+name: Nacelle Delta Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Nacelle publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nacelle API on a user''s behalf.
+oauth_evidence: true
+overview: 'Nacelle Delta publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nacelle Delta API on a user''s behalf.
 
 
   Tokens are issued from https://authimilate.api.nacelle.com/v1/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Nacelle
+provider_name: Nacelle Delta
 provider_slug: nacelle
 schemes:
 - flows:

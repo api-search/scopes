@@ -11,6 +11,7 @@ method: derived
 name: Aptera Motors Scopes
 name_suffix: OAuth Scopes
 note: Aptera Motors publishes no OpenAPI with oauth2 securitySchemes and no scopes reference page. These scopes are the scopes_supported list advertised by the Shopify customer-account authorization server backing https://shop.aptera.us. Descriptions are the standard meanings of these OIDC/Shopify scopes; no scope descriptions are published by the provider.
+oauth_evidence: true
 overview: 'Aptera Motors publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aptera Motors API on a user''s behalf.
 
 

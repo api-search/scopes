@@ -288,6 +288,12 @@ api_specs:
   slug: microsoft-azure-automation-source-control-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-source-control-api-openapi.yml
+- filename: microsoft-azure-automation-automation-accounts-api-openapi.yml
+  format: yaml
+  label: Azure Automation Automation Accounts API
+  slug: microsoft-azure-automation-automation-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-automation-accounts-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -300,6 +306,7 @@ method: derived
 name: Azure Automation Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Automation publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Automation API on a user''s behalf.
 
 

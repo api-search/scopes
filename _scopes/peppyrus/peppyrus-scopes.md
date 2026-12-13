@@ -1,4 +1,23 @@
 ---
+api_specs:
+- filename: peppyrus-message-api-openapi.yml
+  format: yaml
+  label: Peppyrus Message API
+  slug: peppyrus-message-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-message-api-openapi.yml
+- filename: peppyrus-organization-api-openapi.yml
+  format: yaml
+  label: Peppyrus Organization API
+  slug: peppyrus-organization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-organization-api-openapi.yml
+- filename: peppyrus-peppol-api-openapi.yml
+  format: yaml
+  label: Peppyrus Peppol API
+  slug: peppyrus-peppol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-peppol-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -9,7 +28,8 @@ method: none
 name: Peppyrus Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI spec does not define OAuth2 scopes and no documentation page was found.
-overview: 'Peppyrus uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Peppyrus, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -33,7 +53,7 @@ source_yaml: 'generated: ''2026-10-27''
 
   '
 source_yaml_url: https://artifacts.apis.io/peppyrus/scopes/peppyrus-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Peppol

@@ -16,6 +16,7 @@ method: probed
 name: ComOS Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no securitySchemes; the 72 scopes are read from the MCP server card authentication.oauth2.scopes block. The card says read-only catalog and inventory access needs no scope.
+oauth_evidence: true
 overview: 'ComOS publishes 72 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ComOS API on a user''s behalf.
 
 

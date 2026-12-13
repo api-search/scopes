@@ -10,6 +10,7 @@ method: searched
 name: Jifflenow Scopes
 name_suffix: OAuth Scopes
 note: 'Jifflenow documents OAuth 2.0 but publishes no scope reference page and no OpenAPI, so there is no enumerable scope catalog. Scopes are granted implicitly: at integration setup the tenant admin picks which Jifflenow APIs the integration may call and the docs state that this "adds the required scopes to your credentials". The only scope value the documentation actually shows is the one returned in the sample token response.'
+oauth_evidence: true
 overview: 'Jifflenow publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jifflenow API on a user''s behalf.
 
 

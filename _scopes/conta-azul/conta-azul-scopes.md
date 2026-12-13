@@ -66,6 +66,7 @@ method: searched
 name: Conta Azul Scopes
 name_suffix: OAuth Scopes
 note: Conta Azul's Nova API uses a single FIXED scope string on the OAuth2 authorization request. Per the migration guide, requesting this scope grants the developer access to ALL API contexts, so there is no per-resource scope surface to enumerate. The OpenAPI specs do not declare oauth2 scopes (they declare only the resulting bearer scheme); these scopes are captured from the documented authorization flow.
+oauth_evidence: true
 overview: 'Conta Azul publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Conta Azul API on a user''s behalf.
 
 

@@ -12,6 +12,7 @@ method: searched
 name: Elium Scopes
 name_suffix: OAuth Scopes
 note: 'Derived nothing from OpenAPI - Elium publishes none. Read from the provider''s authentication guide and quick-start, both of which name exactly one scope. There is no scopes/permissions reference page beyond this, and no per-resource or read/write split: apiv1 is the whole API surface.'
+oauth_evidence: true
 overview: 'Elium publishes 1 OAuth 2.0 scope via the authorizationCode and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Elium API on a user''s behalf.
 
 

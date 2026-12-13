@@ -178,6 +178,7 @@ method: searched
 name: G2 Scopes
 name_suffix: OAuth Scopes
 note: 'G2 publishes NO single consolidated scopes reference. Two partial lists exist and they do not agree: the OpenAPI securityScheme declares six scopes, while the MCP documentation''s scope table names eight, four of which (products.read, products.reviews.read, vendors.read, buyer_intent.read, research_boards.read/write) never appear in the securityScheme. A third set is only discoverable from per-operation 403 error titles in the spec (performance_analytics.read, g2_activate.read, g2_activate.write) and from operation descriptions ("Requires `products.read` scope"). This file is the union, with the source of each scope recorded — that divergence is itself the finding.'
+oauth_evidence: true
 overview: 'G2 publishes 18 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the G2 API on a user''s behalf.
 
 

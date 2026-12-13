@@ -73,6 +73,7 @@ method: probed
 name: Archbee Scopes
 name_suffix: OAuth Scopes
 note: These scopes govern the remote MCP endpoint only. The REST Public API does not use OAuth — it authenticates with a bearer value the caller assembles from a space id and an API key, and has no scope concept at all. Archbee publishes no prose scopes reference page; the scope list below comes from the machine-readable metadata documents, which is why the method is probed rather than searched. Descriptions are inferred from the scope names and the tool categories in mcp/archbee-mcp.yml and are marked as such — Archbee states no description for either scope.
+oauth_evidence: true
 overview: 'Archbee publishes 2 OAuth 2.0 scopes via the authorization_code and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Archbee API on a user''s behalf.
 
 

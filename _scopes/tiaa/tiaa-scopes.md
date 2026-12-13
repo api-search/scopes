@@ -67,6 +67,7 @@ method: derived
 name: TIAA Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'TIAA publishes 8 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the TIAA API on a user''s behalf.
 
 

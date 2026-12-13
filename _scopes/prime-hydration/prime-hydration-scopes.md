@@ -10,6 +10,7 @@ method: probed
 name: Prime Hydration Scopes
 name_suffix: OAuth Scopes
 note: Prime Hydration publishes no scopes reference page - there is no developer portal to host one. These four scopes are the ones the provider's own authorization-server metadata advertises for the Shopify Customer Accounts issuer bound to this store (shop 60993569009). The UCP shopping MCP endpoint at /api/ucp/mcp is anonymous and consumes no scope.
+oauth_evidence: true
 overview: 'Prime Hydration publishes 4 OAuth 2.0 scopes via the authorization_code (PKCE S256) flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Prime Hydration API on a user''s behalf.
 
 

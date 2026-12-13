@@ -42,12 +42,6 @@ api_specs:
   slug: dtn-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-auth-api-openapi.yml
-- filename: dtn-catalog-api-openapi.yml
-  format: yaml
-  label: DTN Catalog API
-  slug: dtn-catalog-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-catalog-api-openapi.yml
 - filename: dtn-codes-api-openapi.yml
   format: yaml
   label: DTN Codes API
@@ -96,12 +90,6 @@ api_specs:
   slug: dtn-dtn-tropical-cyclone-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-dtn-tropical-cyclone-api-api-openapi.yml
-- filename: dtn-endpoints-api-openapi.yml
-  format: yaml
-  label: DTN Endpoints API
-  slug: dtn-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-endpoints-api-openapi.yml
 - filename: dtn-event-geojson-api-openapi.yml
   format: yaml
   label: DTN Event Geojson API
@@ -144,18 +132,6 @@ api_specs:
   slug: dtn-get-eei-forecast-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-get-eei-forecast-api-openapi.yml
-- filename: dtn-health-api-openapi.yml
-  format: yaml
-  label: DTN Health API
-  slug: dtn-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-health-api-openapi.yml
-- filename: dtn-health-check-api-openapi.yml
-  format: yaml
-  label: DTN Health Check API
-  slug: dtn-health-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-health-check-api-openapi.yml
 - filename: dtn-history-api-openapi.yml
   format: yaml
   label: DTN History API
@@ -186,12 +162,6 @@ api_specs:
   slug: dtn-image-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-image-api-openapi.yml
-- filename: dtn-information-api-openapi.yml
-  format: yaml
-  label: DTN Information API
-  slug: dtn-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-information-api-openapi.yml
 - filename: dtn-jetstreamaxis-api-openapi.yml
   format: yaml
   label: DTN Jet Stream Axis API
@@ -294,12 +264,6 @@ api_specs:
   slug: dtn-order-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-order-api-openapi.yml
-- filename: dtn-orders-api-openapi.yml
-  format: yaml
-  label: DTN Orders API
-  slug: dtn-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-orders-api-openapi.yml
 - filename: dtn-outlooks-api-openapi.yml
   format: yaml
   label: DTN Outlooks API
@@ -318,12 +282,6 @@ api_specs:
   slug: dtn-padd-daily-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-padd-daily-api-openapi.yml
-- filename: dtn-parameters-api-openapi.yml
-  format: yaml
-  label: DTN Parameters API
-  slug: dtn-parameters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-parameters-api-openapi.yml
 - filename: dtn-pavement-conditions-api-openapi.yml
   format: yaml
   label: DTN Pavement Conditions API
@@ -588,6 +546,48 @@ api_specs:
   slug: dtn-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-apis-api-openapi.yml
+- filename: dtn-catalog-api-openapi.yml
+  format: yaml
+  label: DTN Catalog API
+  slug: dtn-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-catalog-api-openapi.yml
+- filename: dtn-endpoints-api-openapi.yml
+  format: yaml
+  label: DTN Endpoints API
+  slug: dtn-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-endpoints-api-openapi.yml
+- filename: dtn-health-api-openapi.yml
+  format: yaml
+  label: DTN Health API
+  slug: dtn-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-health-api-openapi.yml
+- filename: dtn-health-check-api-openapi.yml
+  format: yaml
+  label: DTN Health Check API
+  slug: dtn-health-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-health-check-api-openapi.yml
+- filename: dtn-information-api-openapi.yml
+  format: yaml
+  label: DTN Information API
+  slug: dtn-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-information-api-openapi.yml
+- filename: dtn-orders-api-openapi.yml
+  format: yaml
+  label: DTN Orders API
+  slug: dtn-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-orders-api-openapi.yml
+- filename: dtn-parameters-api-openapi.yml
+  format: yaml
+  label: DTN Parameters API
+  slug: dtn-parameters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-parameters-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -599,6 +599,7 @@ method: derived
 name: DTN Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'DTN publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the DTN API on a user''s behalf.
 
 

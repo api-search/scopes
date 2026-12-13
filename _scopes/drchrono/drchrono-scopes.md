@@ -48,6 +48,7 @@ method: searched
 name: drchrono Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'drchrono publishes 23 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the drchrono API on a user''s behalf.
 
 

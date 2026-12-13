@@ -114,6 +114,7 @@ method: searched
 name: Procurify Scopes
 name_suffix: OAuth Scopes
 note: Procurify's API supports only the OAuth 2.0 client_credentials grant and does not offer granular, selectable permission scopes; tokens are automatically scoped to the requesting domain and user email, as shown in the token response documented at https://developer.procurify.com/tag/oauth/.
+oauth_evidence: true
 overview: 'Procurify publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Procurify API on a user''s behalf.
 
 

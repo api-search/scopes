@@ -13,6 +13,7 @@ method: probed
 name: Kymeta Scopes
 name_suffix: OAuth Scopes
 note: 'The eleven scopes below are published verbatim in scopes_supported by Kymeta''s own identity provider. Kymeta publishes no scope/permission reference page, so the descriptions are limited to what can be stated from first-party evidence — the scope name itself and, where corroborated, the matching service name in the api.kymeta.io /status roll-up. Nothing here is inferred beyond that; scopes with no corroborating evidence are marked description: null rather than guessed.'
+oauth_evidence: true
 overview: 'Kymeta publishes 11 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kymeta API on a user''s behalf.
 
 

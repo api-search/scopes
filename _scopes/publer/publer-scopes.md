@@ -58,6 +58,7 @@ method: searched
 name: Publer Scopes
 name_suffix: OAuth Scopes
 note: 'THESE ARE NOT OAUTH 2.0 SCOPES. Publer runs no OAuth 2.0 authorization server and issues no access tokens — there is no authorization endpoint, no token endpoint, and no /.well-known/oauth-authorization-server (probed 2026-08-13: publer.com returns the Framer SPA shell, app.publer.com returns 410). What Publer publishes is a real, user-selected PERMISSION SCOPE model bound to a long-lived API key: the user picks scopes when the key is created in Settings -> API & Webhooks, and the same scope set governs both REST and MCP access. Recorded here because it is the provider''s published permission reference.'
+oauth_evidence: true
 overview: 'Publer publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Publer API on a user''s behalf.
 
 

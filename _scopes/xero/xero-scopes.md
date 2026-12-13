@@ -91,6 +91,7 @@ method: searched
 name: Xero Scopes
 name_suffix: OAuth Scopes
 note: Broad scopes (accounting.transactions[.read], accounting.reports.read) are deprecated in favour of granular scopes; "Broad scopes will remain available until September 2027." Docs scopes merged with the spec-derived baseline.
+oauth_evidence: true
 overview: 'Xero publishes 68 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xero API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Bartesian Scopes
 name_suffix: OAuth Scopes
 note: Bartesian ships no OpenAPI, so these scopes were not derived from a spec. They are the scopes_supported list published verbatim by the Shopify customer account authorization server that fronts the Bartesian storefront (issuer https://shopify.com/authentication/3860496433). The UCP / MCP commerce endpoint at /api/ucp/mcp does not use these scopes - it identifies the calling platform with a UCP-Agent profile URI instead - so this scope set covers customer-account access only.
+oauth_evidence: true
 overview: 'Bartesian publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bartesian API on a user''s behalf.
 
 

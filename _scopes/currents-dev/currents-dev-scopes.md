@@ -162,6 +162,7 @@ method: searched
 name: Currents Scopes
 name_suffix: OAuth Scopes
 note: Docs Permissions table lists 10 permissions (shares:write is in the spec only). Consent is capped by the organization role (Admin / Actions Admin / Member / Guest); refusals use insufficient_scope, insufficient_role, api_key_required. PKCE S256 required; no dynamic client registration (Client ID Metadata Document instead).
+oauth_evidence: true
 overview: 'Currents publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Currents API on a user''s behalf.
 
 

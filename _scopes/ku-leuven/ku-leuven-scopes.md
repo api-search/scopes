@@ -274,7 +274,8 @@ method: probed
 name: KU Leuven Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'KU Leuven uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for KU Leuven, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -291,7 +292,7 @@ source_url: ''
 source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  Attempted discovery of a published authorization-scope model across every KU Leuven-operated\n  surface on 2026-08-19: the ICTS Data Services documentation, the RDR API documentation and its\n  live OpenAPI at https://rdr.kuleuven.be/openapi, and the SAP OData timetable documentation.\nname: KU Leuven — authorization scopes\noperator: institution\nscopes: []\nfinding: none_published\ndetail: >-\n  No OAuth scope, no API-key scope and no permission string is published for any KU Leuven surface.\n  The public ICTS Data Services indices need no authorization at all. The RDR uses Dataverse's role\n  model rather than scopes — access is decided by role assignment (Dataset Creator and the roles\n  managed under /roles and /admin), not by a scope granted to a client. The timetable API documents\n  an OAuth authorization-code grant but publishes no scope names, and client credentials are issued\n  by KU Leuven case by case.\nevidence:\n\
   - url: https://rdr.kuleuven.be/openapi\n  status: 200\n  note: >-\n    Live Dataverse 6.7.1 description, 425 paths, no securitySchemes with an oauth2 flow and no\n    scope enumeration.\n- url: https://admin.kuleuven.be/icts/services/dataservices/api/uurrooster\n  status: 200\n  note: Documents the OAuth authorization endpoint but names no scopes.\n- url: https://admin.kuleuven.be/icts/services/dataservices/gebruiksvoorwaarden.html\n  status: 200\n  note: Terms of use govern the public indices in place of an authorization model.\nrelated:\n  role_model: openapi/ku-leuven-roles-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/ku-leuven/scopes/ku-leuven-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

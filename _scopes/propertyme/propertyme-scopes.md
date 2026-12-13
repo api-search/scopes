@@ -51,6 +51,7 @@ method: searched
 name: PropertyMe Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'PropertyMe publishes 20 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, and ciba flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the PropertyMe API on a user''s behalf.
 
 

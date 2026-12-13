@@ -130,23 +130,96 @@ method: searched
 name: Benji Pays Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Benji Pays uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Benji Pays publishes 18 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Benji Pays API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: Benji Pays
 provider_slug: benjipays-com
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 18
+scope_names:
+- organizations:gateways:read
+- organizations:invoices:read
+- organizations:customers:read
+- organizations:customers:update
+- organizations:accounting-accounts:read
+- organizations:customer-notes:create
+- organizations:customer-notes:update
+- organizations:customer-notes:delete
+- organizations:payment-methods:read
+- organizations:payment-links:create
+- organizations:payment-method-requests:create
+- organizations:payment-method-requests:read
+- organizations:settings:read
+- organizations:transactions:read
+- organizations:users:read
+- organizations:emails:read
+- organizations:autoprocessing:read
+- organizations:profile:read
+scopes:
+- description: ''
+  flows: []
+  scope: organizations:gateways:read
+- description: ''
+  flows: []
+  scope: organizations:invoices:read
+- description: ''
+  flows: []
+  scope: organizations:customers:read
+- description: ''
+  flows: []
+  scope: organizations:customers:update
+- description: ''
+  flows: []
+  scope: organizations:accounting-accounts:read
+- description: ''
+  flows: []
+  scope: organizations:customer-notes:create
+- description: ''
+  flows: []
+  scope: organizations:customer-notes:update
+- description: ''
+  flows: []
+  scope: organizations:customer-notes:delete
+- description: ''
+  flows: []
+  scope: organizations:payment-methods:read
+- description: ''
+  flows: []
+  scope: organizations:payment-links:create
+- description: ''
+  flows: []
+  scope: organizations:payment-method-requests:create
+- description: ''
+  flows: []
+  scope: organizations:payment-method-requests:read
+- description: ''
+  flows: []
+  scope: organizations:settings:read
+- description: ''
+  flows: []
+  scope: organizations:transactions:read
+- description: ''
+  flows: []
+  scope: organizations:users:read
+- description: ''
+  flows: []
+  scope: organizations:emails:read
+- description: ''
+  flows: []
+  scope: organizations:autoprocessing:read
+- description: ''
+  flows: []
+  scope: organizations:profile:read
 slug: benjipays-com-scopes
 source_filename: benjipays-com-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-11-02'\nmethod: searched\nsource: https://developer.benjipays.com/docs/authentication.md\nscopes:\n  - organizations:gateways:read\n  - organizations:invoices:read\n  - organizations:customers:read\n  - organizations:customers:update\n  - organizations:accounting-accounts:read\n  - organizations:customer-notes:create\n  - organizations:customer-notes:update\n  - organizations:customer-notes:delete\n  - organizations:payment-methods:read\n  - organizations:payment-links:create\n  - organizations:payment-method-requests:create\n  - organizations:payment-method-requests:read\n  - organizations:settings:read\n  - organizations:transactions:read\n  - organizations:users:read\n  - organizations:emails:read\n  - organizations:autoprocessing:read\n  - organizations:profile:read"
 source_yaml_url: https://artifacts.apis.io/benjipays-com/scopes/benjipays-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 18 scopes
 tags:
 - Payments
 - Accounting

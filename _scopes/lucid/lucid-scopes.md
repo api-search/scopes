@@ -216,6 +216,30 @@ api_specs:
   slug: lucid-dataset-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lucid/openapi/lucid-dataset-api-openapi.yml
+- filename: lucid-feedback-api-openapi.yml
+  format: yaml
+  label: Lucid Feedback API
+  slug: lucid-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lucid/openapi/lucid-feedback-api-openapi.yml
+- filename: lucid-mermaid-api-openapi.yml
+  format: yaml
+  label: Lucid Mermaid API
+  slug: lucid-mermaid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lucid/openapi/lucid-mermaid-api-openapi.yml
+- filename: lucid-resource-types-api-openapi.yml
+  format: yaml
+  label: Lucid Resource Types API
+  slug: lucid-resource-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lucid/openapi/lucid-resource-types-api-openapi.yml
+- filename: lucid-shape-libraries-api-openapi.yml
+  format: yaml
+  label: Lucid Shape Libraries API
+  slug: lucid-shape-libraries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lucid/openapi/lucid-shape-libraries-api-openapi.yml
 authorization_urls:
 - https://lucid.app/oauth2/authorize
 description: ''
@@ -228,6 +252,7 @@ method: derived
 name: Lucid Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Lucid publishes 143 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lucid API on a user''s behalf.
 
 

@@ -157,6 +157,7 @@ method: derived
 name: KnoxCall Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'KnoxCall publishes 13 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the KnoxCall API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: searched
 name: Laurence Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Laurence publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Laurence API on a user''s behalf.
 
 

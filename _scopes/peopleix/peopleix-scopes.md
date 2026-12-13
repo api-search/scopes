@@ -9,6 +9,7 @@ method: probed
 name: Peopleix Scopes
 name_suffix: OAuth Scopes
 note: 'peopleIX publishes no OpenAPI and no scopes/permissions reference page, so these scopes come straight from the anonymously-served OAuth metadata on the application host. Two facts matter here and are recorded rather than smoothed over: the AUTHORIZATION SERVER advertises only the two generic identity scopes below, and the PROTECTED RESOURCE (the MCP server) advertises an EMPTY scopes_supported array — meaning peopleIX exposes no per-tool or per-dataset scoping to a connecting agent. For a platform whose subject matter is employee-level HR data, the absence of a scope surface is the finding, not an omission in our capture.'
+oauth_evidence: true
 overview: 'Peopleix publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Peopleix API on a user''s behalf.
 
 

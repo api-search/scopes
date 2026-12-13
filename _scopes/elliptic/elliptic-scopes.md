@@ -18,12 +18,6 @@ api_specs:
   slug: elliptic-criteria-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-criteria-api-openapi.yml
-- filename: elliptic-customers-api-openapi.yml
-  format: yaml
-  label: Elliptic Customers API
-  slug: elliptic-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 - filename: elliptic-health-api-openapi.yml
   format: yaml
   label: Elliptic Health API
@@ -90,6 +84,12 @@ api_specs:
   slug: elliptic-wallet-workflow-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-wallet-workflow-api-openapi.yml
+- filename: elliptic-customers-api-openapi.yml
+  format: yaml
+  label: Elliptic Customers API
+  slug: elliptic-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 authorization_urls:
 - https://login.elliptic.co/authorize
 description: ''
@@ -102,6 +102,7 @@ method: derived
 name: Elliptic Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Elliptic publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Elliptic API on a user''s behalf.
 
 

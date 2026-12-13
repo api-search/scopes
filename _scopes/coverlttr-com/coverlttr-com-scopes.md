@@ -9,6 +9,7 @@ method: probed
 name: Coverlttr Scopes
 name_suffix: OAuth Scopes
 note: The scopes come from scopes_supported in the MCP server's RFC 9728 protected-resource metadata (HTTP 200). The docs do not publish a scope reference or say what each scope covers, so no descriptions are given.
+oauth_evidence: true
 overview: 'Coverlttr publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coverlttr API on a user''s behalf.
 
 

@@ -26,6 +26,7 @@ method: searched
 name: Ripe Insurance Scopes
 name_suffix: OAuth Scopes
 note: Neither harvested OpenAPI declares an oauth2 securityScheme, so the mechanical derivation (0-working/derive-oauth-scopes.py) returned nothing. The scopes below were read from the live OpenID Connect discovery document published by the Umbraco (OpenIddict) member-authentication server. This is the WEBSITE CUSTOMER LOGIN scope surface, not a partner or developer API scope surface — Ripe publishes no developer scopes because it publishes no developer API. Recorded because it is real and anonymously readable.
+oauth_evidence: true
 overview: 'Ripe Insurance publishes 2 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ripe Insurance API on a user''s behalf.
 
 

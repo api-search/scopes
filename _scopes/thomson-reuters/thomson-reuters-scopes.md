@@ -1939,6 +1939,7 @@ method: derived
 name: Thomson Reuters Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Thomson Reuters publishes 1 OAuth 2.0 scope via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Thomson Reuters API on a user''s behalf.
 
 

@@ -65,6 +65,7 @@ method: derived
 name: Epic Games Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Epic Games publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Epic Games API on a user''s behalf.
 
 

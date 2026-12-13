@@ -11,6 +11,7 @@ method: derived
 name: G86 Racing Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'G86 Racing publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the G86 Racing API on a user''s behalf.
 
 

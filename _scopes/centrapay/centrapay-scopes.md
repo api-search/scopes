@@ -16,6 +16,7 @@ method: probed
 name: Centrapay Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no oauth2 scheme. These are the OIDC scopes_supported published by the Centrapay authorization server (HTTP 200). API authorization is role/permission based (e.g. payment-requests:pay), documented on the Auth page, not OAuth scope based.
+oauth_evidence: true
 overview: 'Centrapay publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Centrapay API on a user''s behalf.
 
 

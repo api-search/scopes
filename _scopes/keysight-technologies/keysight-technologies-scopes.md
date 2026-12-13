@@ -16,6 +16,7 @@ method: searched
 name: Keysight Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Keysight Technologies publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Keysight Technologies API on a user''s behalf.
 
 

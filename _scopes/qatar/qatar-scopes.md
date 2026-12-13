@@ -42,7 +42,8 @@ method: probed
 name: Qatar University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Qatar University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Qatar University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -63,7 +64,7 @@ source_yaml: "specification: API Evangelist Scopes\nspecificationVersion: '0.1'\
   \ where the published metadata declares no attribute release.\n      - >-\n        No read/write or least-privilege distinction on any scope.\n      - >-\n        Dynamic Client Registration is advertised, but with only these five scopes available\n        a dynamically registered client cannot request anything narrower than \"everything\n        about this person\".\n  - aid: 'qatar:qspace'\n    operator: tenant\n    model: none\n    note: >-\n      Anonymous OAI-PMH harvesting and anonymous DSpace 7.6 read operations. No scope model;\n      access is all-or-nothing and it is all. DSpace's own authorization model (EPerson, Group,\n      ResourcePolicy) governs writes, but it is not exposed as OAuth scopes and no public\n      account can reach it. Operator is tenant: qspace.qu.edu.qa CNAMEs to\n      qataru.cname.openrepository.com, a commercial hosted-DSpace service.\n  - aid: 'qatar:qupress-oai'\n    operator: institution\n    model: none\n    note: >-\n      Anonymous OAI-PMH harvesting\
   \ across nine journals. The adjacent OJS REST API uses a\n      per-user API token, not scopes, and is 403 to the public.\n"
 source_yaml_url: https://artifacts.apis.io/qatar/scopes/qatar-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Education
 - Higher Education

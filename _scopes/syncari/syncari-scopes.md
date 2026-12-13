@@ -11,7 +11,8 @@ method: probed
 name: Syncari Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Syncari uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Syncari, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -29,11 +30,11 @@ source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: https://mcp.synca
   \ on 2026-08-29.'\n- surface: Syncari MCP Server\n  url: https://mcp.syncari.com/.well-known/oauth-authorization-server\n  http_status: 200\n  finding: >-\n    RFC 8414 metadata declares grant_types authorization_code and refresh_token with PKCE S256 and dynamic client\n    registration, but carries no scopes_supported key.\n- surface: Syncari Embed API\n  url: https://support.syncari.com/hc/en-us/articles/18707594686100-Authenticating-with-Syncari-Embed-APIs\n  http_status: 200\n  finding: >-\n    The documented token request is grant_type=client_credentials with client_id and client_secret only. No scope\n    parameter is documented and no scope appears in the sample token response.\nauthorization_instead_of_scopes:\n  model: role plus instance assignment on the API user\n  roles: [Org Admin, Instance Admin]\n  custom_roles_api: https://support.syncari.com/hc/en-us/articles/50465652460820-Role\n  note: >-\n    Access is decided when the API user is created in Settings > Users, not per\
   \ token. The Role API (June 2026)\n    lets an Org Admin manage custom roles and assign them to users programmatically, which is the closest thing\n    Syncari has to a machine-readable permission surface.\nconsent_surface_exists: true\nconsent_evidence: >-\n  Syncari's Claude connector walkthrough shows a \"Syncari MCP Authorization Request screen ... listing the\n  permissions being requested\" before the user clicks Accept, so permissions are named to the human but not\n  published to machines.\ngap: >-\n  A published scopes_supported list on the MCP protected-resource metadata, and a documented scope reference page,\n  would let an agent reason about least privilege before it connects. Today it cannot.\n"
 source_yaml_url: https://artifacts.apis.io/syncari/scopes/syncari-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Master Data Management
-- data-unification
+- Data Unification
 - Data Integration
 - iPaaS
 - Data Quality

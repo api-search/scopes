@@ -168,6 +168,7 @@ method: searched
 name: Talkable Scopes
 name_suffix: OAuth Scopes
 note: 'OAuth scopes apply to the Talkable MCP server (OAuth 2.1), not the REST API v2 (which uses a Bearer API key). Scopes are a ceiling: a credential can still only do what the acting user''s Talkable role permits on each site.'
+oauth_evidence: true
 overview: 'Talkable publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Talkable API on a user''s behalf.
 
 

@@ -1169,6 +1169,7 @@ method: derived
 name: ADP Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'ADP publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the ADP API on a user''s behalf.
 
 
@@ -1221,6 +1222,9 @@ tags:
 - Payroll
 - Workforce
 - Employee Benefits
+- Workforce Management
+- Time and Attendance
+- Talent Management
 token_bound: false
 token_urls:
 - https://accounts.adp.com/auth/oauth/v2/token

@@ -54,6 +54,54 @@ api_specs:
   slug: anthid-com-symbol-time-controls-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-symbol-time-controls-api-openapi.yml
+- filename: anthid-com-accounts-api-openapi.yml
+  format: yaml
+  label: anthid-com Accounts API
+  slug: anthid-com-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-accounts-api-openapi.yml
+- filename: anthid-com-billing-api-openapi.yml
+  format: yaml
+  label: anthid-com Billing API
+  slug: anthid-com-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-billing-api-openapi.yml
+- filename: anthid-com-broker-credentials-api-openapi.yml
+  format: yaml
+  label: anthid-com Broker Credentials API
+  slug: anthid-com-broker-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-broker-credentials-api-openapi.yml
+- filename: anthid-com-connections-api-openapi.yml
+  format: yaml
+  label: anthid-com Connections API
+  slug: anthid-com-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-connections-api-openapi.yml
+- filename: anthid-com-instruments-api-openapi.yml
+  format: yaml
+  label: anthid-com Instruments API
+  slug: anthid-com-instruments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-instruments-api-openapi.yml
+- filename: anthid-com-intents-api-openapi.yml
+  format: yaml
+  label: anthid-com Intents API
+  slug: anthid-com-intents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-intents-api-openapi.yml
+- filename: anthid-com-ledger-api-openapi.yml
+  format: yaml
+  label: anthid-com Ledger API
+  slug: anthid-com-ledger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-ledger-api-openapi.yml
+- filename: anthid-com-organizations-api-openapi.yml
+  format: yaml
+  label: anthid-com Organizations API
+  slug: anthid-com-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-organizations-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -64,7 +112,8 @@ method: none
 name: anthid-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'anthid-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for anthid-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -86,7 +135,7 @@ source_yaml: 'generated: ''2026-11-01''
 
   '
 source_yaml_url: https://artifacts.apis.io/anthid-com/scopes/anthid-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 token_bound: false

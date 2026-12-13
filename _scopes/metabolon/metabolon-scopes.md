@@ -118,6 +118,7 @@ method: probed
 name: Metabolon Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found zero oauth2 securitySchemes because none of the four published Metabolon OpenAPI documents declares any security at all. The scopes below are the scopes_supported list advertised by Metabolon's own Auth0 tenant discovery document — they are the stock OIDC identity scopes and none of them is an API authorization scope. Metabolon publishes no scopes or permissions reference page. API authorization is done with server-side roles and per-project entitlements instead (see authentication/metabolon-authentication.yml#authorization), so there is no scope-to-operation mapping to record and none has been invented.
+oauth_evidence: true
 overview: 'Metabolon publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Metabolon API on a user''s behalf.
 
 

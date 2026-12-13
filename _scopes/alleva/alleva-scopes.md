@@ -234,6 +234,7 @@ method: probed
 name: Alleva Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Alleva publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alleva API on a user''s behalf.
 
 
@@ -283,7 +284,7 @@ tags:
 - Substance Use Disorder
 - Mental Health
 - Healthcare
-- treatment-centers
+- Treatment Centers
 - Clinical Documentation
 - Revenue Cycle Management
 - Patient Intake

@@ -9,6 +9,7 @@ method: probed
 name: Create Wellness Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from the scopes_supported array of the OpenID Connect discovery document served at trycreate.co. These are Shopify Customer Accounts scopes exposed on the brand host; Create Wellness publishes no scope reference page of its own, so descriptions below are marked with their source rather than quoted from brand documentation.
+oauth_evidence: true
 overview: 'Create Wellness publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Create Wellness API on a user''s behalf.
 
 

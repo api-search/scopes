@@ -408,6 +408,12 @@ api_specs:
   slug: linkedin-ad-creatives-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-creatives-api-openapi.yml
+- filename: linkedin-member-identity-api-openapi.yml
+  format: yaml
+  label: LinkedIn Member Identity API
+  slug: linkedin-member-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linkedin/openapi/linkedin-member-identity-api-openapi.yml
 - filename: linkedin-ad-targeting-entities-api-openapi.yml
   format: yaml
   label: LinkedIn Ad Targeting Entities API
@@ -427,6 +433,7 @@ method: derived
 name: LinkedIn Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'LinkedIn publishes 7 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the LinkedIn API on a user''s behalf.
 
 

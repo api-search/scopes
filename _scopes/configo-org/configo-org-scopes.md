@@ -9,6 +9,7 @@ method: searched
 name: Configo Scopes
 name_suffix: OAuth Scopes
 note: All scopes required by an endpoint must be present on the token. Endpoints under /api/v1/projects/{project.uuid}/ require both projects and the resource scope. Scopes combine with per-project role permissions (e.g. can_view_all_orders).
+oauth_evidence: true
 overview: 'Configo publishes 17 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Configo API on a user''s behalf.
 
 

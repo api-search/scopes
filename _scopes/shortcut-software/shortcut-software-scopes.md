@@ -162,6 +162,7 @@ method: searched
 name: Shortcut Software Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Shortcut Software publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Shortcut Software API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Webz.io Scopes
 name_suffix: OAuth Scopes
 note: Webz.io's REST APIs use a single opaque API token with no scopes; entitlement is a per-product permission on the account, not an OAuth scope. The only OAuth surface is the authorization server in front of the News Search MCP endpoint, and it advertises exactly one scope. Recorded from the live RFC 8414 metadata document, not inferred.
+oauth_evidence: true
 overview: 'Webz.io publishes 1 OAuth 2.0 scope via the authorization_code and client_credentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Webz.io API on a user''s behalf.
 
 
@@ -38,13 +39,13 @@ tags:
 - Web Data
 - Web Scraping
 - Dark Web
-- deep-web
+- Deep Web
 - Cybersecurity
 - Threat Intelligence
 - Data Breaches
-- pii-monitoring
+- Pii Monitoring
 - OSINT
-- reviews-data
+- Reviews Data
 - AI Training Data
 - Media Monitoring
 token_bound: false

@@ -392,6 +392,7 @@ method: searched
 name: Orange Business Scopes
 name_suffix: OAuth Scopes
 note: 'The 23 scopes below are Live Objects API-key roles, declared verbatim in the Live Objects OpenAPI OAuth2.0 authorizationCode flow and enforced per operation ("Restricted to API keys with at least one of the following roles: ..."). They pair R/W by domain — DATA, DEVICE, USER, API_KEY, BUS, BUS_CONFIG, CAMPAIGN, DATA_PROCESSING, BOOTSTRAP, SETTINGS — plus two connection-mode roles (DEVICE_ACCESS, CONNECTOR_ACCESS) and one read-only audit role (LOGS_R). The CAMARA Network APIs on api.orange.com do NOT use named scopes. Their authorization is purpose-bound instead: the scope string is `openid dpv:<dpvValue> <technicalParameter>`, carrying a W3C Data Privacy Vocabulary purpose value rather than an API permission. There is no scope list to enumerate for that estate — the vocabulary is DPV''s, not Orange''s.'
+oauth_evidence: true
 overview: 'Orange Business publishes 23 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Orange Business API on a user''s behalf.
 
 

@@ -9,7 +9,8 @@ method: searched
 name: Boldfit Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Boldfit uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Boldfit, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -25,7 +26,7 @@ source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-07-18'\nmethod: searched\nsource: https://www.boldfit.com/.well-known/openid-configuration\ndocs: https://shopify.dev/docs/api/customer\nnotes: >-\n  OAuth scopes advertised by the Boldfit Shopify Customer Account OIDC discovery\n  document. These are Shopify-platform scopes exposed on this shop's issuer, not\n  scopes Boldfit authored. Captured verbatim from scopes_supported.\noauth2:\n  issuer: https://shopify.com/authentication/9646211123\n  scopes:\n  - name: openid\n    description: OpenID Connect sign-in; returns an ID token identifying the customer.\n  - name: email\n    description: Access to the authenticated customer's email address claim.\n  - name: customer-account-api:full\n    description: Full access to the Shopify Customer Account API on behalf of the signed-in shopper (orders, profile, addresses).\n  - name: customer-account-mcp-api:full\n    description: Full access to the Shopify Customer Account MCP API surface for the signed-in shopper.\n"
 source_yaml_url: https://artifacts.apis.io/boldfit/scopes/boldfit-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Consumer

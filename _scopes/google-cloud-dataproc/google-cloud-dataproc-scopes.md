@@ -18,6 +18,7 @@ method: derived
 name: Google Cloud Dataproc Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Cloud Dataproc publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Cloud Dataproc API on a user''s behalf.
 
 

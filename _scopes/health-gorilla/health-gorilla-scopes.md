@@ -75,6 +75,7 @@ method: searched
 name: Health Gorilla Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Health Gorilla publishes 11 OAuth 2.0 scopes via the authorizationCode, implicit, clientCredentials, and jwtBearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Health Gorilla API on a user''s behalf.
 
 

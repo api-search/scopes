@@ -148,6 +148,7 @@ method: probed
 name: Anaconda Scopes
 name_suffix: OAuth Scopes
 note: No Anaconda OpenAPI declares an oauth2 securityScheme, so no scopes could be derived from the specifications (derive-oauth-scopes.py returned zero). The scope set below is what Anaconda's own OIDC discovery document advertises. The Anaconda Server repository API additionally exposes a runtime scope registry at `GET /system/scopes` (operationId repo.endpoints.system.scopes), but that endpoint requires authentication, so its contents are not enumerated here.
+oauth_evidence: true
 overview: 'Anaconda publishes 3 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, password, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Anaconda API on a user''s behalf.
 
 

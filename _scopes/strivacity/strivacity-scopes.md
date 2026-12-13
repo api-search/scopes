@@ -503,6 +503,7 @@ method: searched
 name: Strivacity Scopes
 name_suffix: OAuth Scopes
 note: 'Strivacity does not declare oauth2 securitySchemes in its published OpenAPI documents — every spec declares only http/bearer — so no scope list is derivable from the specs. The scope catalogue below is harvested from the "REQUIRED API PERMISSION" table Strivacity prints on each operation page of its own API reference. Scopes are not granted by the token request alone: an API Access policy must first grant the client the scope, and the client must be of the "OIDC using no-code components" type.'
+oauth_evidence: true
 overview: 'Strivacity publishes 106 OAuth 2.0 scopes via the client_credentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Strivacity API on a user''s behalf.
 
 
@@ -973,7 +974,7 @@ source_yaml_url: https://artifacts.apis.io/strivacity/scopes/strivacity-scopes.y
 summary_line: 106 scopes · client_credentials
 tags:
 - Identity
-- customer-identity-and-access-management
+- Customer Identity and Access Management
 - CIAM
 - Authentication
 - Authorization

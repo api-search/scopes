@@ -883,7 +883,8 @@ method: derived
 name: Live Direct Marketing Scopes
 name_suffix: OAuth Scopes
 note: 'Neither OpenAPI declares an oauth2 securityScheme and the provider publishes no OAuth authorization server (its RFC 9728 document says authorization_servers: []). What it DOES publish is a fine-grained scope model attached to Bearer API keys: the LDM OpenAPI stamps x-required-scope on 406 operations, the A2A card lists 79 scopes, and per-method @RequireScope checks are described in the authentication docs. This file records that catalog under the OAuthScopes pointer because it is the scope contract an agent must satisfy; the credential is a static ldm_* key, not an OAuth token. Inbox Check keys carry a smaller scope set. derive-oauth-scopes.py produced nothing for this repo, correctly.'
-overview: 'Live Direct Marketing uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Live Direct Marketing, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -918,7 +919,7 @@ source_yaml: "generated: '2026-09-19'\nmethod: derived\nscheme_type: api-key sco
   \  access: read\n- scope: tasks:write\n  operations_declaring: 0\n  sample_operations: []\n  in_agent_card: true\n  family: tasks\n  access: write\n- scope: users:read\n  operations_declaring: 1\n  sample_operations:\n  - UsersController_systemStats\n  in_agent_card: true\n  family: users\n  access: read\n- scope: users:write\n  operations_declaring: 2\n  sample_operations:\n  - UsersController_acceptTerms\n  - UsersController_cleanupOrphans\n  in_agent_card: true\n  family: users\n  access: write\n- scope: utils:read\n  operations_declaring: 4\n  sample_operations:\n  - NamesController_decline\n  - NamesController_ping\n  - UtilsController_listTimezones\n  in_agent_card: true\n  family: utils\n  access: read\n- scope: views:read\n  operations_declaring: 0\n  sample_operations: []\n  in_agent_card: true\n  family: views\n  access: read\n- scope: views:write\n  operations_declaring: 0\n  sample_operations: []\n  in_agent_card: true\n  family: views\n  access: write\n- scope: webhooks:read\n\
   \  operations_declaring: 0\n  sample_operations: []\n  in_agent_card: true\n  family: webhooks\n  access: read\n- scope: webhooks:write\n  operations_declaring: 0\n  sample_operations: []\n  in_agent_card: true\n  family: webhooks\n  access: write\nldm_scope_count: 89\nldm_operations_with_x_required_scope: 406\ninbox_check_scopes:\n- scope: monitoring:read\n  description: Read monitored domains and results (default for keys)\n- scope: monitoring:write\n  description: Add, pause, resume, run and delete monitored domains — must be explicitly enabled on the key\n- scope: reports:pdf\n  description: Download PDF reports (GET /api/v1/tests/{token}?format=pdf)\nrole_scopes_note: Web-UI sessions receive the scopes their role grants (OWNER, MANAGER, SUPER); SUPER-only operations\n  (legal publishing, DSAR registry, admin) are marked in the operation descriptions.\n"
 source_yaml_url: https://artifacts.apis.io/live-direct-marketing-online/scopes/live-direct-marketing-online-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Email

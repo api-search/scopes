@@ -5,7 +5,7 @@ api_specs:
   label: Gorgias Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/gorgias/asyncapi/gorgias-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/gorgias/refs/heads/main/asyncapi/gorgias-asyncapi.yml
 - filename: gorgias-account-api-openapi.yml
   format: yaml
   label: Gorgias Account API
@@ -96,6 +96,7 @@ method: derived
 name: Gorgias Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Gorgias publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Gorgias API on a user''s behalf.
 
 

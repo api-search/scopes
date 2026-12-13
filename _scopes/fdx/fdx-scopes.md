@@ -48,6 +48,7 @@ method: derived
 name: Financial Data Exchange (FDX) Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Financial Data Exchange (FDX) publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Financial Data Exchange (FDX) API on a user''s behalf.
 
 

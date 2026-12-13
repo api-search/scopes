@@ -9,6 +9,7 @@ method: probed
 name: Sparrow Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the anonymously-published OIDC discovery document on Sparrow's own sign-in domain advertises as supported. They are the standard OpenID Connect / Auth0 identity scopes for application sign-in — Sparrow publishes NO product or resource scopes, because it publishes no third-party API. Nothing here was authored by API Evangelist; the list is verbatim from scopes_supported.
+oauth_evidence: true
 overview: 'Sparrow publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sparrow API on a user''s behalf.
 
 

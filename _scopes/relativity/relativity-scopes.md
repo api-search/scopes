@@ -323,6 +323,7 @@ method: searched
 name: Relativity Scopes
 name_suffix: OAuth Scopes
 note: Relativity does not publish granular OAuth permission scopes; the OAuth2 client Scopes property cannot be set by users (defaults cover only id_token/access_token/refresh_token per flow), and API access is governed by the client's assigned context user and Relativity permissions (https://platform.relativity.com/RelativityOne/Content/BD_Identity/OAuth2_Client_Manager__REST_.htm).
+oauth_evidence: true
 overview: 'Relativity publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Relativity API on a user''s behalf.
 
 

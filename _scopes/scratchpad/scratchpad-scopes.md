@@ -11,6 +11,7 @@ method: probed
 name: Scratchpad Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes are read from the live RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata on the Clearskies MCP host; both advertise the same three. Clearskies publishes no scopes or permissions reference page, so there is nothing to enrich these with. The authorization surface is identity-only: the three OIDC scopes establish who the caller is, and the data a token can reach is then governed inside the workspace by the per-source connections and the permissions of the underlying system (Salesforce, HubSpot, Gong, Slack and the rest), not by an OAuth scope string. There is no read/write or per-object scope vocabulary to record.'
+oauth_evidence: true
 overview: 'Scratchpad publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Scratchpad API on a user''s behalf.
 
 

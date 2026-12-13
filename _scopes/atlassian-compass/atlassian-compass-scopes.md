@@ -48,6 +48,7 @@ method: searched
 name: Atlassian Compass Scopes
 name_suffix: OAuth Scopes
 note: 'The four Compass scopes are declared in Atlassian''s published OpenAPI oauth2 securityScheme. Atlassian does not publish a separate Compass scopes reference page - the contract is the reference. Two further scope namespaces reach Compass data from adjacent surfaces and are recorded below rather than merged into the list, because they are not Compass scopes: the Atlassian Rovo MCP Server grants Compass access through the read_compass and write_compass permission groups, and the Teamwork Graph scopes read:all:twg / write:all:twg reach Compass components through the MCP graph tools.'
+oauth_evidence: true
 overview: 'Atlassian Compass publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Atlassian Compass API on a user''s behalf.
 
 

@@ -130,6 +130,7 @@ method: searched
 name: Google Pay Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py returned nothing because there is no OpenAPI in the repo to derive from. These three scopes were read from Google's own MCP setup page and from the Google Wallet API Discovery document, which declares its scope set machine-readably.
+oauth_evidence: true
 overview: 'Google Pay publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Pay API on a user''s behalf.
 
 

@@ -42,6 +42,12 @@ api_specs:
   slug: microsoft-azure-advisor-suppressioncontracts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-advisor/openapi/microsoft-azure-advisor-suppressioncontracts-api-openapi.yml
+- filename: microsoft-azure-advisor-recommendations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Advisor Recommendations API
+  slug: microsoft-azure-advisor-recommendations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-advisor/openapi/microsoft-azure-advisor-recommendations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -54,6 +60,7 @@ method: derived
 name: Microsoft Azure Advisor Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure Advisor publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Advisor API on a user''s behalf.
 
 

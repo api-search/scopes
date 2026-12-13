@@ -11,6 +11,7 @@ method: probed
 name: First Solar Scopes
 name_suffix: OAuth Scopes
 note: 'Served by the Salesforce Experience Cloud tenant that runs the First Solar Developer Portal (portal.firstsolar.com) — First Solar''s own host and its own OIDC issuer. The endpoints and the scope vocabulary are Salesforce platform-standard, not a First Solar-authored API contract: First Solar publishes no API product of its own. Recorded because it is a real, unauthenticated, machine-readable document the provider serves. The scope names below are Salesforce''s platform scope vocabulary as advertised by this tenant''s discovery document; they are not First Solar product scopes. No scope reference page is published — the Developer Portal is behind a login.'
+oauth_evidence: true
 overview: 'First Solar publishes 36 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the First Solar API on a user''s behalf.
 
 

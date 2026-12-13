@@ -438,6 +438,7 @@ method: searched
 name: 1Kosmos Scopes
 name_suffix: OAuth Scopes
 note: The licensekey-authenticated BlockID platform API declares no OAuth2 security scheme — see authentication/1kosmos-authentication.yml. This file covers the SEPARATE surface on which BlockID acts as an OAuth 2.0 / OpenID Connect authorization server for relying applications. The scope set below is exactly what the developer portal documents; 1Kosmos publishes no scopes reference page, no /.well-known/openid-configuration (404 on every host probed) and no scopes_supported list, so the real scope catalog of a live tenant cannot be enumerated anonymously.
+oauth_evidence: true
 overview: '1Kosmos publishes 3 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the 1Kosmos API on a user''s behalf.
 
 

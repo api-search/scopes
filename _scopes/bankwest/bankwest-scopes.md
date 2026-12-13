@@ -52,6 +52,7 @@ method: searched
 name: Bankwest Scopes
 name_suffix: OAuth Scopes
 note: The public Product Reference Data (Get Products / Get Product Detail) endpoints Bankwest exposes are unauthenticated and carry NO scope. The consumer-authorised CDR Banking endpoints — served over Bankwest's accredited MTLS channel and callable only by ACCC-accredited Data Recipients with customer consent — are gated by the standard CDR banking authorisation scopes. These scope strings are declared per-operation as x-scopes in the harvested CDS-AU banking spec and are defined by the DSB Consumer Data Standards, not by Bankwest. Authorisation uses OAuth 2.0 / OpenID Connect under the FAPI 2.0 security profile with Pushed Authorization Requests (PAR), as mandated by the Consumer Data Standards.
+oauth_evidence: true
 overview: 'Bankwest publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bankwest API on a user''s behalf.
 
 

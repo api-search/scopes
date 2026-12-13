@@ -42,6 +42,7 @@ method: probed
 name: Starbridge Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Starbridge publishes 1 OAuth 2.0 scope via the authorization_code and device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Starbridge API on a user''s behalf.
 
 

@@ -22,7 +22,8 @@ method: derived
 name: University of Illinois Urbana-Champaign Scopes
 name_suffix: OAuth Scopes
 note: UIUC publishes NO enumerated scope list. The Core building block's OIDC discovery document returns only issuer and jwks_uri — there is no scopes_supported array to read — so nothing here is a scope string the institution has advertised. What IS published, in the Core OpenAPI that UIUC authors, is the scope GRAMMAR and the objects that carry scopes; that grammar and the worked examples in the spec are recorded below. Individual scope strings are per-deployment, minted when a service registers, and are NOT enumerable from outside. Do not read this file as a catalog of grantable scopes.
-overview: 'University of Illinois Urbana-Champaign uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Illinois Urbana-Champaign, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -53,7 +54,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: derived\nsource: >-\n  openapi/_o
   \ Third-party service accounts are distinguished from first-party by ServiceAccount.first_party.\n- object: AppOrgRole.scopes[]\n  where: components.schemas.AppOrgRole\n  detail: >-\n    A role within one application/organization, carrying permissions[] (Permission objects with\n    assigners[]) and scopes[]. Roles are granted to accounts through\n    POST /admin/application/accounts/{id}/roles.\nconsent_surface:\n  detail: >-\n    POST /services/auth/authorize-service returns either an access_token with approved_scopes[]\n    or, when the service is not yet authorized, the service_reg record including its\n    ScopeService[] — so the calling client can render the consent screen. This is a real,\n    machine-readable consent handshake and is the strongest agent-facing property in the estate.\nadministration:\n  paths:\n  - /admin/application/permissions\n  - /admin/application/roles\n  - /admin/application/roles/{id}/permissions\n  - /admin/application/accounts/{id}/permissions\n  - /admin/application/accounts/{id}/roles\n\
   \  - /system/permissions\n  detail: >-\n    Permissions and roles are administered through the Core Admin and System APIs. Every one of\n    these paths is bearer-gated; an unauthenticated call returns 401 with the Rokwire error\n    envelope.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/scopes/university-of-illinois-urbana-champaign-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

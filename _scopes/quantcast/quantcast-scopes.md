@@ -17,6 +17,7 @@ method: searched
 name: Quantcast Scopes
 name_suffix: OAuth Scopes
 note: 'Quantcast publishes no OpenAPI, so derive-oauth-scopes.py has nothing to read. These scopes were taken verbatim from the token request the authentication guide prints, and from the sample token response on the same page which echoes back "scope": "read_reports api_access". Quantcast publishes no separate scopes/permissions reference page; the two scopes below are the complete published set. Fine-grained authorization on the platform is expressed through Roles / AccountAction on the GraphQL Role object, not through OAuth scopes.'
+oauth_evidence: true
 overview: 'Quantcast publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Quantcast API on a user''s behalf.
 
 

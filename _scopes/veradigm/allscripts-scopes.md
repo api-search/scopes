@@ -9,7 +9,8 @@ method: probed
 name: Allscripts Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Veradigm (Allscripts) uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Veradigm (Allscripts), and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -30,7 +31,7 @@ source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: https://fhir.fhir
   \  note: >-\n    These are the sandbox tenant CP00101's endpoints. Each production client organization gets its\n    own tenant-specific authorize/token URLs, resolved via the Veradigm Endpoint Directory\n    (https://developer.veradigm.com/Fhir/EndpointDirectory) rather than one fixed host.\n\ngrant_types_supported:\n- authorization_code\n- client_credentials\n- refresh_token\n\ncapabilities_supported:\n- launch-ehr\n- launch-standalone\n- client-public\n- client-confidential-symmetric\n- client-confidential-asymmetric\n- context-ehr-patient\n- context-ehr-encounter\n- context-standalone-patient\n- context-standalone-encounter\n- context-passthrough-banner\n- context-passthrough-style\n- context-banner\n- context-style\n- sso-openid-connect\n- permission-offline\n- permission-patient\n- permission-user\n- authorize-post\n- permission-v1\n- permission-v2\n\ncross_links:\n  authentication: authentication/allscripts-authentication.yml\n  conformance: conformance/allscripts-conformance.yml\n\
   \  conventions: conventions/allscripts-conventions.yml\n"
 source_yaml_url: https://artifacts.apis.io/veradigm/scopes/allscripts-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Healthcare IT
 - Electronic Health Records

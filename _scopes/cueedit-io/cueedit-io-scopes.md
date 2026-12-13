@@ -9,6 +9,7 @@ method: probed
 name: CueEditio Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.0 Protected Resource Metadata (RFC 9728) fetched with GET, HTTP 200. It names resource https://www.cueedit.io/api/mcp/mcp, authorization server https://www.cueedit.io, bearer_methods_supported [header]. No scope reference page is published in the docs; agent.md documents Bearer API keys only.
+oauth_evidence: true
 overview: 'CueEditio publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CueEditio API on a user''s behalf.
 
 

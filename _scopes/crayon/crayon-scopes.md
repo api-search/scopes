@@ -11,6 +11,7 @@ method: probed
 name: Crayon Scopes
 name_suffix: OAuth Scopes
 note: Read from Crayon's RFC 8414 authorization-server metadata, which is served anonymously. Crayon publishes no scopes/permissions reference page, so the metadata is the only scope surface. Note that the RFC 9728 protected-resource document for the MCP endpoint declares an EMPTY scopes_supported array while the authorization server declares mcp:read — the two disagree, and that disagreement is recorded rather than reconciled. The earlier version of this file described the "CustomerApi" scope of Crayon Group ASA's Cloud-iQ platform (crayon.com), a different company; it is quarantined in _wrong-company/.
+oauth_evidence: true
 overview: 'Crayon publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Crayon API on a user''s behalf.
 
 

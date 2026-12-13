@@ -84,6 +84,7 @@ method: derived
 name: Xata Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Xata publishes 15 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xata API on a user''s behalf.
 
 

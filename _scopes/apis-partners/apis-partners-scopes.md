@@ -11,6 +11,7 @@ method: searched
 name: Apis Partners Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by the Umbraco Delivery API member OIDC discovery document at apis.pe. This is the CMS member-auth surface, not a business API of Apis Partners.
+oauth_evidence: true
 overview: 'Apis Partners publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apis Partners API on a user''s behalf.
 
 

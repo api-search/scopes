@@ -9,6 +9,7 @@ method: probed
 name: Clueso Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as advertised by the MCP protected-resource metadata and by the auth.clueso.io authorization-server metadata. These are identity scopes only; the docs publish no per-tool permission scopes. Some tools (video export, advanced branding, record_screen) are gated by Clueso plan, not by OAuth scope.
+oauth_evidence: true
 overview: 'Clueso publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clueso API on a user''s behalf.
 
 

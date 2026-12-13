@@ -9,6 +9,7 @@ method: probed
 name: CoreDash Scopes
 name_suffix: OAuth Scopes
 note: Only scope advertised in scopes_supported of both the protected-resource (HTTP 200) and authorization-server (HTTP 200) metadata. API keys (cdk_, cdk_master_) are not scope-based.
+oauth_evidence: true
 overview: 'CoreDash publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CoreDash API on a user''s behalf.
 
 

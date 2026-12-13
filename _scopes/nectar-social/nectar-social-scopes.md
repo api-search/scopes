@@ -11,6 +11,7 @@ method: probed
 name: Nectar Social Scopes
 name_suffix: OAuth Scopes
 note: Derived from the provider's own RFC 8414 OAuth 2.0 Authorization Server Metadata document, fetched anonymously. Nectar Social publishes no public OpenAPI and no public scopes reference page, so scopes_supported in the discovery document is the authoritative published scope vocabulary. Descriptions below are the plain reading of each scope string against the product surface Nectar Social markets; no scope, permission, or grouping has been invented.
+oauth_evidence: true
 overview: 'Nectar Social publishes 18 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nectar Social API on a user''s behalf.
 
 

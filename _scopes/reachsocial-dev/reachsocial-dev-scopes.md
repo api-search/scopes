@@ -1,47 +1,11 @@
 ---
 api_specs:
-- filename: reachsocial-dev-catalog-api-openapi.yml
+- filename: reachsocial-dev-openapi.yml
   format: yaml
-  label: ReachSocial Catalog API
-  slug: reachsocial-dev-catalog-api
+  label: ReachSocial API
+  slug: reachsocial-dev-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-catalog-api-openapi.yml
-- filename: reachsocial-dev-jobs-api-openapi.yml
-  format: yaml
-  label: ReachSocial Jobs API
-  slug: reachsocial-dev-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-jobs-api-openapi.yml
-- filename: reachsocial-dev-operations-api-openapi.yml
-  format: yaml
-  label: ReachSocial Operations API
-  slug: reachsocial-dev-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-operations-api-openapi.yml
-- filename: reachsocial-dev-owner-api-openapi.yml
-  format: yaml
-  label: ReachSocial Owner API
-  slug: reachsocial-dev-owner-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-owner-api-openapi.yml
-- filename: reachsocial-dev-payments-api-openapi.yml
-  format: yaml
-  label: ReachSocial Payments API
-  slug: reachsocial-dev-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-payments-api-openapi.yml
-- filename: reachsocial-dev-resolve-api-openapi.yml
-  format: yaml
-  label: ReachSocial Resolve API
-  slug: reachsocial-dev-resolve-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-resolve-api-openapi.yml
-- filename: reachsocial-dev-services-api-openapi.yml
-  format: yaml
-  label: ReachSocial Services API
-  slug: reachsocial-dev-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-services-api-openapi.yml
+  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -52,7 +16,8 @@ method: none
 name: ReachSocial Scopes
 name_suffix: OAuth Scopes
 note: No OAuth scopes documented.
-overview: 'ReachSocial uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for ReachSocial, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -76,12 +41,15 @@ source_yaml: 'generated: ''2026-11-07''
 
   '
 source_yaml_url: https://artifacts.apis.io/reachsocial-dev/scopes/reachsocial-dev-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Social
 - Data
 - Public
 - Payments
+- MCP
+- Agents
+- x402
 token_bound: false
 token_urls: []
 ---

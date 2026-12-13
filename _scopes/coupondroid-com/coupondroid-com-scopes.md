@@ -42,6 +42,7 @@ method: searched
 name: Coupondroid Scopes
 name_suffix: OAuth Scopes
 note: 'auth.md: the scopes are read, write and delete; what a token can do is the smaller of its scopes and the role of the person behind it. Scopes apply only to the management MCP server https://coupondroid.com/mcp.'
+oauth_evidence: true
 overview: 'Coupondroid publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupondroid API on a user''s behalf.
 
 

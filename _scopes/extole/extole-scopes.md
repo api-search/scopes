@@ -274,6 +274,7 @@ method: searched
 name: Extole Scopes
 name_suffix: OAuth Scopes
 note: Extole has TWO scope surfaces and they are not the same vocabulary. (1) The REST API's own token scopes, published in the Authentication reference — these gate endpoints and produce 403 scopes_denied when insufficient. The four published OpenAPI 3.0.1 documents declare only apiKey security schemes and carry NO oauth2 flows, so these scopes are documented in prose, not in the spec; derive-oauth-scopes.py finds nothing in the specs and this file is therefore searched, not derived. (2) The MCP server's OAuth 2.1 scopes, served anonymously at https://mcp.extole.com/.well-known/oauth-protected-resource and .../oauth-authorization-server — these are OIDC identity scopes that authorize an MCP client to act as an Extole user; the user's own Extole permissions then apply inside the session.
+oauth_evidence: true
 overview: 'Extole publishes 8 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Extole API on a user''s behalf.
 
 

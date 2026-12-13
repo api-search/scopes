@@ -14,6 +14,7 @@ method: probed
 name: Aescape Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from scopes_supported in the OIDC discovery document of Aescape's production Zitadel tenant. Aescape publishes no OpenAPI and no public scopes/permissions reference page, so this is the complete publicly advertised scope surface. These are the standard OpenID Connect scopes; no Aescape-specific application scopes (for example massage session, booking or device scopes) are publicly advertised.
+oauth_evidence: true
 overview: 'Aescape publishes 6 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aescape API on a user''s behalf.
 
 

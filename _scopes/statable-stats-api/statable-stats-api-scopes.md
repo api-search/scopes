@@ -34,6 +34,7 @@ method: searched
 name: Statable Stats API Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Statable Stats API publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Statable Stats API API on a user''s behalf.
 
 
@@ -70,7 +71,7 @@ tags:
 - GDPR
 - OpenAPI
 - MCP
-- Llms.txt
+- llms.txt
 - EU-hosted
 token_bound: false
 token_urls: []

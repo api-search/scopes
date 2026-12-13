@@ -168,6 +168,24 @@ api_specs:
   slug: kernel-vaults-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kernel/openapi/kernel-vaults-api-openapi.yml
+- filename: kernel-reports-api-openapi.yml
+  format: yaml
+  label: Kernel Reports API
+  slug: kernel-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-reports-api-openapi.yml
+- filename: kernel-tasks-api-openapi.yml
+  format: yaml
+  label: Kernel Tasks API
+  slug: kernel-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-tasks-api-openapi.yml
+- filename: kernel-workload-identity-api-openapi.yml
+  format: yaml
+  label: Kernel Workload Identity API
+  slug: kernel-workload-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-workload-identity-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://kernel.sh/docs/reference/mcp-server/authentication.md
@@ -179,6 +197,7 @@ method: searched
 name: Kernel Scopes
 name_suffix: OAuth Scopes
 note: The Kernel REST API OpenAPI declares a single bearer (API key) scheme without oauth2 flows, but the RFC 8414 authorization-server metadata advertises OAuth 2.1 (used by the hosted MCP server, with dynamic client registration) and two coarse scopes. Scopes are captured from the well-known document verbatim.
+oauth_evidence: true
 overview: 'Kernel publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kernel API on a user''s behalf.
 
 

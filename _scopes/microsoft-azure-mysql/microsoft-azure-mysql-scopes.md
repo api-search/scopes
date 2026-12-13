@@ -132,6 +132,7 @@ method: derived
 name: Azure Database for MySQL Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Database for MySQL publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Database for MySQL API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Zefr Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes Zefr's own identity provider (Auth0 custom domain login.zefr.com) advertises in its OpenID Connect discovery document, read verbatim. They are the standard OIDC identity-layer scopes — Zefr publishes NO product/API scope reference, and no audience-scoped permissions for any Zefr API. Recorded because they are genuinely published and machine-readable, not because they describe a product authorization model.
+oauth_evidence: true
 overview: 'Zefr publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zefr API on a user''s behalf.
 
 

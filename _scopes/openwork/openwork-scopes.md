@@ -232,6 +232,7 @@ method: searched
 name: Openwork Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.0 scopes are advertised via authorization-server / OIDC discovery and gate the OpenWork MCP endpoint (protected resource https://api.openworklabs.com/mcp). The Den REST API itself authenticates with session bearer tokens and organization API keys rather than scoped OAuth tokens.
+oauth_evidence: true
 overview: 'Openwork publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Openwork API on a user''s behalf.
 
 

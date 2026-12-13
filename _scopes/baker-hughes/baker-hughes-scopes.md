@@ -9,6 +9,7 @@ method: probed
 name: Baker Hughes Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported read verbatim from the Keycloak realm's OIDC discovery document. Baker Hughes publishes no scope reference page, so descriptions are limited to what the OIDC Core spec defines (openid/profile/email) and what the scope NAME says for the two custom ones; nothing about what tenant-scope or abac_scope grants is asserted.
+oauth_evidence: true
 overview: 'Baker Hughes publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Baker Hughes API on a user''s behalf.
 
 

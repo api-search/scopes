@@ -174,6 +174,7 @@ method: searched
 name: Spiko Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Spiko publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Spiko API on a user''s behalf.
 
 

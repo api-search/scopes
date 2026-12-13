@@ -216,6 +216,42 @@ api_specs:
   slug: microsoft-azure-communication-services-sip-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-sip-configuration-api-openapi.yml
+- filename: microsoft-azure-communication-services-callautomation-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Callautomation API
+  slug: microsoft-azure-communication-services-callautomation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-callautomation-api-openapi.yml
+- filename: microsoft-azure-communication-services-chat-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Chat API
+  slug: microsoft-azure-communication-services-chat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-chat-api-openapi.yml
+- filename: microsoft-azure-communication-services-email-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Email API
+  slug: microsoft-azure-communication-services-email-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-email-api-openapi.yml
+- filename: microsoft-azure-communication-services-jobrouter-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Jobrouter API
+  slug: microsoft-azure-communication-services-jobrouter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-jobrouter-api-openapi.yml
+- filename: microsoft-azure-communication-services-phonenumbers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Phonenumbers API
+  slug: microsoft-azure-communication-services-phonenumbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-phonenumbers-api-openapi.yml
+- filename: microsoft-azure-communication-services-siprouting-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Communication Services Azure Communication Services Siprouting API
+  slug: microsoft-azure-communication-services-siprouting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-communication-services/openapi/microsoft-azure-communication-services-siprouting-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -229,6 +265,7 @@ method: derived
 name: Microsoft Azure Communication Services Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure Communication Services publishes 2 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Communication Services API on a user''s behalf.
 
 

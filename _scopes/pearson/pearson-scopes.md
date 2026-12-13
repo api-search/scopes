@@ -10,6 +10,7 @@ method: probed
 name: Pearson Scopes
 name_suffix: OAuth Scopes
 note: 'Read verbatim from the scopes_supported array of the OpenID Connect discovery document Pearson serves at developer.pearson.com. IMPORTANT READING: this is the stock Salesforce Experience Cloud platform scope vocabulary exposed by the identity provider that gates the Pearson Developers Network portal. It is NOT a Pearson-authored scope surface for a Pearson API product, and no scope here grants access to a Pearson learning, assessment or certification API. Pearson publishes no public scopes or permissions reference — every documentation path under developer.pearson.com answers 401.'
+oauth_evidence: true
 overview: 'Pearson publishes 36 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Pearson API on a user''s behalf.
 
 

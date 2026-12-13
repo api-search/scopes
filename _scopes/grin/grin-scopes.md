@@ -13,6 +13,7 @@ method: probed
 name: Grin Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes are read from the two anonymous discovery documents GRIN''s own hosts serve, not from an OpenAPI (none is publicly reachable) and not from a docs scopes reference (GRIN publishes none). Two distinct scope sets exist and are kept separate here: the identity scopes the auth.grin.co tenant advertises, and the much smaller set the Gia MCP server actually requires as a protected resource. GRIN publishes NO product/permission scopes — nothing of the form read:creators or write:programs is advertised anywhere public — so the MCP server''s authorization is account-wide identity rather than scoped capability. That is a real finding about the agent surface, not a gap in this probe.'
+oauth_evidence: true
 overview: 'Grin publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Grin API on a user''s behalf.
 
 

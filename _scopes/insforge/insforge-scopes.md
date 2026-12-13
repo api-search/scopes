@@ -79,6 +79,7 @@ method: searched
 name: Insforge Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.0 scopes are published by the InsForge authorization server metadata (RFC 8414), not by the per-service OpenAPI specs (which declare bearer/api-key auth). The authorization server also advertises an agent_auth block supporting WorkOS ID-JAG identity_assertion for autonomous agent registration.
+oauth_evidence: true
 overview: 'Insforge publishes 11 OAuth 2.0 scopes via the authorizationCode and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Insforge API on a user''s behalf.
 
 

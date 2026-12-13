@@ -24,18 +24,25 @@ api_specs:
   slug: rubiconnect-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rubiconnect/openapi/rubiconnect-webhooks-api-openapi.yml
+- filename: rubiconnect-flows-api-openapi.yml
+  format: yaml
+  label: RubiConnect Flows API
+  slug: rubiconnect-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rubiconnect/openapi/rubiconnect-flows-api-openapi.yml
 authorization_urls:
 - https://console.rubiconnect.com/en/authorize
 description: ''
-docs: ''
+docs: https://github.com/zarelan/rubiconnect-mcp/blob/main/README.md#-authentication-oauth-21--least-privilege-scopes
 flows: []
 kind: oauth-scopes
 layout: scope
-method: probed
+method: searched
 name: RubiConnect Scopes
 name_suffix: OAuth Scopes
-note: The REST OpenAPI declares only apiKey + http bearer security schemes (no oauth2 block), so no scopes are derivable from the spec. OAuth 2.0 is used by the hosted MCP server and is described only in the served authorization-server metadata, which advertises a single scope.
-overview: 'RubiConnect publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the RubiConnect API on a user''s behalf.
+note: 'OAuth 2.1 authorization-code flow with mandatory S256 PKCE, declared in the REST OpenAPI (OAuth2 scheme) and the served authorization-server metadata (scopes_supported: mcp:read, mcp:write, mcp).'
+oauth_evidence: true
+overview: 'RubiConnect publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the RubiConnect API on a user''s behalf.
 
 
   Tokens are issued from https://console.rubiconnect.com/api/oauth/token.
@@ -45,20 +52,29 @@ overview: 'RubiConnect publishes 1 OAuth 2.0 scope. Scopes are the fine-grained 
 provider_name: RubiConnect
 provider_slug: rubiconnect
 schemes: []
-scope_count: 1
+scope_count: 3
 scope_names:
+- mcp:read
+- mcp:write
 - mcp
 scopes:
-- description: Grants an OAuth client access to the RubiConnect hosted MCP server and its 18 messaging / campaign / analytics tools, scoped to the authenticated account.
+- description: Read-only access to workspace agents, templates, conversation flows, campaigns, inbox transcripts, capability checks, and analytics (16 MCP tools).
+  flows: []
+  scope: mcp:read
+- description: Write access to dispatch messages, create/submit templates, build/clone/update/trigger conversation flows, and orchestrate campaigns.
+  flows: []
+  scope: mcp:write
+- description: Full read and write access to all 26 MCP tools and outbound messaging endpoints.
   flows: []
   scope: mcp
 slug: rubiconnect-scopes
 source_filename: rubiconnect-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-09-15'\nmethod: probed\nsource: https://console.rubiconnect.com/.well-known/oauth-authorization-server\nnote: >-\n  The REST OpenAPI declares only apiKey + http bearer security schemes (no oauth2 block), so no\n  scopes are derivable from the spec. OAuth 2.0 is used by the hosted MCP server and is described\n  only in the served authorization-server metadata, which advertises a single scope.\nauthorization_endpoint: https://console.rubiconnect.com/en/authorize\ntoken_endpoint: https://console.rubiconnect.com/api/oauth/token\nscopes:\n  - name: mcp\n    description: >-\n      Grants an OAuth client access to the RubiConnect hosted MCP server and its 18 messaging /\n      campaign / analytics tools, scoped to the authenticated account.\nscope_count: 1\n"
+source_yaml: "generated: '2026-12-03'\nmethod: searched\nsource: https://console.rubiconnect.com/openapi.json (components.securitySchemes.OAuth2) + https://console.rubiconnect.com/.well-known/oauth-authorization-server + https://github.com/zarelan/rubiconnect-mcp/blob/main/README.md\nnote: 'OAuth 2.1 authorization-code flow with mandatory S256 PKCE, declared in the REST OpenAPI (OAuth2 scheme) and the served authorization-server metadata (scopes_supported: mcp:read, mcp:write, mcp).'\nauthorization_endpoint: https://console.rubiconnect.com/en/authorize\ntoken_endpoint: https://console.rubiconnect.com/api/oauth/token\nscopes:\n- name: mcp:read\n  description: Read-only access to workspace agents, templates, conversation flows, campaigns, inbox transcripts, capability checks, and analytics (16 MCP tools).\n- name: mcp:write\n  description: Write access to dispatch messages, create/submit templates, build/clone/update/trigger conversation flows, and orchestrate campaigns.\n- name: mcp\n  description:\
+  \ Full read and write access to all 26 MCP tools and outbound messaging endpoints.\nscope_count: 3\ndocs: https://github.com/zarelan/rubiconnect-mcp/blob/main/README.md#-authentication-oauth-21--least-privilege-scopes\n"
 source_yaml_url: https://artifacts.apis.io/rubiconnect/scopes/rubiconnect-scopes.yml
-summary_line: 1 scope
+summary_line: 3 scopes
 tags:
 - CPaaS
 - Communications APIs

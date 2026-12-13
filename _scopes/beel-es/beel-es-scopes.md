@@ -336,6 +336,7 @@ method: derived
 name: beel-es Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'beel-es publishes 29 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the beel-es API on a user''s behalf.
 
 

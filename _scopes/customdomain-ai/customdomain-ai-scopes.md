@@ -156,6 +156,7 @@ method: searched
 name: CustomDomain Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply only to delegated agent tokens (approved by a person in the console, authorization code with PKCE). Tenant API keys are not scoped; their authority comes from the key kind and member role.
+oauth_evidence: true
 overview: 'CustomDomain publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CustomDomain API on a user''s behalf.
 
 

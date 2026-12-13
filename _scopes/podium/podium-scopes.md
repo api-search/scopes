@@ -174,6 +174,7 @@ method: searched
 name: Podium Scopes
 name_suffix: OAuth Scopes
 note: Union of the 17 scopes published on Podium's OAuth scopes reference page and the 24 scopes named in `Required scope:` lines inside the 12 harvested OpenAPI definitions. Eight scopes are enforced by operations but absent from the published reference page (read_phones, read_products, read_templates, write_campaigns, write_feedback, write_products, write_templates, write_writebacks); one scope (write_data_feed_event) is published but has no operation in the harvested specs.
+oauth_evidence: true
 overview: 'Podium publishes 25 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Podium API on a user''s behalf.
 
 

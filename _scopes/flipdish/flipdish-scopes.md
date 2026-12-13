@@ -438,6 +438,12 @@ api_specs:
   slug: flipdish-whitelabelcontactformtype-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flipdish/openapi/flipdish-whitelabelcontactformtype-api-openapi.yml
+- filename: flipdish-weborderpage-api-openapi.yml
+  format: yaml
+  label: Flipdish Web Order Page API
+  slug: flipdish-weborderpage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flipdish/openapi/flipdish-weborderpage-api-openapi.yml
 - filename: flipdish-app-store-api-openapi.yml
   format: yaml
   label: Flipdish App Store API
@@ -529,6 +535,7 @@ method: derived
 name: Flipdish Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Flipdish publishes 1 OAuth 2.0 scope via the implicit and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flipdish API on a user''s behalf.
 
 

@@ -31,6 +31,7 @@ method: probed
 name: Samu Scopes
 name_suffix: OAuth Scopes
 note: Samu's OpenAPI declares only an apiKey scheme and has no oauth2 flows, so derive-oauth-scopes.py found nothing. The OAuth surface is real but lives entirely in the MCP authorization server metadata on api.samu.ai, which is served anonymously and is captured verbatim in well-known/. Samu publishes no human-readable scope reference page.
+oauth_evidence: true
 overview: 'Samu publishes 1 OAuth 2.0 scope via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Samu API on a user''s behalf.
 
 

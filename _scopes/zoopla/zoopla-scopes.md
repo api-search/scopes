@@ -23,6 +23,7 @@ method: searched
 name: Zoopla Scopes
 name_suffix: OAuth Scopes
 note: 'Zoopla publishes no scopes reference page. The authentication guide documents only `scope=api/api_access` on the token request for the activation APIs; the two lead scopes appear in the Leads contract and are not named anywhere in prose. The split is worth noting: leads use resource-scoped strings (leads/list:applicant-leads, leads/list:appraisal-leads) while both activation APIs — including the two operations that spend money — share one coarse api/api_access scope, so scope alone cannot separate reading an activation history from buying a product.'
+oauth_evidence: true
 overview: 'Zoopla publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoopla API on a user''s behalf.
 
 

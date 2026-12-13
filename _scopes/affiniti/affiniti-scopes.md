@@ -12,6 +12,7 @@ method: probed
 name: Affiniti Scopes
 name_suffix: OAuth Scopes
 note: Both Auth0 tenants advertise the identical set, and every entry is an OpenID Connect standard scope or standard claim exposed as a scope. There is NO product/API scope here — no campaigns:read, no partners:write — because Affiniti/Extu publishes no API for a third party to request scopes against. Recorded because it is what the provider actually serves; do not read it as a developer permissions model.
+oauth_evidence: true
 overview: 'Affiniti publishes 14 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Affiniti API on a user''s behalf.
 
 

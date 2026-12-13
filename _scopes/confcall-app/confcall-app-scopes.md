@@ -35,6 +35,7 @@ method: searched
 name: confcall Scopes
 name_suffix: OAuth Scopes
 note: confcall:* scopes are declared in the OpenAPI and tagged per route on the API reference; use:*/read:* scopes are documented only for the <agent-widget> JWT (agent.confcall.app), not in the control-plane contract.
+oauth_evidence: true
 overview: 'confcall publishes 5 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the confcall API on a user''s behalf.
 
 

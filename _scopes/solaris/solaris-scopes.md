@@ -17,6 +17,7 @@ method: searched
 name: Solaris Scopes
 name_suffix: OAuth Scopes
 note: Solaris uses OAuth2 client-credentials with a single documented access scope ("partners"). Fine-grained access is not expressed as OAuth scopes but as per-partner "policies" granted by the Solaris Partner Manager per product and use case (see permissions_model in authentication/). This file records the one published OAuth scope; the policy-based permission grants are not self-service and are not enumerated in public docs.
+oauth_evidence: true
 overview: 'Solaris publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Solaris API on a user''s behalf.
 
 

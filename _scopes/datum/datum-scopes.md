@@ -9,6 +9,7 @@ method: searched
 name: Datum Scopes
 name_suffix: OAuth Scopes
 note: These are the standard OIDC scopes advertised by the Datum identity provider (auth.datum.net). Resource-level authorization on the Datum Cloud control-plane API is enforced via RBAC on the bearer token rather than fine-grained OAuth scopes.
+oauth_evidence: true
 overview: 'Datum publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Datum API on a user''s behalf.
 
 

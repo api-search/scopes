@@ -46,6 +46,7 @@ method: searched
 name: Hotel Bergsonne Allgäu Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Hotel Bergsonne Allgäu publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hotel Bergsonne Allgäu API on a user''s behalf.
 
 

@@ -188,6 +188,7 @@ method: probed
 name: Dust Identity Scopes
 name_suffix: OAuth Scopes
 note: 'The DUST API''s own OpenAPI declares a single `Bearer` http/JWT scheme with no oauth2 block, so the mechanical derivation from the spec found zero scopes. The scope surface is instead published by AuthD, the account service, in its OpenID Connect discovery document — which is anonymous and was fetched directly. Two facts a consumer needs: (1) the DUST API does not perform per-scope authorization on /api/v1/* — authorization is evaluated from the Service Account''s team memberships and grants, named by the Dust-Ctx-Org-Id / Dust-Ctx-Team-Id context headers, not from token scopes; (2) the non-OIDC entries in scopes_supported below, `read:widgets` and `write:widgets`, are the stock placeholder scopes shipped by the underlying auth library and do not correspond to any documented DUST capability. They are recorded verbatim because the provider serves them, and flagged because an integrator should not build against them.'
+oauth_evidence: true
 overview: 'Dust Identity publishes 6 OAuth 2.0 scopes via the authorizationCode, refreshToken, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dust Identity API on a user''s behalf.
 
 

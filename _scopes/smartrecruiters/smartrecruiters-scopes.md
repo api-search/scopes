@@ -6,12 +6,6 @@ api_specs:
   slug: smartrecruiters-applications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-applications-api-openapi.yml
-- filename: smartrecruiters-candidates-api-openapi.yml
-  format: yaml
-  label: SmartRecruiters Candidates API
-  slug: smartrecruiters-candidates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-candidates-api-openapi.yml
 - filename: smartrecruiters-jobs-api-openapi.yml
   format: yaml
   label: SmartRecruiters Jobs API
@@ -30,6 +24,12 @@ api_specs:
   slug: smartrecruiters-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-teams-api-openapi.yml
+- filename: smartrecruiters-candidates-api-openapi.yml
+  format: yaml
+  label: SmartRecruiters Candidates API
+  slug: smartrecruiters-candidates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-candidates-api-openapi.yml
 authorization_urls:
 - https://www.smartrecruiters.com/identity/oauth/allow
 description: ''
@@ -43,6 +43,7 @@ method: derived
 name: SmartRecruiters Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'SmartRecruiters publishes 4 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the SmartRecruiters API on a user''s behalf.
 
 

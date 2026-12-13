@@ -83,6 +83,7 @@ method: probed
 name: CB Insights Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CB Insights publishes 3 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the CB Insights API on a user''s behalf.
 
 
@@ -151,14 +152,14 @@ summary_line: 3 scopes · authorizationCode/clientCredentials/refreshToken
 tags:
 - Company
 - Market Intelligence
-- private-company-data
+- Private Company Data
 - Venture Capital
 - Funding Data
-- investor-data
+- Investor Data
 - Company Data
 - People Data
-- BusinessRelationships
-- predictive-scoring
+- Business Relationships
+- Predictive Scoring
 - MCP
 - Agent-Native
 - Data Enrichment

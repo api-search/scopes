@@ -42,6 +42,7 @@ method: derived
 name: Google Cloud Monitoring Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Cloud Monitoring publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Cloud Monitoring API on a user''s behalf.
 
 

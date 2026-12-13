@@ -40,6 +40,7 @@ method: searched
 name: Clockrook Scopes
 name_suffix: OAuth Scopes
 note: '"API keys are not scoped. OAuth tokens carry these scopes and work only on this site." (api-onboarding). The OpenAPI declares no oauth2 scheme, so scopes are not mapped to operations.'
+oauth_evidence: true
 overview: 'Clockrook publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clockrook API on a user''s behalf.
 
 

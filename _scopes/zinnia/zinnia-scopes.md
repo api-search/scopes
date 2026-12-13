@@ -262,6 +262,7 @@ method: probed
 name: Zinnia Scopes
 name_suffix: OAuth Scopes
 note: These are the OIDC identity scopes the Zinnia Auth0 tenant advertises, not API permissions. Zinnia carries API authorization in a custom claim - the Kong OpenID Connect plugin config in every published spec sets scopes_claim to "https://api.zinnia.io/permissions" (dev/qa/uat variants use the matching environment host) and requires an "aud" of the environment API host. The permission values themselves are issued per partner tenant and are not published, so the API-level scope list cannot be enumerated from public material.
+oauth_evidence: true
 overview: 'Zinnia publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zinnia API on a user''s behalf.
 
 

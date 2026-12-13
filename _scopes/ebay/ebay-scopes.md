@@ -336,12 +336,6 @@ api_specs:
   slug: ebay-signing-key-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ebay/openapi/ebay-signing-key-api-openapi.yml
-- filename: ebay-subscription-api-openapi.yml
-  format: yaml
-  label: eBay Subscription API
-  slug: ebay-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ebay/openapi/ebay-subscription-api-openapi.yml
 - filename: ebay-task-api-openapi.yml
   format: yaml
   label: eBay Task API
@@ -384,6 +378,12 @@ api_specs:
   slug: ebay-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ebay/openapi/ebay-video-api-openapi.yml
+- filename: ebay-subscription-api-openapi.yml
+  format: yaml
+  label: eBay Subscription API
+  slug: ebay-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ebay/openapi/ebay-subscription-api-openapi.yml
 authorization_urls:
 - https://auth.ebay.com/oauth2/authorize
 description: ''
@@ -397,6 +397,7 @@ method: derived
 name: eBay Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'eBay publishes 27 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the eBay API on a user''s behalf.
 
 

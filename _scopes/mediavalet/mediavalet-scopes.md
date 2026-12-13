@@ -188,6 +188,7 @@ method: searched
 name: MediaValet Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'MediaValet publishes 7 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the MediaValet API on a user''s behalf.
 
 

@@ -78,6 +78,7 @@ method: derived
 name: sendmux-ai Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'sendmux-ai publishes 52 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the sendmux-ai API on a user''s behalf.
 
 

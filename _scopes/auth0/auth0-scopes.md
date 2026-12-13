@@ -456,6 +456,18 @@ api_specs:
   slug: auth0-rate-limit-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/auth0/openapi/auth0-rate-limit-policies-api-openapi.yml
+- filename: auth0-portals-api-openapi.yml
+  format: yaml
+  label: Auth0 Portals API
+  slug: auth0-portals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-portals-api-openapi.yml
+- filename: auth0-workload-identity-issuers-api-openapi.yml
+  format: yaml
+  label: Auth0 Workload Identity Issuers API
+  slug: auth0-workload-identity-issuers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-workload-identity-issuers-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -467,6 +479,7 @@ method: derived
 name: Auth0 Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Auth0 publishes 221 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Auth0 API on a user''s behalf.
 
 

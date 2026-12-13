@@ -19,6 +19,7 @@ method: derived
 name: Australia Post Scopes
 name_suffix: OAuth Scopes
 note: The Developer Portal documents OAuth 2.0 Client Credentials and Authorisation Code (PKCE) credential types but publishes no scope reference page; the only scope known is the one declared in the International Export Tools V3 contract.
+oauth_evidence: true
 overview: 'Australia Post publishes 1 OAuth 2.0 scope via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Australia Post API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Virtual Incision Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from the RFC 8414 authorization-server metadata the host serves. They govern the MCP endpoint only; the wp/v2 REST surface uses WordPress Application Passwords / cookie+nonce and has no scope model.
+oauth_evidence: true
 overview: 'Virtual Incision publishes 1 OAuth 2.0 scope via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Virtual Incision API on a user''s behalf.
 
 

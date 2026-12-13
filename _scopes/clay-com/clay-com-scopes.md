@@ -50,6 +50,7 @@ method: probed
 name: Clay Scopes
 name_suffix: OAuth Scopes
 note: Clay's OpenAPI declares NO oauth2 security scheme — the Public API is api-key only (`clay-api-key` header), so derive-oauth-scopes.py correctly found nothing in the spec. But Clay does run a real OAuth 2.0 authorization server, published as RFC 8414 metadata at https://api.clay.com/.well-known/oauth-authorization-server, and it is what gates the `clay` CLI and the remote MCP server at https://api.clay.com/v3/mcp. The scope surface below is read verbatim from that metadata document, not inferred.
+oauth_evidence: true
 overview: 'Clay publishes 1 OAuth 2.0 scope via the authorizationCode, deviceCode, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clay API on a user''s behalf.
 
 

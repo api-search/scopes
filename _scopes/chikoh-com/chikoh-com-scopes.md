@@ -48,6 +48,7 @@ method: searched
 name: Chikoh Scopes
 name_suffix: OAuth Scopes
 note: 'The developers page GPT Action setup documents "Scope: read"; the syndicate scope appears only in the OpenAPI securitySchemes.'
+oauth_evidence: true
 overview: 'Chikoh publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chikoh API on a user''s behalf.
 
 

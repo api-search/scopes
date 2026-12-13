@@ -11,6 +11,7 @@ method: probed
 name: FundGuard Scopes
 name_suffix: OAuth Scopes
 note: Derived from published OAuth metadata rather than an OpenAPI (FundGuard publishes no spec). The authorization server advertises exactly one scope. No scopes/permissions reference page exists on any public FundGuard host; nothing beyond the advertised value is recorded.
+oauth_evidence: true
 overview: 'FundGuard publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the FundGuard API on a user''s behalf.
 
 
@@ -44,13 +45,13 @@ source_yaml: "generated: '2026-08-01'\nmethod: probed\nsource: https://www.fundg
 source_yaml_url: https://artifacts.apis.io/fundguard/scopes/fundguard-scopes.yml
 summary_line: 1 scope · authorizationCode
 tags:
-- investment-accounting
+- Investment Accounting
 - Fund Accounting
 - ibor
-- abor
+- Abor
 - NAV
 - Asset Management
-- portfolio-accounting
+- Portfolio Accounting
 - Private Markets
 - Financial Services
 - Fintech

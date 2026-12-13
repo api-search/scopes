@@ -241,6 +241,7 @@ method: searched
 name: Tradeshift Scopes
 name_suffix: OAuth Scopes
 note: The Tradeshift External API OpenAPI declares no securitySchemes, so no scopes can be derived from it — the derive-oauth-scopes.py pass found zero oauth2 schemes. The scopes below are the ones Tradeshift actually publishes, anonymously, on the MCP server's RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata. They correspond one-to-one with the six MCP capability domains. Descriptions are the Tradeshift-published domain labels, not invented scope prose.
+oauth_evidence: true
 overview: 'Tradeshift publishes 7 OAuth 2.0 scopes via the clientCredentials and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tradeshift API on a user''s behalf.
 
 
@@ -337,9 +338,9 @@ tags:
 - Invoicing
 - UBL
 - Peppol
-- e-invoicing-compliance
+- E-invoicing-compliance
 - Supplier Network
-- business-documents
+- Business Documents
 - Fintech
 - MCP
 - Agent-Native

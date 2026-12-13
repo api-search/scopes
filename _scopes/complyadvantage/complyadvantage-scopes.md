@@ -166,7 +166,8 @@ method: searched
 name: ComplyAdvantage Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'ComplyAdvantage uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for ComplyAdvantage, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -189,7 +190,7 @@ source_yaml: "generated: '2026-08-27'\nmethod: searched\nsource: https://docs.me
   \ Data exports.\n  operations_documented: 4\n- name: View users\n  grants: Read users on the account.\n  operations_documented: 3\n- name: Create and update users\n  grants: Create and update users.\n  operations_documented: 2\n- name: View roles in account\n  grants: Read roles.\n  operations_documented: 3\n- name: 'Create, update, and delete roles in account'\n  grants: Manage roles.\n  operations_documented: 3\n- name: Assign roles in account\n  grants: Assign roles to users.\n  operations_documented: 2\n- name: View all accounts\n  grants: Cross-account read for multi-account clients.\n  operations_documented: 2\n- name: Manage settings such as pre-fill data for FinCEN CTR reports\n  grants: Upsert and bulk-delete CTR transaction locations.\n  operations_documented: 2\n  requires_entitlement: Account has access to FinCEN CTR reports\n- name: Manage settings such as pre-fill data for FinCEN SAR reports\n  grants: Upsert and bulk-delete SAR financial institutions.\n  operations_documented:\
   \ 2\n  requires_entitlement: Account has access to FinCEN SAR reports\nlegacy_api:\n  model: none\n  note: >-\n    The legacy REST API (api.complyadvantage.com) has no scope or permission model in its\n    published reference - a single account API key carries whatever the account can do.\n"
 source_yaml_url: https://artifacts.apis.io/complyadvantage/scopes/complyadvantage-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - AML
 - Fraud Prevention

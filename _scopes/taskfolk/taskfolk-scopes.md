@@ -204,6 +204,7 @@ method: searched
 name: Taskfolk Scopes
 name_suffix: OAuth Scopes
 note: 'The published OpenAPI declares ONLY a bearerAuth http scheme, so derive-oauth-scopes.py found zero oauth2 flows in the spec. The OAuth surface is real but lives entirely in the RFC 8414 / RFC 9728 discovery documents and auth.md, not in the contract. All 47 scopes below are read verbatim from those two documents, which agree exactly. Recording the gap: a securitySchemes.oauth2 block in the OpenAPI would put these scopes in the contract where a generated client can see them.'
+oauth_evidence: true
 overview: 'Taskfolk publishes 47 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Taskfolk API on a user''s behalf.
 
 

@@ -123,6 +123,7 @@ name: Shanghai Jiao Tong University Scopes
 name_suffix: OAuth Scopes
 note: 'The complete OAuth 2.0 authorization-scope registry SJTU publishes for its own jAccount authorization server. The scope strings, the bit values and the supported grants are the university''s, read verbatim from the 授权范围列表 table on its developer portal; the English descriptions are ours, translated from the Chinese in the same table. Two things are worth reading off this list. First, it is a bitmask registry — every scope has a value of the form 1<<n and the portal documents that a caller may request multiple scopes either as a space-separated string or as the SUM of the values (scope=basic essential is equivalent to scope=3). That is an unusual, pre-OAuth-2.1 design and it is stated openly. Second, the gaps in the bit sequence (there is no 1<<4, 1<<13..16, 1<<18..19, 1<<21..22, 1<<24, 1<<28, 1<<31..33) are retired or internal scopes; only the 39 published here are documented. Note the mismatch with discovery: the OIDC metadata at https://jaccount.sjtu.edu.cn/oauth2/.well-known/openid-configuration
   advertises scopes_supported as [openid, basic] only. An agent reading discovery alone sees 2 scopes; the documentation publishes 39.'
+oauth_evidence: true
 overview: 'Shanghai Jiao Tong University publishes 40 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Shanghai Jiao Tong University API on a user''s behalf.
 
 

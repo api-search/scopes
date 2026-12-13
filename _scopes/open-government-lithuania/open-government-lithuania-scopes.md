@@ -9,6 +9,7 @@ method: searched
 name: Lithuanian Open Data Portal (data.gov.lt) Scopes
 name_suffix: OAuth Scopes
 note: Scopes are space-separated; requesting more scopes than granted to the client returns an error. The myorg scopes are the documentation example of the namespace pattern.
+oauth_evidence: true
 overview: 'Lithuanian Open Data Portal (data.gov.lt) publishes 11 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lithuanian Open Data Portal (data.gov.lt) API on a user''s behalf.
 
 

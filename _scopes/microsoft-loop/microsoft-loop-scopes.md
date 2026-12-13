@@ -16,6 +16,7 @@ method: searched
 name: Microsoft Loop Scopes
 name_suffix: OAuth Scopes
 note: Microsoft Graph permissions governing the fileStorage container (SharePoint Embedded) surface that holds Loop workspaces; names read verbatim from the Graph permissions reference.
+oauth_evidence: true
 overview: 'Microsoft Loop publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Loop API on a user''s behalf.
 
 

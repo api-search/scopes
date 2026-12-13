@@ -210,6 +210,48 @@ api_specs:
   slug: azure-ai-foundry-person-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-person-groups-api-openapi.yml
+- filename: azure-ai-foundry-chat-completions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Chat Completions API
+  slug: azure-ai-foundry-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-chat-completions-api-openapi.yml
+- filename: azure-ai-foundry-completions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Completions API
+  slug: azure-ai-foundry-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-completions-api-openapi.yml
+- filename: azure-ai-foundry-decisions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Decisions API
+  slug: azure-ai-foundry-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-decisions-api-openapi.yml
+- filename: azure-ai-foundry-embeddings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Embeddings API
+  slug: azure-ai-foundry-embeddings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-embeddings-api-openapi.yml
+- filename: azure-ai-foundry-images-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Images API
+  slug: azure-ai-foundry-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-images-api-openapi.yml
+- filename: azure-ai-foundry-models-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Models API
+  slug: azure-ai-foundry-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-models-api-openapi.yml
+- filename: azure-ai-foundry-workspaces-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure AI Foundry Workspaces API
+  slug: azure-ai-foundry-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-foundry/openapi/azure-ai-foundry-workspaces-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
 - https://login.microsoftonline.com/common/oauth2/authorize
@@ -224,6 +266,7 @@ method: derived
 name: Microsoft Azure AI Foundry Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure AI Foundry publishes 3 OAuth 2.0 scopes via the implicit and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure AI Foundry API on a user''s behalf.
 
 

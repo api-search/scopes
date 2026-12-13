@@ -13,6 +13,7 @@ method: searched
 name: Voyage Foods Scopes
 name_suffix: OAuth Scopes
 note: Scopes are not derived from an OpenAPI (Voyage Foods publishes none). They are read verbatim from the scopes_supported array of the OIDC discovery / RFC 8414 authorization-server metadata document the storefront serves at voyagefoods.com/.well-known/. Descriptions below state what each scope gates on the Shopify Customer Accounts issuer that backs this storefront; the storefront itself publishes no scope reference page.
+oauth_evidence: true
 overview: 'Voyage Foods publishes 4 OAuth 2.0 scopes via the authorizationCode, refreshToken, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Voyage Foods API on a user''s behalf.
 
 

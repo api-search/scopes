@@ -138,6 +138,7 @@ method: derived
 name: Apptoto Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Apptoto publishes 16 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apptoto API on a user''s behalf.
 
 

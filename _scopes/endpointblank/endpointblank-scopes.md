@@ -77,7 +77,8 @@ method: derived
 name: Bengal Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Bengal Technologies uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Bengal Technologies publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bengal Technologies API on a user''s behalf.
 
 
   Tokens are issued from https://app.endpointblank.com/agent-oauth/token.
@@ -92,16 +93,20 @@ schemes:
     tokenUrl: https://app.endpointblank.com/agent-oauth/token
   name: Token_endpoint
   source: openapi/endpointblank-openapi-generated.yml
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 1
+scope_names:
+- default
+scopes:
+- description: ''
+  flows: []
+  scope: default
 slug: endpointblank-scopes
 source_filename: endpointblank-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-16'\nmethod: derived\nsource: openapi/endpointblank-openapi-generated.yml\nschemes:\n- name: Token_endpoint\n  source: openapi/endpointblank-openapi-generated.yml\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://app.endpointblank.com/agent-oauth/token\nscopes:\n  - default\n"
 source_yaml_url: https://artifacts.apis.io/endpointblank/scopes/endpointblank-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 1 scope · clientCredentials
 tags:
 - Company
 - API Management

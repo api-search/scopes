@@ -11,6 +11,7 @@ method: searched
 name: Genspark Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Genspark publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Genspark API on a user''s behalf.
 
 
@@ -68,6 +69,10 @@ tags:
 - Search
 - Workspace
 - A2A
+- AI Workspace
+- Design Tools
+- Business Productivity
+- AI Models
 token_bound: false
 token_urls:
 - https://www.genspark.ai/api/mcp/oauth/token

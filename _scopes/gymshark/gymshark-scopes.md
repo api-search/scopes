@@ -14,6 +14,7 @@ method: searched
 name: Gymshark Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from the `scopes_supported` array of Gymshark's own OpenID Connect Discovery document. Gymshark publishes no scope/permission reference page, so there are no product- or resource-level scopes to add — every scope advertised here is a standard OpenID Connect / Auth0 identity scope covering the customer profile, not a Gymshark business API. Scope descriptions below are the OpenID Connect Core 1.0 §5.4 / Auth0 definitions of these standard scopes, not Gymshark-authored copy.
+oauth_evidence: true
 overview: 'Gymshark publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, implicit, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Gymshark API on a user''s behalf.
 
 

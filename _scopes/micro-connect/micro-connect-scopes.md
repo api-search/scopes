@@ -9,6 +9,7 @@ method: probed
 name: Micro Connect Scopes
 name_suffix: OAuth Scopes
 note: These are the OpenID Connect / Keycloak built-in client scopes the numa-realm authorisation server advertises anonymously. Micro Connect publishes NO business-domain scope reference — there is no documented scope for revenue reporting, order-detail submission, settlement export or any other Open Platform capability. Authorisation for those capabilities is carried in Keycloak realm/client ROLES inside the access token (the Open Platform bundle reads resource_access[clientId].roles), and that role catalogue is not published. Do not read this list as an API permission model; it is the identity layer only.
+oauth_evidence: true
 overview: 'Micro Connect publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Micro Connect API on a user''s behalf.
 
 

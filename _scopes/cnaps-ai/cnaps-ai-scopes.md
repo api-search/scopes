@@ -9,6 +9,7 @@ method: searched
 name: CNAPS.AI Scopes
 name_suffix: OAuth Scopes
 note: Scopes are listed by the MCP technical reference (section 9) for the OAuth flow of the MCP server; descriptions are only given where the docs give one.
+oauth_evidence: true
 overview: 'CNAPS.AI publishes 9 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CNAPS.AI API on a user''s behalf.
 
 

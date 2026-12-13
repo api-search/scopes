@@ -186,6 +186,12 @@ api_specs:
   slug: microsoft-azure-site-recovery-replication-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-site-recovery/openapi/microsoft-azure-site-recovery-replication-policies-api-openapi.yml
+- filename: microsoft-azure-site-recovery-recoveryplans-api-openapi.yml
+  format: yaml
+  label: Azure Site Recovery Recovery Plans API
+  slug: microsoft-azure-site-recovery-recoveryplans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-site-recovery/openapi/microsoft-azure-site-recovery-recoveryplans-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -198,6 +204,7 @@ method: derived
 name: Azure Site Recovery Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Site Recovery publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Site Recovery API on a user''s behalf.
 
 

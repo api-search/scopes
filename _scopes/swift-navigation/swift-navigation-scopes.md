@@ -9,6 +9,7 @@ method: probed
 name: Swift Navigation Scopes
 name_suffix: OAuth Scopes
 note: The derive-oauth-scopes.py baseline could not run — it reads oauth2 securitySchemes from an OpenAPI and Swift Navigation publishes none. These scopes are read directly from the discovery document of the Auth0 tenant that fronts the Skylark User Portal and its backend services, identified from https://account.swiftnav.com/runtime-config.js.
+oauth_evidence: true
 overview: 'Swift Navigation publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Swift Navigation API on a user''s behalf.
 
 

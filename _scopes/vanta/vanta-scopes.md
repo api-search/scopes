@@ -77,6 +77,7 @@ method: derived
 name: Vanta Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Vanta publishes 8 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vanta API on a user''s behalf.
 
 

@@ -34,6 +34,7 @@ method: derived
 name: Kelvin Scopes
 name_suffix: OAuth Scopes
 note: 'kelvin does not run OAuth 2.0 — there is no authorization server, no securityScheme of type oauth2 and no scopes map in either spec, so derive-oauth-scopes.py finds nothing. Authorization is nevertheless scope-based: the team API key carries scopes, and the specification''s 403 descriptions name one of them explicitly and refer to others generically ("Scope manquant"). Only the scope kelvin actually names is recorded below; the rest are recorded as an unenumerated set rather than guessed.'
+oauth_evidence: true
 overview: 'Kelvin publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kelvin API on a user''s behalf.
 
 

@@ -130,7 +130,8 @@ method: searched
 name: Lightrun Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Lightrun uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Lightrun, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -149,7 +150,7 @@ source_yaml: "# Lightrun scopes and permission levels\ngenerated: '2026-07-19'\n
   \ DEV, SECURITY, CROSS_COMPANY]. The\n    enum is recorded as authoritative; the prose appears to be a stale label set.\noidc:\n  applies_to: SSO and the Lightrun MCP server\n  issuer: https://app.lightrun.com/auth/realms/lightrun\n  discovery: well-known/lightrun-openid-configuration.json\n  authorization_endpoint: https://app.lightrun.com/auth/realms/lightrun/protocol/openid-connect/auth\n  token_endpoint: https://app.lightrun.com/auth/realms/lightrun/protocol/openid-connect/token\n  flows: [authorization_code, client_credentials, implicit, password, refresh_token, device_code, jwt-bearer, token-exchange, uma-ticket, ciba]\n  pkce: [plain, S256]\n  scopes:\n    - {scope: openid, description: Standard OIDC scope requesting an ID token.}\n    - {scope: profile, description: Standard OIDC profile claims.}\n    - {scope: email, description: Standard OIDC email claims.}\n    - {scope: address, description: Standard OIDC address claims.}\n    - {scope: phone, description: Standard OIDC phone\
   \ claims.}\n    - {scope: offline_access, description: Standard OIDC scope requesting a refresh token.}\n    - {scope: roles, description: Keycloak scope adding realm and client role claims.}\n    - {scope: mcp, description: Scope governing access to the Lightrun MCP server at https://app.lightrun.com/mcp.}\n    - {scope: service_account, description: Keycloak service-account scope for machine clients.}\n    - {scope: microprofile-jwt, description: Keycloak MicroProfile JWT claim set.}\n    - {scope: basic, description: Keycloak basic claim set.}\n    - {scope: web-origins, description: Keycloak scope adding allowed CORS origins to the token.}\n    - {scope: acr, description: Authentication context class reference claim.}\n"
 source_yaml_url: https://artifacts.apis.io/lightrun/scopes/lightrun-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Developer Tools

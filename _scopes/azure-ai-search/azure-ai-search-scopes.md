@@ -162,6 +162,36 @@ api_specs:
   slug: azure-ai-search-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-private-endpoint-connections-api-openapi.yml
+- filename: azure-ai-search-azure-ai-search-api-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Azure AI Search API
+  slug: azure-ai-search-azure-ai-search-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-azure-ai-search-api-api-openapi.yml
+- filename: azure-ai-search-subscriptions-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Subscriptions API
+  slug: azure-ai-search-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-subscriptions-api-openapi.yml
+- filename: azure-ai-search-swagger-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Swagger API
+  slug: azure-ai-search-swagger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-swagger-api-openapi.yml
+- filename: azure-ai-search-todoitems-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Todoitems API
+  slug: azure-ai-search-todoitems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-todoitems-api-openapi.yml
+- filename: azure-ai-search-weatherforecast-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Weatherforecast API
+  slug: azure-ai-search-weatherforecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-weatherforecast-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
@@ -175,6 +205,7 @@ method: derived
 name: Azure AI Search Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure AI Search publishes 2 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure AI Search API on a user''s behalf.
 
 

@@ -17,6 +17,7 @@ method: derived
 name: Uber Direct Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Uber Direct publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Uber Direct API on a user''s behalf.
 
 

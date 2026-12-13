@@ -11,6 +11,7 @@ method: probed
 name: Superscale Scopes
 name_suffix: OAuth Scopes
 note: 'Read from the live OAuth discovery documents Superscale serves anonymously in front of its MCP server, not from an OpenAPI oauth2 flow block (there is no OpenAPI). Superscale publishes no human-readable scopes reference page — the discovery metadata is the only scope surface, so descriptions below are the standard OIDC / Clerk meanings of each identifier, marked as such. No Superscale-specific product scopes (create-ads, read-performance, publish, etc.) are advertised: the authorization server is a Clerk identity tenant and the scopes are identity scopes, with product entitlement enforced separately by subscription plan.'
+oauth_evidence: true
 overview: 'Superscale publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Superscale API on a user''s behalf.
 
 

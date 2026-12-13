@@ -610,6 +610,7 @@ method: searched
 name: Tricentis Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Tricentis publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tricentis API on a user''s behalf.
 
 

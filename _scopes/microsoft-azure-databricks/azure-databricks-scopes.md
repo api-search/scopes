@@ -48,6 +48,24 @@ api_specs:
   slug: microsoft-azure-databricks-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-databricks/openapi/microsoft-azure-databricks-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-azure-databricks-clusters-api-openapi.yml
+  format: yaml
+  label: Azure Databricks Clusters API
+  slug: microsoft-azure-databricks-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-databricks/openapi/microsoft-azure-databricks-clusters-api-openapi.yml
+- filename: microsoft-azure-databricks-jobs-api-openapi.yml
+  format: yaml
+  label: Azure Databricks Jobs API
+  slug: microsoft-azure-databricks-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-databricks/openapi/microsoft-azure-databricks-jobs-api-openapi.yml
+- filename: microsoft-azure-databricks-workspace-api-openapi.yml
+  format: yaml
+  label: Azure Databricks Workspace API
+  slug: microsoft-azure-databricks-workspace-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-databricks/openapi/microsoft-azure-databricks-workspace-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/{tenant_id}/oauth2/v2.0/authorize
 description: ''
@@ -60,6 +78,7 @@ method: derived
 name: Azure Databricks Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Databricks publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Databricks API on a user''s behalf.
 
 

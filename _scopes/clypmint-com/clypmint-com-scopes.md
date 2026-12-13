@@ -58,6 +58,7 @@ method: searched
 name: Clypmint Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported read from the OAuth protected-resource metadata (HTTP 200, GET). The OpenAPI declares only http bearer; its 403 response names the publish scope.
+oauth_evidence: true
 overview: 'Clypmint publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clypmint API on a user''s behalf.
 
 

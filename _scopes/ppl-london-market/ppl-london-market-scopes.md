@@ -12,18 +12,6 @@ api_specs:
   slug: ppl-london-market-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-document-api-openapi.yml
-- filename: ppl-london-market-health-api-openapi.yml
-  format: yaml
-  label: PPL Health API
-  slug: ppl-london-market-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
-- filename: ppl-london-market-negotiation-api-openapi.yml
-  format: yaml
-  label: PPL Negotiation API
-  slug: ppl-london-market-negotiation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-notification-api-openapi.yml
   format: yaml
   label: PPL Notification API
@@ -72,9 +60,21 @@ api_specs:
   slug: ppl-london-market-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-transaction-api-openapi.yml
+- filename: ppl-london-market-health-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Health API
+  slug: ppl-london-market-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
+- filename: ppl-london-market-negotiation-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Negotiation API
+  slug: ppl-london-market-negotiation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-version-api-openapi.yml
   format: yaml
-  label: PPL Version API
+  label: Placing Platform Limited Version API
   slug: ppl-london-market-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-version-api-openapi.yml
@@ -89,17 +89,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: searched
-name: PPL Scopes
+name: Placing Platform Limited Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'PPL publishes 1 OAuth 2.0 scope via the authorizationCode, onBehalfOf, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the PPL API on a user''s behalf.
+oauth_evidence: true
+overview: 'Placing Platform Limited publishes 1 OAuth 2.0 scope via the authorizationCode, onBehalfOf, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Placing Platform Limited API on a user''s behalf.
 
 
   Tokens are issued from https://login.microsoftonline.com/{tenantId}/oauth2/v2.0/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: PPL
+provider_name: Placing Platform Limited
 provider_slug: ppl-london-market
 schemes:
 - flows:

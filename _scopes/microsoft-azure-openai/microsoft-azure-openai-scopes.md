@@ -5,7 +5,7 @@ api_specs:
   label: Azure OpenAI Inference REST API
   slug: inference-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/azure-openai/asyncapi/azure-openai-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/azure-openai/refs/heads/main/asyncapi/azure-openai-asyncapi.yml
 - filename: microsoft-azure-openai-batch-api-openapi.yml
   format: yaml
   label: 'Azure OpenAI Service Batch: API'
@@ -42,6 +42,36 @@ api_specs:
   slug: microsoft-azure-openai-uploadfile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-uploadfile-api-openapi.yml
+- filename: microsoft-azure-openai-audio-api-openapi.yml
+  format: yaml
+  label: Azure OpenAI Service Audio API
+  slug: microsoft-azure-openai-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-audio-api-openapi.yml
+- filename: microsoft-azure-openai-chat-completions-api-openapi.yml
+  format: yaml
+  label: Azure OpenAI Service Chat Completions API
+  slug: microsoft-azure-openai-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-chat-completions-api-openapi.yml
+- filename: microsoft-azure-openai-completions-api-openapi.yml
+  format: yaml
+  label: Azure OpenAI Service Completions API
+  slug: microsoft-azure-openai-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-completions-api-openapi.yml
+- filename: microsoft-azure-openai-embeddings-api-openapi.yml
+  format: yaml
+  label: Azure OpenAI Service Embeddings API
+  slug: microsoft-azure-openai-embeddings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-embeddings-api-openapi.yml
+- filename: microsoft-azure-openai-images-api-openapi.yml
+  format: yaml
+  label: Azure OpenAI Service Images API
+  slug: microsoft-azure-openai-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-images-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
@@ -56,6 +86,7 @@ method: derived
 name: Azure OpenAI Service Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure OpenAI Service publishes 2 OAuth 2.0 scopes via the clientCredentials and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure OpenAI Service API on a user''s behalf.
 
 

@@ -24,6 +24,24 @@ api_specs:
   slug: microsoft-azure-notification-hubs-private-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-private-link-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-installations-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Installations API
+  slug: microsoft-azure-notification-hubs-installations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-installations-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-notifications-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Notifications API
+  slug: microsoft-azure-notification-hubs-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-notifications-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-registrations-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Registrations API
+  slug: microsoft-azure-notification-hubs-registrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-registrations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -36,6 +54,7 @@ method: derived
 name: Azure Notification Hubs Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Notification Hubs publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Notification Hubs API on a user''s behalf.
 
 

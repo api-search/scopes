@@ -18,6 +18,24 @@ api_specs:
   slug: microsoft-azure-web-pubsub-webpubsub-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-webpubsub-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-client-token-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Client Token API
+  slug: microsoft-azure-web-pubsub-client-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-client-token-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-hub-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Hub API
+  slug: microsoft-azure-web-pubsub-hub-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-hub-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-permission-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Permission API
+  slug: microsoft-azure-web-pubsub-permission-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-permission-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -30,6 +48,7 @@ method: derived
 name: Azure Web PubSub Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Web PubSub publishes 2 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Web PubSub API on a user''s behalf.
 
 

@@ -37,6 +37,7 @@ method: searched
 name: Go1 Scopes
 name_suffix: OAuth Scopes
 note: Scopes recovered from the per-operation security requirements published in Go1's REST reference (developers.go1.com). Go1 does not publish a standalone scope-reference page; descriptions are derived from the resource each scope governs.
+oauth_evidence: true
 overview: 'Go1 publishes 8 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Go1 API on a user''s behalf.
 
 

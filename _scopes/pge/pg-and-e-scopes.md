@@ -49,6 +49,7 @@ method: searched
 name: Pg And E Scopes
 name_suffix: OAuth Scopes
 note: Supersedes the 2026-07-11 derived artifact, which recorded a single scope "usage:read" read out of the in-repo OpenAPI scaffold. PG&E does not use bare string scopes. Share My Data implements the NAESB ESPI authorization profile, in which the granted scope is returned as a single compound FUNCTION-BLOCK STRING. The function-block numbers and their meanings below are transcribed from PG&E's own published "Supported Function Block Scope String Mapping (Click-Thru 2.0)" PDF (HTTP 200, fetched 2026-09-17). An agent must parse the FB= list, not look for OAuth scope names.
+oauth_evidence: true
 overview: 'Pacific Gas and Electric publishes 21 OAuth 2.0 scopes via the authorization_code, client_credentials, and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Pacific Gas and Electric API on a user''s behalf.
 
 

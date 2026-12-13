@@ -152,6 +152,7 @@ method: probed
 name: Common Room Scopes
 name_suffix: OAuth Scopes
 note: 'The published OpenAPI declares only an http/bearer securityScheme, so derive-oauth-scopes.py has nothing to read. The OAuth surface is real but lives OFF the REST spec: it is the authorization layer in front of the hosted MCP server and the CLI. Scopes below are transcribed verbatim from the two machine-readable discovery documents; both were fetched anonymously at HTTP 200 and saved to well-known/. Common Room publishes NO product-permission scope vocabulary — there is no read:contacts / write:segments style scope anywhere.'
+oauth_evidence: true
 overview: 'Common Room publishes 4 OAuth 2.0 scopes via the authorizationCode, deviceCode, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Common Room API on a user''s behalf.
 
 

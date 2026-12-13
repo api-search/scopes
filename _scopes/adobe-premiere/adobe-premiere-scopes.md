@@ -18,6 +18,24 @@ api_specs:
   slug: adobe-premiere-library-service-public-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-library-service-public-api-openapi.yml
+- filename: adobe-premiere-elements-api-openapi.yml
+  format: yaml
+  label: Adobe Premiere Pro Elements API
+  slug: adobe-premiere-elements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-elements-api-openapi.yml
+- filename: adobe-premiere-libraries-api-openapi.yml
+  format: yaml
+  label: Adobe Premiere Pro Libraries API
+  slug: adobe-premiere-libraries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-libraries-api-openapi.yml
+- filename: adobe-premiere-representations-api-openapi.yml
+  format: yaml
+  label: Adobe Premiere Pro Representations API
+  slug: adobe-premiere-representations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-representations-api-openapi.yml
 authorization_urls:
 - https://ims-na1.adobelogin.com/ims/authorize/v2
 description: ''
@@ -30,6 +48,7 @@ method: searched
 name: Adobe Premiere Pro Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Adobe Premiere Pro publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Premiere Pro API on a user''s behalf.
 
 

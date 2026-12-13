@@ -12,6 +12,7 @@ method: probed
 name: Epsilon3 Scopes
 name_suffix: OAuth Scopes
 note: 'Epsilon3 publishes no OpenAPI, so derive-oauth-scopes.py had nothing to read. These fifteen scopes are the verbatim scopes_supported array served by Epsilon3''s own RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata. The identical set is advertised on four hosts: mcp.epsilon3.io, api.epsilon3.io, app.epsilon3.io and api.uk.epsilon3.io. No scopes reference page exists in the API Guide, so the DESCRIPTIONS below are read from the scope names and the documented REST surface they correspond to - they are not provider prose.'
+oauth_evidence: true
 overview: 'Epsilon3 publishes 15 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Epsilon3 API on a user''s behalf.
 
 

@@ -18,6 +18,7 @@ method: searched
 name: Evermuse Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.1 scopes gate the hosted Evermuse MCP server (https://api.evermuse.com/api/mcp), not the REST Ingestion API (which uses `x-api-key` keys carrying `api:read`/`api:write` permissions). Scopes are advertised in the RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata.
+oauth_evidence: true
 overview: 'Evermuse publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Evermuse API on a user''s behalf.
 
 

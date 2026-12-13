@@ -114,6 +114,7 @@ method: probed
 name: Aeternity Scopes
 name_suffix: OAuth Scopes
 note: Neither OpenAPI declares an oauth2 securityScheme, so nothing was derivable from the specs (derive-oauth-scopes.py found 0 oauth2 schemes). The only OAuth surface æternity publishes is the MCP endpoint on aeternity.com, and its authorization-server metadata declares exactly one scope. No scope reference page exists in the documentation; these values are read verbatim from the served discovery documents, not inferred.
+oauth_evidence: true
 overview: 'Aeternity publishes 1 OAuth 2.0 scope via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aeternity API on a user''s behalf.
 
 

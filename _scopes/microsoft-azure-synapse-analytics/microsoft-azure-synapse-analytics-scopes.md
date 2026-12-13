@@ -480,6 +480,7 @@ method: derived
 name: Azure Synapse Analytics Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Synapse Analytics publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Synapse Analytics API on a user''s behalf.
 
 

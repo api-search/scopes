@@ -11,6 +11,7 @@ method: probed
 name: Arbital Health Scopes
 name_suffix: OAuth Scopes
 note: Arbital Health publishes no OpenAPI, so there is no operation-level scope surface to derive. The only scopes it advertises anywhere publicly are the three standard OpenID Connect scopes in its PropelAuth discovery document. No application or resource scopes (read:contracts, write:adjudication, …) are published — any such scopes exist only inside the customer tenant.
+oauth_evidence: true
 overview: 'Arbital Health publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arbital Health API on a user''s behalf.
 
 

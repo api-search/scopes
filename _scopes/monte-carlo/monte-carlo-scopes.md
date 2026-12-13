@@ -16,6 +16,7 @@ method: searched
 name: Monte Carlo Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Monte Carlo publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Monte Carlo API on a user''s behalf.
 
 

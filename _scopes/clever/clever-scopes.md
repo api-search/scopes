@@ -78,6 +78,7 @@ method: searched
 name: Clever Scopes
 name_suffix: OAuth Scopes
 note: Clever manages scopes through application configuration rather than client-requested scope parameters (https://dev.clever.com/docs/oidc-implementation); the documented Clever Single Sign-On access tier scopes are listed below, while full Data API roster access uses district-app tokens instead of OAuth scopes.
+oauth_evidence: true
 overview: 'Clever publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clever API on a user''s behalf.
 
 

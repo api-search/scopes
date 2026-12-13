@@ -326,6 +326,7 @@ method: searched
 name: MediaMath Scopes
 name_suffix: OAuth Scopes
 note: 'MediaMath does not publish a scopes/permissions reference page. The two scopes below are the only ones the platform contracts declare, and the authentication guide confirms their meaning: manage:services is the general API access scope and offline_access is required to receive a refresh_token. Authorization is NOT expressed through OAuth scopes — it is expressed through platform user permissions granted at organization / agency / advertiser / campaign / strategy level and read via the user-permissions API. An agent cannot narrow its blast radius by requesting fewer scopes; it inherits the full permission set of the authenticating user.'
+oauth_evidence: true
 overview: 'MediaMath publishes 2 OAuth 2.0 scopes via the authorizationCode, password, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the MediaMath API on a user''s behalf.
 
 

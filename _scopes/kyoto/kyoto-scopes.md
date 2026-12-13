@@ -28,7 +28,8 @@ method: probed
 name: Kyoto University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Kyoto University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Kyoto University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -46,7 +47,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  Live probes
   \ PandA LTI 1.3 handler exposes a token path\n    (/imsblis/lti13/token) but it answers 400 to a GET\n    ({\"error\":\"Unrecognized GET request parts=4 ...\"}), and LTI Advantage token issuance is a\n    platform-to-tool exchange for registered tools, not a public developer OAuth surface. No scopes\n    are advertised anywhere on it, so none are recorded.\nauthorization_vocabularies_observed:\n- name: Sakai tool functions\n  surface: https://panda.ecs.kyoto-u.ac.jp/direct/tool.json\n  operator: institution\n  machine_readable: true\n  detail: >-\n    The PandA tool registry publishes each tool's required permission in a `functions.require` field\n    (for example \"site.upd\" on the Site Group Manager Helper). This is Sakai's internal permission\n    vocabulary, readable by anyone, and it is the closest thing to a published authorization model on\n    any Kyoto surface. It is NOT an OAuth scope vocabulary and must not be scored as one: it governs\n    in-application permissions for authenticated\
   \ university accounts.\n  evidence:\n    url: https://panda.ecs.kyoto-u.ac.jp/direct/tool.json\n    status: 200\n- name: SAML attribute release\n  surface: https://authidp1.iimc.kyoto-u.ac.jp/idp/shibboleth\n  operator: institution\n  machine_readable: true\n  detail: >-\n    Authorization to Kyoto University services is expressed as SAML attribute release from the IIMC\n    Shibboleth IdP to federation service providers, governed by GakuNin policy and, per the IIMC,\n    by committee approval for each new service-provider connection. Attribute release is the real\n    access-control vocabulary in a university federation, but it is negotiated per relying party\n    rather than published as a self-service scope list.\n  evidence:\n    url: https://authidp1.iimc.kyoto-u.ac.jp/idp/shibboleth\n    status: 200\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/kyoto/scopes/kyoto-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

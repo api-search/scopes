@@ -12,6 +12,7 @@ method: searched
 name: Drillster Scopes
 name_suffix: OAuth Scopes
 note: 'Drillster publishes no OpenAPI and no scope reference page. The only scope value the documentation ever shows in a real token response is ROLE_USER, which appears in both the authorization-code and JWT-bearer examples and in the decoded access-token payload. There is no documented scope parameter on the authorize or token requests: authorization is not carried by OAuth scopes at all but by the Drillster PERMISSION model attached to the account (and, for service accounts, by group access grants). Recorded honestly rather than padded — the permission surface below is documented, the scope surface is effectively one value.'
+oauth_evidence: true
 overview: 'Drillster publishes 1 OAuth 2.0 scope via the authorizationCode and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Drillster API on a user''s behalf.
 
 

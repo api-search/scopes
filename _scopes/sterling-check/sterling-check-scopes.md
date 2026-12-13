@@ -50,17 +50,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: none
-name: Sterling Scopes
+name: Sterling Check Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
-overview: 'Sterling uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Sterling Check uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 
   Tokens are issued from https://auth.sterlingcheck.app/oauth/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Sterling
+provider_name: Sterling Check
 provider_slug: sterling-check
 schemes:
 - description: OAuth2 client credentials grant using your Client ID and Client Secret.

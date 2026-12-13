@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: 1lookup-openapi.yml
+  format: yaml
+  label: 1lookup.dev API
+  slug: 1lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1lookup/openapi/1lookup-openapi.yml
 authorization_urls:
 - https://app.1lookup.io/api/mcp/oauth/authorize
 description: 1Lookup's only OAuth surface is the hosted MCP connector. Its authorization-server metadata (RFC 8414) and protected-resource metadata (RFC 9728) both advertise a single scope. The REST API at /api/v1 uses static API keys and has no scope model at all — do not read this file as covering it.
@@ -8,17 +15,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: probed
-name: 1Lookup Scopes
+name: 1lookup.dev Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: '1Lookup publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 1Lookup API on a user''s behalf.
+oauth_evidence: true
+overview: '1lookup.dev publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 1lookup.dev API on a user''s behalf.
 
 
   Tokens are issued from https://app.1lookup.io/api/mcp/oauth/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: 1Lookup
+provider_name: 1lookup.dev
 provider_slug: 1lookup
 schemes:
 - flows:
@@ -51,11 +59,10 @@ tags:
 - Phone Validation
 - Email Verification
 - IP Intelligence
-- Fraud and Risk
 - Data Enrichment
-- B2B contact & company data
-- SEO / web analytics
-- Audio Transcription
+- Company Data
+- Fraud and Risk
+- Public Registries
 - MCP / agent-native
 - REST API
 token_bound: false

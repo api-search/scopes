@@ -54,6 +54,7 @@ method: searched
 name: Avenue Bank Scopes
 name_suffix: OAuth Scopes
 note: The harvested OpenAPI does not enumerate oauth2 scopes (bare DSB banking contract). These are the standardized CDR banking authorisation scopes the endpoints require per the Consumer Data Standards, mapped to the operations in this repo. Product Reference Data endpoints are public and require no scope. Live status unverified (API host returned HTTP 403 WAF on 2026-07-21).
+oauth_evidence: true
 overview: 'Avenue Bank publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Avenue Bank API on a user''s behalf.
 
 

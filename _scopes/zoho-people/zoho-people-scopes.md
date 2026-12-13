@@ -54,6 +54,7 @@ method: derived
 name: Zoho People Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zoho People publishes 13 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoho People API on a user''s behalf.
 
 
@@ -169,7 +170,6 @@ tags:
 - Performance Management
 - Onboarding
 - Zoho
-- OAuth
 - Authentication
 token_bound: false
 token_urls:

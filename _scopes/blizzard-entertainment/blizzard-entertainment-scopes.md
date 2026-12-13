@@ -118,6 +118,7 @@ method: searched
 name: Blizzard Entertainment Scopes
 name_suffix: OAuth Scopes
 note: Without scopes, applications can only gain access to a user's account ID and BattleTag.
+oauth_evidence: true
 overview: 'Blizzard Entertainment publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Blizzard Entertainment API on a user''s behalf.
 
 

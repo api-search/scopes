@@ -11,6 +11,7 @@ method: probed
 name: Paperless Post Scopes
 name_suffix: OAuth Scopes
 note: Scopes are the `scopes_supported` array advertised by the authorization server that protects the Paperless Post Party Shop storefront. Paperless Post publishes no scope reference of its own; descriptions below state only what each scope literally names. The core www.paperlesspost.com product has no OAuth surface at all.
+oauth_evidence: true
 overview: 'Paperless Post publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Paperless Post API on a user''s behalf.
 
 

@@ -48,6 +48,7 @@ method: derived
 name: Zoho Creator Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zoho Creator publishes 10 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoho Creator API on a user''s behalf.
 
 
@@ -63,7 +64,37 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://accounts.zoho.com/oauth/v2/token
   name: oauth2
-  source: openapi/openapi.json
+  source: openapi/zoho-creator-bulk-insert-apis-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: oauth2
+  source: openapi/zoho-creator-bulk-read-apis-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: oauth2
+  source: openapi/zoho-creator-data-apis-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: oauth2
+  source: openapi/zoho-creator-file-apis-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: oauth2
+  source: openapi/zoho-creator-meta-apis-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: oauth2
+  source: openapi/zoho-creator-publish-apis-api-openapi.yml
 scope_count: 10
 scope_names:
 - ZohoCreator.bulk.CREATE
@@ -121,8 +152,13 @@ slug: zoho-creator-scopes
 source_filename: zoho-creator-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.json\nschemes:\n- name: oauth2\n  source: openapi/openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\nscopes:\n- scope: ZohoCreator.bulk.CREATE\n  description: Create a bulk read or bulk insert job.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.bulk.READ\n  description: Check the status or download the result of a bulk read or bulk insert job.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.dashboard.READ\n  description: Get applications.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.form.CREATE\n  description: Add records to a form.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.meta.application.READ\n\
-  \  description: Get forms, reports in an application.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.meta.form.READ\n  description: Get list of fields in a form.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.report.CREATE\n  description: Upload file to a record in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.report.DELETE\n  description: Delete records in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.report.READ\n  description: Get records and download file in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoCreator.report.UPDATE\n  description: Update records in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/zoho-creator-bulk-insert-apis-api-openapi.yml, openapi/zoho-creator-bulk-read-apis-api-openapi.yml,\n  openapi/zoho-creator-data-apis-api-openapi.yml, openapi/zoho-creator-file-apis-api-openapi.yml,\n  openapi/zoho-creator-meta-apis-api-openapi.yml, openapi/zoho-creator-publish-apis-api-openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: oauth2\n  source: openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: oauth2\n  source: openapi/zoho-creator-data-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n\
+  \    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: oauth2\n  source: openapi/zoho-creator-file-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: oauth2\n  source: openapi/zoho-creator-meta-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: oauth2\n  source: openapi/zoho-creator-publish-apis-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\nscopes:\n- scope: ZohoCreator.bulk.CREATE\n  description: Create a bulk read or bulk insert job.\n  flows:\n\
+  \  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.bulk.READ\n  description: Check the status or download the result of a bulk read or bulk insert job.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.dashboard.READ\n  description: Get applications.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n\
+  \  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.form.CREATE\n  description: Add records to a form.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.meta.application.READ\n  description: Get forms, reports in an application.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n\
+  \  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.meta.form.READ\n  description: Get list of fields in a form.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.report.CREATE\n  description: Upload file to a record in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n\
+  \  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.report.DELETE\n  description: Delete records in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.report.READ\n  description: Get records and download file in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n- scope: ZohoCreator.report.UPDATE\n\
+  \  description: Update records in a report.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/zoho-creator/scopes/zoho-creator-scopes.yml
 summary_line: 10 scopes · authorizationCode
 tags:

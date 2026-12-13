@@ -28,6 +28,7 @@ method: searched
 name: Tachyus Scopes
 name_suffix: OAuth Scopes
 note: Scopes are assigned to API tokens (Bearer personal-access-token model), not granted via OAuth2 authorization flows. Listed verbatim from the Tachapps authentication reference.
+oauth_evidence: true
 overview: 'Tachyus publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tachyus API on a user''s behalf.
 
 

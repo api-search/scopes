@@ -53,6 +53,7 @@ method: probed
 name: Lyft Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Lyft publishes 47 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lyft API on a user''s behalf.
 
 

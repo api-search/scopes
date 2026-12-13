@@ -1,11 +1,53 @@
 ---
 api_specs:
-- filename: tcgdata-dev-openapi-generated.yml
+- filename: tcgdata-dev-account-api-openapi.yml
   format: yaml
-  label: tcgdata-dev API
-  slug: tcgdata-dev-api
+  label: tcgdata-dev Account API
+  slug: tcgdata-dev-account-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/tcgdata-dev/openapi/_ae-authored/tcgdata-dev-openapi-generated.yml
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-account-api-openapi.yml
+- filename: tcgdata-dev-cards-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Cards API
+  slug: tcgdata-dev-cards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-cards-api-openapi.yml
+- filename: tcgdata-dev-catalogue-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Catalogue API
+  slug: tcgdata-dev-catalogue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-catalogue-api-openapi.yml
+- filename: tcgdata-dev-history-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev History API
+  slug: tcgdata-dev-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-history-api-openapi.yml
+- filename: tcgdata-dev-images-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Images API
+  slug: tcgdata-dev-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-images-api-openapi.yml
+- filename: tcgdata-dev-japanese-catalogue-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Japanese catalogue API
+  slug: tcgdata-dev-japanese-catalogue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-japanese-catalogue-api-openapi.yml
+- filename: tcgdata-dev-prices-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Prices API
+  slug: tcgdata-dev-prices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-prices-api-openapi.yml
+- filename: tcgdata-dev-readable-urls-api-openapi.yml
+  format: yaml
+  label: tcgdata-dev Readable URLs API
+  slug: tcgdata-dev-readable-urls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tcgdata-dev/openapi/tcgdata-dev-readable-urls-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -16,7 +58,8 @@ method: none
 name: tcgdata-dev Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'tcgdata-dev uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for tcgdata-dev, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -38,7 +81,7 @@ source_yaml: 'generated: ''2026-10-31''
 
   '
 source_yaml_url: https://artifacts.apis.io/tcgdata-dev/scopes/tcgdata-dev-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Trading Cards

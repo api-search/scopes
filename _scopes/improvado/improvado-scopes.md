@@ -96,6 +96,12 @@ api_specs:
   slug: improvado-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/improvado/openapi/improvado-workspaces-api-openapi.yml
+- filename: improvado-dashboards-api-openapi.yml
+  format: yaml
+  label: Improvado Dashboards API
+  slug: improvado-dashboards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/improvado/openapi/improvado-dashboards-api-openapi.yml
 authorization_urls:
 - https://report.improvado.io/api/dts/v2/oauth/o/authorize/
 description: ''
@@ -108,6 +114,7 @@ method: probed
 name: Improvado Scopes
 name_suffix: OAuth Scopes
 note: NEW 2026-08-13. The 2026-07-19 round correctly recorded that the Embedded API v3 uses HTTP Basic + Bearer and has no OAuth surface — that is still true of embedded.improvado.io. But Improvado's customer MCP server runs a full OAuth 2.0 authorization server on the tenant domain (report.improvado.io, or a whitelabel domain), and it publishes RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata ANONYMOUSLY. Both were fetched directly; every scope, endpoint and grant type below is read verbatim from those documents, not from prose.
+oauth_evidence: true
 overview: 'Improvado publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Improvado API on a user''s behalf.
 
 

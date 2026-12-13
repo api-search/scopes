@@ -28,6 +28,7 @@ method: searched
 name: Capxule Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only an http bearer scheme; the scope family is documented on /identity ("Scopes, in product words (per delegation, coarse)") and enforced per tool per the changelog.
+oauth_evidence: true
 overview: 'Capxule publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Capxule API on a user''s behalf.
 
 

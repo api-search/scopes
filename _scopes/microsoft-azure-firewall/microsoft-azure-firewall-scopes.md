@@ -24,6 +24,18 @@ api_specs:
   slug: microsoft-azure-firewall-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-subscriptions-api-openapi.yml
+- filename: microsoft-azure-firewall-firewalls-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Firewalls API
+  slug: microsoft-azure-firewall-firewalls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewalls-api-openapi.yml
+- filename: microsoft-azure-firewall-operations-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Operations API
+  slug: microsoft-azure-firewall-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-operations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -36,6 +48,7 @@ method: derived
 name: Azure Firewall Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Firewall publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Firewall API on a user''s behalf.
 
 

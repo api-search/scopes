@@ -22,6 +22,7 @@ method: searched
 name: Metadata Scopes
 name_suffix: OAuth Scopes
 note: Two distinct scope vocabularies. The seven PRODUCT scopes below are attached to API keys at mint time and gate MCP tool access. The OAuth authorization server separately advertises only the transport scopes openid and offline_access.
+oauth_evidence: true
 overview: 'Metadata publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Metadata API on a user''s behalf.
 
 

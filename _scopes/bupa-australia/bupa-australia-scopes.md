@@ -12,6 +12,7 @@ method: searched
 name: Bupa Australia Scopes
 name_suffix: OAuth Scopes
 note: Bupa Australia publishes NO API scopes. The scopes below are the OpenID Connect scopes advertised by the two sign-in surfaces — they authorize a human session against the partner portal and the developer portal, not a machine-to-machine call against a Bupa API. The API gateway (api.bupa.com.au) returns 502 anonymously and the developer portal releases API specifications only after contact with the Bupa Integration Fabric Team, so any per-API scope or permission model remains unpublished. Recording the identity scopes is the honest floor, not a claim of an API scope surface.
+oauth_evidence: true
 overview: 'Bupa Australia publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bupa Australia API on a user''s behalf.
 
 

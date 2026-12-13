@@ -11,6 +11,7 @@ method: probed
 name: Poppy Handcrafted Popcorn Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found no oauth2 securitySchemes because there is no OpenAPI. These are the scopes_supported values the provider's own live OIDC discovery document advertises for its customer-account authorization server. Descriptions state the standard meaning of each scope; the provider publishes no scope reference page of its own.
+oauth_evidence: true
 overview: 'Poppy Handcrafted Popcorn publishes 4 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Poppy Handcrafted Popcorn API on a user''s behalf.
 
 

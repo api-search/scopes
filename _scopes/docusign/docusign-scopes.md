@@ -738,12 +738,6 @@ api_specs:
   slug: docusign-favoritetemplates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docusign/openapi/docusign-favoritetemplates-api-openapi.yml
-- filename: docusign-notary-api-openapi.yml
-  format: yaml
-  label: Docusign Notary API
-  slug: docusign-notary-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docusign/openapi/docusign-notary-api-openapi.yml
 - filename: docusign-notaryjurisdiction-api-openapi.yml
   format: yaml
   label: Docusign Notary Jurisdiction API
@@ -762,6 +756,36 @@ api_specs:
   slug: docusign-tabsblob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docusign/openapi/docusign-tabsblob-api-openapi.yml
+- filename: docusign-billing-api-openapi.yml
+  format: yaml
+  label: Docusign Billing API
+  slug: docusign-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-billing-api-openapi.yml
+- filename: docusign-connect-api-openapi.yml
+  format: yaml
+  label: Docusign Connect API
+  slug: docusign-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-connect-api-openapi.yml
+- filename: docusign-diagnostics-api-openapi.yml
+  format: yaml
+  label: Docusign Diagnostics API
+  slug: docusign-diagnostics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-diagnostics-api-openapi.yml
+- filename: docusign-trustserviceproviders-api-openapi.yml
+  format: yaml
+  label: Docusign Trust Service Providers API
+  slug: docusign-trustserviceproviders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-trustserviceproviders-api-openapi.yml
+- filename: docusign-uncategorized-api-openapi.yml
+  format: yaml
+  label: Docusign Uncategorized API
+  slug: docusign-uncategorized-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-uncategorized-api-openapi.yml
 - filename: docusign-billing-plans-api-openapi.yml
   format: yaml
   label: Docusign Billing Plans API
@@ -873,6 +897,7 @@ method: derived
 name: Docusign Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Docusign publishes 13 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Docusign API on a user''s behalf.
 
 

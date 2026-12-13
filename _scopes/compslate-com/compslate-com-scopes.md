@@ -9,6 +9,7 @@ method: probed
 name: CompSlate Scopes
 name_suffix: OAuth Scopes
 note: The protected-resource and authorization-server metadata both list a single scope, "comp". The docs publish no scope reference; what a token can do is decided by the connecting person's workspace role (admin, manager, member), per https://compslate.com/docs/access.
+oauth_evidence: true
 overview: 'CompSlate publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CompSlate API on a user''s behalf.
 
 

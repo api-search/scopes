@@ -11,6 +11,7 @@ method: searched
 name: Better Scopes
 name_suffix: OAuth Scopes
 note: OIDC scopes advertised by the consumer sign-in identity provider (AWS Cognito). These are standard OpenID Connect scopes, not developer-API permission scopes; Better publishes no public developer API.
+oauth_evidence: true
 overview: 'Better publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Better API on a user''s behalf.
 
 

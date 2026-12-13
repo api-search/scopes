@@ -54,6 +54,7 @@ method: derived
 name: CNH Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CNH publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CNH API on a user''s behalf.
 
 
@@ -111,7 +112,7 @@ tags:
 - Construction
 - Telematics
 - Equipment
-- FieldOps
+- Field Ops
 token_bound: false
 token_urls:
 - https://develop.cnh.com/oauth/token

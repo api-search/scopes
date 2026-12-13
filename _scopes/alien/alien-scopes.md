@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: alien-openapi-generated.yml
+  format: yaml
+  label: Alien API
+  slug: alien-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alien/openapi/_ae-authored/alien-openapi-generated.yml
 authorization_urls:
 - https://sso.alien-api.com/oauth/authorize
 description: ''
@@ -11,6 +18,7 @@ method: searched
 name: Alien Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Alien publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alien API on a user''s behalf.
 
 

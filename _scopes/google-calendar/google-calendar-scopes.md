@@ -60,6 +60,7 @@ method: derived
 name: Google Calendar Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Calendar publishes 18 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Calendar API on a user''s behalf.
 
 

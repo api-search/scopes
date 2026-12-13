@@ -10,6 +10,7 @@ method: searched
 name: Enboarder Scopes
 name_suffix: OAuth Scopes
 note: Enboarder publishes no OpenAPI, so these scopes were not derived from a spec — they are the exact scope string the Authentication & Overview article instructs clients to request on the OAuth 2.0 client-credentials token call. Enboarder does not publish a dedicated scopes/permissions reference page, so descriptions below are mapped from the URI families each scope gates in the documentation, not from provider-written text.
+oauth_evidence: true
 overview: 'Enboarder publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Enboarder API on a user''s behalf.
 
 

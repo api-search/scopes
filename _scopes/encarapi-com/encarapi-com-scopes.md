@@ -64,7 +64,8 @@ method: none
 name: encarapi-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'encarapi-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for encarapi-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -88,7 +89,7 @@ source_yaml: 'generated: ''2026-10-30''
 
   '
 source_yaml_url: https://artifacts.apis.io/encarapi-com/scopes/encarapi-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Automotive
 - Data

@@ -337,6 +337,7 @@ method: derived
 name: Cvent Event Cloud Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cvent Event Cloud publishes 235 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cvent Event Cloud API on a user''s behalf.
 
 
@@ -2316,7 +2317,7 @@ tags:
 - Hybrid Events
 - MCP
 - OAuth
-- OnSite
+- On-site
 - OpenAPI
 - Overlays
 - Registration

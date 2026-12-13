@@ -11,6 +11,7 @@ method: probed
 name: Aera Technology Scopes
 name_suffix: OAuth Scopes
 note: Scopes as advertised by Aera Technology's own RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata. Aera publishes no scopes / permissions reference page, so this is the complete publicly observable scope surface — a single coarse scope. Nothing is inferred.
+oauth_evidence: true
 overview: 'Aera Technology publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aera Technology API on a user''s behalf.
 
 

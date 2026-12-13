@@ -136,6 +136,7 @@ method: searched
 name: 0xinsider Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '0xinsider publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 0xinsider API on a user''s behalf.
 
 

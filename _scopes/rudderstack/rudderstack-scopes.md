@@ -28,7 +28,8 @@ method: probed
 name: RudderStack Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'RudderStack uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for RudderStack, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -46,7 +47,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: https://mcp.rudde
   \ a configurable resource-permission policy, and\n  Personal Access Tokens inherit the user's role. Those permissions are managed\n  in the dashboard and are not exposed as OAuth scopes.\nauthorization_server: https://mcp.rudderstack.com\nscopes_supported: null\nscope_count: 0\nevidence:\n  - url: https://mcp.rudderstack.com/.well-known/oauth-authorization-server\n    http_status: 200\n    finding: no scopes_supported member\n    file: well-known/rudderstack-mcp-oauth-authorization-server.json\n  - url: https://mcp.rudderstack.com/.well-known/oauth-protected-resource\n    http_status: 200\n    finding: no scopes_supported member\n    file: well-known/rudderstack-mcp-oauth-protected-resource.json\n  - url: https://mcp.rudderstack.com/mcp\n    http_status: 401\n    finding: >-\n      WWW-Authenticate challenge names only resource_metadata and\n      error=\"invalid_token\" — no scope hint.\nscopes: []\npermission_model:\n  style: role-and-policy, not scope\n  levels:\n    - name: Organization\
   \ Service Access Token\n      default: Admin permissions across the organization\n      docs: https://www.rudderstack.com/docs/access-management/service-access-tokens/\n    - name: Workspace Service Access Token\n      default: Configured under the workspace SAT access policy at creation time\n      docs: https://www.rudderstack.com/docs/access-management/policies-overview/\n    - name: Personal Access Token\n      default: Inherits the individual member's role\n      docs: https://www.rudderstack.com/docs/access-management/personal-access-tokens/\n  enterprise_access_management:\n    plans: [Enterprise]\n    note: The pricing page lists \"Enterprise access management — 3 groups\" on Growth and unlimited on Enterprise.\n"
 source_yaml_url: https://artifacts.apis.io/rudderstack/scopes/rudderstack-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Customer Data Platform
 - CDP

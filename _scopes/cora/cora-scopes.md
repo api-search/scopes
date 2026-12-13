@@ -48,12 +48,6 @@ api_specs:
   slug: cora-issuer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cora/openapi/cora-issuer-api-openapi.yml
-- filename: cora-notifica-es-api-openapi.yml
-  format: yaml
-  label: Cora Notificações API
-  slug: cora-notifica-es-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cora/openapi/cora-notifica-es-api-openapi.yml
 - filename: cora-notifications-api-openapi.yml
   format: yaml
   label: Cora Notifications API
@@ -94,7 +88,8 @@ method: none
 name: Cora Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
-overview: 'Cora uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Cora, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -135,7 +130,7 @@ source_url: ''
 source_yaml: "generated: '2026-10-14'\nmethod: none\nsource: openapi/cora-base-openapi.yml, openapi/cora-boletos-openapi.yml, openapi/cora-boletos-v2-openapi.yml,\n  openapi/cora-dados-de-conta-openapi.yml, openapi/cora-extrato-openapi.yml, openapi/cora-nota-fiscal-de-servi-o-openapi.yml,\n  openapi/cora-notifica-es-openapi.yml, openapi/cora-pagamento-de-impostos-openapi.yml\nschemes:\n- name: sec0\n  source: openapi/cora-base-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-boletos-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-boletos-v2-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-dados-de-conta-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-extrato-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-nota-fiscal-de-servi-o-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-notifica-es-openapi.yml\n  flows: []\n- name: sec0\n  source: openapi/cora-pagamento-de-impostos-openapi.yml\n  flows: []\nscopes:\
   \ []\nnote: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement\n  references one.\n"
 source_yaml_url: https://artifacts.apis.io/cora/scopes/cora-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Banking

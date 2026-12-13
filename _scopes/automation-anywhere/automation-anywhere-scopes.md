@@ -138,6 +138,7 @@ method: searched
 name: Automation Anywhere Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Automation Anywhere publishes 2 OAuth 2.0 scopes via the authorization_code and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Automation Anywhere API on a user''s behalf.
 
 

@@ -239,6 +239,7 @@ method: derived
 name: Deutsche Telekom Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Deutsche Telekom publishes 13 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deutsche Telekom API on a user''s behalf.
 
 
@@ -346,7 +347,7 @@ tags:
 - T-Systems
 - T-Mobile
 - Magenta
-- MagentaBusiness
+- Magenta Business
 - API Gateway
 - Open Source
 - Germany

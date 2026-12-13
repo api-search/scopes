@@ -105,6 +105,7 @@ method: searched
 name: EDF Energy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'EDF Energy publishes 111 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, and tokenExchange flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the EDF Energy API on a user''s behalf.
 
 

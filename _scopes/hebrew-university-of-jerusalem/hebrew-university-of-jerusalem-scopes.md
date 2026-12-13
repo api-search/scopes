@@ -46,7 +46,8 @@ method: probed
 name: Hebrew University of Jerusalem Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Hebrew University of Jerusalem uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Hebrew University of Jerusalem, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -64,7 +65,7 @@ source_yaml: "# x-method: derived\n# x-source-url: https://shnaton.huji.ac.il/ap
   \ This file exists to\n  state that positively so the absence is not later mistaken for something unmeasured.\n\nscopes: []\n\nx-scope-model:\n  - surface: Shnaton Course Catalog API\n    baseURL: https://shnaton.huji.ac.il/api\n    x-operator: institution\n    model: none\n    detail: >-\n      No authentication means no authorization. Every operation is public and read-only;\n      no write operation of any kind was found in the catalog's own JavaScript client, which\n      issues only GET and a POST used as a search verb. The effective scope of an anonymous\n      caller is the entire published course catalog for every academic year the university\n      lists, currently 2020 through 2027.\n    effective_grant: read:everything-published\n    write_operations: none\n\n  - surface: Hebrew University SAML Identity Provider\n    entityID: https://idp.cc.huji.ac.il/simplesaml/saml2/idp/metadata.php\n    x-operator: institution\n    model: saml-attribute-release\n    detail: >-\n      Authorization\
   \ on the institution's authenticated estate is expressed as SAML attribute\n      release from the university's IdP to each service provider, not as OAuth scopes. The\n      metadata published at the entityID is an IDPSSODescriptor; it declares the SSO bindings\n      and signing key but does not itself publish a per-service attribute-release policy, so\n      no scope vocabulary can be read from it without access the university does not grant\n      publicly.\n\n  - surface: Elsevier Pure CRIS web services\n    baseURL: https://cris.huji.ac.il/ws/api\n    x-operator: tenant\n    model: vendor-api-key\n    detail: >-\n      Pure's API authorization model is Elsevier's, not the university's, and its scope\n      vocabulary belongs in Elsevier's own profile. Recorded here only to mark why no scopes\n      are claimed for the Hebrew University from this surface.\n"
 source_yaml_url: https://artifacts.apis.io/hebrew-university-of-jerusalem/scopes/hebrew-university-of-jerusalem-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

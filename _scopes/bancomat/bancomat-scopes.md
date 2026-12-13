@@ -188,6 +188,7 @@ method: searched
 name: Bancomat Scopes
 name_suffix: OAuth Scopes
 note: 'Two generations of scope vocabulary coexist: v1 uses singular names (account:read, invoice:write, salary:read, bill, pagopa, authorization_intent, reconciliation) and v2 uses plural names (accounts:read, invoices:write, pagopa:read/write, bills:write, ade, wallet:`document_type`). The live OpenID Provider metadata publishes 35 distinct scopes_supported, 15 of which appear in neither contract (added below without descriptions). OpenID Connect scopes openid / profile / email are also supported for user identity.'
+oauth_evidence: true
 overview: 'Bancomat publishes 55 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bancomat API on a user''s behalf.
 
 

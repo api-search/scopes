@@ -127,7 +127,8 @@ method: probed
 name: Taboola Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Taboola uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Taboola, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -147,7 +148,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: >-\n  https://mcp
   \        source: https://mcp.realize.com/.well-known/oauth-authorization-server\n        http_status: 200\n        read_only_alternative: none\n    note: >-\n      Coarse-grained by construction. The MCP server exposes 25 tools including six write\n      tools (create_campaign, update_campaign, create/update native and display items) and\n      they are all reachable under the same single scope. Least-privilege for an agent has\n      to be enforced client-side — which is exactly what Taboola's own realize-claude-plugin\n      does, splitting reads and writes across separate skills and gating every write behind\n      a preview-and-confirm step (see ../skills/taboola-manage-campaigns.md).\n\nx-evidence:\n  - fetched: '2026-08-13'\n    url: https://mcp.realize.com/.well-known/oauth-authorization-server\n    http_status: 200\n    file: ../well-known/taboola-mcp-oauth-authorization-server.json\n  - fetched: '2026-08-13'\n    url: https://mcp.realize.com/.well-known/oauth-protected-resource\n\
   \    http_status: 200\n    file: ../well-known/taboola-mcp-oauth-protected-resource.json\n\nscope_count: 1\n"
 source_yaml_url: https://artifacts.apis.io/taboola/scopes/taboola-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Advertising
 - Native Advertising

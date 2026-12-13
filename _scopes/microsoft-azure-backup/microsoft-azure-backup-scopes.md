@@ -426,6 +426,12 @@ api_specs:
   slug: microsoft-azure-backup-recovery-points-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-backup/openapi/microsoft-azure-backup-recovery-points-api-openapi.yml
+- filename: microsoft-azure-backup-vaults-api-openapi.yml
+  format: yaml
+  label: Azure Backup Vaults API
+  slug: microsoft-azure-backup-vaults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-backup/openapi/microsoft-azure-backup-vaults-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -438,6 +444,7 @@ method: derived
 name: Azure Backup Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Backup publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Backup API on a user''s behalf.
 
 

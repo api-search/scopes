@@ -65,6 +65,7 @@ method: searched
 name: Matillion Scopes
 name_suffix: OAuth Scopes
 note: Matillion does not publish a scopes catalog; API access is permissioned via roles on API credentials (account, project, and environment roles), and the token response's scope is fixed at pipeline-execution (https://docs.maia.ai/docs/api-reference/maia-api-authentication).
+oauth_evidence: true
 overview: 'Matillion publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Matillion API on a user''s behalf.
 
 

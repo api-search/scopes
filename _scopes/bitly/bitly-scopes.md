@@ -70,7 +70,8 @@ method: searched
 name: Bitly Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Bitly uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Bitly, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -88,7 +89,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: >-\n  https://d
   \  http_status: 200\n  detail: >-\n    The authentication guide walks through the web flow, the resource-owner credentials grant and\n    HTTP Basic, and never mentions a `scope` parameter or a permissions reference page. There is\n    no scopes page in the dev.bitly.com sitemap.\n- source: openapi/_original/bitly-v4-openapi.json\n  detail: >-\n    The only securityScheme declared is `bearerAuth` (type http, scheme bearer). No oauth2 scheme,\n    therefore no flows.scopes to derive from. The derive-oauth-scopes pass found 0 oauth2 schemes.\nimplications: >-\n  A Bitly access token is all-or-nothing: it carries the full permissions of the granting user\n  across every group that user can reach, and there is no way to mint a read-only token, a\n  QR-only token, or a token scoped to a single group. That matters most on the MCP surface, where\n  the same undifferentiated bearer token grants an agent delete_short_link alongside get_user —\n  destructive and read operations are indistinguishable\
   \ to the authorization layer. Least-privilege\n  has to be enforced by provisioning a dedicated Bitly user restricted to one group, not by scopes.\n"
 source_yaml_url: https://artifacts.apis.io/bitly/scopes/bitly-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Links
 - URL Shorteners

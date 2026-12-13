@@ -90,6 +90,7 @@ method: searched
 name: Qonto Scopes
 name_suffix: OAuth Scopes
 note: Scopes derived from the OpenAPI oauth2 flow and confirmed against Qonto's published "Available scopes" reference. Qonto uses per-resource scopes of the form <resource>.<read|write> (e.g. organization.read, payment.write, card.write, sepa_direct_debit.write, webhook).
+oauth_evidence: true
 overview: 'Qonto publishes 35 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Qonto API on a user''s behalf.
 
 

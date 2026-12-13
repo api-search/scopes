@@ -11,6 +11,7 @@ method: probed
 name: Arphie Scopes
 name_suffix: OAuth Scopes
 note: Arphie publishes no OpenAPI and no human-readable scopes/permissions reference, so derive-oauth-scopes.py had nothing to read. Every scope below comes from live, anonymous OAuth discovery metadata. The Arphie MCP server's protected-resource document declares exactly ONE supported scope (`email`); the Supabase authorization server behind it advertises the standard OIDC scope set. Nothing here is inferred.
+oauth_evidence: true
 overview: 'Arphie publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arphie API on a user''s behalf.
 
 

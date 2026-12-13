@@ -14,6 +14,7 @@ method: searched
 name: Toshl Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Toshl publishes 16 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Toshl API on a user''s behalf.
 
 

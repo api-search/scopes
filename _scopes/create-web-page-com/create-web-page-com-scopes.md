@@ -9,6 +9,7 @@ method: searched
 name: Create Web Page Scopes
 name_suffix: OAuth Scopes
 note: The docs state "OAuth scopes are account:read , pages:read , and pages:write". The authorization-server metadata additionally lists offline_access. No per-scope descriptions are published; descriptions below are left empty rather than invented.
+oauth_evidence: true
 overview: 'Create Web Page publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Create Web Page API on a user''s behalf.
 
 

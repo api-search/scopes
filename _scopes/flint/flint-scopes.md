@@ -18,6 +18,7 @@ method: searched
 name: Flint Scopes
 name_suffix: OAuth Scopes
 note: OAuth applies to Flint's hosted MCP server only (the REST Agent Tasks API uses a bearer API key with no scope surface). The MCP protected-resource metadata advertises openid + offline_access; the Clerk authorization server exposes the full standard Clerk OIDC scope set below.
+oauth_evidence: true
 overview: 'Flint publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flint API on a user''s behalf.
 
 

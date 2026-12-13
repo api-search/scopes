@@ -102,6 +102,36 @@ api_specs:
   slug: huntress-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/huntress/openapi/huntress-users-api-openapi.yml
+- filename: huntress-pdf-reports-api-openapi.yml
+  format: yaml
+  label: Huntress PDF Reports API
+  slug: huntress-pdf-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-pdf-reports-api-openapi.yml
+- filename: huntress-posture-assessments-api-openapi.yml
+  format: yaml
+  label: Huntress Posture Assessments API
+  slug: huntress-posture-assessments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-posture-assessments-api-openapi.yml
+- filename: huntress-remote-access-api-openapi.yml
+  format: yaml
+  label: Huntress Remote Access API
+  slug: huntress-remote-access-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-remote-access-api-openapi.yml
+- filename: huntress-security-controls-api-openapi.yml
+  format: yaml
+  label: Huntress Security Controls API
+  slug: huntress-security-controls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-security-controls-api-openapi.yml
+- filename: huntress-trials-api-openapi.yml
+  format: yaml
+  label: Huntress Trials API
+  slug: huntress-trials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-trials-api-openapi.yml
 authorization_urls:
 - https://api.huntress.io/v1/mcp/authorize
 description: ''
@@ -115,6 +145,7 @@ method: searched
 name: Huntress Scopes
 name_suffix: OAuth Scopes
 note: The Huntress REST API uses HTTP Basic auth (no OAuth scopes). OAuth 2.1 applies only to the remote MCP server, whose authorization-server metadata advertises a single coarse-grained scope.
+oauth_evidence: true
 overview: 'Huntress publishes 1 OAuth 2.0 scope via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Huntress API on a user''s behalf.
 
 

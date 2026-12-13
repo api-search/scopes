@@ -156,6 +156,7 @@ method: searched
 name: Cordial Scopes
 name_suffix: OAuth Scopes
 note: Cordial's REST API declares no oauth2 security scheme — it is HTTP Basic with an unscoped account API key — so derive-oauth-scopes.py correctly found zero scopes in the OpenAPI. The scopes below come from the LIVE OAuth 2.1 authorization-server metadata the MCP endpoint publishes anonymously, which is the only scope surface Cordial operates. Both scope strings are the provider's own, verbatim from the discovery document; the descriptions are ours and are marked as such.
+oauth_evidence: true
 overview: 'Cordial publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cordial API on a user''s behalf.
 
 

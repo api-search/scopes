@@ -66,6 +66,7 @@ method: probed
 name: Justt Scopes
 name_suffix: OAuth Scopes
 note: The Justt REST API and Pre-Chargeback Alerts API declare NO oauth2 security scheme and publish no scope or permission model — a bearer API key carries full privilege (see authentication/justt-authentication.yml). The only OAuth surface Justt exposes is the MCP endpoint on its WordPress host, whose RFC 8414 metadata declares a single scope. That is what is recorded here; it is discovered by probe, not documented by Justt, and it does not govern the chargeback API.
+oauth_evidence: true
 overview: 'Justt publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Justt API on a user''s behalf.
 
 

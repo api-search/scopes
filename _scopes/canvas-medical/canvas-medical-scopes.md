@@ -181,6 +181,7 @@ method: searched
 name: Canvas Medical Scopes
 name_suffix: OAuth Scopes
 note: Upgraded from derived to searched on 2026-08-14. The spec declared 11 scopes; the docs publish the full grammar, the per-context resource matrix, the launch/OpenID scopes and three operation scopes that appear nowhere in the spec. The live /.well-known/smart-configuration on a production instance confirms both permission-v1 and permission-v2 are supported.
+oauth_evidence: true
 overview: 'Canvas Medical publishes 20 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Canvas Medical API on a user''s behalf.
 
 

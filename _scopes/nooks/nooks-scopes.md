@@ -102,6 +102,7 @@ method: searched
 name: Nooks Scopes
 name_suffix: OAuth Scopes
 note: 'derive-oauth-scopes.py found NO scopes: Nooks declares only a single `BearerAuth` http/bearer securityScheme in its OpenAPI and never models the OAuth flow as an `oauth2` scheme, so the mechanical pass had nothing to read. The scopes below are searched, not derived — 24 scopes published verbatim in `scopes_supported` of the live RFC 8414 authorization-server metadata, with descriptions taken from the scope table in the OpenAPI `info.description` Authentication section. Nothing here is inferred.'
+oauth_evidence: true
 overview: 'Nooks publishes 24 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nooks API on a user''s behalf.
 
 

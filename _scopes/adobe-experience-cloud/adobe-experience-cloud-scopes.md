@@ -226,6 +226,7 @@ method: probed
 name: Adobe Experience Cloud Scopes
 name_suffix: OAuth Scopes
 note: 'The OpenAPI contracts in this repo declare NO oauth2 securityScheme — they declare http/bearer plus an apiKey header — so derive-oauth-scopes.py produced nothing. Every scope below therefore comes from a live discovery document, not from the spec. That is the stronger evidence, and it is why this artifact is method: probed rather than derived.'
+oauth_evidence: true
 overview: 'Adobe Experience Cloud publishes 16 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Experience Cloud API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Rael Scopes
 name_suffix: OAuth Scopes
 note: These four scopes are the scopes_supported list published by the Shopify Customer Accounts authorization server discovered on Rael's own domain. They govern shopper sign-in to Rael's store, not a developer API. Rael publishes no scope reference page of its own; the descriptions below are read from the scope names and the OIDC document's own claims_supported list, and are marked derived where the provider states nothing.
+oauth_evidence: true
 overview: 'Rael publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Rael API on a user''s behalf.
 
 

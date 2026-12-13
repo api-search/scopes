@@ -12,6 +12,7 @@ method: searched
 name: Discover Scopes
 name_suffix: OAuth Scopes
 note: Discover documents an OAuth 2.0 client-credentials scope model but does NOT publish a scope catalogue. Section 2.1 of the developer guide states scopes are "provided in the Discover Developer Center upon review by Discover" and the request form is literally scope=DISCOVER_SCOPE_NAME - a placeholder. The concrete scope names are issued per partner, per API product and per environment behind the invitation-only Developer Center login, so no scope list is recorded here. The published scopes below belong to the Okta authorization server that signs humans into the partner portal, not to the API gateway.
+oauth_evidence: true
 overview: 'Discover publishes 8 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Discover API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Clonio Scopes
 name_suffix: OAuth Scopes
 note: Scope names from scopes_supported in the protected-resource and authorization-server metadata (both HTTP 200). The docs page describes permissions in prose only and gives no per-scope reference; descriptions above paraphrase that prose, null where it says nothing.
+oauth_evidence: true
 overview: 'Clonio publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clonio API on a user''s behalf.
 
 

@@ -12,6 +12,7 @@ method: searched
 name: Echodyne Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by the Echodyne Customer Portal OpenID Connect discovery document. The portal runs on Salesforce Experience Cloud, so scopes_supported is the Salesforce platform scope vocabulary advertised by that tenant, not a scope surface Echodyne authored for its radar API. Recorded verbatim as probed; which scopes are actually grantable to a given portal client is not publicly documented. The EchoWare radar management/data API publishes no OAuth scope reference on the open web.
+oauth_evidence: true
 overview: 'Echodyne publishes 36 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Echodyne API on a user''s behalf.
 
 

@@ -12,6 +12,7 @@ method: searched
 name: Unwrap Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.0 scopes advertised by the Unwrap MCP / NLP API authorization server discovery document. Scopes follow a team:<team_id>:<resource>:<action> pattern; the wildcard "*" denotes any team the token is authorized for. All published scopes are read-only.
+oauth_evidence: true
 overview: 'Unwrap publishes 5 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unwrap API on a user''s behalf.
 
 

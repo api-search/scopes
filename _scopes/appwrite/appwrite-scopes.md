@@ -276,6 +276,7 @@ method: probed
 name: Appwrite Scopes
 name_suffix: OAuth Scopes
 note: 'These are the scopes Appwrite ACTUALLY publishes, read off its own discovery documents rather than transcribed from a docs table. The set is RAR-shaped: outside the four OIDC scopes, every scope is namespaced by an authorization-details type — `project:` or `organization:` — matching the authorization_details_types_supported array. The authorization-server document lists 144 scopes and the protected-resource document 130; the difference is 14 project-policy and console-only scopes the MCP resource does not request. The same scope names appear as API-key scopes in the Appwrite Console.'
+oauth_evidence: true
 overview: 'Appwrite publishes 144 OAuth 2.0 scopes via the authorization_code and device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Appwrite API on a user''s behalf.
 
 

@@ -41,6 +41,7 @@ method: derived
 name: BNY Mellon Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'BNY Mellon publishes 5 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the BNY Mellon API on a user''s behalf.
 
 

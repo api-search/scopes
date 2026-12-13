@@ -907,6 +907,7 @@ method: searched
 name: Smart Pension Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Smart Pension publishes 41 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Smart Pension API on a user''s behalf.
 
 
@@ -1149,13 +1150,13 @@ summary_line: 41 scopes · authorizationCode/clientCredentials
 tags:
 - Pensions
 - Retirement
-- workplace-pension
-- auto-enrolment
+- Workplace Pension
+- Auto Enrolment
 - Payroll
 - Fintech
 - Financial Services
 - United Kingdom
-- master-trust
+- Master Trust
 - Employee Benefits
 - Contributions
 - papdis

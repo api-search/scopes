@@ -174,6 +174,12 @@ api_specs:
   slug: microsoft-azure-express-route-expressroute-circuits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-expressroute-circuits-api-openapi.yml
+- filename: microsoft-azure-express-route-operations-api-openapi.yml
+  format: yaml
+  label: Azure ExpressRoute Operations API
+  slug: microsoft-azure-express-route-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-operations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -186,6 +192,7 @@ method: derived
 name: Azure ExpressRoute Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure ExpressRoute publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure ExpressRoute API on a user''s behalf.
 
 
@@ -215,7 +222,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/microsof
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-express-route/scopes/microsoft-azure-express-route-scopes.yml
 summary_line: 1 scope · implicit
 tags:
-- ExpressRoute
+- Express Route
 - Hybrid Network
 - Private Connectivity
 - WAN

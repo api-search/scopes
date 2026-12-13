@@ -168,6 +168,7 @@ method: searched
 name: Kubeshop Scopes
 name_suffix: OAuth Scopes
 note: Testkube's three published OpenAPI documents declare no oauth2 security scheme — the REST surface is bearer-token authenticated (see authentication/). The only OAuth scope surface Testkube publishes is the OAuth 2.1 authorization server fronting the MCP endpoint, discovered live at /.well-known/oauth-authorization-server and /.well-known/oauth-protected-resource. Those scopes are recorded here verbatim.
+oauth_evidence: true
 overview: 'Kubeshop publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kubeshop API on a user''s behalf.
 
 

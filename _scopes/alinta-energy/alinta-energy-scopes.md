@@ -65,6 +65,7 @@ method: searched
 name: Alinta Energy Scopes
 name_suffix: OAuth Scopes
 note: 'Alinta''s publicly callable endpoints require NO scope: the CDR discovery pair (/discovery/status, /discovery/outages) and the generic plan data endpoints (/energy/plans, /energy/plans/{planId}) are unauthenticated and carry no x-scopes. The scopes below govern the consumer-data-sharing operations in the shared DSB Consumer Data Standards contract that Alinta implements as a designated energy data holder, and are only obtainable by an ACCC-accredited Data Recipient holding a valid consumer consent. Scope strings are captured verbatim from the specs'' per-operation x-scopes extension; descriptions are from the Consumer Data Standards authorisation scopes reference.'
+oauth_evidence: true
 overview: 'Alinta Energy publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alinta Energy API on a user''s behalf.
 
 

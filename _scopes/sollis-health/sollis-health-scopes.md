@@ -11,6 +11,7 @@ method: searched
 name: Sollis Health Scopes
 name_suffix: OAuth Scopes
 note: Not derived from an OpenAPI — Sollis Health publishes none. The OIDC scope comes from the anonymously-served Azure AD B2C discovery document; the resource scope is the value the Member Portal's public JavaScript bundle requests at token acquisition. Only scopes actually observed are listed; the full scope surface of these private APIs is not published and cannot be enumerated without credentials.
+oauth_evidence: true
 overview: 'Sollis Health publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sollis Health API on a user''s behalf.
 
 

@@ -138,6 +138,7 @@ method: searched
 name: Lukka Scopes
 name_suffix: OAuth Scopes
 note: Lukka does not publish a scope reference page. Entitlement is granted per product against the client credentials Lukka issues, not selected by the caller through fine-grained scopes. The scopes below are the ones the authorization servers actually advertise plus the one Lukka documents in its token response.
+oauth_evidence: true
 overview: 'Lukka publishes 9 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lukka API on a user''s behalf.
 
 

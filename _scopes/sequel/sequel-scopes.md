@@ -82,6 +82,7 @@ method: probed
 name: Sequel Scopes
 name_suffix: OAuth Scopes
 note: The published OpenAPI declares NO oauth2 securityScheme (only http bearer + an apiKey Authorization header), so `derive-oauth-scopes.py` yields nothing for this provider. Everything below was read from the two RFC 8414 / RFC 9728 discovery documents the provider actually serves, and from the docs' authentication page. Nothing here is inferred.
+oauth_evidence: true
 overview: 'Sequel uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

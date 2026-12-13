@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: getmattered-developer-api-openapi.yml
+  format: yaml
+  label: GetMattered Developer API
+  slug: getmattered-developer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getmattered/openapi/getmattered-developer-api-openapi.yml
 - filename: getmattered-achievements-api-openapi.yml
   format: yaml
   label: GetMattered Achievements API
@@ -286,6 +292,7 @@ method: probed
 name: GetMattered Scopes
 name_suffix: OAuth Scopes
 note: Only OpenID Connect identity scopes are advertised; no product-level permission scopes are published.
+oauth_evidence: true
 overview: 'GetMattered publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the GetMattered API on a user''s behalf.
 
 

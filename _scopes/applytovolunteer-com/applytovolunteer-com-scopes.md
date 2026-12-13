@@ -58,6 +58,7 @@ method: searched
 name: ApplyToVolunteer Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'ApplyToVolunteer publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ApplyToVolunteer API on a user''s behalf.
 
 

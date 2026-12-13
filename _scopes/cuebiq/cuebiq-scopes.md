@@ -65,7 +65,8 @@ method: derived
 name: Cuebiq Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Cuebiq uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Cuebiq publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cuebiq API on a user''s behalf.
 
 
   Tokens are issued from https://auth.cuebiq.com/auth/realms/Customers/protocol/openid-connect/token.
@@ -80,16 +81,20 @@ schemes:
     tokenUrl: https://auth.cuebiq.com/auth/realms/Customers/protocol/openid-connect/token
   name: cuebiq_auth
   source: openapi/cuebiq-openapi.json
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 1
+scope_names:
+- openid
+scopes:
+- description: ''
+  flows: []
+  scope: openid
 slug: cuebiq-scopes
 source_filename: cuebiq-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-12'\nmethod: derived\nsource: openapi/cuebiq-openapi.json\nschemes:\n- name: cuebiq_auth\n  source: openapi/cuebiq-openapi.json\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://auth.cuebiq.com/auth/realms/Customers/protocol/openid-connect/token\nscopes:\n  - openid\n"
 source_yaml_url: https://artifacts.apis.io/cuebiq/scopes/cuebiq-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 1 scope · clientCredentials
 tags:
 - Company
 - Location Intelligence

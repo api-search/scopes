@@ -12,6 +12,7 @@ method: searched
 name: Cytora Scopes
 name_suffix: OAuth Scopes
 note: Every scope below is a stock OpenID Connect / Auth0 identity scope advertised by the tenant's discovery document. Cytora publishes NO product- or resource-level scopes anonymously (nothing of the form risk:read, submission:write, claim:create). Machine-to-machine access to api.cytora.com uses the client_credentials grant against an API audience that is provisioned per customer contract and is not disclosed publicly, so the real authorization surface cannot be enumerated without provisioned credentials.
+oauth_evidence: true
 overview: 'Cytora publishes 14 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cytora API on a user''s behalf.
 
 

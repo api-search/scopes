@@ -112,6 +112,7 @@ method: searched
 name: craaft Scopes
 name_suffix: OAuth Scopes
 note: The spec declares no oauth2 securityScheme; OAuth 2.1 (authorization code + PKCE) is documented in the bearerAuth description and on https://craaft.io/mcp. The only named scope is craaft:read. The REST guide states "There is no separate scope system"; token restriction is otherwise by access (read / read-write) and by chosen boards.
+oauth_evidence: true
 overview: 'craaft publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the craaft API on a user''s behalf.
 
 

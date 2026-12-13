@@ -9,6 +9,7 @@ method: probed
 name: Hologic Scopes
 name_suffix: OAuth Scopes
 note: 'These are the scopes_supported values advertised by the OpenID Connect discovery document Hologic serves at support.hologic.com. IMPORTANT PROVENANCE: this is the stock Salesforce Experience Cloud scope vocabulary, served under Hologic''s issuer for the customer support community. Hologic did not author these scope names and does not document them as an API permission model; no Hologic scope reference page exists. They are recorded because the document is real, fetchable and provider-served, and because it is the only OAuth scope surface the company exposes. Do not read this file as a Hologic API authorization scheme.'
+oauth_evidence: true
 overview: 'Hologic publishes 36 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hologic API on a user''s behalf.
 
 

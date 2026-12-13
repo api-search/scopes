@@ -11,6 +11,7 @@ method: probed
 name: Backstory Scopes
 name_suffix: OAuth Scopes
 note: Backstory publishes no OpenAPI and no scopes/permissions reference page, so this file is read directly off the MCP server's RFC 8414 and RFC 9728 discovery documents (both HTTP 200, anonymous). Nothing here is inferred.
+oauth_evidence: true
 overview: 'Backstory publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Backstory API on a user''s behalf.
 
 

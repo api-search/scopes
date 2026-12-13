@@ -106,6 +106,7 @@ method: searched
 name: Saperly Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Saperly publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Saperly API on a user''s behalf.
 
 

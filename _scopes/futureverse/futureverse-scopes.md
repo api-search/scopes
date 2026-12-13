@@ -23,6 +23,7 @@ method: probed
 name: Futureverse Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found no oauth2 securityScheme to derive from — the only OpenAPI in this repo is the generated RootRewards description, which uses an API key. These scopes are read directly from the live FuturePass OIDC discovery document instead, and saved verbatim to well-known/futureverse-openid-configuration.json.
+oauth_evidence: true
 overview: 'Futureverse publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Futureverse API on a user''s behalf.
 
 
@@ -62,7 +63,7 @@ tags:
 - GraphQL
 - Identity
 - OpenID Connect
-- asset-registry
+- Asset Registry
 - Layer 1
 - EVM
 - Gaming

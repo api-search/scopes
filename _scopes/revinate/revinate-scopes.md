@@ -47,6 +47,7 @@ method: probed
 name: Revinate Scopes
 name_suffix: OAuth Scopes
 note: 'These scopes are read verbatim from the scopes_supported array of Revinate''s live OpenID Connect discovery document at auth.revinate.com, an Auth0-hosted issuer. IMPORTANT BOUNDARY: this issuer authenticates users into the Revinate web application; the public Porter REST API does not use OAuth at all and has no scope surface — it authenticates with four HMAC-SHA256 headers and access is provisioned per API key by a Revinate account manager. The scope list below is therefore the identity surface, not an API authorization surface. Every scope present is a standard OIDC scope or a standard OIDC claim-scope; Revinate declares no custom/product scopes.'
+oauth_evidence: true
 overview: 'Revinate publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Revinate API on a user''s behalf.
 
 

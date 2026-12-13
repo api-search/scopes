@@ -6,12 +6,6 @@ api_specs:
   slug: lightroom-album-assets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lightroom/openapi/lightroom-album-assets-api-openapi.yml
-- filename: lightroom-albums-api-openapi.yml
-  format: yaml
-  label: Adobe Lightroom Albums API
-  slug: lightroom-albums-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lightroom/openapi/lightroom-albums-api-openapi.yml
 - filename: lightroom-assets-api-openapi.yml
   format: yaml
   label: Adobe Lightroom Assets API
@@ -60,6 +54,12 @@ api_specs:
   slug: lightroom-renditions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lightroom/openapi/lightroom-renditions-api-openapi.yml
+- filename: lightroom-albums-api-openapi.yml
+  format: yaml
+  label: Adobe Lightroom Albums API
+  slug: lightroom-albums-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lightroom/openapi/lightroom-albums-api-openapi.yml
 authorization_urls:
 - https://ims-na1.adobelogin.com/ims/authorize/v2
 description: ''
@@ -73,6 +73,7 @@ method: derived
 name: Adobe Lightroom Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Adobe Lightroom publishes 3 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Lightroom API on a user''s behalf.
 
 

@@ -166,7 +166,8 @@ method: searched
 name: Meow Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Meow uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Meow, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -186,7 +187,7 @@ source_yaml: "generated: '2026-07-20'\nmethod: searched\nsource: openapi/meow-op
   \ invoicing customers.\n- scope: billing:customers:write\n  description: Create and manage invoicing customers.\n- scope: billing:invoices:read\n  description: Read invoices and line items.\n- scope: billing:invoices:write\n  description: Create and manage invoices.\n- scope: billing:accounts:read\n  description: Read collection accounts.\n- scope: billpay:read\n  description: Read bills.\n- scope: billpay:write\n  description: Create, update, and delete bills.\n- scope: onboarding:read\n  description: Read business-entity onboarding status.\n- scope: onboarding:write\n  description: Manage business-entity onboarding (representatives, documents, submission).\n- scope: cards:read\n  description: Read cards, card transactions, and spending insights.\n- scope: cards:write\n  description: Issue, update, freeze, and revoke cards.\n- scope: webhooks:read\n  description: Read webhook subscriptions and delivery history.\n- scope: webhooks:write\n  description: Create, update, and delete webhook\
   \ subscriptions.\n- scope: partner:onboarding:read\n  description: Read partner onboarding applications.\n- scope: partner:onboarding:write\n  description: Create and manage partner onboarding applications.\n- scope: partner:webhooks:read\n  description: Read partner webhook subscriptions and deliveries.\n- scope: partner:webhooks:write\n  description: Create and manage partner webhook subscriptions.\n- scope: simulations:write\n  description: Run sandbox simulation endpoints (sandbox/dev only).\n- scope: banking:limits:read\n  description: Read daily withdrawal limits.\n- scope: banking:limits:write\n  description: Set daily withdrawal limits.\n"
 source_yaml_url: https://artifacts.apis.io/meow/scopes/meow-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Banking

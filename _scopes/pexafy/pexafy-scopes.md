@@ -42,6 +42,7 @@ method: probed
 name: Pexafy Scopes
 name_suffix: OAuth Scopes
 note: '0-working/derive-oauth-scopes.py found nothing: neither published OpenAPI declares an oauth2 securityScheme, so the scope surface is invisible to a spec-only derivation. It is real all the same — RFC 8414 metadata on pexafy.com advertises the authorization server, RFC 9728 metadata on mcp.pexafy.com names the scope the MCP resource requires, and the provider''s api-onboarding descriptor documents the role model behind the two scopes.'
+oauth_evidence: true
 overview: 'Pexafy publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Pexafy API on a user''s behalf.
 
 

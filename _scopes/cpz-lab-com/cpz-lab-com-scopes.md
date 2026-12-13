@@ -97,6 +97,7 @@ method: searched
 name: CPZ Lab Scopes
 name_suffix: OAuth Scopes
 note: API keys are scoped in Settings > API Keys using the documented scope table (docs write "trading credentials" and "data connections" with spaces). Execute Order requires both orders AND trading credentials scopes.
+oauth_evidence: true
 overview: 'CPZ Lab publishes 13 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the CPZ Lab API on a user''s behalf.
 
 

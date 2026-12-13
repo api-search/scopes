@@ -30,6 +30,7 @@ method: searched
 name: StayingAPI Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'StayingAPI publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the StayingAPI API on a user''s behalf.
 
 
@@ -71,15 +72,15 @@ summary_line: 1 scope · authorizationCode
 tags:
 - Travel
 - Hospitality
-- accommodation-data
-- hotel-api
+- Accommodation Data
+- Hotel API
 - Vacation Rentals
 - Short-Term Rental
 - Airbnb
 - Booking.com
 - Vrbo
-- google-hotels
-- cross-ota-price-comparison
+- Google Hotels
+- Cross Ota Price Comparison
 - Availability
 - Reviews
 - REST

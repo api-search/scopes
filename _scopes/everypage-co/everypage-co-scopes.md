@@ -54,6 +54,7 @@ method: derived
 name: EveryPage Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'EveryPage publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the EveryPage API on a user''s behalf.
 
 
@@ -110,7 +111,7 @@ summary_line: 5 scopes · authorizationCode
 tags:
 - PDF
 - Document Sharing
-- ReaderAnalytics
+- Reader Analytics
 - Privacy
 - Software-as-a-Service
 token_bound: false

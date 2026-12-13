@@ -181,6 +181,7 @@ method: searched
 name: Tandem Bank Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes are the coarse-grained OAuth2 scopes defined by the OBIE Read/Write API Standard that Tandem Bank''s Token-provided dedicated interface conforms to. A TPP''s software statement must be permitted the relevant scope: "accounts" for the AIS/Account and Transaction API, "payments" for the PIS/Payment Initiation API, and "fundsconfirmations" for the CBPII/Confirmation of Funds API. Fine-grained permissions are expressed per-request through OBIE intents (account-access-consent, funds-confirmation-consent, and the payment-order consents) authorised by the PSU under PSD2 Strong Customer Authentication, not through additional OAuth scopes.'
+oauth_evidence: true
 overview: 'Tandem Bank publishes 3 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tandem Bank API on a user''s behalf.
 
 

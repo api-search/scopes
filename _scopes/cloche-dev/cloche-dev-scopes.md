@@ -9,6 +9,7 @@ method: probed
 name: Cloche Scopes
 name_suffix: OAuth Scopes
 note: Cloche's auth.md defers scopes to the authorization-server metadata ("the metadata is the truth"). Only standard OIDC scopes are advertised; no Cloche-specific resource scopes are published.
+oauth_evidence: true
 overview: 'Cloche publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cloche API on a user''s behalf.
 
 

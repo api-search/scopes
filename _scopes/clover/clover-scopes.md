@@ -66,6 +66,7 @@ method: searched
 name: Clover Scopes
 name_suffix: OAuth Scopes
 note: Clover does not use an OAuth scope parameter; access is governed by Read/Write app permissions per category, configured in the Developer Dashboard and granted by the merchant when installing the app via the OAuth flow (https://docs.clover.com/dev/docs/permissions, https://docs.clover.com/dev/docs/ecommerce-app-permissions).
+oauth_evidence: true
 overview: 'Clover publishes 13 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clover API on a user''s behalf.
 
 

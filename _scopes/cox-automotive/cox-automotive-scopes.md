@@ -186,6 +186,7 @@ method: searched
 name: Cox Automotive Scopes
 name_suffix: OAuth Scopes
 note: Manheim's OAuth 2.0 implementation is scope-aware — the token request accepts a space-delimited `scope` parameter and the authorization server, per RFC 6749, attaches no scopes unless the client sends them — but Cox Automotive does NOT publish a scope registry. The documentation states only that "Manheim determines which scope(s) are appropriate for each API client" and shows an opaque example (`scope=APP1%3AABC%20APP@%3ACDE`), implying an `APP:ACCOUNT` shaped value assigned per client rather than a fixed vocabulary. A client that omits `scope` still receives a token, but any call to a scope-protected endpoint then fails. No scope list is derivable from the five harvested Kelley Blue Book Swagger 2.0 contracts either — all of them declare apiKey security, not oauth2.
+oauth_evidence: true
 overview: 'Cox Automotive uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

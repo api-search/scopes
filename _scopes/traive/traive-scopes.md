@@ -14,6 +14,7 @@ method: searched
 name: Traive Scopes
 name_suffix: OAuth Scopes
 note: 'Traive publishes no public developer API or scopes reference. These scopes are harvested verbatim from the scopes_supported claim of the public Keycloak OpenID Connect discovery document for realm traive-prod. No scope descriptions are published; "standard: true" marks OIDC/Keycloak built-in scopes, the remainder name Traive''s internal service estate.'
+oauth_evidence: true
 overview: 'Traive publishes 50 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, and ciba flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Traive API on a user''s behalf.
 
 

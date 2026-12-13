@@ -9,6 +9,7 @@ method: probed
 name: CustomerDashboard Scopes
 name_suffix: OAuth Scopes
 note: Scope names read from scopes_supported in the published OAuth protected-resource and authorization-server metadata (both HTTP 200, identical lists). The docs publish no per-scope descriptions; descriptions below are left null rather than invented.
+oauth_evidence: true
 overview: 'CustomerDashboard publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CustomerDashboard API on a user''s behalf.
 
 

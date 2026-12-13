@@ -12,6 +12,7 @@ method: searched
 name: Everly Health Scopes
 name_suffix: OAuth Scopes
 note: Scopes were read from scopes_supported in the anonymously published OpenID Connect Discovery / RFC 8414 document. Everly Health publishes no scopes or permissions reference page, so descriptions below are the spec-defined meaning of the scope name only — nothing was invented on the provider's behalf.
+oauth_evidence: true
 overview: 'Everly Health publishes 2 OAuth 2.0 scopes via the authorizationCode and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Everly Health API on a user''s behalf.
 
 

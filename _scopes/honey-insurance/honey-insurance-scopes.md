@@ -14,6 +14,7 @@ method: searched
 name: Honey Insurance Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes advertised by Honey Insurance's Auth0 custom-domain tenant, harvested anonymously from OIDC discovery on 2026-07-25. They are the stock OpenID Connect profile claims that Auth0 ships by default — there is no insurance-domain scope (no quote, bind, policy, claim or document scope), no published API audience to request an access token for, and no developer credential path. Treat this as consumer account sign-in, not an API authorization surface. Nothing here was derived from an OpenAPI definition, because Honey publishes none.
+oauth_evidence: true
 overview: 'Honey Insurance publishes 14 OAuth 2.0 scopes via the authorizationCode, implicit, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Honey Insurance API on a user''s behalf.
 
 

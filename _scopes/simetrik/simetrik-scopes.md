@@ -9,6 +9,7 @@ method: probed
 name: Simetrik Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the running authorization server advertises, not a scope reference page - Simetrik publishes no scopes/permissions reference, and the docs actively tell users to leave the client's OAuth advanced settings closed. The three scopes are identity scopes only; they carry no Simetrik-resource authorization. Actual authorization is the signed-in user's own workspace role and permissions, enforced server-side on every call, plus two independent gates (the workspace must be enabled for CLI/agent access and the role must hold the "Use CLI" permission). That means the OAuth scope set does NOT describe what an agent can reach - see authentication/simetrik-authentication.yml.
+oauth_evidence: true
 overview: 'Simetrik publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Simetrik API on a user''s behalf.
 
 

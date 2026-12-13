@@ -1,4 +1,23 @@
 ---
+api_specs:
+- filename: 2pr-io-discovery-api-openapi.yml
+  format: yaml
+  label: 2pr Discovery API
+  slug: 2pr-io-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-discovery-api-openapi.yml
+- filename: 2pr-io-mcp-api-openapi.yml
+  format: yaml
+  label: 2pr MCP API
+  slug: 2pr-io-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-mcp-api-openapi.yml
+- filename: 2pr-io-oauth-api-openapi.yml
+  format: yaml
+  label: 2pr OAuth API
+  slug: 2pr-io-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-oauth-api-openapi.yml
 authorization_urls:
 - https://2pr.io/oauth/authorize
 description: ''
@@ -11,6 +30,7 @@ method: derived
 name: 2pr Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '2pr publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 2pr API on a user''s behalf.
 
 

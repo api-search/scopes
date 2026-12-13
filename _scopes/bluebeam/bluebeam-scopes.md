@@ -36,6 +36,7 @@ method: derived
 name: Bluebeam Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Bluebeam publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bluebeam API on a user''s behalf.
 
 
@@ -82,6 +83,14 @@ tags:
 - PDF
 - Project Management
 - Documents
+- Construction Software
+- Collaboration
+- Architecture
+- Engineering
+- General Contractors
+- Subcontractors
+- Document Management
+- Artificial Intelligence
 token_bound: false
 token_urls:
 - https://authserver.bluebeam.com/auth/oauth/token

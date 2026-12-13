@@ -11,6 +11,7 @@ method: searched
 name: Reevo Scopes
 name_suffix: OAuth Scopes
 note: These are the OAuth 2.0 scopes Reevo's MCP server requests at authorization, transcribed from Reevo's published MCP documentation. `derive-oauth-scopes.py` was run first and produced nothing because the repo holds no OpenAPI. The MCP authorization-server metadata document at https://mcp.reevo.ai/.well-known/oauth-authorization-server does NOT publish a scopes_supported array, so this list cannot be confirmed mechanically without an authorization round-trip against an enabled workspace. Scope naming is verb:object. The public REST API at api.reevo.ai does not use OAuth — it uses per-key read/write permissions recorded in authentication/reevo-authentication.yml.
+oauth_evidence: true
 overview: 'Reevo publishes 22 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Reevo API on a user''s behalf.
 
 

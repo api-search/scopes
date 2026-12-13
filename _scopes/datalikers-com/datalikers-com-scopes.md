@@ -90,6 +90,42 @@ api_specs:
   slug: datalikers-com-user-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-user-v2-api-openapi.yml
+- filename: datalikers-com-acquisitions-api-openapi.yml
+  format: yaml
+  label: datalikers-com Acquisitions API
+  slug: datalikers-com-acquisitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-acquisitions-api-openapi.yml
+- filename: datalikers-com-companies-api-openapi.yml
+  format: yaml
+  label: datalikers-com Companies API
+  slug: datalikers-com-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-companies-api-openapi.yml
+- filename: datalikers-com-exec-moves-api-openapi.yml
+  format: yaml
+  label: datalikers-com Exec Moves API
+  slug: datalikers-com-exec-moves-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-exec-moves-api-openapi.yml
+- filename: datalikers-com-funding-events-api-openapi.yml
+  format: yaml
+  label: datalikers-com Funding Events API
+  slug: datalikers-com-funding-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-funding-events-api-openapi.yml
+- filename: datalikers-com-hiring-signals-api-openapi.yml
+  format: yaml
+  label: datalikers-com Hiring Signals API
+  slug: datalikers-com-hiring-signals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-hiring-signals-api-openapi.yml
+- filename: datalikers-com-investors-api-openapi.yml
+  format: yaml
+  label: datalikers-com Investors API
+  slug: datalikers-com-investors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-investors-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -100,7 +136,8 @@ method: none
 name: datalikers-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'datalikers-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for datalikers-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -120,7 +157,7 @@ source_yaml: 'generated: ''2026-10-30''
 
   scopes: []'
 source_yaml_url: https://artifacts.apis.io/datalikers-com/scopes/datalikers-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Data

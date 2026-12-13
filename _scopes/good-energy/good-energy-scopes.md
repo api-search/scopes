@@ -15,6 +15,7 @@ method: derived
 name: Good Energy Scopes
 name_suffix: OAuth Scopes
 note: 'Harvested verbatim from scopes_supported in the live OpenID Connect Discovery document. Good Energy publishes NO scopes/permissions reference page — there is no developer portal — so descriptions for the two non-standard scopes are read from their names and from the customer-hub surface they gate, and are marked inferred_description. Nothing here is invented: every scope string is present in the fetched discovery document. These are PORTAL scopes (billing and tariff self-service), not energy consumption-data scopes; there is no registration_endpoint, so no third party can request them.'
+oauth_evidence: true
 overview: 'Good Energy publishes 6 OAuth 2.0 scopes via the authorizationCode, clientCredentials, implicit, deviceCode, and ciba flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Good Energy API on a user''s behalf.
 
 

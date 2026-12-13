@@ -179,6 +179,7 @@ method: none
 name: Form3 Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Form3 uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 
@@ -388,6 +389,8 @@ tags:
 - Cross-Border
 - Banking as a Service
 - Embedded Payments
+- Fintech
+- Cloud
 token_bound: false
 token_urls:
 - https://api.form3.tech/v1/oauth2/token

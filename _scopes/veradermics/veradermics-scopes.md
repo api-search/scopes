@@ -9,6 +9,7 @@ method: probed
 name: Veradermics Scopes
 name_suffix: OAuth Scopes
 note: Not derived from an OpenAPI — this provider publishes none — and not searched from a docs scopes reference, because no developer documentation exists. The single scope below is read verbatim from the scopes_supported array in the RFC 8414 metadata the WordPress MCP Adapter serves on the corporate host, and is corroborated by the scopes_supported array in the RFC 9728 protected-resource metadata.
+oauth_evidence: true
 overview: 'Veradermics publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Veradermics API on a user''s behalf.
 
 

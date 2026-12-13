@@ -11,6 +11,7 @@ method: probed
 name: Arlettie Scopes
 name_suffix: OAuth Scopes
 note: 'There is no OpenAPI to derive scopes from and Arlettie publishes no scopes reference page. This is the verbatim scopes_supported array from the live RFC 8414 authorization-server metadata served by the Les échappées storefront. Descriptions below are labelled by origin: two are OIDC-registered and carry their standard meaning; two are Shopify customer-account scopes whose meaning is inferred from their name and the resource they guard, and are marked as such rather than asserted.'
+oauth_evidence: true
 overview: 'Arlettie publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arlettie API on a user''s behalf.
 
 

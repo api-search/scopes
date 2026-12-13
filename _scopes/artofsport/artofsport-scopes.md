@@ -11,6 +11,7 @@ method: searched
 name: Artofsport Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.0 / OIDC scopes are provided by the Shopify Customer Accounts authorization server exposed on the Art of Sport storefront host (issuer https://shopify.com/authentication/26410184). These are Shopify platform scopes for authenticated customer-account access, not a first-party Art of Sport API.
+oauth_evidence: true
 overview: 'Artofsport publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Artofsport API on a user''s behalf.
 
 

@@ -227,6 +227,7 @@ method: searched
 name: Adobe Launch Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Adobe Launch publishes 5 OAuth 2.0 scopes via the client_credentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Launch API on a user''s behalf.
 
 

@@ -88,7 +88,8 @@ method: derived
 name: University of California, Davis Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of California, Davis uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of California, Davis, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -106,7 +107,7 @@ source_yaml: "# generated: 2026-08-19 | method: derived (PEAKS) + probed (SMART 
   \ on FHIR\n  method: probed\n  source: https://emrrp.ucdmc.ucdavis.edu/FHIR/api/FHIR/R4/.well-known/smart-configuration\n  authorization_endpoint: https://emrrp.ucdmc.ucdavis.edu/FHIR/oauth2/authorize\n  token_endpoint: https://emrrp.ucdmc.ucdavis.edu/FHIR/oauth2/token\n  scopes:\n  - scope: epic.scanning.dmsusername\n    source: smart-configuration scopes_supported\n  - scope: fhirUser\n    source: smart-configuration scopes_supported\n  - scope: launch\n    source: smart-configuration scopes_supported\n  - scope: openid\n    source: smart-configuration scopes_supported\n  - scope: profile\n    source: smart-configuration scopes_supported\n- api: Aggie Experts API\n  operator: institution\n  scheme: none\n  method: probed\n  source: https://experts.ucdavis.edu/api/\n  detail: The contract declares no securitySchemes and read operations answer anonymously (verified live).\n    The /api/miv/* operations describe an authenticated MIV user but no scheme is declared for them —\n    an undocumented\
   \ auth boundary.\n  scopes: []\n- api: DAMS API\n  operator: institution\n  scheme: none-declared\n  method: probed\n  source: https://digital.ucdavis.edu/api/\n  scopes: []\n"
 source_yaml_url: https://artifacts.apis.io/uc-davis/scopes/uc-davis-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

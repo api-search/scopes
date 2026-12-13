@@ -9,6 +9,7 @@ method: searched
 name: coret.id Scopes
 name_suffix: OAuth Scopes
 note: Scopes are attached to each API key; old dashboard keys do not gain new scopes automatically. There is no folders:* scope — folders use maps:* and share:write. OAuth connectors request the full scope set.
+oauth_evidence: true
 overview: 'coret.id publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the coret.id API on a user''s behalf.
 
 

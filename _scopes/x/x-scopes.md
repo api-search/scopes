@@ -138,6 +138,12 @@ api_specs:
   slug: x-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/x/openapi/x-webhooks-api-openapi.yml
+- filename: x-oauth-1-0a-api-openapi.yml
+  format: yaml
+  label: X OAuth 1.0a API
+  slug: x-oauth-1-0a-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/x/openapi/x-oauth-1-0a-api-openapi.yml
 authorization_urls:
 - https://x.com/i/oauth2/authorize
 description: 'OAuth 2.0 scopes for the X API v2, reconciled across three authoritative sources X publishes: the securitySchemes block of its own OpenAPI, the RFC 8414 authorization server metadata at api.x.com, and the RFC 9728 protected-resource metadata that governs the hosted MCP server. The three lists DISAGREE, and the disagreement is recorded per scope rather than flattened.'
@@ -150,6 +156,7 @@ method: searched
 name: X Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'X publishes 29 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the X API on a user''s behalf.
 
 

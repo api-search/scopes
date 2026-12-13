@@ -52,6 +52,7 @@ method: searched
 name: Bank First Scopes
 name_suffix: OAuth Scopes
 note: The public PRD API requires NO scopes (unauthenticated). These scopes govern the CDR consumer data sharing surface, which only Accredited Data Recipients may request via the CDR consent flow. The scope set below is the CDR banking + common scope family referenced by the x-scopes extension on the standard's operations.
+oauth_evidence: true
 overview: 'Bank First publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bank First API on a user''s behalf.
 
 

@@ -25,6 +25,7 @@ method: probed
 name: Dimensions Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Dimensions publishes 1 OAuth 2.0 scope via the authorization_code and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dimensions API on a user''s behalf.
 
 

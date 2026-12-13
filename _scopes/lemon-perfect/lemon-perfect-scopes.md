@@ -13,6 +13,7 @@ method: probed
 name: Lemon Perfect Scopes
 name_suffix: OAuth Scopes
 note: Scopes are taken verbatim from the `scopes_supported` array of the OIDC discovery / RFC 8414 metadata that lemonperfect.com serves for its Shopify Customer Accounts authorization server. No OpenAPI oauth2 securityScheme exists for this provider; nothing here is inferred.
+oauth_evidence: true
 overview: 'Lemon Perfect publishes 4 OAuth 2.0 scopes via the authorizationCode, refreshToken, and jwtBearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lemon Perfect API on a user''s behalf.
 
 

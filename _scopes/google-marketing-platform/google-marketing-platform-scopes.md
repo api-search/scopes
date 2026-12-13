@@ -18,6 +18,7 @@ method: searched
 name: Google Marketing Platform Admin Scopes
 name_suffix: OAuth Scopes
 note: Scope descriptions are the provider's own, read verbatim from the live Discovery Document (revision 20260813) auth.oauth2.scopes block. The per-method scope requirements come from the first-party service config published with the protos, which is more precise than the Discovery Document — Discovery lists both scopes as acceptable on read methods, while the service config pins the three write methods to the update scope alone. Upgraded from the derived pass, which had only spec-inferred descriptions.
+oauth_evidence: true
 overview: 'Google Marketing Platform Admin publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Marketing Platform Admin API on a user''s behalf.
 
 

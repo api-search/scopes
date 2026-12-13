@@ -9,6 +9,7 @@ method: probed
 name: Prompt Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the Prompt identity provider advertises in `scopes_supported`. They are the standard OpenID Connect scopes and OIDC standard-claim scopes only — Prompt publishes no product/API permission scopes anywhere public, because it publishes no public API reference. Do not read this file as an authorization model for a Prompt product API; it is the login surface.
+oauth_evidence: true
 overview: 'Prompt publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Prompt API on a user''s behalf.
 
 

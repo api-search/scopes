@@ -58,6 +58,7 @@ method: derived
 name: Coordigent Scopes
 name_suffix: OAuth Scopes
 note: These are API-token (cgpat_) scopes, not OAuth2 scopes. The contract declares an http bearer scheme and names each operation's required scope in an x-scope extension; the full set is the ApiScope enum in components.schemas.
+oauth_evidence: true
 overview: 'Coordigent publishes 9 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coordigent API on a user''s behalf.
 
 

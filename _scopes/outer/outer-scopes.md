@@ -11,6 +11,7 @@ method: searched
 name: Outer Scopes
 name_suffix: OAuth Scopes
 note: Scopes taken verbatim from scopes_supported in the live discovery document served at liveouter.com. There is no OpenAPI to derive from; descriptions below describe what each scope name denotes in the Shopify Customer Account API and are not additional scopes.
+oauth_evidence: true
 overview: 'Outer publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Outer API on a user''s behalf.
 
 

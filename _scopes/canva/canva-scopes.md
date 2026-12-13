@@ -192,6 +192,7 @@ method: searched
 name: Canva Scopes
 name_suffix: OAuth Scopes
 note: 'Scope list reconciled against Canva''s published scopes reference on 2026-08-13: the docs table and the OpenAPI oauthAuthCode flow agree exactly on 18 scopes. Canva scopes are EXPLICIT and non-implying — asset:write does not grant asset:read; both must be enabled in integration settings AND requested at authorization. Three further scopes (brandkit:read, help:answers:read, help:answers:write) are declared by the hosted MCP server at mcp.canva.com but appear in neither the docs table nor the OpenAPI; see mcp/canva-tool-crosswalk.yml.'
+oauth_evidence: true
 overview: 'Canva publishes 26 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Canva API on a user''s behalf.
 
 

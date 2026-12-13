@@ -56,6 +56,7 @@ method: searched
 name: Clozd Scopes
 name_suffix: OAuth Scopes
 note: Clozd's OpenAPI Data API (v1/v2/v3) declares no oauth2 security scheme — it is API-key only — so this artifact is derived entirely from the OAuth 2.0 authorization server that protects the Clozd MCP server. Clozd publishes no per-tool or per-resource scope reference beyond the scopes_supported list below; authorization inside the platform is enforced by role-based access control on the authenticated user and by the program scoping an admin grants, not by fine-grained OAuth scopes.
+oauth_evidence: true
 overview: 'Clozd publishes 5 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clozd API on a user''s behalf.
 
 

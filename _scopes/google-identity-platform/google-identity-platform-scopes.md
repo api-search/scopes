@@ -30,6 +30,12 @@ api_specs:
   slug: google-identity-platform-password-policy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-password-policy-api-openapi.yml
+- filename: google-identity-platform-openid-connect-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform OpenID Connect API
+  slug: google-identity-platform-openid-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-openid-connect-api-openapi.yml
 authorization_urls:
 - https://accounts.google.com/o/oauth2/auth
 description: ''
@@ -42,6 +48,7 @@ method: derived
 name: Google Identity Platform Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Identity Platform publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Identity Platform API on a user''s behalf.
 
 

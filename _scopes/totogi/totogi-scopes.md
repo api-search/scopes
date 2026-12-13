@@ -10,6 +10,7 @@ method: searched
 name: Totogi Scopes
 name_suffix: OAuth Scopes
 note: Totogi CaaS does not expose OAuth scope strings in its public reference. Authorization is expressed as NAMED ROLES, published per operation as "Authorized Roles" in the GraphQL reference, and carried on the OAuth 2.0 client-credentials token minted for a tenant client. The roles below are transcribed verbatim from the published per-operation authorization statements.
+oauth_evidence: true
 overview: 'Totogi uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

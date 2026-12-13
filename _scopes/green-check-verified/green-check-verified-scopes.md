@@ -119,6 +119,7 @@ method: searched
 name: Green Check Verified Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Green Check Verified publishes 10 OAuth 2.0 scopes via the client_credentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Green Check Verified API on a user''s behalf.
 
 

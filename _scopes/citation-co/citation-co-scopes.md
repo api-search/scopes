@@ -94,6 +94,7 @@ method: searched
 name: Citation Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Citation publishes 13 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Citation API on a user''s behalf.
 
 
@@ -167,7 +168,7 @@ summary_line: 13 scopes
 tags:
 - Citations
 - Bibliography
-- WritingTool
+- Writing Tool
 - Academic
 - Productivity
 token_bound: false

@@ -406,6 +406,7 @@ method: searched
 name: Connections Scopes
 name_suffix: OAuth Scopes
 note: The scope catalog is served by the provider at GET /v1/scopes (Studio). The same scopes gate API keys and OAuth tokens. oidc_scopes_supported is copied from the OIDC discovery document.
+oauth_evidence: true
 overview: 'Connections publishes 100 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Connections API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: searched
 name: Caretta Scopes
 name_suffix: OAuth Scopes
 note: 'Caretta issues no API keys. The only authorization surface is the OAuth flow in front of the MCP server. Two distinct scope layers exist and they do not match, which is recorded here rather than reconciled: the RFC 9728 protected-resource document advertises only the OIDC scope "openid", while the three product scopes a user actually consents to are documented in the developer docs and surfaced in the consent screen.'
+oauth_evidence: true
 overview: 'Caretta publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Caretta API on a user''s behalf.
 
 

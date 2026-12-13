@@ -304,7 +304,8 @@ method: probed
 name: Skai (Kenshoo) Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Skai (Kenshoo) uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Skai (Kenshoo), and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -322,7 +323,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: >-\n  https://log
   \    description: Standard OIDC scope for basic profile claims about the authenticating Skai user.\n    source: authorization-server + protected-resource metadata\n  - name: email\n    description: Standard OIDC scope for the authenticating Skai user's email address.\n    source: authorization-server + protected-resource metadata\n  - name: offline_access\n    description: >-\n      Requests a refresh token so an MCP client can maintain a long-lived session without\n      re-prompting the user.\n    source: authorization-server + protected-resource metadata\n- issuer: https://skai.io\n  used_by: https://skai.io/wp-json/mcp/* (WordPress MCP adapter on the marketing site)\n  scopes:\n  - name: mcp\n    description: >-\n      Single coarse scope gating the WordPress MCP adapter surface on the skai.io marketing\n      site. Unrelated to the Skai platform.\n    source: authorization-server metadata\nfindings:\n- >-\n  No resource-level or action-level scopes exist. Nothing in the published\
   \ metadata\n  distinguishes read from write, so an agent granted access to the Operations MCP — which\n  changes bids, budgets and campaign statuses — carries the same four scopes as one granted\n  read-only reporting access. Least-privilege delegation is not expressible through scopes;\n  Skai separates read and write by ENDPOINT (reports-mcp vs operations-mcp) rather than by\n  scope.\n- >-\n  Authorization is enforced by the Skai platform role of the underlying user (Standard or\n  higher) and by ks/agency context, not by OAuth scope.\nscope_count: 5\n"
 source_yaml_url: https://artifacts.apis.io/skai-kenshoo/scopes/skai-kenshoo-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Commerce

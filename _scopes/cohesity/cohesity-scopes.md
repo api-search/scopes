@@ -558,6 +558,7 @@ method: probed
 name: Cohesity Scopes
 name_suffix: OAuth Scopes
 note: The published Cohesity OpenAPI documents declare only an apiKey security scheme and carry no oauth2 flows, so derive-oauth-scopes.py returned nothing. The scope set below was read from the live OIDC / RFC 8414 discovery documents Helios serves, which is where Cohesity's OAuth surface is actually described. Scope descriptions are NOT published by Cohesity - the discovery documents list names only - so no description is asserted for the three vendor-specific scopes.
+oauth_evidence: true
 overview: 'Cohesity publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cohesity API on a user''s behalf.
 
 
@@ -636,7 +637,7 @@ tags:
 - Data Management
 - Data Protection
 - Data Security
-- DataProtect
+- Data Protect
 - Disaster Recovery
 - Helios
 - Orchestration

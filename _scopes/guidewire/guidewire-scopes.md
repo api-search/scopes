@@ -58,7 +58,8 @@ method: searched
 name: Guidewire Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Guidewire uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Guidewire, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -76,7 +77,7 @@ source_yaml: "generated: '2026-09-12'\nmethod: searched\nsource: >-\n  Guidewire
   \ Guidewire does not run an\n  authorization server for it, publishes no scope catalog, and expresses authorization a different way\n  entirely: named API roles, defined in role.yaml files and assigned to callers, which enumerate the\n  endpoints, operations and fields a caller may reach. Bearer JWTs carry authorization as token claims\n  interpreted against those roles.\nscopes: []\nequivalent_mechanism:\n  name: Cloud API roles\n  artifact: role.yaml files shipped and configured per deployment\n  granularity: [endpoint, operation, field]\n  additional_access_types:\n    - endpoint access\n    - resource access\n    - proxy-user access\n  reserved_roles_docs: https://docs.guidewire.com/cloud/is/202607/cloudapica/cloudAPI/AuthImplement/endpoint-access/c_reserved-roles.html\n  assignment_docs: https://docs.guidewire.com/cloud/is/202607/cloudapica/cloudAPI/AuthImplement/endpoint-access/c_assigning-API-roles-to-callers.html\n  note: >-\n    Role names are defined per customer deployment,\
   \ so there is no catalog-wide list to publish. This\n    is why no OAuthScopes pointer is wired in apis.yml — a scope surface that does not exist should not\n    be asserted on Guidewire's behalf.\nother_oauth_surfaces:\n  - host: community.guidewire.com\n    note: >-\n      Salesforce Experience Cloud OIDC for the Guidewire Community portal, with a Salesforce-standard\n      scopes_supported list (openid, profile, email, api, offline_access, …). It governs portal\n      sign-in, NOT Cloud API access, and its scopes are Salesforce's, not Guidewire's.\n    document: well-known/guidewire-community-openid-configuration.json\n"
 source_yaml_url: https://artifacts.apis.io/guidewire/scopes/guidewire-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Insurance
 - Policy

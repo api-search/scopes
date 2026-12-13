@@ -9,6 +9,7 @@ method: derived
 name: CueScout Scopes
 name_suffix: OAuth Scopes
 note: The scope name comes from the MCP server's published oauth-protected-resource metadata (HTTP 200, recorded in mcp/cuescout-com-mcp.yml); the docs do not publish a scopes reference page. No REST OpenAPI exists, so derive-oauth-scopes.py has nothing to read.
+oauth_evidence: true
 overview: 'CueScout publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CueScout API on a user''s behalf.
 
 

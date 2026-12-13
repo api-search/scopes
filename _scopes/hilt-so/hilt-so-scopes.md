@@ -124,7 +124,8 @@ method: searched
 name: Hilt Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Hilt uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Hilt, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -142,7 +143,7 @@ source_yaml: "generated: '2026-09-19'\nmethod: searched\nsource: https://api.hil
   \ none\n  resource: https://api.hilt.so/mcp/pay-me\n  scopes:\n  - scope: pay_me:read\n    description: Read connector-started payments and, when a receiving profile exists, received activity\n    tools:\n    - hilt_pay_me_account\n    - hilt_pay_me_get_payment\n    - hilt_pay_me_list_activity\n    - hilt_pay_me_list_payment_links\n    - hilt_pay_me_get_payment_link\n  - scope: pay_me:request\n    description: Create and manage self-shared payment links\n    tools:\n    - hilt_pay_me_create_payment_link\n    - hilt_pay_me_cancel_payment_link\n  - scope: pay_me:prepare\n    description: Start and manage wallet-approved payments to verified PayMe handles\n    tools:\n    - hilt_pay_me_resolve_handle\n    - hilt_pay_me_send_payment\n    - hilt_pay_me_cancel_payment\n  scope_count: 3\n  note: Tool-to-scope assignment is inferred from the docs' scope meanings and tool descriptions; the connector\n    schema is OAuth-gated so it was not confirmed against a live tools/list.\napi_key_permissions:\n\
   \  header: X-Hilt-Key\n  permissions:\n  - permission: access:read\n    description: Check entitlements and read Pay API rails\n  - permission: access:write\n    description: Create Pay API apps, products, and payment sessions\n  - permission: access:webhooks\n    description: Register webhook endpoints for Pay API flows\n  requested_via: requested_permissions[] on POST /v1/access/agent-bootstrap (MCP tool hilt_agent_bootstrap); requested_live_scopes[]\n    in the agent-setup example\n  guidance: Use the minimum permissions needed. Most server-side integrations need read; checkout creation or webhook\n    subscription workflows may also need execute.\n"
 source_yaml_url: https://artifacts.apis.io/hilt-so/scopes/hilt-so-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Payments
 - Solana

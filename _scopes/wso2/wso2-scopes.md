@@ -548,17 +548,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: derived
-name: WSO2 Scopes
+name: Choreo Labs (formerly WSO2) Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'WSO2 publishes 51 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the WSO2 API on a user''s behalf.
+oauth_evidence: true
+overview: 'Choreo Labs (formerly WSO2) publishes 51 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Choreo Labs (formerly WSO2) API on a user''s behalf.
 
 
   Tokens are issued from https://localhost:9443/oauth2/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: WSO2
+provider_name: Choreo Labs (formerly WSO2)
 provider_slug: wso2
 schemes:
 - flows:
@@ -869,6 +870,23 @@ tags:
 - REST
 - Identity Federation
 - API Gateway
+- Ai Apps
+- CI/CD
+- Cloud-Native
+- DevOps
+- Developer Portal
+- FinOps
+- IDE
+- Internal Developer Platform
+- Kubernetes
+- Lifecycle
+- Observability
+- Orchestration
+- Platform Engineering
+- Pro-Code-API-Composition
+- Unified
+- WSO2
+- Workflows
 token_bound: false
 token_urls:
 - https://localhost:9443/oauth2/token

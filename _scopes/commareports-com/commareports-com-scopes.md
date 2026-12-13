@@ -88,6 +88,7 @@ method: searched
 name: Comma Scopes
 name_suffix: OAuth Scopes
 note: These are scopes on Comma personal API tokens (comma_sk_… Bearer), not OAuth 2.0 scopes; the API declares no oauth2 securityScheme.
+oauth_evidence: true
 overview: 'Comma publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Comma API on a user''s behalf.
 
 

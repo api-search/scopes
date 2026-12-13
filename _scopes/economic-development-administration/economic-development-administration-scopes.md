@@ -11,6 +11,7 @@ method: probed
 name: Economic Development Administration Scopes
 name_suffix: OAuth Scopes
 note: 'scopes_supported read verbatim from the OpenID Provider metadata served at https://sfgrants.eda.gov/.well-known/openid-configuration (HTTP 200, 2026-09-06). This is the Salesforce Experience Cloud platform scope vocabulary exposed by EDA''s grants-portal tenant under EDA''s own domain — it is NOT an EDA-authored scope taxonomy, and EDA publishes no scopes/permissions reference page. Descriptions below are the platform meanings of each scope, not EDA prose. Which of these scopes EDA actually grants to a portal client cannot be determined anonymously: every data endpoint behind the issuer returned 401.'
+oauth_evidence: true
 overview: 'Economic Development Administration publishes 36 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Economic Development Administration API on a user''s behalf.
 
 

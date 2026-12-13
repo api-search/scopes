@@ -11,6 +11,7 @@ method: derived
 name: Sydney Airport Scopes
 name_suffix: OAuth Scopes
 note: Derived from the scopes_supported array of the ForgeRock Access Management OpenID Connect Discovery document at https://id.syd.com.au/am/oauth2/.well-known/openid-configuration (HTTP 200, harvested 2026-07-28), plus the scope string observed on the live InfoSYD authorize redirect. Sydney Airport publishes no scope or permission reference page - these are the values the identity provider itself advertises, not documented product scopes.
+oauth_evidence: true
 overview: 'Sydney Airport publishes 8 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sydney Airport API on a user''s behalf.
 
 

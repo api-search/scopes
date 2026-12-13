@@ -562,6 +562,7 @@ method: searched
 name: Elhub Scopes
 name_suffix: OAuth Scopes
 note: Scope per restricted Energy Data dataset is tabulated on https://api.elhub.no/restricted-endpoints/scopes (e.g. METERING_VALUES_HOUR_RESTRICTED -> elhub:enduser, elhub:thirdparty).
+oauth_evidence: true
 overview: 'Elhub publishes 117 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Elhub API on a user''s behalf.
 
 

@@ -102,6 +102,7 @@ method: searched
 name: Memo Bank Scopes
 name_suffix: OAuth Scopes
 note: Upgraded from the mechanical derive, which found only the two NextGenPSD2 scopes. Memo Bank operates TWO separate OAuth 2.0 scope systems and only one of them has a published scope list. The NextGenPSD2 scopes (AIS, PIS) are enumerated in that spec's securityScheme. The Marketplace scope system is real and load-bearing - the authorization request takes a space-separated `scope` parameter, the token response returns a granted `scope` string, and Memo Bank tells applicants they must state "a set of scopes your application will have access to" at registration - but NO scope names are published anywhere. The Marketplace authentication page defers to the main API documentation "for the full list of available API endpoints and their required scopes", and the main API documentation does not publish scope names either. That circular reference is recorded below as an unresolved gap rather than filled with guesses.
+oauth_evidence: true
 overview: 'Memo Bank publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Memo Bank API on a user''s behalf.
 
 
@@ -166,7 +167,7 @@ tags:
 - Payments
 - SEPA
 - SEPA Direct Debit
-- virtual-iban
+- Virtual Iban
 - Wire Transfers
 - Open Banking
 - PSD2

@@ -36,18 +36,6 @@ api_specs:
   slug: fodda-ai-copilot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-copilot-api-openapi.yml
-- filename: fodda-ai-graph-slice-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graph Slice API
-  slug: fodda-ai-graph-slice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
-- filename: fodda-ai-graphs-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graphs API
-  slug: fodda-ai-graphs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 - filename: fodda-ai-health-api-openapi.yml
   format: yaml
   label: Fodda (PSFK) Health API
@@ -108,6 +96,42 @@ api_specs:
   slug: fodda-ai-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-user-api-openapi.yml
+- filename: fodda-ai-human-agents-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Human Agents API
+  slug: fodda-ai-human-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-human-agents-api-openapi.yml
+- filename: fodda-ai-catalog-okf-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Catalog.okf API
+  slug: fodda-ai-catalog-okf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-catalog-okf-api-openapi.yml
+- filename: fodda-ai-experts-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Experts API
+  slug: fodda-ai-experts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-experts-api-openapi.yml
+- filename: fodda-ai-intelligence-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Intelligence API
+  slug: fodda-ai-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-intelligence-api-openapi.yml
+- filename: fodda-ai-graph-slice-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graph Slice API
+  slug: fodda-ai-graph-slice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
+- filename: fodda-ai-graphs-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graphs API
+  slug: fodda-ai-graphs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 authorization_urls:
 - https://clerk.fodda.ai/oauth/authorize
 description: ''
@@ -121,6 +145,7 @@ method: searched
 name: Fodda (PSFK) Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found no oauth2 scheme in the OpenAPI (the REST contract declares apiKey + bearer SPT only), so this file is built from the provider's published discovery documents. The scopes are identity scopes of the Clerk-delegated authorization server plus the single resource scope "read" advertised by the www-hosted protected-resource document; no per-tool or per-graph scopes are published, and MCP tool authorization is by account/plan rather than scope.
+oauth_evidence: true
 overview: 'Fodda (PSFK) publishes 8 OAuth 2.0 scopes via the authorizationCode and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fodda (PSFK) API on a user''s behalf.
 
 

@@ -123,6 +123,7 @@ method: derived
 name: Discord Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Discord publishes 33 OAuth 2.0 scopes via the implicit, clientCredentials, and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Discord API on a user''s behalf.
 
 

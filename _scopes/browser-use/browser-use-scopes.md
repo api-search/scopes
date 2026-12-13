@@ -58,6 +58,7 @@ method: probed
 name: Browser Use Scopes
 name_suffix: OAuth Scopes
 note: Derived from the live OAuth 2.0 authorization-server metadata, not from an OpenAPI oauth2 securityScheme — none of the three published OpenAPI documents declares an oauth2 flow. The authorization server exists to protect the hosted MCP resource, and it advertises exactly one scope.
+oauth_evidence: true
 overview: 'Browser Use publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Browser Use API on a user''s behalf.
 
 

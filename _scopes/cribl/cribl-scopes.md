@@ -203,6 +203,7 @@ method: searched
 name: Cribl Scopes
 name_suffix: OAuth Scopes
 note: Cribl uses the OAuth 2.0 client credentials flow only; clients do not request scopes. The scope attribute of the Bearer token reflects the IAM Permissions assigned to the API Credential (Organization Admin/Owner/User plus per-Workspace product permissions), and Cribl publishes only example scope strings rather than a complete scopes catalog (https://docs.cribl.io/cribl-as-code/api-auth/, https://docs.cribl.io/iam/permissions/).
+oauth_evidence: true
 overview: 'Cribl publishes 6 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cribl API on a user''s behalf.
 
 

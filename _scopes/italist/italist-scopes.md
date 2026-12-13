@@ -11,6 +11,7 @@ method: searched
 name: Italist Scopes
 name_suffix: OAuth Scopes
 note: OAuth/OIDC scopes advertised by the Shopify Customer Account authorization server serving italist.com. These govern the buyer's customer-account session, including the customer-account MCP surface.
+oauth_evidence: true
 overview: 'Italist publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Italist API on a user''s behalf.
 
 

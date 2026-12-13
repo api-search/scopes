@@ -113,6 +113,7 @@ method: derived
 name: PolySign Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'PolySign publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the PolySign API on a user''s behalf.
 
 
@@ -160,7 +161,7 @@ summary_line: 1 scope · clientCredentials
 tags:
 - Digital Assets
 - Blockchain
-- institutional-custody
+- Institutional Custody
 - Settlement
 - Escrow
 - Capital Markets

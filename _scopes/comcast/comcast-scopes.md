@@ -12,7 +12,8 @@ method: searched
 name: Comcast Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Comcast uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Comcast, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -35,7 +36,7 @@ source_yaml: "# Comcast — authorization scope model\n#\n# TWO SEPARATE AUTHORI
   \    roles: [use]\n  - id: xrn:firebolt:capability:localization:additional-info\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:country-code\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:language\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:locale\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:locality\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:location\n    roles: [use]\n  - id: xrn:firebolt:capability:localization:postal-code\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:localization:time-zone\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:metrics:distributor\n    roles: [use]\n  - id: xrn:firebolt:capability:metrics:general\n    roles: [use]\n  - id: xrn:firebolt:capability:metrics:media\n    roles: [use]\n  - id: xrn:firebolt:capability:network:status\n    roles: [use]\n  - id: xrn:firebolt:capability:privacy:settings\n    roles:\
   \ [manage, use]\n  - id: xrn:firebolt:capability:profile:flags\n    roles: [use]\n  - id: xrn:firebolt:capability:protocol:dial\n    roles: [use]\n  - id: xrn:firebolt:capability:protocol:wifi\n    roles: [use]\n  - id: xrn:firebolt:capability:secondscreen:protocol\n    roles: [use]\n  - id: xrn:firebolt:capability:storage:secure\n    roles: [manage, use]\n  - id: xrn:firebolt:capability:token:account\n    roles: [manage]\n  - id: xrn:firebolt:capability:token:device\n    roles: [use]\n  - id: xrn:firebolt:capability:token:platform\n    roles: [use]\n  - id: xrn:firebolt:capability:token:root\n    roles: [use]\n  - id: xrn:firebolt:capability:token:session\n    roles: [use]\n  - id: xrn:firebolt:capability:usergrant:acknowledgechallenge\n    roles: [provide]\n  - id: xrn:firebolt:capability:usergrant:pinchallenge\n    roles: [provide]\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/comcast/scopes/comcast-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Cable
 - Connected Devices

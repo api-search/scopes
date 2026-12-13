@@ -9,6 +9,7 @@ method: probed
 name: ClerkChat Scopes
 name_suffix: OAuth Scopes
 note: Scope names are read from scopes_supported in the protected-resource and authorization-server metadata (HTTP 200). The docs do not describe them individually; they say "Review the requested permissions and approve the connection" and that access is further limited to approved workspaces and the user's role and plan. Descriptions below are left empty rather than inferred.
+oauth_evidence: true
 overview: 'ClerkChat publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ClerkChat API on a user''s behalf.
 
 

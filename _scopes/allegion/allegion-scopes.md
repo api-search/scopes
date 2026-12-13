@@ -12,12 +12,6 @@ api_specs:
   slug: allegion-commands-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-commands-api-openapi.yml
-- filename: allegion-devices-api-openapi.yml
-  format: yaml
-  label: Allegion Devices API
-  slug: allegion-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 - filename: allegion-mobile-credentials-api-openapi.yml
   format: yaml
   label: Allegion Mobile Credentials API
@@ -30,6 +24,12 @@ api_specs:
   slug: allegion-webhook-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-webhook-subscriptions-api-openapi.yml
+- filename: allegion-devices-api-openapi.yml
+  format: yaml
+  label: Allegion Devices API
+  slug: allegion-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 authorization_urls:
 - https://account.schlage.com/OAuth2/authorize
 description: ''
@@ -42,6 +42,7 @@ method: derived
 name: Allegion Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Allegion publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Allegion API on a user''s behalf.
 
 

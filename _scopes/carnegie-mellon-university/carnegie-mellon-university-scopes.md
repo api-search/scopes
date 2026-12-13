@@ -82,7 +82,8 @@ method: probed
 name: Carnegie Mellon University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Carnegie Mellon University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Carnegie Mellon University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -100,7 +101,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  Live probes
   - model: SAML 2.0 attribute release\n  operator: institution\n  surface: https://login.cmu.edu/idp/shibboleth\n  detail: >-\n    CMU's authorization boundary for federated services is SAML attribute release through Web\n    Login, governed by the InCommon Research & Scholarship entity category rather than by OAuth\n    scopes. R&S commits the IdP to releasing a defined baseline attribute bundle (eduPersonPrincipalName,\n    mail, displayName / givenName + sn, eduPersonScopedAffiliation) to R&S-tagged service\n    providers. That is the closest thing CMU publishes to a machine-readable permission\n    vocabulary, and it is a federation profile, not a scope list.\n  evidence:\n    url: https://login.cmu.edu/idp/shibboleth\n    status: 200\npreviously_recorded_and_removed:\n- source: figshare OAuth 2.0\n  operator: vendor\n  detail: >-\n    The 2026-06 profile carried a scopes file derived from the figshare v2 OpenAPI. Those scopes\n    are figshare's product, published for every figshare\
   \ customer, and were credited to CMU\n    because the spec sat in CMU's repo. Removed 2026-08-19 under the university pipeline's\n    operator rule.\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/carnegie-mellon-university/scopes/carnegie-mellon-university-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

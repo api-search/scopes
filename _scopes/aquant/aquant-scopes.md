@@ -82,6 +82,7 @@ method: probed
 name: Aquant Scopes
 name_suffix: OAuth Scopes
 note: Neither Aquant OpenAPI declares an oauth2 security scheme, so the mechanical derive pass (0-working/derive-oauth-scopes.py) returns nothing. The only OAuth/OIDC surface Aquant operates is its Okta customer-identity tenant at login.aquant.ai, which is used for human sign-in to the Aquant platform rather than for API authorization. The scopes below are the standard OIDC set advertised by that discovery document — they are recorded because they are real and anonymously discoverable, NOT because they authorize the MCP or ACP APIs.
+oauth_evidence: true
 overview: 'Aquant publishes 7 OAuth 2.0 scopes via the authorizationCode, implicit, deviceCode, password, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aquant API on a user''s behalf.
 
 

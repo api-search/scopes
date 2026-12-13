@@ -55,6 +55,7 @@ method: searched
 name: Suncorp Bank Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Suncorp Bank publishes 10 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Suncorp Bank API on a user''s behalf.
 
 

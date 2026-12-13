@@ -9,7 +9,8 @@ method: probed
 name: AIG Scopes
 name_suffix: OAuth Scopes
 note: Read from AIG's own anonymously-served OAuth 2.0 / OpenID Connect discovery documents. AIG publishes no scopes reference page, so descriptions below are the standard OIDC/Okta meanings for the standard scopes and are left null for the two AIG-specific scopes rather than guessed.
-overview: 'AIG uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for AIG, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -77,7 +78,7 @@ source_yaml: "generated: '2026-08-30'\nmethod: probed\nsource: >-\n  https://aut
   \ null\n        note: AIG-specific scope; no published definition.\n      - name: openid\n        description: Request an ID token (OpenID Connect).\n      - name: profile\n        description: Standard OIDC profile claims.\n      - name: email\n        description: Standard OIDC email claims.\n      - name: address\n        description: Standard OIDC address claim.\n      - name: phone\n        description: Standard OIDC phone claims.\n      - name: offline_access\n        description: Issue a refresh token.\n      - name: device_sso\n        description: Okta device single sign-on.\n      - name: okta.myAccount.appAuthenticator.read\n        description: Okta platform scope — read the end user's app authenticator enrollment.\n      - name: okta.myAccount.appAuthenticator.manage\n        description: Okta platform scope — manage the end user's app authenticator enrollment.\n      - name: okta.myAccount.appAuthenticator.maintenance.read\n        description: Okta platform scope — read\
   \ app authenticator maintenance state.\n      - name: okta.myAccount.appAuthenticator.maintenance.manage\n        description: Okta platform scope — manage app authenticator maintenance state.\n  - name: AIG Okta org issuer\n    issuer: https://auth1.customerpltfm.aig.com\n    source: well-known/aig-openid-configuration.json\n    scopes:\n      - name: openid\n        description: Request an ID token (OpenID Connect).\n      - name: email\n        description: Standard OIDC email claims.\n      - name: profile\n        description: Standard OIDC profile claims.\n      - name: address\n        description: Standard OIDC address claim.\n      - name: phone\n        description: Standard OIDC phone claims.\n      - name: offline_access\n        description: Issue a refresh token.\n      - name: groups\n        description: Group memberships of the authenticated user.\nscope_count: 20\n"
 source_yaml_url: https://artifacts.apis.io/aig/scopes/aig-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Insurance
 - Financial Services

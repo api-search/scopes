@@ -11,6 +11,7 @@ method: probed
 name: Cerenovus Scopes
 name_suffix: OAuth Scopes
 note: These nine scopes are published verbatim by Cerenovus in scopes_supported on BOTH its RFC 8414 authorization-server metadata and its RFC 9728 protected-resource metadata. Cerenovus publishes no scopes/permissions reference page, so no descriptions are recorded — the description fields below are deliberately null rather than invented. The scope names are the provider's; the meaning of each is not documented anywhere public and must not be guessed.
+oauth_evidence: true
 overview: 'Cerenovus publishes 9 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cerenovus API on a user''s behalf.
 
 

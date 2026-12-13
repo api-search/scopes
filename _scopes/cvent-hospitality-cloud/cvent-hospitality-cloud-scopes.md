@@ -349,6 +349,7 @@ method: searched
 name: Cvent Hospitality Cloud Scopes
 name_suffix: OAuth Scopes
 note: 238 OAuth 2.0 scopes read straight out of the securitySchemes block of the OpenAPI document Cvent publishes at https://developers.cvent.com/documentation, each with Cvent's own description. The shape is <domain>/<resource>:<read|write|delete>. The hospitality domains are housing/* (15 scopes), rfp/* (11), venue/* (8), business-travel/* + business-transient/* (15) and proposal/*. Cvent's Concepts page documents how scopes are attached to an application inside a workspace, and warns that a token carrying roughly 50 or more scopes trips HTTP 431 — mint runtime tokens with only the scopes a call needs.
+oauth_evidence: true
 overview: 'Cvent Hospitality Cloud publishes 238 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cvent Hospitality Cloud API on a user''s behalf.
 
 

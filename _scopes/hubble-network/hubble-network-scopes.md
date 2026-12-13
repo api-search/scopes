@@ -58,6 +58,7 @@ method: searched
 name: Hubble Network Scopes
 name_suffix: OAuth Scopes
 note: 'Hubble does NOT implement OAuth 2.0. These are authorization scopes attached to an organization API key at issuance. Recorded here because they are a genuine, enumerable, documented permission surface, retrievable at runtime via GET /v1/org/{org_id}/key_scopes. Default behaviour: a key created with no scopes receives all 16 (admin-level).'
+oauth_evidence: true
 overview: 'Hubble Network publishes 16 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hubble Network API on a user''s behalf.
 
 

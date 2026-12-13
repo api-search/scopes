@@ -16,6 +16,7 @@ method: probed
 name: Chatley AI Scopes
 name_suffix: OAuth Scopes
 note: OAuth applies only to the MCP server. Its protected-resource metadata (HTTP 200) lists only OIDC housekeeping scopes; the docs publish no per-tool permission scopes - tool visibility follows the user's Chatley role instead ("The tool list reflects what you are allowed to do").
+oauth_evidence: true
 overview: 'Chatley AI publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chatley AI API on a user''s behalf.
 
 

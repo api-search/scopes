@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: sgpdirectory-com-api-openapi.json
-  format: json
-  label: SGP Directory API API
-  slug: sgp-directory-api-api
+- filename: sgpdirectory-com-entities-api-openapi.yml
+  format: yaml
+  label: sgpdirectory-com Entities API
+  slug: sgpdirectory-com-entities-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/sgpdirectory-com/openapi/_original/sgpdirectory-com-api-openapi.json
+  url: https://artifacts.apis.io/sgpdirectory-com/openapi/sgpdirectory-com-entities-api-openapi.yml
+- filename: sgpdirectory-com-ssic-api-openapi.yml
+  format: yaml
+  label: sgpdirectory-com SSIC API
+  slug: sgpdirectory-com-ssic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sgpdirectory-com/openapi/sgpdirectory-com-ssic-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -16,7 +22,8 @@ method: none
 name: sgpdirectory-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'sgpdirectory-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for sgpdirectory-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -38,7 +45,7 @@ source_yaml: 'generated: ''2026-10-30''
 
   '
 source_yaml_url: https://artifacts.apis.io/sgpdirectory-com/scopes/sgpdirectory-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Directory

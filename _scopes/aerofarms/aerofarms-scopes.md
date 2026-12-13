@@ -9,6 +9,7 @@ method: probed
 name: AeroFarms Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'AeroFarms publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the AeroFarms API on a user''s behalf.
 
 

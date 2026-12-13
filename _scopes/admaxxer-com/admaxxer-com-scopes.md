@@ -16,6 +16,7 @@ method: searched
 name: Admaxxer Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Admaxxer publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Admaxxer API on a user''s behalf.
 
 
@@ -45,7 +46,7 @@ tags:
 - Analytics
 - Attribution
 - Artificial Intelligence
-- Server-side-tracking
+- Server-Side Tracking
 - Ad-ops
 - Direct to Consumer
 token_bound: false

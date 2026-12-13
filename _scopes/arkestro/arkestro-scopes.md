@@ -18,6 +18,7 @@ method: probed
 name: Arkestro Scopes
 name_suffix: OAuth Scopes
 note: These scopes are not derivable from the OpenAPI — the published spec declares only an apiKey scheme. They come from Arkestro's live RFC 8414 authorization-server metadata and govern the remote MCP server at https://api.arkestro.com/api/v2/mcp, not the REST API V2. Arkestro publishes no scope reference page; descriptions below are the plain reading of the scope names and are marked as such rather than quoted from documentation.
+oauth_evidence: true
 overview: 'Arkestro publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arkestro API on a user''s behalf.
 
 
@@ -70,12 +71,12 @@ tags:
 - Sourcing
 - Supply Chain
 - Spend Management
-- eSourcing
+- E-sourcing
 - Supplier Management
 - Purchase Orders
-- procurement-analytics
+- Procurement Analytics
 - Enterprise Software
-- predictive-procurement
+- Predictive Procurement
 - MCP
 - Webhook
 token_bound: false

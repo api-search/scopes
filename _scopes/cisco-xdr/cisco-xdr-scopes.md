@@ -48,12 +48,6 @@ api_specs:
   slug: cisco-xdr-campaign-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-campaign-api-openapi.yml
-- filename: cisco-xdr-casebook-api-openapi.yml
-  format: yaml
-  label: Cisco XDR Casebook API
-  slug: cisco-xdr-casebook-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-casebook-api-openapi.yml
 - filename: cisco-xdr-coa-api-openapi.yml
   format: yaml
   label: Cisco XDR COA API
@@ -66,12 +60,6 @@ api_specs:
   slug: cisco-xdr-deliberate-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-deliberate-api-openapi.yml
-- filename: cisco-xdr-event-api-openapi.yml
-  format: yaml
-  label: Cisco XDR Event API
-  slug: cisco-xdr-event-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-event-api-openapi.yml
 - filename: cisco-xdr-feed-api-openapi.yml
   format: yaml
   label: Cisco XDR Feed API
@@ -90,12 +78,6 @@ api_specs:
   slug: cisco-xdr-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-health-api-openapi.yml
-- filename: cisco-xdr-incident-api-openapi.yml
-  format: yaml
-  label: Cisco XDR Incident API
-  slug: cisco-xdr-incident-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-incident-api-openapi.yml
 - filename: cisco-xdr-indicator-api-openapi.yml
   format: yaml
   label: Cisco XDR Indicator API
@@ -234,12 +216,6 @@ api_specs:
   slug: cisco-xdr-session-cookie-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-session-cookie-api-openapi.yml
-- filename: cisco-xdr-sighting-api-openapi.yml
-  format: yaml
-  label: Cisco XDR Sighting API
-  slug: cisco-xdr-sighting-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-sighting-api-openapi.yml
 - filename: cisco-xdr-status-api-openapi.yml
   format: yaml
   label: Cisco XDR Status API
@@ -510,12 +486,36 @@ api_specs:
   slug: cisco-xdr-report-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-report-api-openapi.yml
+- filename: cisco-xdr-casebook-api-openapi.yml
+  format: yaml
+  label: Cisco XDR Casebook API
+  slug: cisco-xdr-casebook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-casebook-api-openapi.yml
+- filename: cisco-xdr-event-api-openapi.yml
+  format: yaml
+  label: Cisco XDR Event API
+  slug: cisco-xdr-event-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-event-api-openapi.yml
 - filename: cisco-xdr-graph-ql-api-openapi.yml
   format: yaml
   label: Cisco XDR Graph QL API
   slug: cisco-xdr-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-graph-ql-api-openapi.yml
+- filename: cisco-xdr-incident-api-openapi.yml
+  format: yaml
+  label: Cisco XDR Incident API
+  slug: cisco-xdr-incident-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-incident-api-openapi.yml
+- filename: cisco-xdr-sighting-api-openapi.yml
+  format: yaml
+  label: Cisco XDR Sighting API
+  slug: cisco-xdr-sighting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-xdr/openapi/cisco-xdr-sighting-api-openapi.yml
 - filename: cisco-xdr-target-groups-api-openapi.yml
   format: yaml
   label: Cisco XDR Target Groups API
@@ -541,6 +541,7 @@ method: searched
 name: Cisco XDR Scopes
 name_suffix: OAuth Scopes
 note: Three different views of the same authorization surface, and they do not agree. The specs declare 41 oauth2 scopes. The RFC 8414 authorization-server metadata at visibility.amp.cisco.com/.well-known/oauth-authorization-server advertises 32. And the operation descriptions inside the IROH specs require 36 finer-grained scope strings that appear in NEITHER list - things like response/trigger:write, webhook/management:read and private-intel/incident:write. Those hierarchical scopes are what actually gates an operation, so they are captured separately below. An API Client created from the coarse list alone will get 403s.
+oauth_evidence: true
 overview: 'Cisco XDR publishes 41 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cisco XDR API on a user''s behalf.
 
 
@@ -1130,11 +1131,10 @@ tags:
 - SOC
 - Threat Intelligence
 - Extended Detection and Response
-- OAuth
+- Authentication
 - Webhook
 - Automation
 - MCP
-- Authentication
 token_bound: false
 token_urls:
 - https://visibility.amp.cisco.com/iroh/oauth2/token

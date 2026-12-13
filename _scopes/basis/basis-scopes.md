@@ -16,7 +16,8 @@ method: searched
 name: Basis Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Basis uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Basis, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -34,7 +35,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: >-\n  https://a
   authorization_server:\n  issuer: https://auth.basis.net/\n  authorization_endpoint: https://auth.basis.net/authorize\n  token_endpoint: https://auth.basis.net/oauth/token\n  jwks_uri: https://auth.basis.net/.well-known/jwks.json\n  revocation_endpoint: https://auth.basis.net/oauth/revoke\n  audience: https://api.basis.net\n  discovery: well-known/basis-openid-configuration.json\ndocumented_request_scopes:\n  source: >-\n    Verbatim from the Basis authorize-URL example — \"scope=openid profile email\n    offline_access\".\n  scopes:\n    - name: openid\n      description: Required to obtain an ID token from the OpenID Connect provider.\n    - name: profile\n      description: Basic profile claims (name, given_name, family_name, nickname, picture).\n    - name: email\n      description: Email address and email_verified claim.\n    - name: offline_access\n      description: >-\n        Required to receive a refresh token. Basis notes that only the\n        authorization-code flow returns\
   \ a refresh token.\nsupported_scopes:\n  source: scopes_supported in the authorization server discovery document\n  scopes:\n    - openid\n    - profile\n    - offline_access\n    - name\n    - given_name\n    - family_name\n    - nickname\n    - email\n    - email_verified\n    - picture\n    - created_at\n    - identities\n    - phone\n    - address\nresource_scopes:\n  published: false\n  note: >-\n    No per-resource or per-operation scopes are published for the Analytics API.\n    Every operation in openapi/basis-analytics-api-openapi.yml declares\n    `security: [{Bearer: [], OAuth2: []}]` with an empty scope array.\nscope_count: 4\n"
 source_yaml_url: https://artifacts.apis.io/basis/scopes/basis-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Programmatic Advertising
 - DSP

@@ -114,6 +114,12 @@ api_specs:
   slug: figma-o-embed-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/figma/openapi/figma-o-embed-api-openapi.yml
+- filename: figma-keys-api-openapi.yml
+  format: yaml
+  label: Figma Keys API
+  slug: figma-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/figma/openapi/figma-keys-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://developers.figma.com/docs/rest-api/scopes/
@@ -124,6 +130,7 @@ method: searched
 name: Figma Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply to personal access tokens and OAuth 2 tokens and do not supersede file/team/org permissions. The file_read scope is deprecated for OAuth 2 tokens. The Figma MCP server handles its own OAuth flow and does not use REST API scopes. in_spec marks scopes declared in the oauth2 securitySchemes of openapi/.
+oauth_evidence: true
 overview: 'Figma publishes 31 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Figma API on a user''s behalf.
 
 

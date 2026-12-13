@@ -17,6 +17,7 @@ method: searched
 name: Campaign Monitor Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Campaign Monitor publishes 12 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Campaign Monitor API on a user''s behalf.
 
 

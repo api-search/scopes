@@ -24,6 +24,7 @@ method: derived
 name: SyntheticBrew Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'SyntheticBrew publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the SyntheticBrew API on a user''s behalf.
 
 
@@ -79,11 +80,12 @@ source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/syntheti
 source_yaml_url: https://artifacts.apis.io/syntheticbrew-ai/scopes/syntheticbrew-ai-scopes.yml
 summary_line: 3 scopes · authorizationCode
 tags:
-- AI
-- Infrastructure
-- Enterprise
-- Agents
-- NoCode
+- Company
+- Artificial Intelligence
+- Automation
+- Brewing
+- Platform
+- Software-as-a-Service
 token_bound: false
 token_urls:
 - https://app.syntheticbrew.ai/oauth/token

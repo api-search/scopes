@@ -430,6 +430,7 @@ method: searched
 name: Monite Scopes
 name_suffix: OAuth Scopes
 note: Monite does not use OAuth scope strings; access for entity-user tokens is governed by RBAC role permissions, each an object_type with action names, granted as not_allowed (default), allowed, or allowed_for_own. Partner tokens (client_credentials) bypass entity RBAC.
+oauth_evidence: true
 overview: 'Monite publishes 27 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Monite API on a user''s behalf.
 
 

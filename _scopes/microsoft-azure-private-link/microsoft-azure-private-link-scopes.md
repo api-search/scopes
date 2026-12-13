@@ -30,6 +30,12 @@ api_specs:
   slug: microsoft-azure-private-link-private-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-private-endpoints-api-openapi.yml
+- filename: microsoft-azure-private-link-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Link Operations API
+  slug: microsoft-azure-private-link-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-operations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -42,6 +48,7 @@ method: derived
 name: Microsoft Azure Private Link Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure Private Link publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Private Link API on a user''s behalf.
 
 

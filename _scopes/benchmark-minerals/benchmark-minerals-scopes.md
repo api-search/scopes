@@ -94,7 +94,8 @@ method: probed
 name: Benchmark Minerals Scopes
 name_suffix: OAuth Scopes
 note: Benchmark runs two distinct permission vocabularies and publishes neither in prose. (1) The MCP gateway uses real OAuth 2.0 scopes, discoverable anonymously in its RFC 9728 protected-resource document. (2) The REST OpenAPI declares scope STRINGS on an apiKey security scheme — syntactically legal but semantically unusual, since an API key carries no scope grant; they read as an entitlement map describing which market a key must be subscribed to. Both sets are recorded verbatim; neither is invented.
-overview: 'Benchmark Minerals uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Benchmark Minerals, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -115,7 +116,7 @@ source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: https://mcp.bench
   \    - lithium-ion-battery-summary\n    operation_count: 3\n  - name: prices:manganese\n    operations:\n    - manganese-list-prices\n    - manganese-summary\n    operation_count: 2\n  - name: prices:natural-graphite\n    operations:\n    - natural-graphite-index\n    - natural-graphite-list-prices\n    - natural-graphite-summary\n    operation_count: 3\n  - name: prices:nickel\n    operations:\n    - nickel-index\n    - nickel-list-prices\n    - nickel-summary\n    operation_count: 3\n  - name: prices:rare-earths\n    operations:\n    - rare-earths-index\n    - rare-earths-list-prices\n    - rare-earths-summary\n    operation_count: 3\n  - name: prices:synthetic-graphite\n    operations:\n    - synthetic-graphite-index\n    - synthetic-graphite-list-prices\n    - synthetic-graphite-summary\n    operation_count: 3\n  - name: rare-earths:read\n    operations:\n    - rare-earths-index\n    - rare-earths-list-prices\n    - rare-earths-summary\n    operation_count: 3\n  - name: spotlight:read\n\
   \    operations:\n    - spotlight-list-prices\n    operation_count: 1\n  - name: synthetic-graphite:read\n    operations:\n    - synthetic-graphite-index\n    - synthetic-graphite-list-prices\n    - synthetic-graphite-summary\n    operation_count: 3\nsummary:\n  oauth_scopes: 2\n  spec_declared_scopes: 26\n  pattern: two per market — <market>:read and prices:<market> — all read-only; no write scope exists anywhere\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/benchmark-minerals/scopes/benchmark-minerals-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Batteries
 - Cobalt

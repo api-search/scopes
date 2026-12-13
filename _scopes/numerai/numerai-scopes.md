@@ -9,6 +9,7 @@ method: searched
 name: Numerai Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Numerai publishes 8 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Numerai API on a user''s behalf.
 
 

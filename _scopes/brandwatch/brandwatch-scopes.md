@@ -53,6 +53,7 @@ method: searched
 name: Brandwatch Scopes
 name_suffix: OAuth Scopes
 note: 'Brandwatch publishes no scope reference page. The three scope values below are the ones the provider''s own documented token response returns (`"scope": "read trust write"`), captured from the worked example on the Authentication page — they are observed, not documented. Brandwatch does not say what each grants, does not let a client request a subset at token-request time, and does not map any scope to any operation. The OpenAPI declares an oauth2 scheme with an empty `scopes` map and a placeholder `https://example.com/oauth2/token` token URL, so the spec contributes nothing here.'
+oauth_evidence: true
 overview: 'Brandwatch publishes 3 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Brandwatch API on a user''s behalf.
 
 

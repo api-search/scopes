@@ -73,6 +73,7 @@ method: searched
 name: Canoe Intelligence Scopes
 name_suffix: OAuth Scopes
 note: Canoe declares OAuth 2.0 authorizationCode and clientCredentials flows but publishes NO scopes — both flows carry an empty scopes map, no operation declares a scoped security requirement, and the documentation contains no scopes or permissions reference. An access token grants "access to all other endpoints within the API"; what a caller can actually reach is decided by the Canoe services their tenant purchased and by per-user permissions, and is signalled at call time with HTTP 403. This is an accurate zero, not a harvest miss.
+oauth_evidence: true
 overview: 'Canoe Intelligence uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 
@@ -109,7 +110,7 @@ tags:
 - Document Automation
 - Data Extraction
 - Fund Administration
-- capital-calls
+- Capital Calls
 - k-1-tax-documents
 - Portfolio Reporting
 - Financial Services

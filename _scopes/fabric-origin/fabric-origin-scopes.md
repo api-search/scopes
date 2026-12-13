@@ -114,7 +114,8 @@ method: probed
 name: Fabric Origin Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Fabric Origin uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Fabric Origin, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -132,7 +133,7 @@ source_yaml: "generated: '2026-09-07'\nmethod: probed\nsource: https://mcp-api.s
   \  probed_status: 200\n  scopes:\n  - name: openid\n    description: OIDC — issue an ID token for the signed-in Studio user.\n  - name: profile\n    description: OIDC — basic profile claims for the signed-in user.\n  - name: email\n    description: OIDC — email claim for the signed-in user.\n  - name: offline_access\n    description: >-\n      Issue a refresh token. Provider warns these are long-lived and NON-ROTATING; store encrypted\n      and revoke on user offboarding.\n  pkce_methods: [S256]\n  token_endpoint_auth_methods: [none]\n- id: origin-insights-mcp\n  issuer: https://insights.fabric-mcp.link/\n  discovery: https://insights.fabric-mcp.link/.well-known/oauth-authorization-server\n  probed_status: 200\n  scopes:\n  - name: openid\n    description: OIDC — issue an ID token.\n  - name: email\n    description: OIDC — email claim.\n  - name: profile\n    description: OIDC — basic profile claims.\n  bearer_methods_supported: [header]\npermission_model:\n  scope_based: false\n  note:\
   \ >-\n    Tool-level access on Origin Studio maps to the identity's Studio role and permission groups,\n    enforced server-side on every call. Tenant is inferred from the token and client-supplied tenant\n    hints are ignored. Origin Insights is read-only. The Xytech X2 MCP server (a different Fabric\n    product family) is documented as scoping OAuth grants to the individual tool level.\n  source: https://www.fabricdata.com/agent-governance\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/fabric-origin/scopes/fabric-origin-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Entertainment
 - Metadata

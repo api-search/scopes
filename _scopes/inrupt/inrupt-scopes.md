@@ -28,6 +28,7 @@ method: probed
 name: Inrupt Scopes
 name_suffix: OAuth Scopes
 note: 'Inrupt''s Solid OpenID Provider advertises three scopes and no resource-level permission scopes. This is by design and is the most important thing to understand about authorizing against ESS: authorization is NOT carried in the OAuth scope. A token grants an identity (the WebID); what that identity may read or write is decided separately by Access Control Policies on the resource and by Access Grants, which are W3C Verifiable Credentials issued by the data subject. There is therefore no scope reference page to enumerate, and the absence of granular scopes is not a documentation gap.'
+oauth_evidence: true
 overview: 'Inrupt publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Inrupt API on a user''s behalf.
 
 

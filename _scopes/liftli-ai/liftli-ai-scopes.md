@@ -217,6 +217,7 @@ method: derived
 name: Liftli Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Liftli publishes 4 OAuth 2.0 scopes via the authorizationCode and deviceAuthorization flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Liftli API on a user''s behalf.
 
 

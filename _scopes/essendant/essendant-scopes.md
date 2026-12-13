@@ -14,6 +14,7 @@ method: probed
 name: Essendant Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes advertised by Essendant's AD FS OpenID Connect discovery documents. They are the AD FS default set — Essendant has not defined API-specific scopes, because it publishes no API. No scopes/permissions reference page exists on essendant.com. Kept as an honest record of what the discovery document actually advertises.
+oauth_evidence: true
 overview: 'Essendant publishes 9 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Essendant API on a user''s behalf.
 
 
@@ -109,7 +110,7 @@ tags:
 - B2B
 - EDI
 - E-Commerce
-- JanSan
+- Jan San
 - Food Service
 token_bound: false
 token_urls:

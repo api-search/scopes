@@ -71,6 +71,7 @@ method: probed
 name: Grubhub Scopes
 name_suffix: OAuth Scopes
 note: Upgraded 2026-09-17 from searched to probed. The scope list is no longer inferred from a docs article - it is read directly from Grubhub's own RFC 8414 authorization-server metadata, which both partner API hosts serve anonymously. scopes_supported is exactly ["openid", "diner"]. None of the twelve published partner OpenAPI documents declares an oauth2 securityScheme, so no scope is bound to an operation anywhere in the machine-readable contract.
+oauth_evidence: true
 overview: 'Grubhub publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Grubhub API on a user''s behalf.
 
 

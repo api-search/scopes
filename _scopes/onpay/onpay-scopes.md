@@ -48,6 +48,7 @@ method: searched
 name: OnPay Scopes
 name_suffix: OAuth Scopes
 note: 'OnPay''s OAuth 2.0 "scopes" are not permission strings — they are the platform''s six USER ROLES, and the description on each in the OpenAPI is the numeric `access_type` code that the token response returns (Owner=1, Approver=2, Controller=3, Manager=4, Accountant=5, Employee=6). There is no read/write split, no resource-scoped grant, and no published scopes reference page: a partner receives whatever the authorizing user''s role allows. The operation counts below are derived from the per-operation security[] requirements across all 58 operations.'
+oauth_evidence: true
 overview: 'OnPay publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the OnPay API on a user''s behalf.
 
 
@@ -117,7 +118,7 @@ tags:
 - Workforce Management
 - Fintech
 - Time and Attendance
-- retirement-401k
+- Retirement 401k
 token_bound: false
 token_urls:
 - https://app.onpay.com/app/oauth/authorize

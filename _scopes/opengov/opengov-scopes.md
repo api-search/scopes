@@ -622,7 +622,8 @@ method: searched
 name: OpenGov Scopes
 name_suffix: OAuth Scopes
 note: OpenGov's authorization surface is two-layered and neither layer is an OAuth scopes map in the OpenAPI. (1) The platform authorizes integrations with named PERMISSIONS granted per integration in the Developer Portal — this is the surface an integrator actually reasons about, and it is published as a table rather than in any spec. (2) Underneath, the Permitting & Licensing API's openIdConnect scheme points at an Auth0 tenant whose discovery document advertises standard OIDC scopes. derive-oauth-scopes.py returns zero because no oauth2 securityScheme with a `scopes` map exists in any of the ten definitions — the OIDC scheme carries only an openIdConnectUrl. Captured here by hand from the published permissions reference.
-overview: 'OpenGov uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for OpenGov, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -642,7 +643,7 @@ source_yaml: "generated: '2026-08-04'\nmethod: searched\nsource: https://develop
   \ https://accounts.viewpointcloud.com/\n  discovery: well-known/opengov-openid-configuration.json\n  source: https://accounts.viewpointcloud.com/.well-known/openid-configuration\n  used_by: [opengov:permitting-licensing-v2]\n  primary_grant: client_credentials\n  scopes_supported:\n  - openid\n  - profile\n  - offline_access\n  - name\n  - given_name\n  - family_name\n  - nickname\n  - email\n  - email_verified\n  - picture\n  - created_at\n  - identities\n  - phone\n  - address\n  note: >-\n    These are the identity-provider scopes the Auth0 tenant advertises, not OpenGov API scopes. No\n    API-resource scope (e.g. records:read) is advertised anywhere, so an agent cannot request least\n    privilege at token time — least privilege is configured out-of-band in the Developer Portal instead.\n\ngaps:\n- No oauth2 securityScheme with a scopes map exists in any of the ten OpenAPI definitions, so the permission\n  each operation requires is not machine-readable. The docs say \"Each API operation\
   \ requires a certain\n  Permission\" but the operation-to-permission mapping is not published in a table or in the specs.\n- No API-resource scopes are advertised by the Auth0 authorization server, only OIDC identity scopes.\n- Webhook event subscriptions have a \"Required Permission\" column in the product UI, but that mapping is\n  also not published.\n"
 source_yaml_url: https://artifacts.apis.io/opengov/scopes/opengov-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Government
 - GovTech

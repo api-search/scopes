@@ -9,6 +9,7 @@ method: probed
 name: Kakao Entertainment Scopes
 name_suffix: OAuth Scopes
 note: Scopes read verbatim from scopes_supported in the provider's RFC 8414 authorization server metadata document. Kakao Entertainment publishes no scope reference page, so no scope descriptions are published by the provider; the description field below is an API Evangelist reading of the scope name and is marked as such, not a provider statement. No scope-to-tool mapping is published for the Melon MCP server.
+oauth_evidence: true
 overview: 'Kakao Entertainment publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kakao Entertainment API on a user''s behalf.
 
 

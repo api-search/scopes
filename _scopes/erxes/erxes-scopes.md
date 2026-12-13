@@ -13,6 +13,7 @@ method: searched
 name: Erxes Scopes
 name_suffix: OAuth Scopes
 note: '0-working/derive-oauth-scopes.py could not run a baseline — erxes publishes no OpenAPI, so there is no securitySchemes block to aggregate. These scopes are SEARCHED from the provider''s own published agent-plugin reference, where each core GraphQL operation is filed under the exact scope string that authorizes it, and from the erxes CLI README, which names the versioned "public operation" identifiers an OAuth client must enable. OAuth clients are created per tenant in erxes Settings > OAuth Clients. Nothing here is inferred: every scope string below appears verbatim in a provider-published document.'
+oauth_evidence: true
 overview: 'Erxes publishes 34 OAuth 2.0 scopes via the deviceCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Erxes API on a user''s behalf.
 
 

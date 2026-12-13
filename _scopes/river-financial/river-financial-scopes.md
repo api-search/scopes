@@ -11,6 +11,7 @@ method: searched
 name: River Financial Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'River Financial publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the River Financial API on a user''s behalf.
 
 

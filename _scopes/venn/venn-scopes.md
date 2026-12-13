@@ -9,6 +9,7 @@ method: probed
 name: Venn Scopes
 name_suffix: OAuth Scopes
 note: 'Venn publishes no scopes or permissions reference. The scopes below are the standard OpenID Connect scopes advertised by the AWS Cognito user pool that Venn''s own operator dashboard names as its identity provider — they are identity scopes, not API authorization scopes. Venn''s tenant GraphQL API does not use OAuth scopes to authorize data access; the schema models authorization as role rows (`Role`) scoped to a community (`hood`), so there is nothing scope-like in the contract to enumerate. Nothing here is invented: no custom resource server scopes were advertised, and none are asserted.'
+oauth_evidence: true
 overview: 'Venn publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Venn API on a user''s behalf.
 
 

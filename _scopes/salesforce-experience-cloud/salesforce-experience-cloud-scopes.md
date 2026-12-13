@@ -180,12 +180,6 @@ api_specs:
   slug: salesforce-experience-cloud-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-templates-api-openapi.yml
-- filename: salesforce-experience-cloud-themes-api-openapi.yml
-  format: yaml
-  label: Salesforce Experience Cloud Themes API
-  slug: salesforce-experience-cloud-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 - filename: salesforce-experience-cloud-topics-api-openapi.yml
   format: yaml
   label: Salesforce Experience Cloud Topics API
@@ -210,6 +204,12 @@ api_specs:
   slug: salesforce-experience-cloud-s-objects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+- filename: salesforce-experience-cloud-themes-api-openapi.yml
+  format: yaml
+  label: Salesforce Experience Cloud Themes API
+  slug: salesforce-experience-cloud-themes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 authorization_urls:
 - https://login.salesforce.com/services/oauth2/authorize
 description: ''
@@ -222,6 +222,7 @@ method: derived
 name: Salesforce Experience Cloud Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Salesforce Experience Cloud publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Salesforce Experience Cloud API on a user''s behalf.
 
 
@@ -238,63 +239,245 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-cms-connect-openapi.yml
+  source: openapi/salesforce-experience-cloud-actions-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-cms-delivery-openapi.yml
+  source: openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml
+  source: openapi/salesforce-experience-cloud-channels-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-connect-communities-openapi.yml
+  source: openapi/salesforce-experience-cloud-collections-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-graphql-openapi.yml
+  source: openapi/salesforce-experience-cloud-content-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-rest-api-openapi.yml
+  source: openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-sites-openapi.yml
+  source: openapi/salesforce-experience-cloud-content-types-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-templates-openapi.yml
+  source: openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-experience-cloud-user-interface-openapi.yml
+  source: openapi/salesforce-experience-cloud-describe-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-favorites-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-feeds-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-folders-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-knowledge-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-layouts-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-limits-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-list-views-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-managed-content-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-media-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-members-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-moderation-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-navigation-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-object-info-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-publish-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-query-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-records-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-resources-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-search-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-sites-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-templates-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-themes-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-topics-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-experience-cloud-versions-api-openapi.yml
 scope_count: 5
 scope_names:
 - api
@@ -327,11 +510,24 @@ slug: salesforce-experience-cloud-scopes
 source_filename: salesforce-experience-cloud-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/salesforce-experience-cloud-cms-connect-openapi.yml, openapi/salesforce-experience-cloud-cms-delivery-openapi.yml,\n  openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml, openapi/salesforce-experience-cloud-connect-communities-openapi.yml,\n  openapi/salesforce-experience-cloud-graphql-openapi.yml, openapi/salesforce-experience-cloud-rest-api-openapi.yml,\n  openapi/salesforce-experience-cloud-sites-openapi.yml, openapi/salesforce-experience-cloud-templates-openapi.yml,\n  openapi/salesforce-experience-cloud-user-interface-openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-cms-connect-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-cms-delivery-openapi.yml\n\
-  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-connect-communities-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-graphql-openapi.yml\n  flows:\n  - flow: authorizationCode\n\
-  \    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-rest-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-sites-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-templates-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
-  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-user-interface-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\nscopes:\n- scope: api\n  description: Access and manage your data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-delivery-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml\n  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml\n  - openapi/salesforce-experience-cloud-graphql-openapi.yml\n  - openapi/salesforce-experience-cloud-rest-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-openapi.yml\n\
-  \  - openapi/salesforce-experience-cloud-templates-openapi.yml\n  - openapi/salesforce-experience-cloud-user-interface-openapi.yml\n- scope: chatter_api\n  description: Manage Chatter data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml\n- scope: content\n  description: Manage CMS content\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml\n- scope: full\n  description: Full access\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-rest-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-openapi.yml\n- scope: web\n  description: Access the web application\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-sites-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/salesforce-experience-cloud-actions-api-openapi.yml, openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml,\n  openapi/salesforce-experience-cloud-channels-api-openapi.yml, openapi/salesforce-experience-cloud-collections-api-openapi.yml,\n  openapi/salesforce-experience-cloud-content-api-openapi.yml, openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml,\n  openapi/salesforce-experience-cloud-content-types-api-openapi.yml, openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml,\n  openapi/salesforce-experience-cloud-describe-api-openapi.yml, openapi/salesforce-experience-cloud-favorites-api-openapi.yml,\n  openapi/salesforce-experience-cloud-feeds-api-openapi.yml, openapi/salesforce-experience-cloud-folders-api-openapi.yml,\n  openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml, openapi/salesforce-experience-cloud-knowledge-api-openapi.yml,\n  openapi/salesforce-experience-cloud-layouts-api-openapi.yml,\
+  \ openapi/salesforce-experience-cloud-limits-api-openapi.yml,\n  openapi/salesforce-experience-cloud-list-views-api-openapi.yml, openapi/salesforce-experience-cloud-managed-content-api-openapi.yml,\n  openapi/salesforce-experience-cloud-media-api-openapi.yml, openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml,\n  openapi/salesforce-experience-cloud-members-api-openapi.yml, openapi/salesforce-experience-cloud-moderation-api-openapi.yml,\n  openapi/salesforce-experience-cloud-navigation-api-openapi.yml, openapi/salesforce-experience-cloud-object-info-api-openapi.yml,\n  openapi/salesforce-experience-cloud-publish-api-openapi.yml, openapi/salesforce-experience-cloud-query-api-openapi.yml,\n  openapi/salesforce-experience-cloud-records-api-openapi.yml, openapi/salesforce-experience-cloud-resources-api-openapi.yml,\n  openapi/salesforce-experience-cloud-s-objects-api-openapi.yml, openapi/salesforce-experience-cloud-search-api-openapi.yml,\n  openapi/salesforce-experience-cloud-sites-api-openapi.yml,\
+  \ openapi/salesforce-experience-cloud-templates-api-openapi.yml,\n  openapi/salesforce-experience-cloud-themes-api-openapi.yml, openapi/salesforce-experience-cloud-topics-api-openapi.yml,\n  openapi/salesforce-experience-cloud-versions-api-openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-actions-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-channels-api-openapi.yml\n\
+  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-collections-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-content-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml\n  flows:\n  - flow:\
+  \ authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-content-types-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-describe-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n\
+  \    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-favorites-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-feeds-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-folders-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-knowledge-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-layouts-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n\
+  \  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-limits-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-list-views-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-managed-content-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce\
+  \ OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-media-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-members-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n\
+  - name: oauth2\n  source: openapi/salesforce-experience-cloud-moderation-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-object-info-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source:\
+  \ openapi/salesforce-experience-cloud-publish-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-query-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-records-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-resources-api-openapi.yml\n\
+  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-s-objects-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-search-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n\
+  \    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-templates-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-themes-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-topics-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-experience-cloud-versions-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\nscopes:\n- scope: api\n  description: Access and manage your data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-actions-api-openapi.yml\n  - openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml\n  - openapi/salesforce-experience-cloud-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-collections-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-describe-api-openapi.yml\n  - openapi/salesforce-experience-cloud-favorites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-experience-cloud-folders-api-openapi.yml\n  - openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml\n  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml\n  - openapi/salesforce-experience-cloud-layouts-api-openapi.yml\n  - openapi/salesforce-experience-cloud-limits-api-openapi.yml\n  - openapi/salesforce-experience-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-experience-cloud-managed-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml\n  - openapi/salesforce-experience-cloud-members-api-openapi.yml\n  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-experience-cloud-publish-api-openapi.yml\n  - openapi/salesforce-experience-cloud-query-api-openapi.yml\n  - openapi/salesforce-experience-cloud-records-api-openapi.yml\n  - openapi/salesforce-experience-cloud-resources-api-openapi.yml\n  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml\n  - openapi/salesforce-experience-cloud-search-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-templates-api-openapi.yml\n  - openapi/salesforce-experience-cloud-themes-api-openapi.yml\n  - openapi/salesforce-experience-cloud-topics-api-openapi.yml\n  - openapi/salesforce-experience-cloud-versions-api-openapi.yml\n- scope: chatter_api\n  description: Manage Chatter data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml\n  - openapi/salesforce-experience-cloud-members-api-openapi.yml\n  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-topics-api-openapi.yml\n- scope: content\n  description: Manage CMS content\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml\n  - openapi/salesforce-experience-cloud-folders-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-api-openapi.yml\n- scope: full\n  description: Full access\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-describe-api-openapi.yml\n  - openapi/salesforce-experience-cloud-limits-api-openapi.yml\n  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-publish-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-query-api-openapi.yml\n  - openapi/salesforce-experience-cloud-resources-api-openapi.yml\n  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml\n  - openapi/salesforce-experience-cloud-search-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-themes-api-openapi.yml\n  - openapi/salesforce-experience-cloud-versions-api-openapi.yml\n- scope: web\n  description: Access the web application\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-publish-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-themes-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/salesforce-experience-cloud/scopes/salesforce-experience-cloud-scopes.yml
 summary_line: 5 scopes · authorizationCode
 tags:

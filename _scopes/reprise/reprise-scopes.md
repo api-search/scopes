@@ -11,6 +11,7 @@ method: searched
 name: Reprise Scopes
 name_suffix: OAuth Scopes
 note: 'Reprise publishes no OpenAPI and its RFC 8414 authorization-server metadata does not advertise a scopes_supported array, so there is no machine-readable scope registry to derive from. The one scope Reprise documents by name is read_only. Effective authorization is not scope-carried: every MCP token inherits the authorizing user''s existing Reprise RBAC role, and the MCP boundary can only narrow that, never widen it.'
+oauth_evidence: true
 overview: 'Reprise publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Reprise API on a user''s behalf.
 
 

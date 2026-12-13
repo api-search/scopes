@@ -22,6 +22,7 @@ method: searched
 name: Keller Williams Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Keller Williams publishes 40 OAuth 2.0 scopes via the authorizationCode, implicit, clientCredentials, tokenExchange, and jwtBearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Keller Williams API on a user''s behalf.
 
 

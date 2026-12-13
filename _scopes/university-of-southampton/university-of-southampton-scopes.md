@@ -40,7 +40,8 @@ method: probed
 name: University of Southampton Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Southampton uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Southampton, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -59,7 +60,7 @@ source_yaml: "---\ngenerated: '2026-08-30'\nmethod: probed\nsource: >-\n  Access
   \ is expressed as SAML attribute release policy per registered service provider,\n    negotiated through the Jisc UK Access Management Federation, not as OAuth scopes. The\n    AttributeAuthorityDescriptor exposes SOAP AttributeQuery at\n    https://webauth.soton.ac.uk:8443/idp/profile/SAML2/SOAP/AttributeQuery. An application cannot\n    obtain an assertion or query attributes without first being registered in the federation, so\n    there is no self-service developer path.\n\n- surface: Elsevier Pure tenancy\n  x-operator: tenant\n  model: closed\n  scopes: []\n  detail: >-\n    Public web services return 403. Where Pure's REST API is enabled it is gated by an api-key\n    header, but that is Elsevier's model and it is switched off on this tenancy.\n\n- surface: Figshare tenancy\n  x-operator: tenant\n  model: vendor_managed\n  scopes: []\n  detail: >-\n    Figshare's own OAuth model applies; it is the vendor's authorization surface, not the\n    University's, and no Southampton-specific\
   \ scope set exists.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-southampton/scopes/university-of-southampton-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

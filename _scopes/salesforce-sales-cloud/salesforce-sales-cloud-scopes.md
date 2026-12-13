@@ -265,6 +265,7 @@ method: derived
 name: Salesforce Sales Cloud Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Salesforce Sales Cloud publishes 4 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Salesforce Sales Cloud API on a user''s behalf.
 
 
@@ -281,56 +282,98 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-analytics-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-change-events-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-communities-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-bulk-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-completions-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-composite-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-dashboards-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-connect-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-event-schema-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-graphql-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-platform-events-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-feed-items-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-feeds-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-files-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-groups-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-layouts-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
@@ -339,21 +382,218 @@ schemes:
   - flow: clientCredentials
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-rest-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-limits-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-tooling-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-list-views-api-openapi.yml
 - description: Salesforce OAuth 2.0 authentication
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
-  source: openapi/salesforce-sales-cloud-ui-api-openapi.yml
+  source: openapi/salesforce-sales-cloud-lookups-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-object-info-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-query-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-query-results-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-record-ui-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-records-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-report-instances-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-report-types-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-reports-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-resources-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-run-tests-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-search-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-sobject-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-tabs-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  - flow: clientCredentials
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-themes-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml
+- description: Salesforce OAuth 2.0 authentication
+  flows:
+  - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
+    flow: authorizationCode
+    tokenUrl: https://login.salesforce.com/services/oauth2/token
+  name: oauth2
+  source: openapi/salesforce-sales-cloud-users-api-openapi.yml
 scope_count: 4
 scope_names:
 - api
@@ -382,12 +622,28 @@ slug: salesforce-sales-cloud-scopes
 source_filename: salesforce-sales-cloud-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/salesforce-sales-cloud-analytics-api-openapi.yml, openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml,\n  openapi/salesforce-sales-cloud-bulk-api-openapi.yml, openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml,\n  openapi/salesforce-sales-cloud-composite-api-openapi.yml, openapi/salesforce-sales-cloud-connect-api-openapi.yml,\n  openapi/salesforce-sales-cloud-graphql-api-openapi.yml, openapi/salesforce-sales-cloud-platform-events-api-openapi.yml,\n  openapi/salesforce-sales-cloud-rest-api-openapi.yml, openapi/salesforce-sales-cloud-tooling-api-openapi.yml,\n  openapi/salesforce-sales-cloud-ui-api-openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-analytics-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description:\
-  \ Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-bulk-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n\
-  - name: oauth2\n  source: openapi/salesforce-sales-cloud-composite-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-connect-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-graphql-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-platform-events-api-openapi.yml\n\
-  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-rest-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-tooling-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-ui-api-openapi.yml\n\
-  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\nscopes:\n- scope: api\n  description: Access and manage your Salesforce data\n  flows:\n  - authorizationCode\n  - clientCredentials\n  sources:\n  - openapi/salesforce-sales-cloud-analytics-api-openapi.yml\n  - openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml\n  - openapi/salesforce-sales-cloud-bulk-api-openapi.yml\n  - openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml\n  - openapi/salesforce-sales-cloud-composite-api-openapi.yml\n  - openapi/salesforce-sales-cloud-connect-api-openapi.yml\n  - openapi/salesforce-sales-cloud-graphql-api-openapi.yml\n  - openapi/salesforce-sales-cloud-platform-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-rest-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-api-openapi.yml\n\
-  \  - openapi/salesforce-sales-cloud-ui-api-openapi.yml\n- scope: chatter_api\n  description: Access Chatter data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-connect-api-openapi.yml\n- scope: full\n  description: Full access to your Salesforce data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-rest-api-openapi.yml\n- scope: refresh_token\n  description: Allow refresh token access\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-rest-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/salesforce-sales-cloud-change-events-api-openapi.yml, openapi/salesforce-sales-cloud-communities-api-openapi.yml,\n  openapi/salesforce-sales-cloud-completions-api-openapi.yml, openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml,\n  openapi/salesforce-sales-cloud-dashboards-api-openapi.yml, openapi/salesforce-sales-cloud-event-schema-api-openapi.yml,\n  openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml, openapi/salesforce-sales-cloud-feed-items-api-openapi.yml,\n  openapi/salesforce-sales-cloud-feeds-api-openapi.yml, openapi/salesforce-sales-cloud-files-api-openapi.yml,\n  openapi/salesforce-sales-cloud-groups-api-openapi.yml, openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml,\n  openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml, openapi/salesforce-sales-cloud-layouts-api-openapi.yml,\n  openapi/salesforce-sales-cloud-limits-api-openapi.yml, openapi/salesforce-sales-cloud-list-views-api-openapi.yml,\n\
+  \  openapi/salesforce-sales-cloud-lookups-api-openapi.yml, openapi/salesforce-sales-cloud-object-info-api-openapi.yml,\n  openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml, openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml,\n  openapi/salesforce-sales-cloud-query-api-openapi.yml, openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml,\n  openapi/salesforce-sales-cloud-query-results-api-openapi.yml, openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml,\n  openapi/salesforce-sales-cloud-record-ui-api-openapi.yml, openapi/salesforce-sales-cloud-records-api-openapi.yml,\n  openapi/salesforce-sales-cloud-report-instances-api-openapi.yml, openapi/salesforce-sales-cloud-report-types-api-openapi.yml,\n  openapi/salesforce-sales-cloud-reports-api-openapi.yml, openapi/salesforce-sales-cloud-resources-api-openapi.yml,\n  openapi/salesforce-sales-cloud-run-tests-api-openapi.yml, openapi/salesforce-sales-cloud-search-api-openapi.yml,\n  openapi/salesforce-sales-cloud-sobject-api-openapi.yml,\
+  \ openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml,\n  openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml, openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml,\n  openapi/salesforce-sales-cloud-tabs-api-openapi.yml, openapi/salesforce-sales-cloud-themes-api-openapi.yml,\n  openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml, openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml,\n  openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml, openapi/salesforce-sales-cloud-users-api-openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-change-events-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-communities-api-openapi.yml\n  flows:\n\
+  \  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-completions-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-dashboards-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n  \
+  \  authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-event-schema-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-feed-items-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-feeds-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-files-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-groups-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n\
+  \  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-layouts-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n\
+  - name: oauth2\n  source: openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-list-views-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-lookups-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description:\
+  \ Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-object-info-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl:\
+  \ https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-query-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-query-results-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-record-ui-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-records-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl:\
+  \ https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-report-instances-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-report-types-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-reports-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-resources-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-run-tests-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-search-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n\
+  \    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n \
+  \ description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n\
+  \    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-themes-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce\
+  \ OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n- name: oauth2\n  source: openapi/salesforce-sales-cloud-users-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n  description: Salesforce OAuth 2.0 authentication\n\
+  scopes:\n- scope: api\n  description: Access and manage your Salesforce data\n  flows:\n  - authorizationCode\n  - clientCredentials\n  sources:\n  - openapi/salesforce-sales-cloud-change-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-communities-api-openapi.yml\n  - openapi/salesforce-sales-cloud-completions-api-openapi.yml\n  - openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml\n  - openapi/salesforce-sales-cloud-dashboards-api-openapi.yml\n  - openapi/salesforce-sales-cloud-event-schema-api-openapi.yml\n  - openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-sales-cloud-files-api-openapi.yml\n  - openapi/salesforce-sales-cloud-groups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-layouts-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  - openapi/salesforce-sales-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-sales-cloud-lookups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml\n  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-results-api-openapi.yml\n  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  - openapi/salesforce-sales-cloud-record-ui-api-openapi.yml\n  - openapi/salesforce-sales-cloud-records-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-instances-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-types-api-openapi.yml\n  - openapi/salesforce-sales-cloud-reports-api-openapi.yml\n  - openapi/salesforce-sales-cloud-resources-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-run-tests-api-openapi.yml\n  - openapi/salesforce-sales-cloud-search-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-themes-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml\n  - openapi/salesforce-sales-cloud-users-api-openapi.yml\n- scope: chatter_api\n  description: Access Chatter data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-communities-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-sales-cloud-files-api-openapi.yml\n  - openapi/salesforce-sales-cloud-groups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-users-api-openapi.yml\n- scope: full\n  description: Full access to your Salesforce data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  - openapi/salesforce-sales-cloud-resources-api-openapi.yml\n  - openapi/salesforce-sales-cloud-search-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-themes-api-openapi.yml\n- scope: refresh_token\n  description: Allow refresh token access\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  - openapi/salesforce-sales-cloud-resources-api-openapi.yml\n  - openapi/salesforce-sales-cloud-search-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-themes-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/salesforce-sales-cloud/scopes/salesforce-sales-cloud-scopes.yml
 summary_line: 4 scopes · authorizationCode/clientCredentials
 tags:

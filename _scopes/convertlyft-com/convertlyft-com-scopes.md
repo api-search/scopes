@@ -16,6 +16,7 @@ method: searched
 name: Convertlyft Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes attach to cvl_pat_ personal access tokens and OAuth sign-ins; the OpenAPI declares only http bearer. Docs: holding some but not every listed scope is a 403; a connected app gets reads, plus crawl:run and seo:write only if the person ticks them, never memory:write or changes:write.'
+oauth_evidence: true
 overview: 'Convertlyft publishes 18 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Convertlyft API on a user''s behalf.
 
 

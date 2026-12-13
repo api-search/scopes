@@ -100,6 +100,7 @@ method: searched
 name: Codebase Scopes
 name_suffix: OAuth Scopes
 note: The spec declares no oauth2 securityScheme; scopes are API-key scopes (also granted to OAuth tokens). Names come from the api-keys request schema enum in openapi/_original/codebase-design-openapi.json; descriptions only where /agents or the spec states them. The enum also lists an admin:* value.
+oauth_evidence: true
 overview: 'Codebase publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Codebase API on a user''s behalf.
 
 

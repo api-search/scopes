@@ -102,6 +102,18 @@ api_specs:
   slug: azure-log-analytics-saved-searches-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-saved-searches-api-openapi.yml
+- filename: azure-log-analytics-ingestion-api-openapi.yml
+  format: yaml
+  label: Azure Log Analytics Ingestion API
+  slug: azure-log-analytics-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-ingestion-api-openapi.yml
+- filename: azure-log-analytics-query-api-openapi.yml
+  format: yaml
+  label: Azure Log Analytics Query API
+  slug: azure-log-analytics-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-query-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -114,6 +126,7 @@ method: derived
 name: Azure Log Analytics Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Log Analytics publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Log Analytics API on a user''s behalf.
 
 

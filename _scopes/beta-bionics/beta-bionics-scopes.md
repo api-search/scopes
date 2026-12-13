@@ -11,6 +11,7 @@ method: probed
 name: Beta Bionics Scopes
 name_suffix: OAuth Scopes
 note: Beta Bionics publishes no scope or permission reference — there is no developer program. The only scopes observable are the four standard OIDC scopes advertised by the Amazon Cognito user pool that fronts the Bionic Portal and the iLet / Bionic Circle mobile apps. No custom resource-server scopes are advertised anonymously; any that exist would require authenticated introspection of the Cognito user pool, which is not public.
+oauth_evidence: true
 overview: 'Beta Bionics publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Beta Bionics API on a user''s behalf.
 
 

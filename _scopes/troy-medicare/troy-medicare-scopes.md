@@ -9,6 +9,7 @@ method: probed
 name: Troy Medicare Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Troy Medicare publishes 35 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Troy Medicare API on a user''s behalf.
 
 

@@ -90,6 +90,7 @@ method: derived
 name: DrillerDB Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'DrillerDB publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the DrillerDB API on a user''s behalf.
 
 
@@ -125,8 +126,8 @@ source_yaml_url: https://artifacts.apis.io/drillerdb-com/scopes/drillerdb-com-sc
 summary_line: 1 scope · authorizationCode
 tags:
 - Water Well
-- DrillingSoftware
-- PumpService
+- Drilling Software
+- Pump Service
 - Project Management
 - Software-as-a-Service
 token_bound: false

@@ -18,6 +18,7 @@ method: searched
 name: Mollie Scopes
 name_suffix: OAuth Scopes
 note: 61 scopes. All 42 scopes referenced in the OpenAPI operation security requirements are a subset of the 61 published in Mollie's RFC 8414 authorization-server metadata; the extra 19 cover product areas whose operations are not (yet) in the public OpenAPI — disputes, files, persons, external accounts, pricing rates/segments, shipments, orders and business-account draft transfers.
+oauth_evidence: true
 overview: 'Mollie publishes 61 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Mollie API on a user''s behalf.
 
 

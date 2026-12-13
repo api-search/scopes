@@ -13,14 +13,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: none
-name: registrum-co-uk Scopes
+name: Registrum Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'registrum-co-uk uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Registrum, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: registrum-co-uk
+provider_name: Registrum
 provider_slug: registrum-co-uk
 schemes: []
 scope_count: 0
@@ -38,7 +39,7 @@ source_yaml: 'generated: ''2026-10-31''
 
   '
 source_yaml_url: https://artifacts.apis.io/registrum-co-uk/scopes/registrum-co-uk-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Companies House
 - Financial Data

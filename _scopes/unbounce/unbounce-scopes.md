@@ -55,6 +55,7 @@ method: searched
 name: Unbounce Scopes
 name_suffix: OAuth Scopes
 note: 'Unbounce publishes no scope reference page, because there are no granular scopes to reference. Two independent OAuth surfaces exist and each supports exactly one scope. CORRECTION: an earlier derived pass recorded read/write scopes taken from this repo''s hand-built OpenAPI; Unbounce''s own docs contradict that, and the specs have been corrected to `full`. No scope in this file was inferred.'
+oauth_evidence: true
 overview: 'Unbounce publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unbounce API on a user''s behalf.
 
 

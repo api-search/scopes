@@ -102,6 +102,7 @@ method: probed
 name: Meltwater Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only an apiKey scheme, so nothing scope-shaped is derivable from the specs. The scopes below were read from Meltwater's own live OAuth discovery documents (RFC 9728 protected-resource metadata on api.meltwater.com, RFC 8414 authorization-server metadata on app.meltwater.com), which are already served even though the MCP connecting guide still describes OAuth 2.0 as "planned for later this year".
+oauth_evidence: true
 overview: 'Meltwater publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Meltwater API on a user''s behalf.
 
 

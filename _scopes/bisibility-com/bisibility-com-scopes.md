@@ -150,6 +150,7 @@ method: derived
 name: Bisibility Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Bisibility publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bisibility API on a user''s behalf.
 
 
@@ -191,8 +192,8 @@ summary_line: 2 scopes · authorizationCode
 tags:
 - SEO
 - Open Source
-- KeywordTracking
-- BacklinkMonitoring
+- Keyword Tracking
+- Backlink Monitoring
 - Cloud
 token_bound: false
 token_urls:

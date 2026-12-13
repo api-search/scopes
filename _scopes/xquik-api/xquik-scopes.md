@@ -84,6 +84,54 @@ api_specs:
   slug: xquik-api-support-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-support-api-openapi.yml
+- filename: xquik-api-agent-discovery-api-openapi.yml
+  format: yaml
+  label: Xquik Agent Discovery API
+  slug: xquik-api-agent-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-agent-discovery-api-openapi.yml
+- filename: xquik-api-activity-api-openapi.yml
+  format: yaml
+  label: Xquik Activity API
+  slug: xquik-api-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-activity-api-openapi.yml
+- filename: xquik-api-jobs-api-openapi.yml
+  format: yaml
+  label: Xquik Jobs API
+  slug: xquik-api-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-jobs-api-openapi.yml
+- filename: xquik-api-broadcasts-api-openapi.yml
+  format: yaml
+  label: Xquik Broadcasts API
+  slug: xquik-api-broadcasts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-broadcasts-api-openapi.yml
+- filename: xquik-api-community-notes-api-openapi.yml
+  format: yaml
+  label: Xquik Community Notes API
+  slug: xquik-api-community-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-community-notes-api-openapi.yml
+- filename: xquik-api-spaces-api-openapi.yml
+  format: yaml
+  label: Xquik Spaces API
+  slug: xquik-api-spaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-spaces-api-openapi.yml
+- filename: xquik-api-sports-api-openapi.yml
+  format: yaml
+  label: Xquik Sports API
+  slug: xquik-api-sports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-sports-api-openapi.yml
+- filename: xquik-api-analysis-api-openapi.yml
+  format: yaml
+  label: Xquik Analysis API
+  slug: xquik-api-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-analysis-api-openapi.yml
 - filename: xquik-api-trends-api-openapi.yml
   format: yaml
   label: Xquik Trends API
@@ -132,6 +180,7 @@ method: probed
 name: Xquik Scopes
 name_suffix: OAuth Scopes
 note: One scope, not a granular permission model. An mcp:tools token inherits whatever the underlying account may do; read/write separation is enforced by the credential type (guest paid_reads key vs full account key) rather than by scope. The agent card carried read/write scopes when this repo was first profiled on 2026-08-01; the live card now carries mcp:tools, matching the authorization server.
+oauth_evidence: true
 overview: 'Xquik publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xquik API on a user''s behalf.
 
 
@@ -183,7 +232,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: https://xquik.com
 source_yaml_url: https://artifacts.apis.io/xquik-api/scopes/xquik-scopes.yml
 summary_line: 1 scope · authorizationCode
 tags:
-- social-media-data
+- Social Media Data
 - X / Twitter
 - Social Listening
 - Data Extraction

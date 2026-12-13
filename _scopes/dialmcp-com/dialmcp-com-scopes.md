@@ -9,7 +9,8 @@ method: none
 name: DialMCP Scopes
 name_suffix: OAuth Scopes
 note: The docs state "DialMCP does not use OAuth scopes. The metadata has no scopes_supported, and the consent screen is all-or-nothing." Consent covers placing calls as the verified number and viewing call status, transcripts and recordings.
-overview: 'DialMCP uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for DialMCP, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -39,7 +40,7 @@ source_yaml: 'generated: ''2026-11-05''
 
   '
 source_yaml_url: https://artifacts.apis.io/dialmcp-com/scopes/dialmcp-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - MCP

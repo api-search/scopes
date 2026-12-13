@@ -114,6 +114,7 @@ method: searched
 name: Unqork Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Unqork publishes 1 OAuth 2.0 scope via the clientCredentials and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unqork API on a user''s behalf.
 
 

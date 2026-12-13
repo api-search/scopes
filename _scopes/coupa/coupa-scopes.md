@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: coupa-treasury-api-openapi.yml
+  format: yaml
+  label: Coupa Treasury API
+  slug: coupa-treasury-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coupa/openapi/coupa-treasury-api-openapi.yml
 - filename: coupa-invoices-api-openapi.yml
   format: yaml
   label: Coupa Invoices API
@@ -35,6 +41,7 @@ method: derived
 name: Coupa Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Coupa publishes 8 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupa API on a user''s behalf.
 
 

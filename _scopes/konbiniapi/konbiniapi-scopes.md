@@ -30,6 +30,12 @@ api_specs:
   slug: konbiniapi-linked-in-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/konbiniapi/openapi/konbiniapi-linked-in-api-openapi.yml
+- filename: konbiniapi-youtube-api-openapi.yml
+  format: yaml
+  label: KonbiniAPI YouTube API
+  slug: konbiniapi-youtube-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/konbiniapi/openapi/konbiniapi-youtube-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://docs.konbiniapi.com/reference/mcp/overview
@@ -40,6 +46,7 @@ method: probed
 name: KonbiniAPI Scopes
 name_suffix: OAuth Scopes
 note: These scopes govern the hosted MCP server only. The REST API at api.konbiniapi.com uses a static Bearer API key with NO scopes at all — one key carries the whole surface, all 67 operations, with no way to issue a read-only or platform-restricted credential. The OpenAPI declares no oauth2 securityScheme, so `derive-oauth-scopes.py` correctly found nothing; every scope below was read from live authorization-server metadata instead.
+oauth_evidence: true
 overview: 'KonbiniAPI publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the KonbiniAPI API on a user''s behalf.
 
 

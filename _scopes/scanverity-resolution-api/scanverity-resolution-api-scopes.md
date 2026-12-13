@@ -28,6 +28,7 @@ method: searched
 name: Scanverity Resolution API Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Scanverity Resolution API uses a bearer token bound to 4 scopes when it is issued. This is not OAuth 2.0: there is no authorization server, token endpoint or consent flow. Each scope gates specific operations, and access outside the token''s scopes is denied.
 
 

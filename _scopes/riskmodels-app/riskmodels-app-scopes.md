@@ -106,7 +106,8 @@ method: none
 name: riskmodels-app Scopes
 name_suffix: OAuth Scopes
 note: No OAuth scopes page found; authentication uses bearer token and OAuth2 flows without documented scopes.
-overview: 'riskmodels-app uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for riskmodels-app, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -128,7 +129,7 @@ source_yaml: 'generated: ''2026-10-31''
 
   note: "No OAuth scopes page found; authentication uses bearer token and OAuth2 flows without documented scopes."'
 source_yaml_url: https://artifacts.apis.io/riskmodels-app/scopes/riskmodels-app-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Finance
 - Risk Management

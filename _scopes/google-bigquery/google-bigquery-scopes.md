@@ -96,6 +96,7 @@ method: derived
 name: Google BigQuery Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google BigQuery publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google BigQuery API on a user''s behalf.
 
 

@@ -142,6 +142,7 @@ method: searched
 name: Origin Energy Scopes
 name_suffix: OAuth Scopes
 note: Harvested verbatim from the Kraken authorisation server's OpenID Connect discovery document (HTTP 200, anonymous, 2026-07-27). The Kraken OpenAPI documents declare only apiKey/basic security schemes and no oauth2 flows, so these scopes cannot be derived from the specs — they exist only in the discovery document. Scopes are enforced on the GraphQL and REST surfaces behind the same bearer token. The Consumer Data Right surface uses the separate CDR consent scopes defined by the Data Standards Body, not these.
+oauth_evidence: true
 overview: 'Origin Energy publishes 113 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Origin Energy API on a user''s behalf.
 
 

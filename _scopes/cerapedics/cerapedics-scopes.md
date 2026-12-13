@@ -11,6 +11,7 @@ method: probed
 name: Cerapedics Scopes
 name_suffix: OAuth Scopes
 note: Cerapedics publishes no OpenAPI, so 0-working/derive-oauth-scopes.py had nothing to read. These scopes come from the live RFC 9728 protected-resource metadata and the RFC 8414 authorization-server metadata, which are the provider's own published scope declarations. No scopes-reference documentation page exists.
+oauth_evidence: true
 overview: 'Cerapedics publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cerapedics API on a user''s behalf.
 
 

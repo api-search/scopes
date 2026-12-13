@@ -70,6 +70,7 @@ method: searched
 name: Azupay Scopes
 name_suffix: OAuth Scopes
 note: The REST OpenAPI declares only apiKey security. Docs document OAuth 2.0 client-credentials as an additional server-to-server option; the permitted scope set (oauth2AllowedScopes) is provisioned per client by Azupay and returned by the OAuth 2.0 connection-details endpoint (getClientOAuth2 / enableClientOAuth2) rather than published as a fixed public catalogue.
+oauth_evidence: true
 overview: 'Azupay publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azupay API on a user''s behalf.
 
 

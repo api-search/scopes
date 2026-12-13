@@ -480,6 +480,7 @@ method: searched
 name: Skilljar Scopes
 name_suffix: OAuth Scopes
 note: Scopes harvested from the RFC 8414 OAuth 2.0 Authorization Server Metadata document. Applies to the Skilljar v2 OAuth API (authorization_code + refresh_token, PKCE S256). The v1 API uses HTTP Basic API-key auth and is not scope-gated.
+oauth_evidence: true
 overview: 'Skilljar publishes 89 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Skilljar API on a user''s behalf.
 
 

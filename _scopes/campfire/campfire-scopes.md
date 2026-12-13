@@ -85,6 +85,7 @@ method: searched
 name: Campfire Scopes
 name_suffix: OAuth Scopes
 note: Campfire's OpenAPI declares only the Token (apiKey) scheme, but the API host publishes OAuth 2.0 Authorization Server + OIDC discovery metadata advertising an authorization_code + client_credentials OAuth surface with the three OIDC scopes below. API-token roles (admin / clerk / view-only, set per API user in Settings > API Keys) provide the coarse permission model for Token auth.
+oauth_evidence: true
 overview: 'Campfire publishes 3 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Campfire API on a user''s behalf.
 
 

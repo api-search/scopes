@@ -34,6 +34,7 @@ method: searched
 name: The Ainglish Project Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'The Ainglish Project publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the The Ainglish Project API on a user''s behalf.
 
 
@@ -71,7 +72,7 @@ tags:
 - MCP
 - A2A
 - Webhook
-- Llms.txt
+- llms.txt
 - Agent-Native
 token_bound: false
 token_urls: []

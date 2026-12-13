@@ -24,6 +24,7 @@ method: searched
 name: Simon Data Scopes
 name_suffix: OAuth Scopes
 note: Simon Data publishes no OAuth scope vocabulary. The Audience API uses opaque bearer tokens issued by a Client Solutions Manager, and the Event Ingestion API uses a shared partnerSecret in the payload — neither has a scope surface. The one OAuth authorization server Simon does publish, the MCP metadata document at https://app.simondata.com/.well-known/oauth-authorization-server, omits scopes_supported entirely. Recorded as a real zero, not a gap.
+oauth_evidence: true
 overview: 'Simon Data uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

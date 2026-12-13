@@ -14,6 +14,7 @@ method: probed
 name: Paramark Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from the scopes_supported array of Paramark's own OpenID Connect discovery document and confirmed identical in its OAuth 2.0 Authorization Server Metadata document. These are the four standard OIDC scopes; Paramark advertises no product- or resource-scoped permissions at the authorization server, and publishes no scopes/permissions reference page. Nothing here is inferred — no API-level scope vocabulary was found, and none is invented.
+oauth_evidence: true
 overview: 'Paramark publishes 4 OAuth 2.0 scopes via the authorization_code, client_credentials, refresh_token, and urn:ietf:params:oauth:grant-type:device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Paramark API on a user''s behalf.
 
 

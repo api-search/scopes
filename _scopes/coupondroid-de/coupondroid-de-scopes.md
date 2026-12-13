@@ -42,6 +42,7 @@ method: searched
 name: Coupondroid Deutschland Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply only to the team management MCP server (https://coupondroid.de/mcp). What a token can do is the smaller of its scopes and the role of the person behind it (auth.md).
+oauth_evidence: true
 overview: 'Coupondroid Deutschland publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupondroid Deutschland API on a user''s behalf.
 
 

@@ -89,6 +89,7 @@ method: searched
 name: Starlink Scopes
 name_suffix: OAuth Scopes
 note: 'Starlink''s identity provider is a full OIDC server and publishes scopes_supported anonymously, but the Starlink Public API V2 itself does NOT authorize on OAuth scopes. Service accounts use the client_credentials grant and are authorized by a role-based PERMISSION set assigned in the Starlink account settings page. The OIDC scopes below belong to the interactive user-facing flows on the same issuer; the permission set below is the real authorization surface for the API and is transcribed from the "Required permission:" line on each operation in the OpenAPI. No fabricated scopes: nothing here was invented.'
+oauth_evidence: true
 overview: 'Starlink publishes 5 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Starlink API on a user''s behalf.
 
 

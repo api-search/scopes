@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: shell-accounts-api-openapi.yml
-  format: yaml
-  label: Shell Accounts API
-  slug: shell-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-cards-api-openapi.yml
   format: yaml
   label: Shell Cards API
@@ -60,6 +54,12 @@ api_specs:
   slug: shell-sites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shell/openapi/shell-sites-api-openapi.yml
+- filename: shell-accounts-api-openapi.yml
+  format: yaml
+  label: Shell Accounts API
+  slug: shell-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-transactions-api-openapi.yml
   format: yaml
   label: Shell Transactions API
@@ -77,6 +77,7 @@ method: derived
 name: Shell Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Shell publishes 9 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Shell API on a user''s behalf.
 
 

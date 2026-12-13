@@ -12,6 +12,7 @@ method: probed
 name: Vecna Robotics Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by the scopes_supported array of the live OpenID Connect discovery document on the Vecna Robotics partner portal (Salesforce Experience Cloud). These are the Salesforce platform scope set as exposed on Vecna's org host, not a Vecna-authored scope taxonomy — Vecna Robotics publishes no product API and therefore no product scope reference. Descriptions are the documented meaning of each Salesforce OAuth scope; scope names are recorded verbatim from the discovery document.
+oauth_evidence: true
 overview: 'Vecna Robotics publishes 36 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vecna Robotics API on a user''s behalf.
 
 

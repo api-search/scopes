@@ -66,6 +66,7 @@ method: searched
 name: Microsoft Yammer Scopes
 name_suffix: OAuth Scopes
 note: Legacy Yammer OAuth 2.0 tokens carry no granular scopes (a token grants full access as the authorizing user), and legacy app registrations are restricted as of July 1, 2025. Microsoft now directs developers to Entra applications, where the Yammer API exposes delegated permissions only — no application permissions are supported (https://learn.microsoft.com/en-us/rest/api/yammer/app-registration).
+oauth_evidence: true
 overview: 'Microsoft Yammer publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Yammer API on a user''s behalf.
 
 

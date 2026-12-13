@@ -9,6 +9,7 @@ method: probed
 name: Laurel Scopes
 name_suffix: OAuth Scopes
 note: Scopes are as advertised in scopes_supported of the MCP server's protected-resource metadata (HTTP 200). No scope reference page is published; descriptions are not stated by the provider and are left empty.
+oauth_evidence: true
 overview: 'Laurel publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Laurel API on a user''s behalf.
 
 

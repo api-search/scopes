@@ -546,6 +546,30 @@ api_specs:
   slug: bynder-step-6-or-save-uploaded-file-to-existing-asset-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bynder/openapi/bynder-step-6-or-save-uploaded-file-to-existing-asset-api-openapi.yml
+- filename: bynder-metaproperty-operations-api-openapi.yml
+  format: yaml
+  label: Bynder Metaproperty operations API
+  slug: bynder-metaproperty-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-metaproperty-operations-api-openapi.yml
+- filename: bynder-options-v1-api-openapi.yml
+  format: yaml
+  label: Bynder Options V1 API
+  slug: bynder-options-v1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-options-v1-api-openapi.yml
+- filename: bynder-search-api-openapi.yml
+  format: yaml
+  label: Bynder Search API
+  slug: bynder-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-search-api-openapi.yml
+- filename: bynder-specific-metaproperty-operations-api-openapi.yml
+  format: yaml
+  label: Bynder Specific metaproperty operations API
+  slug: bynder-specific-metaproperty-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-specific-metaproperty-operations-api-openapi.yml
 authorization_urls:
 - https://{your-bynder-domain}/v6/authentication/oauth2/auth
 description: ''
@@ -559,6 +583,7 @@ method: searched
 name: Bynder Scopes
 name_suffix: OAuth Scopes
 note: Bynder publishes its OAuth scope reference as a scope-to-operation table in the Getting Started guide, and exposes a live "Retrieve scopes" endpoint (GET /v6/authentication/oauth2/scopes) that returns the scopes together with the user permissions each one requires. The 29 scopes below are the documented OAuth scopes, read from that table.
+oauth_evidence: true
 overview: 'Bynder publishes 29 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bynder API on a user''s behalf.
 
 

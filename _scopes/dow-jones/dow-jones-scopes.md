@@ -292,6 +292,7 @@ method: searched
 name: Dow Jones Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Dow Jones publishes 7 OAuth 2.0 scopes via the authorizationCode, implicit, password, jwt-bearer, and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dow Jones API on a user''s behalf.
 
 

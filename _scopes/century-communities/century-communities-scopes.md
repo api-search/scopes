@@ -12,6 +12,7 @@ method: probed
 name: Century Communities Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Century Communities publishes 6 OAuth 2.0 scopes via the authorization_code, client_credentials, and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Century Communities API on a user''s behalf.
 
 

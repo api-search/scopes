@@ -10,6 +10,7 @@ method: derived
 name: Elk Scopes
 name_suffix: OAuth Scopes
 note: 'THESE ARE MASTODON''S SCOPES, NOT ELK''S. Elk does not define a permission vocabulary; it requests a fixed, non-configurable set of top-level Mastodon scopes on every sign-in and never asks for less. That is a real finding about Elk''s consent posture: a user signing into Elk cannot grant read-only access, because the client hard-codes write, follow and push alongside read. There is no incremental or per-feature consent.'
+oauth_evidence: true
 overview: 'Elk uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

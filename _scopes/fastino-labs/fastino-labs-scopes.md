@@ -34,6 +34,7 @@ method: searched
 name: Fastino Labs Scopes
 name_suffix: OAuth Scopes
 note: Pioneer delegates OAuth2/OIDC to a Supabase authorization server. The Pioneer REST API is primarily accessed with an X-API-Key (pio_sk_) key; the OAuth path exposes only the standard OIDC scopes below. The OpenAPI itself declares the bearer token as http/bearer (JWT), not an oauth2 scheme, so no resource-level scopes are published beyond these.
+oauth_evidence: true
 overview: 'Fastino Labs publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fastino Labs API on a user''s behalf.
 
 

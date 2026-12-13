@@ -144,6 +144,7 @@ method: searched
 name: Zepto Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zepto publishes 9 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zepto API on a user''s behalf.
 
 

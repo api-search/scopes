@@ -364,6 +364,7 @@ method: probed
 name: Select Medical Holdings Scopes
 name_suffix: OAuth Scopes
 note: 'scopes_supported is read verbatim from the server''s own SMART discovery document (HTTP 200, fetched 2026-08-28). IMPORTANT: this list is the set of NON-FHIR scopes the endpoint advertises. SMART resource scopes (patient/*.read, user/*.read and the v2 patient/Observation.rs form) are NOT enumerated in scopes_supported — Epic grants them per registered application — but the server does declare permission-patient, permission-user, permission-v1 and permission-v2 among its SMART capabilities, which is the machine-readable statement that those scope families are supported. They are recorded below as `enumerated: false` so nothing here asserts a scope string the provider did not publish.'
+oauth_evidence: true
 overview: 'Select Medical Holdings publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Select Medical Holdings API on a user''s behalf.
 
 

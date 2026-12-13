@@ -146,6 +146,7 @@ method: searched
 name: Clear Street Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found no oauth2 securityScheme in either OpenAPI — both specs declare only `BearerAuth` (http/bearer/JWT), which is the token those OAuth flows mint. The OAuth surface below was therefore SEARCHED from the provider's own documentation and from the anonymously-published discovery documents in well-known/, not derived from the specs.
+oauth_evidence: true
 overview: 'Clear Street publishes 5 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clear Street API on a user''s behalf.
 
 

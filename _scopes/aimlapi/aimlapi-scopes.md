@@ -124,7 +124,8 @@ method: searched
 name: AIMLAPI Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'AIMLAPI uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for AIMLAPI, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -143,7 +144,7 @@ source_yaml: "specification: API Commons OAuth Scopes\nspecificationVersion: '0.
   \    money. The API-key scopes below are finer than the OAuth scopes.\napi_key_scopes:\n  applies_to: https://api.aimlapi.com\n  assigned_at: key creation (POST /v1/keys, `scopes` array) or in the dashboard\n  source: https://docs.aimlapi.com/api-references/service-endpoints/api-key-management\n  description: >-\n    \"List of model access scopes assigned to the key. Defines which categories of\n    models can be called using this API key.\" Enumerated in the request and\n    response schemas of the key-management endpoints.\n  scopes:\n  - name: model:chat\n    description: Chat completion models.\n  - name: model:responses\n    description: The Responses-shaped inference surface.\n  - name: model:image\n    description: Image generation and editing models.\n  - name: model:audio\n    description: Audio and music generation models.\n  - name: model:video\n    description: Video generation models.\n  - name: model:embeddings\n    description: Embedding models.\n  - name: model:speech\n\
   \    description: Speech models (text-to-speech and speech-to-text).\n  - name: model:ocr\n    description: OCR models.\n  nullable: true\n  nullable_note: >-\n    The scopes array is declared nullable in both the request and the response\n    schema, so a key created with no scopes is a valid, unrestricted key. Scoping\n    is opt-in.\n  complementary_control:\n    spend_limit:\n      retention:\n      - no_reset\n      - day\n      - week\n      - month\n      threshold: USD\n      note: >-\n        Scopes bound WHAT a key may call; the spend limit bounds HOW MUCH it may\n        cost. Together they are the closest thing AIMLAPI has to an agent\n        sandbox.\n"
 source_yaml_url: https://artifacts.apis.io/aimlapi/scopes/aimlapi-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Artificial Intelligence
 - Machine Learning

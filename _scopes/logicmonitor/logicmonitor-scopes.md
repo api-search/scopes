@@ -358,7 +358,8 @@ method: derived
 name: LogicMonitor Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'LogicMonitor uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for LogicMonitor, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -389,7 +390,7 @@ source_yaml: "specification: API Commons OAuth Scopes\nspecificationVersion: '0.
   \  level: View\n  operation_count: 1\n  examples:\n  - getJobMonitorList\n- permission: Modules -> Access Groups\n  level: Manage (all)\n  operation_count: 1\n  examples:\n  - importDataSource\n- permission: Modules -> Access Groups -> Map and unmap Modules to Access Groups\n  level: Checked\n  operation_count: 1\n  examples:\n  - mapUnMapModuleToAccessGroup\n- permission: Modules -> My Module Toolbox -> All Installed modules\n  level: View\n  operation_count: 1\n  examples:\n  - getAppliesToFunctionById\n- permission: Setting -> Alert settings -> Alert Rules\n  level: View\n  operation_count: 1\n  examples:\n  - getAlertRuleList\n- permission: Settings -> Alert settings -> Alert Rules\n  level: View\n  operation_count: 1\n  examples:\n  - getAlertRuleById\n- permission: Settings -> Integrations\n  level: View\n  operation_count: 1\n  examples:\n  - getIntegrationAuditLogs\n- permission: Users -> Permissions\n  level: View permissions for all pages\n  operation_count: 1\n  examples:\n\
   \  - getOpsNoteList\n- permission: Users -> Permissions\n  level: View permissions on Resources page\n  operation_count: 1\n  examples:\n  - getDeviceEventsourceList\n- permission: Users -> Permissions\n  level: View permissions on Services and Website page\n  operation_count: 1\n  examples:\n  - getWebsiteCheckpointDataById\n- permission: Users -> Permissions -> Websites\n  level: Checked\n  operation_count: 1\n  examples:\n  - getWebsiteGraphData\n- permission: Websites\n  level: Acknowledge\n  operation_count: 1\n  examples:\n  - addAlertNoteById\n"
 source_yaml_url: https://artifacts.apis.io/logicmonitor/scopes/logicmonitor-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - AIOps
 - Monitoring

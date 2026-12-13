@@ -28,6 +28,7 @@ method: searched
 name: Zeroheight Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zeroheight publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zeroheight API on a user''s behalf.
 
 

@@ -70,6 +70,7 @@ method: searched
 name: Clousd Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only http bearer; scopes are documented for API keys, and the MCP OAuth consent offers the matching choice ("See and control" or "Only see").
+oauth_evidence: true
 overview: 'Clousd publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clousd API on a user''s behalf.
 
 

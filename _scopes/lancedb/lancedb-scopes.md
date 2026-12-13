@@ -24,6 +24,18 @@ api_specs:
   slug: lancedb-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lancedb/openapi/lancedb-transaction-api-openapi.yml
+- filename: lancedb-data-api-openapi.yml
+  format: yaml
+  label: LanceDB Data API
+  slug: lancedb-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-data-api-openapi.yml
+- filename: lancedb-tables-api-openapi.yml
+  format: yaml
+  label: LanceDB Tables API
+  slug: lancedb-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-tables-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -35,6 +47,7 @@ method: none
 name: LanceDB Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'LanceDB uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

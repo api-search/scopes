@@ -503,6 +503,7 @@ method: derived
 name: IVANS Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'IVANS publishes 4 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the IVANS API on a user''s behalf.
 
 

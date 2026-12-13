@@ -18,6 +18,7 @@ method: searched
 name: Zoho Campaigns Scopes
 name_suffix: OAuth Scopes
 note: Transcribed verbatim from the Scope table on the Zoho Campaigns access-token developer guide. Zoho Campaigns publishes no OpenAPI, so these scopes could not be derived from a spec; every name below is printed on the docs page. An incorrectly specified scope returns an INVALID_SCOPE error.
+oauth_evidence: true
 overview: 'Zoho Campaigns publishes 15 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoho Campaigns API on a user''s behalf.
 
 

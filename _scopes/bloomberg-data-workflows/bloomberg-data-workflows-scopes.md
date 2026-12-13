@@ -11,6 +11,7 @@ method: probed
 name: Bloomberg Data Workflows Scopes
 name_suffix: OAuth Scopes
 note: No public scopes/permissions reference page exists for any Bloomberg API. This artifact is probed from the live discovery document, not searched from documentation.
+oauth_evidence: true
 overview: 'Bloomberg Data Workflows publishes 3 OAuth 2.0 scopes via the authorization_code and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bloomberg Data Workflows API on a user''s behalf.
 
 

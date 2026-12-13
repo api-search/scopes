@@ -89,6 +89,7 @@ method: derived
 name: CybelAngel Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CybelAngel publishes 10 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CybelAngel API on a user''s behalf.
 
 
@@ -170,14 +171,14 @@ tags:
 - Company
 - Cybersecurity
 - Threat Intelligence
-- external-attack-surface-management
-- data-breach-prevention
+- External Attack Surface Management
+- Data Breach Prevention
 - Credential Intelligence
 - Brand Protection
 - Dark Web Monitoring
 - Digital Risk Protection
 - STIX
-- security-alerts
+- Security Alerts
 - Asset Inventory
 - Audit Logs
 token_bound: false

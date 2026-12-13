@@ -70,6 +70,7 @@ method: searched
 name: Spaceship Scopes
 name_suffix: OAuth Scopes
 note: Spaceship does not use OAuth2. Scopes (permissions) are attached to an API key/secret pair at creation time in the API Manager. The scopes below are the documented permission set.
+oauth_evidence: true
 overview: 'Spaceship publishes 11 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Spaceship API on a user''s behalf.
 
 

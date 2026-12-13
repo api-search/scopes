@@ -9,6 +9,7 @@ method: probed
 name: Databricks Asset Bundles Scopes
 name_suffix: OAuth Scopes
 note: The baseline scope list is read verbatim from the RFC 8414 authorization server metadata document Databricks serves anonymously on the account console host — not from prose. The managed-MCP scopes below are read from the managed MCP documentation and are not present in scopes_supported.
+oauth_evidence: true
 overview: 'Databricks Asset Bundles publishes 9 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Databricks Asset Bundles API on a user''s behalf.
 
 

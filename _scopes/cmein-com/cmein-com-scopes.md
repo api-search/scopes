@@ -9,6 +9,7 @@ method: probed
 name: CMeIn Scopes
 name_suffix: OAuth Scopes
 note: Scope list from the authorization-server and protected-resource metadata (GET, HTTP 200, 2026-11-04). Tool-to-scope mapping is from each tool's own description in the anonymous tools/list (examples/cmein-com-mcp-tools-list.json). photos:write is advertised by the authorization server but not by the MCP resource and no documented tool requires it.
+oauth_evidence: true
 overview: 'CMeIn publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CMeIn API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Express Scripts Holding Scopes
 name_suffix: OAuth Scopes
 note: No scopes/permissions reference page is publicly reachable — the developer portal renders client-side and its content backend answers 403 to anonymous requests. Everything below is read from documents the provider serves anonymously. The one Express Scripts-specific scope in the estate is `esrx.default`; every other scope advertised on the default authorization server is a standard OIDC or Okta scope.
+oauth_evidence: true
 overview: 'Express Scripts Holding publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Express Scripts Holding API on a user''s behalf.
 
 

@@ -28,6 +28,7 @@ method: probed
 name: Archer Daniels Midland Scopes
 name_suffix: OAuth Scopes
 note: 'These scopes are not read from an ADM API product — ADM publishes no developer portal and no API reference. They are read verbatim from the OpenID Connect discovery document ADM''s own www.adm.com host serves (HTTP 200, application/json, 2026-09-04). The issuer is https://www.adm.com/ and the endpoints sit under /api/episerver/connect/, i.e. this is the Optimizely (Episerver) CMS authorization server that fronts adm.com itself. Recorded because it is a real, first-party, machine-readable authorization surface on the company''s domain; NOT because ADM sells API access under these scopes. The three OpenAPI documents in openapi/ are API-Evangelist-authored (x-generated-from: documentation) and declare an apiKey scheme, not OAuth, so nothing here was derived from them.'
+oauth_evidence: true
 overview: 'Archer Daniels Midland publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Archer Daniels Midland API on a user''s behalf.
 
 

@@ -429,6 +429,7 @@ method: searched
 name: Wegalvanize Scopes
 name_suffix: OAuth Scopes
 note: 'The published OpenAPI declares a single http-bearer scheme (bearerFormat: oauth2) with no per-operation scope map, so scopes are not derivable from the spec. These scopes are taken verbatim from the HighBond OpenID Connect discovery document (scopes_supported). HighBond API tokens are user-bound and inherit that user''s HighBond permissions rather than being scoped per token.'
+oauth_evidence: true
 overview: 'Wegalvanize publishes 7 OAuth 2.0 scopes via the authorizationCode, clientCredentials, implicit, refreshToken, and tokenExchange flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Wegalvanize API on a user''s behalf.
 
 

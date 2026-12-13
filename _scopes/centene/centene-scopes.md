@@ -358,7 +358,8 @@ method: probed
 name: Centene Scopes
 name_suffix: OAuth Scopes
 note: Read from Centene's own OpenID Provider Metadata document, served anonymously at partners.centene.com/.well-known/openid-configuration and again from the issuer https://sso.entrykeyid.com. This supersedes the single `resource.READ` scope derivable from the two Provider RTR OpenAPI oauth2 blocks - the discovery document publishes 74 scopes, including the complete SMART on FHIR v2 patient-compartment read family the CMS Patient Access API actually uses. Centene's Patient Access getting-started guide confirms the member authorization flow requests `patient/*.read` and `openid`, and returns a token whose granted scope string is `Patient/*.read launch/patient offline_access`.
-overview: 'Centene uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Centene, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -389,7 +390,7 @@ source_yaml: "generated: '2026-09-07'\nmethod: probed\nsource: https://partners.
   per_api_scopes:\n  note: >-\n    The partner portal's own API catalogue records the scopes and grant types each published API\n    requires. Read anonymously from external-api.my.centene.com/partner-portal/apis.\n  entries:\n    - api: FHIR - Patient Access\n      grant_types: ['Authorization Code (Resource Server)']\n      scopes: ['patient/*.read', openid]\n      audience: patientaccess\n    - api: FHIR - Provider Directory\n      grant_types: []\n      scopes: []\n      authentication: none\n      note: Public and unauthenticated. No scope surface.\n    - api: Provider RTR - FHIR PDEX Directory API (External)\n      grant_types: ['Client Credentials (Service Account)']\n      scopes: [resource.read, openid]\n      audience: prtrdemographic\n    - api: Provider RTR - Demographics API\n      grant_types: ['Client Credentials (Service Account)']\n      scopes: [resource.read]\n      audience: prtrdemographic\n    - api: Provider Carrier Entity Search (PCES) API\n      grant_types: ['Client\
   \ Credentials (Service Account)']\n      scopes: [openid, resource.read]\n      audience: ewsext\n    - api: Product Mapping V2\n      grant_types: ['Authorization Code (Resource Server)', 'Authorization Code + PKCE (SPA)', 'Client Credentials (Service Account)']\n      scopes: [openid]\n      audience: ewsext\n    - api: LWC EDI CORE REAL TIME SERVICE\n      grant_types: ['Client Credentials (Service Account)']\n      scopes: [resource.read, profile, openid]\n      audience: edicorertservice\nderived_from_spec:\n  note: >-\n    Retained from the OpenAPI derivation for traceability. Both Provider RTR specs declare a single\n    clientCredentials flow with one scope.\n  token_url: https://stage.entrykeyid.com/as/token.oauth2\n  scopes:\n    - scope: resource.READ\n      description: read access\n      sources:\n        - openapi/centene-provider-rtr-demographics-openapi.json\n        - openapi/centene-provider-rtr-fhir-pdex-openapi.json\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/centene/scopes/centene-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Healthcare
 - Insurance

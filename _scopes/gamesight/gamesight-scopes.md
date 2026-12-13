@@ -22,7 +22,8 @@ method: probed
 name: Gamesight Scopes
 name_suffix: OAuth Scopes
 note: Gamesight has TWO distinct authorization models and this artifact records both, because neither alone describes the provider. (1) OAuth 2.0 — discovered by probe, not by documentation. The RFC 8414 Authorization Server Metadata served on both api.marketing.gamesight.io and console.gamesight.io declares exactly one supported scope, "mcp", which gates the hosted MCP server at https://console.gamesight.io/mcp. This OAuth surface is undocumented in the public developer docs. (2) API key scopes — the documented model for both REST APIs. These are NOT OAuth scopes; they are permission roles selected at key-creation time in the console, and they are carried by the opaque key in the Authorization header. They are recorded here because they are the real authorization vocabulary a consumer must reason about.
-overview: 'Gamesight uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Gamesight, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -41,7 +42,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: >-\n  https://api
   \     flows: [authorizationCode]\n      resource: https://console.gamesight.io/mcp\n      sources:\n        - well-known/gamesight-oauth-authorization-server.json\n        - well-known/gamesight-oauth-protected-resource-mcp.json\napi_key_scopes:\n  documented: true\n  mechanism: Opaque API key in the Authorization request header; scope is fixed at key creation.\n  docs: https://docs.gamesight.io/docs/api-key-management\n  scopes:\n    - scope: Reporting\n      description: >-\n        Fully permissioned reporting key — marketing analytics reporting, game\n        analytics, user-level reporting, and unattributed goals. Intended for\n        internal use by the game developer/publisher.\n    - scope: Aggregate Reporting\n      description: >-\n        Restricted reporting key scoped to a specific set of teams. No access to\n        game analytics, user-level reporting, or unattributed goals. Intended for\n        external parties such as agencies who need campaign performance only.\n  \
   \  - scope: GDPR\n      description: >-\n        Permits Data Access, Right-to-Forget, and Opt-Out requests for user data.\n    - scope: Audit\n      description: Permits calls to the Audit Log API (/audit_logs).\n    - scope: Event Measurement\n      description: >-\n        Separate in-game/website ingest key, provisioned under Management >\n        In-Game Integration rather than the API Keys settings page. Used only by\n        the Measurement API and the Web SDK.\nx-evidence:\n  - url: https://api.marketing.gamesight.io/.well-known/oauth-authorization-server\n    status: 200\n  - url: https://console.gamesight.io/.well-known/oauth-protected-resource/mcp\n    status: 200\n  - url: https://docs.gamesight.io/reference/authorization\n    status: 200\nchecked: '2026-08-13'\n"
 source_yaml_url: https://artifacts.apis.io/gamesight/scopes/gamesight-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Gaming

@@ -36,6 +36,7 @@ method: probed
 name: Karumi Scopes
 name_suffix: OAuth Scopes
 note: 'Karumi''s OpenAPI declares no oauth2 security scheme — the Public API is API-key only. The OAuth surface belongs to the MCP server, which advertises RFC 9728 protected-resource metadata and delegates to a Supabase Auth authorization server. The scopes below are read verbatim from that authorization server''s RFC 8414 metadata (scopes_supported). They are Supabase''s standard OIDC scope set, NOT Karumi-defined permissions: Karumi publishes no scope or permission reference page. Per-tool authorization is instead enforced two ways — server-side organization scoping ("access is scoped to the organization(s) your account belongs to") and client-side confirmation on the 13 write/destructive tools. That confirmation model is captured in mcp/karumi-mcp.yml, not here.'
+oauth_evidence: true
 overview: 'Karumi publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Karumi API on a user''s behalf.
 
 

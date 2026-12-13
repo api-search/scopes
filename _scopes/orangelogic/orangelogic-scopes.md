@@ -204,12 +204,6 @@ api_specs:
   slug: orangelogic-rotatesecret-22p-v1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/orangelogic/openapi/orangelogic-rotatesecret-22p-v1-api-openapi.yml
-- filename: orangelogic-search-api-openapi.yml
-  format: yaml
-  label: Orange Logic Search API
-  slug: orangelogic-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/orangelogic/openapi/orangelogic-search-api-openapi.yml
 - filename: orangelogic-transaction-api-openapi.yml
   format: yaml
   label: Orange Logic Transaction API
@@ -263,6 +257,7 @@ method: none
 name: Orange Logic Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Orange Logic uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

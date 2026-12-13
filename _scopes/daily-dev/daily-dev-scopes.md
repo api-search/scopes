@@ -94,27 +94,36 @@ method: derived
 name: daily-dev Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'daily-dev uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'daily-dev publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the daily-dev API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: daily-dev
 provider_slug: daily-dev
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 2
+scope_names:
+- read
+- write
+scopes:
+- description: ''
+  flows: []
+  scope: read
+- description: ''
+  flows: []
+  scope: write
 slug: daily-dev-scopes
 source_filename: daily-dev-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-30'\nmethod: derived\nsource: https://api.daily.dev/public/v1/docs/json\nscopes:\n  - read\n  - write\n"
 source_yaml_url: https://artifacts.apis.io/daily-dev/scopes/daily-dev-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 2 scopes
 tags:
 - Company
 - Developer Tools
-- NewsAggregator
+- News Aggregator
 - Artificial Intelligence
 - Community
 token_bound: false

@@ -73,6 +73,7 @@ method: searched
 name: Microsoft Dynamics 365 Sales Scopes
 name_suffix: OAuth Scopes
 note: Dataverse does not publish a granular scope catalogue. There are exactly two token scopes, both resource-relative to the environment URL, and authorization is enforced downstream by the Dataverse security model (security roles, table and column privileges) rather than by scope strings. Anything finer-grained than the two scopes below is a security role, not an OAuth scope — see permission_model.
+oauth_evidence: true
 overview: 'Microsoft Dynamics 365 Sales publishes 2 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Dynamics 365 Sales API on a user''s behalf.
 
 

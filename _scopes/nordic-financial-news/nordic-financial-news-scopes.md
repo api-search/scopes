@@ -100,6 +100,7 @@ method: searched
 name: Nordic Financial News Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply to API keys and to MCP OAuth connections; all scopes are enabled by default.
+oauth_evidence: true
 overview: 'Nordic Financial News publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nordic Financial News API on a user''s behalf.
 
 

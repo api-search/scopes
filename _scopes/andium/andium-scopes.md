@@ -11,6 +11,7 @@ method: probed
 name: Andium Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Andium publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Andium API on a user''s behalf.
 
 

@@ -94,6 +94,7 @@ method: searched
 name: Dealogic Scopes
 name_suffix: OAuth Scopes
 note: Every harvested spec declares oauth2 with an EMPTY scopes map, so nothing is derivable from the contracts. The scopes below are the authorization server's own scopes_supported list, read from the OIDC discovery document. Dealogic publishes no per-product scope reference page; entitlement to a given dataset is granted on the licence, not by a scope string.
+oauth_evidence: true
 overview: 'Dealogic publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dealogic API on a user''s behalf.
 
 

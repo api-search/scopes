@@ -9,6 +9,7 @@ method: probed
 name: CodeMouse Scopes
 name_suffix: OAuth Scopes
 note: Scope names are the scopes_supported values in the published authorization-server metadata (HTTP 200, 2026-11-04). The docs publish no scope reference and describe the connector only as able to "read data for accounts where you are a member or owner"; no scope descriptions are documented, so none are invented here.
+oauth_evidence: true
 overview: 'CodeMouse publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CodeMouse API on a user''s behalf.
 
 

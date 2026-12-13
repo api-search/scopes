@@ -318,6 +318,24 @@ api_specs:
   slug: github-enterprise-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-teams-api-openapi.yml
+- filename: github-enterprise-organizations-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Organizations API
+  slug: github-enterprise-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-organizations-api-openapi.yml
+- filename: github-enterprise-pull-requests-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Pull Requests API
+  slug: github-enterprise-pull-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-pull-requests-api-openapi.yml
+- filename: github-enterprise-repositories-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Repositories API
+  slug: github-enterprise-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-repositories-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://docs.github.com/en/enterprise-cloud@latest/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps
@@ -328,6 +346,7 @@ method: searched
 name: GitHub Enterprise Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'GitHub Enterprise publishes 20 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the GitHub Enterprise API on a user''s behalf.
 
 

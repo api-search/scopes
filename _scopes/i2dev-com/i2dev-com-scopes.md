@@ -9,6 +9,7 @@ method: searched
 name: i2dev-com Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'i2dev-com publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the i2dev-com API on a user''s behalf.
 
 

@@ -66,6 +66,7 @@ method: searched
 name: Microsoft OneNote Scopes
 name_suffix: OAuth Scopes
 note: The Notes OpenAPI declares the azureaadv2 OAuth2 scheme with an empty scopes map; the permissions below are the Notes.* permissions documented in the Microsoft Graph permissions reference.
+oauth_evidence: true
 overview: 'Microsoft OneNote publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft OneNote API on a user''s behalf.
 
 

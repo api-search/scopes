@@ -12,6 +12,7 @@ method: probed
 name: Apstal Scopes
 name_suffix: OAuth Scopes
 note: 'Apstal publishes no OpenAPI, so derive-oauth-scopes.py has no spec to read. The scope list below is taken from the provider''s live RFC 8414 authorization-server metadata and its RFC 9728 protected-resource metadata, cross-checked against auth.md. Apstal publishes NO per-scope descriptions and NO scope-to-permission mapping; the descriptions below are the provider''s own wording from auth.md ("Scopes: read, write, admin") and nothing more has been inferred.'
+oauth_evidence: true
 overview: 'Apstal publishes 3 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apstal API on a user''s behalf.
 
 
@@ -65,7 +66,7 @@ tags:
 - MCP
 - Agent-Native
 - Cookieless
-- Llms.txt
+- llms.txt
 - BigQuery
 - GDPR
 - A2A

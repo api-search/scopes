@@ -43,6 +43,7 @@ method: searched
 name: Athelas Scopes
 name_suffix: OAuth Scopes
 note: SMART on FHIR v2 granular scopes. All resource scopes use the .rs (read-search) action. Advertised in the server's /.well-known/smart-configuration document.
+oauth_evidence: true
 overview: 'Athelas publishes 31 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Athelas API on a user''s behalf.
 
 

@@ -180,6 +180,7 @@ method: probed
 name: Postiz Scopes
 name_suffix: OAuth Scopes
 note: 'The Postiz OpenAPI documents apiKey auth only and declares no oauth2 securityScheme, so derive-oauth-scopes.py found nothing. Postiz nevertheless runs a real OAuth 2.0 authorization-code flow, and its MCP resource publishes RFC 8414 and RFC 9728 discovery documents that name the scopes. Those two documents — fetched live and saved verbatim under well-known/ — are the authoritative scope source, not the spec. The Public API OAuth docs page describes the same flow for third-party apps but does not document a scope parameter: consent is app-wide, tokens are prefixed pos_ and do not expire, and users revoke them from Settings > Approved Apps.'
+oauth_evidence: true
 overview: 'Postiz publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Postiz API on a user''s behalf.
 
 

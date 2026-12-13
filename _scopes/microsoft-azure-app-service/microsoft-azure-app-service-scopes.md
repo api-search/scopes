@@ -156,6 +156,7 @@ method: derived
 name: Microsoft Azure App Service Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure App Service publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure App Service API on a user''s behalf.
 
 

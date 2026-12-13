@@ -250,6 +250,7 @@ method: derived
 name: GSMA Scopes
 name_suffix: OAuth Scopes
 note: 'Every Open Gateway specification declares a single openIdConnect security scheme named ''openId'' and attaches CAMARA scopes per operation, so the scopes are not listed in a flows map and 0-working/derive-oauth-scopes.py (which reads oauth2 flows) returns nothing for this provider. The 30 scopes below were derived from the per-operation security requirements. The GSMA issues no tokens and publishes no scope reference page of its own: the authorization server is always the operator''s, and the openIdConnectUrl in every published spec is the CAMARA placeholder https://example.com/.well-known/openid-configuration. Scope naming follows the CAMARA convention <api-name>:[<resource>:]<action>.'
+oauth_evidence: true
 overview: 'GSMA publishes 30 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the GSMA API on a user''s behalf.
 
 

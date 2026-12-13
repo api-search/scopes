@@ -28,6 +28,7 @@ method: searched
 name: Unico Scopes
 name_suffix: OAuth Scopes
 note: 'Unico runs OAuth2 with the RFC 7523 JWT-bearer grant, but it does NOT publish a scope catalogue. The documented assertion carries a single wildcard scope claim, and authorization is expressed through the provisioned APIKEY (which capabilities the tenant''s key enables) rather than through per-endpoint scopes. This is an honest record of that design, not a gap in our search: the Authentication page states the scope value verbatim and no permissions/scopes reference page exists anywhere in the developer.unico.io sitemap (184 URLs walked, 2026-09-02).'
+oauth_evidence: true
 overview: 'Unico publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unico API on a user''s behalf.
 
 

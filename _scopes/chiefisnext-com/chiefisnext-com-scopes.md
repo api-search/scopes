@@ -9,6 +9,7 @@ method: probed
 name: Chief Scopes
 name_suffix: OAuth Scopes
 note: Scope names are read from the scopes_supported array of the protected-resource and authorization-server metadata (both HTTP 200). The docs do not publish a per-scope reference; descriptions are left out rather than invented. The docs state a new MCP connection "can read and propose; it cannot approve or start work, change billing or settings, or show your code."
+oauth_evidence: true
 overview: 'Chief publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chief API on a user''s behalf.
 
 

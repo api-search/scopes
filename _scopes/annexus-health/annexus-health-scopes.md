@@ -9,6 +9,7 @@ method: searched
 name: Annexus Health Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the AssistPoint production authorization server advertises in its anonymous OpenID Connect discovery document. They are the standard OIDC profile set — no AssistPoint or AP Connect resource-level scopes are published. Any partner-facing API scopes are issued privately as part of an AP Connect integration agreement and were not fabricated here.
+oauth_evidence: true
 overview: 'Annexus Health publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Annexus Health API on a user''s behalf.
 
 

@@ -54,6 +54,7 @@ method: searched
 name: Zillapi Scopes
 name_suffix: OAuth Scopes
 note: Not derivable from the OpenAPI — openapi/zillapi-openapi-original.json declares only the `bearerAuth` http scheme. The OAuth 2.1 surface and its single scope are published in the RFC 8414 authorization server metadata and the RFC 9728 protected resource metadata, both harvested to well-known/.
+oauth_evidence: true
 overview: 'Zillapi publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zillapi API on a user''s behalf.
 
 

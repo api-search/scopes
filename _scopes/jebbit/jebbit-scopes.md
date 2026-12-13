@@ -70,6 +70,7 @@ method: searched
 name: Jebbit Scopes
 name_suffix: OAuth Scopes
 note: Tokens are minted by an Auth0 tenant (auth.jebbit.com) via the OAuth 2.0 client_credentials grant with audience "public-api". The OpenAPI models the bearer scheme as http/bearer but declares read/write/delete scopes; the docs token example returns finer-grained resource scopes.
+oauth_evidence: true
 overview: 'Jebbit publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jebbit API on a user''s behalf.
 
 

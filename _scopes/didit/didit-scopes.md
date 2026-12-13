@@ -173,6 +173,7 @@ method: searched
 name: Didit Scopes
 name_suffix: OAuth Scopes
 note: 'The verification REST API authenticates with an x-api-key header (no OAuth scopes). OAuth 2.1 applies to the Business Console / Management surface and the hosted MCP server, whose authorization-server metadata advertises these scopes. Flow: authorization_code + refresh_token, PKCE S256, public clients.'
+oauth_evidence: true
 overview: 'Didit publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Didit API on a user''s behalf.
 
 

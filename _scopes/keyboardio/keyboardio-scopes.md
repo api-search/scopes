@@ -11,6 +11,7 @@ method: searched
 name: Keyboardio Scopes
 name_suffix: OAuth Scopes
 note: OAuth scopes advertised by the Shopify Customer Accounts OpenID Connect discovery document served on keyboard.io. These are Shopify Customer Account API scopes, not scopes on a first-party Keyboardio API.
+oauth_evidence: true
 overview: 'Keyboardio publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Keyboardio API on a user''s behalf.
 
 

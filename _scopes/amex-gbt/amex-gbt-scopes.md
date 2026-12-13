@@ -12,12 +12,6 @@ api_specs:
   slug: amex-gbt-approval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-approval-api-openapi.yml
-- filename: amex-gbt-availability-probes-controller-api-openapi.yml
-  format: yaml
-  label: American Express Global Business Travel Availability Probes Controller API
-  slug: amex-gbt-availability-probes-controller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-availability-probes-controller-api-openapi.yml
 - filename: amex-gbt-bookings-v1-api-openapi.yml
   format: yaml
   label: American Express Global Business Travel bookings v1 API
@@ -72,12 +66,6 @@ api_specs:
   slug: amex-gbt-expense-spi-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-expense-spi-api-openapi.yml
-- filename: amex-gbt-gdpr-controller-api-openapi.yml
-  format: yaml
-  label: American Express Global Business Travel Gdpr Controller API
-  slug: amex-gbt-gdpr-controller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-gdpr-controller-api-openapi.yml
 - filename: amex-gbt-pos-iata-controller-api-openapi.yml
   format: yaml
   label: American Express Global Business Travel Pos Iata Controller API
@@ -150,6 +138,18 @@ api_specs:
   slug: amex-gbt-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-validation-api-openapi.yml
+- filename: amex-gbt-availability-probes-controller-api-openapi.yml
+  format: yaml
+  label: American Express Global Business Travel Availability Probes Controller API
+  slug: amex-gbt-availability-probes-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-availability-probes-controller-api-openapi.yml
+- filename: amex-gbt-gdpr-controller-api-openapi.yml
+  format: yaml
+  label: American Express Global Business Travel Gdpr Controller API
+  slug: amex-gbt-gdpr-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amex-gbt/openapi/amex-gbt-gdpr-controller-api-openapi.yml
 - filename: amex-gbt-version-controller-api-openapi.yml
   format: yaml
   label: American Express Global Business Travel Version Controller API
@@ -167,6 +167,7 @@ method: none
 name: American Express Global Business Travel Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'American Express Global Business Travel uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

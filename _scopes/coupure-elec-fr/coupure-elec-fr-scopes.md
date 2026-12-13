@@ -9,6 +9,7 @@ method: searched
 name: Coupure-Elec.fr Scopes
 name_suffix: OAuth Scopes
 note: These are partner-key scopes, not OAuth scopes. "Toutes les clés ont le scope read . Le scope report est activé au cas par cas."
+oauth_evidence: true
 overview: 'Coupure-Elec.fr publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupure-Elec.fr API on a user''s behalf.
 
 

@@ -29,6 +29,7 @@ method: searched
 name: Salesforce Marketing Cloud Scopes
 name_suffix: OAuth Scopes
 note: Marketing Cloud Engagement scopes are assigned to an installed package's API integration in Setup (not requested freely at authorization time); the token is limited to the scopes selected for that integration. Categories and access levels are described at https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/data-access-permissions.html.
+oauth_evidence: true
 overview: 'Salesforce Marketing Cloud publishes 42 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Salesforce Marketing Cloud API on a user''s behalf.
 
 

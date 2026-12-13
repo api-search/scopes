@@ -196,7 +196,8 @@ method: searched
 name: Nokia Scopes
 name_suffix: OAuth Scopes
 note: 'The RapidAPI contract declares only an apiKey scheme, so no oauth2 scopes could be derived from it (derive-oauth-scopes.py: 0). These scopes are the consent and authorization scopes the docs publish for the NaC Authorization Server (CIBA / Authorization Code flows) and the Consent & Authorization form. Purpose may be prefixed per W3C DPV, e.g. "dpv:FraudPreventionAndDetection number-verification:verify".'
-overview: 'Nokia uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Nokia, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -217,7 +218,7 @@ source_yaml: "generated: '2026-11-04'\nmethod: searched\nsource: https://network
   \ kyc-fill-in:address\n    description: Requests complete address information for the user, including street and postal details.\n    group: KYC Fill-in\n  - id: kyc-fill-in:region\n    description: Requests region or prefecture (province/state) information for the user's address.\n    group: KYC Fill-in\n  - id: kyc-fill-in:locality\n    description: Requests locality (city/town) information for the user's address.\n    group: KYC Fill-in\n  - id: kyc-fill-in:country\n    description: Requests country code (ISO 3166-1 alpha-2 format) associated with the user's address.\n    group: KYC Fill-in\n  - id: kyc-fill-in:birthdate\n    description: Requests birthdate information of the customer, in ISO 8601 date format.\n    group: KYC Fill-in\n  - id: kyc-fill-in:email\n    description: Requests email address associated with the customer stored on Operator's system.\n    group: KYC Fill-in\n  - id: kyc-fill-in:gender\n    description: Requests gender (Male/Female/Other) of the customer from\
   \ Operator's system records.\n    group: KYC Fill-in\n  - id: kyc-fill-in:nationality\n    description: Requests nationality (ISO 3166-1 alpha-2 code) associated with the user's ID document(s)\n    group: KYC Fill-in\n  - id: other\n    description: Refer to other desired scopes, which are not listed here\n    group: Other\n"
 source_yaml_url: https://artifacts.apis.io/nokia-corp/scopes/nokia-corp-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Telecommunications
 - 5G
@@ -231,7 +232,7 @@ tags:
 - Service Router
 - SR OS
 - SR Linux
-- WaveSuite
+- Wave Suite
 - NSP
 - Network Services Platform
 - Network as Code

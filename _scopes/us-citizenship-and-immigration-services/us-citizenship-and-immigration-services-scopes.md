@@ -23,6 +23,7 @@ method: derived
 name: US Citizenship and Immigration Services Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'US Citizenship and Immigration Services publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the US Citizenship and Immigration Services API on a user''s behalf.
 
 

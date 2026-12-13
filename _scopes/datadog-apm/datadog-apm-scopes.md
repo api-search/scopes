@@ -54,6 +54,7 @@ method: derived
 name: Datadog APM Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Datadog APM publishes 96 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Datadog APM API on a user''s behalf.
 
 

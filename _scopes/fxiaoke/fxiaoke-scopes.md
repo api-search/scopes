@@ -11,7 +11,8 @@ method: searched
 name: Fxiaoke Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Fxiaoke uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Fxiaoke, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -30,7 +31,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: https://open.fx
   \ no scope string; it discovers its limits by being denied at call time.\n  denial_codes:\n  - {code: 15003, meaning: APP没有访问权限 — app lacks access permission}\n  - {code: 20014, meaning: 应用没有获取该员工的数据的权限 — no permission for this employee's data}\n  - {code: 20020, meaning: 应用没有获取该企业的数据的权限 — no permission for this enterprise's data}\n  - {code: 20021, meaning: app is disabled for this enterprise}\n  - {code: 20022, meaning: 企业没有对该app授权 — the enterprise has not authorized this app}\n  - {code: 20023, meaning: APP没有访问department的权限 — no permission to access this department}\n  consequence: >-\n    An agent or integrator cannot determine, before calling, what an app is permitted to\n    do. There is no introspection endpoint, no granted-permission list in the token\n    response, and no scope registry — permission boundaries are discovered only through\n    runtime denials returned as HTTP 200 with a non-zero errorCode.\n\nscopes: []\n\nref:\n  authentication: authentication/fxiaoke-authentication.yml\n\
   \  errors: errors/fxiaoke-problem-types.yml\n"
 source_yaml_url: https://artifacts.apis.io/fxiaoke/scopes/fxiaoke-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Enterprise

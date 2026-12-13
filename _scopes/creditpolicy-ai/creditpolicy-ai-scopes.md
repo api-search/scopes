@@ -9,6 +9,7 @@ method: probed
 name: CreditPolicy.ai Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as advertised by the authorization server named in https://creditpolicy.ai/.well-known/oauth-protected-resource. These are generic Supabase Auth / OIDC scopes; no CreditPolicy-specific permission scopes are published, and the PRM lists no scopes_supported.
+oauth_evidence: true
 overview: 'CreditPolicy.ai publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CreditPolicy.ai API on a user''s behalf.
 
 

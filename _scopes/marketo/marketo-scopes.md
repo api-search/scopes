@@ -280,6 +280,7 @@ method: searched
 name: Marketo Scopes
 name_suffix: OAuth Scopes
 note: Marketo Engage has NO OAuth scope vocabulary. Its OAuth 2.0 client-credentials flow takes no `scope` request parameter, and the `scope` member of the token response carries the API-Only user's email address, not a permission grant. Authorization is instead expressed as role permissions under the "Access API" tree, assigned to the API-Only user that owns the LaunchPoint Custom Service the credentials belong to. This file records that permission vocabulary in the scopes/ slot because it is the artifact an agent needs in order to know what a given credential may do. 0-working/derive-oauth-scopes.py returns zero for this provider because Adobe's published specs declare no securitySchemes at all.
+oauth_evidence: true
 overview: 'Marketo publishes 24 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Marketo API on a user''s behalf.
 
 

@@ -10,6 +10,7 @@ method: probed
 name: Securian Financial Group Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported read verbatim from Securian's published OpenID Connect discovery document. There is no public scopes/permissions reference page to enrich these with — the descriptions below for the four standard OIDC scopes are the OpenID Connect Core 1.0 definitions; the two non-standard scopes (edit, admin) are advertised by the server with no published description, and are recorded here without one rather than guessed at.
+oauth_evidence: true
 overview: 'Securian Financial Group publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Securian Financial Group API on a user''s behalf.
 
 

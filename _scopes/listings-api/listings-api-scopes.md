@@ -64,6 +64,7 @@ method: probed
 name: Listings API Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Listings API publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Listings API API on a user''s behalf.
 
 
@@ -97,7 +98,7 @@ tags:
 - Reviews
 - Google Business Profile
 - Analytics
-- citation-management
+- Citation Management
 - Local Marketing
 - Social publishing
 - MCP

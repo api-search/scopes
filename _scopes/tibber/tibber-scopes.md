@@ -36,6 +36,7 @@ method: derived
 name: Tibber Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Tibber publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tibber API on a user''s behalf.
 
 
@@ -124,10 +125,10 @@ tags:
 - Energy
 - Smart Home
 - Smart Meter
-- ElectricityPricing
+- Electricity Pricing
 - EV Charging
-- HeatPump
-- SolarInverter
+- Heat Pump
+- Solar Inverter
 - Home Battery
 - GraphQL
 - OAuth

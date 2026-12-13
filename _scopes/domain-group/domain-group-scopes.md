@@ -199,6 +199,7 @@ method: searched
 name: Domain Group Scopes
 name_suffix: OAuth Scopes
 note: Domain publishes no single scopes-reference page; each API package's documentation names the scope(s) it requires. The 25 scopes below come from the oauth2 flows in the three OpenAPI documents and from the per-operation security requirements; descriptions, api_package mapping and tag/operation usage were reconciled against the package documentation at https://developer.domain.com.au/docs/latest/apis. The scopes_supported array in the OIDC discovery document is the Domain identity platform's internal scope set (roles, address, offline_access, Domain product scopes) and is NOT the public API scope set.
+oauth_evidence: true
 overview: 'Domain Group publishes 25 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Domain Group API on a user''s behalf.
 
 

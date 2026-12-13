@@ -9,6 +9,7 @@ method: probed
 name: Acelab Scopes
 name_suffix: OAuth Scopes
 note: 'The only OAuth scope Acelab publishes anywhere is the single scope advertised by the authorization server backing the documentation MCP server on docs.acelabusa.com. There is no scope or permissions reference page for the Acelab product API — that API answers WWW-Authenticate: Bearer with no published authorization model at all. This file deliberately records one scope rather than inventing a product-API scope surface.'
+oauth_evidence: true
 overview: 'Acelab publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Acelab API on a user''s behalf.
 
 

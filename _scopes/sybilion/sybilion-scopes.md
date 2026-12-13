@@ -66,6 +66,7 @@ method: probed
 name: Sybilion Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no oauth2 security scheme — the REST API is bearer-key only, and derive-oauth-scopes.py correctly found zero. The OAuth surface belongs entirely to the MCP server, and its scopes were read from the live RFC 8414 authorization-server metadata document, not from the docs (the docs never name a scope at all). These are the four standard OIDC/OAuth scopes; there are NO Sybilion-specific resource scopes, so the token is not least-privilege — an approved MCP client can reach every tool the connector exposes, including the two billed write tools (submit_forecast, get_alerts). Consent is per-connection, not per-capability.
+oauth_evidence: true
 overview: 'Sybilion publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sybilion API on a user''s behalf.
 
 

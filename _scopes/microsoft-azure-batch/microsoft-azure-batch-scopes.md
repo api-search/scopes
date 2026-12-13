@@ -109,6 +109,7 @@ method: searched
 name: Microsoft Azure Batch Scopes
 name_suffix: OAuth Scopes
 note: Azure Batch does NOT publish a granular OAuth scope surface. Both planes declare a single coarse scope and then delegate real authorization to Azure RBAC role assignments on the Batch account resource. An agent asking "which scope do I need for Jobs_DeleteJob" has no scope-level answer here — the answer is a role assignment. Recorded honestly rather than fabricating a per-operation scope map.
+oauth_evidence: true
 overview: 'Microsoft Azure Batch publishes 2 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Batch API on a user''s behalf.
 
 

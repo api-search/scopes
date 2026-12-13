@@ -42,6 +42,18 @@ api_specs:
   slug: microsoft-azure-policy-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-subscriptions-api-openapi.yml
+- filename: microsoft-azure-policy-operations-api-openapi.yml
+  format: yaml
+  label: Azure Policy Operations API
+  slug: microsoft-azure-policy-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-operations-api-openapi.yml
+- filename: microsoft-azure-policy-policy-definitions-api-openapi.yml
+  format: yaml
+  label: Azure Policy Policy Definitions API
+  slug: microsoft-azure-policy-policy-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-policy-definitions-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -54,6 +66,7 @@ method: derived
 name: Azure Policy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Policy publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Policy API on a user''s behalf.
 
 

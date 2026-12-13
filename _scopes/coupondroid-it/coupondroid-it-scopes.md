@@ -42,6 +42,7 @@ method: searched
 name: Coupondroid Italia Scopes
 name_suffix: OAuth Scopes
 note: Scopes read, write and delete per auth.md; what a token can do is the smaller of its scopes and the role of the person behind it.
+oauth_evidence: true
 overview: 'Coupondroid Italia publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupondroid Italia API on a user''s behalf.
 
 

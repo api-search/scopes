@@ -12,6 +12,7 @@ method: probed
 name: Employee Navigator Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Employee Navigator publishes 66 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Employee Navigator API on a user''s behalf.
 
 

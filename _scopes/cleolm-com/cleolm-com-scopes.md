@@ -18,6 +18,7 @@ method: searched
 name: CleoLM Scopes
 name_suffix: OAuth Scopes
 note: API keys are not OAuth-scoped by name, but the docs state keys "can be scoped to exclude ingest" (Allow ingest checkbox on /developers), mirroring the cleolm.ingest scope.
+oauth_evidence: true
 overview: 'CleoLM publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CleoLM API on a user''s behalf.
 
 

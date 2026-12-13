@@ -17,6 +17,7 @@ method: searched
 name: Adobe Experience Manager Scopes
 name_suffix: OAuth Scopes
 note: AEM as a Cloud Service uses Adobe IMS OAuth Server-to-Server (client_credentials) tokens; Adobe documents a fixed set of IMS scopes for AEM API access rather than granular per-endpoint scopes, with the scopes available to a credential shown in the Adobe Developer Console project.
+oauth_evidence: true
 overview: 'Adobe Experience Manager publishes 6 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Experience Manager API on a user''s behalf.
 
 

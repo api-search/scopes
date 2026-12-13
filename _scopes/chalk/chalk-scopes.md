@@ -12,6 +12,7 @@ method: searched
 name: Chalk Scopes
 name_suffix: OAuth Scopes
 note: Programmatic feature access via client_credentials does not use a documented scope surface; fine-grained control is enforced through service-token RBAC tags (see authentication/chalk-authentication.yml), not OAuth scopes. The scopes above are the published OAuth/MCP scopes.
+oauth_evidence: true
 overview: 'Chalk publishes 3 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chalk API on a user''s behalf.
 
 
@@ -66,7 +67,7 @@ tags:
 - Real-Time Data
 - LLM
 - Agents
-- Feature Engineering
+- Feature-Engineering
 token_bound: false
 token_urls:
 - https://api.chalk.ai/v1/oauth/token

@@ -47,6 +47,7 @@ method: derived
 name: Octopus Deploy Scopes
 name_suffix: OAuth Scopes
 note: Octopus Deploy does not use OAuth scopes; the OIDC client_credentials exchange only validates a service account identity, and API access is authorized by the service account's team and role permissions (or an API key) per https://octopus.com/docs/octopus-rest-api/openid-connect.
+oauth_evidence: true
 overview: 'Octopus Deploy publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Octopus Deploy API on a user''s behalf.
 
 

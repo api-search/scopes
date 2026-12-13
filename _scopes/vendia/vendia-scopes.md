@@ -12,6 +12,7 @@ method: searched
 name: Vendia Scopes
 name_suffix: OAuth Scopes
 note: Vendia's OAuth authorization server advertises only the three standard OIDC scopes. Authorization for data access is NOT carried in OAuth scopes — it is carried in Vendia's own RBAC permission model, which is bound to the credential's assigned role and evaluated per project and workspace. Both layers are recorded here because an agent integrating with the MCP Gateway must satisfy the permission layer, not the scope layer. Only permissions Vendia names explicitly in its public docs are listed.
+oauth_evidence: true
 overview: 'Vendia publishes 3 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vendia API on a user''s behalf.
 
 

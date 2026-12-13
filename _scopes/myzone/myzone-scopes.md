@@ -67,6 +67,7 @@ method: derived
 name: Myzone Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Myzone publishes 15 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Myzone API on a user''s behalf.
 
 
@@ -189,7 +190,7 @@ source_yaml_url: https://artifacts.apis.io/myzone/scopes/myzone-scopes.yml
 summary_line: 15 scopes · clientCredentials/authorizationCode
 tags:
 - Fitness
-- MotivationTechnology
+- Motivation Technology
 - Wearables
 - Gym Management
 - Software-as-a-Service

@@ -9,6 +9,7 @@ method: probed
 name: Creadal Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported read from RFC 8414 and RFC 9728 metadata (both HTTP 200). Descriptions paraphrase the MCP page, which states the assistant "cannot delete anything".
+oauth_evidence: true
 overview: 'Creadal publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Creadal API on a user''s behalf.
 
 

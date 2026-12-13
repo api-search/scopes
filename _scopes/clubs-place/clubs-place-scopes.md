@@ -9,6 +9,7 @@ method: probed
 name: CLUBS Scopes
 name_suffix: OAuth Scopes
 note: The same three scopes are advertised for both https://clubs.place/api/mcp and https://clubs.place/api/nippo/mcp. CLUBS publishes no scopes reference page.
+oauth_evidence: true
 overview: 'CLUBS publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CLUBS API on a user''s behalf.
 
 

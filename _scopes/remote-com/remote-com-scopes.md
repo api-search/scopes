@@ -254,6 +254,7 @@ method: searched
 name: Remote Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Remote publishes 74 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Remote API on a user''s behalf.
 
 

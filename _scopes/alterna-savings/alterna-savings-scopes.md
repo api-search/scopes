@@ -9,6 +9,7 @@ method: searched
 name: Alterna Savings Scopes
 name_suffix: OAuth Scopes
 note: OAuth2/OIDC scopes advertised by the Umbraco CMS Delivery API member-security authorization server (website member login). These are the standard OIDC baseline scopes, not banking/data-access scopes — Alterna exposes no first-party banking API and documents no data-sharing scopes.
+oauth_evidence: true
 overview: 'Alterna Savings publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alterna Savings API on a user''s behalf.
 
 

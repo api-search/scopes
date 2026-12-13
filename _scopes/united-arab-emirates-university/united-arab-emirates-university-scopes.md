@@ -9,6 +9,7 @@ method: probed
 name: United Arab Emirates University Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'United Arab Emirates University publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the United Arab Emirates University API on a user''s behalf.
 
 

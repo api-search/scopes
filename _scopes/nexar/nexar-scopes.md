@@ -48,6 +48,7 @@ method: searched
 name: Nexar Scopes
 name_suffix: OAuth Scopes
 note: 'The four published OpenAPI documents declare only an apiKey scheme named `Bearer` in the Authorization header, so derive-oauth-scopes.py found no oauth2 flows in the contract. The real authorization model is OAuth 2.0 Authorization Code + PKCE against Nexar''s own Okta tenant: the portal mints a per-API access token and the scope strings it requests are hard-coded in the portal bundle, one set per CityStream product. The Okta authorization-server metadata (saved under well-known/) advertises only the standard OIDC scopes; these product scopes are custom and are granted through Okta group membership, which is also what gates the documentation route for each API.'
+oauth_evidence: true
 overview: 'Nexar publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nexar API on a user''s behalf.
 
 

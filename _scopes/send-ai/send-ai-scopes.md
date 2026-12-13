@@ -16,6 +16,7 @@ method: searched
 name: Send AI Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Send AI publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Send AI API on a user''s behalf.
 
 

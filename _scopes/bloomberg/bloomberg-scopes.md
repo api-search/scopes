@@ -1,11 +1,53 @@
 ---
 api_specs:
+- filename: bloomberg-field-discovery-api-openapi.yml
+  format: yaml
+  label: Bloomberg Field Discovery API
+  slug: bloomberg-field-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-field-discovery-api-openapi.yml
+- filename: bloomberg-historical-data-api-openapi.yml
+  format: yaml
+  label: Bloomberg Historical Data API
+  slug: bloomberg-historical-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-historical-data-api-openapi.yml
+- filename: bloomberg-intraday-bars-api-openapi.yml
+  format: yaml
+  label: Bloomberg Intraday Bars API
+  slug: bloomberg-intraday-bars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-intraday-bars-api-openapi.yml
+- filename: bloomberg-intraday-ticks-api-openapi.yml
+  format: yaml
+  label: Bloomberg Intraday Ticks API
+  slug: bloomberg-intraday-ticks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-intraday-ticks-api-openapi.yml
+- filename: bloomberg-real-time-bars-api-openapi.yml
+  format: yaml
+  label: Bloomberg Real-Time Bars API
+  slug: bloomberg-real-time-bars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-real-time-bars-api-openapi.yml
+- filename: bloomberg-real-time-market-data-api-openapi.yml
+  format: yaml
+  label: Bloomberg Real-Time Market Data API
+  slug: bloomberg-real-time-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-real-time-market-data-api-openapi.yml
 - filename: bloomberg-reference-data-api-openapi.yml
   format: yaml
-  label: Bloomberg BLPAPI Core
-  slug: bloomberg-blpapi-core
+  label: Bloomberg Reference Data API
+  slug: bloomberg-reference-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-reference-data-api-openapi.yml
+- filename: bloomberg-vwap-api-openapi.yml
+  format: yaml
+  label: Bloomberg VWAP API
+  slug: bloomberg-vwap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-vwap-api-openapi.yml
 authorization_urls:
 - https://login.bloomberg.com/api/oauth/authorize
 description: ''
@@ -19,6 +61,7 @@ method: searched
 name: Bloomberg Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Bloomberg publishes 3 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bloomberg API on a user''s behalf.
 
 
@@ -79,6 +122,10 @@ tags:
 - Transaction Cost Analysis
 - Financial Data
 - Terminal
+- BQL
+- Query Language
+- Data Query
+- Bloomberg
 token_bound: false
 token_urls:
 - https://login.bloomberg.com/api/oauth/token

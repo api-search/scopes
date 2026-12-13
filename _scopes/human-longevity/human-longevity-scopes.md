@@ -9,6 +9,7 @@ method: probed
 name: Human Longevity Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes_supported values Human Longevity's own OpenID Connect discovery document advertises for the HLI client-portal authorization server. They are the standard OIDC scope set plus Auth0's per-claim scopes; there are NO product or API scopes, because Human Longevity publishes no API for a third party to be authorized against. No scope reference page exists on the provider's site — this artifact is derived entirely from the machine-readable discovery document.
+oauth_evidence: true
 overview: 'Human Longevity publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Human Longevity API on a user''s behalf.
 
 

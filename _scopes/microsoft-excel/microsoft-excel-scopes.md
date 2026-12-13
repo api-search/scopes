@@ -18,6 +18,60 @@ api_specs:
   slug: microsoft-excel-drives-driveitem-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-drives-driveitem-api-openapi.yml
+- filename: microsoft-excel-charts-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Charts API
+  slug: microsoft-excel-charts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-charts-api-openapi.yml
+- filename: microsoft-excel-functions-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Functions API
+  slug: microsoft-excel-functions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-functions-api-openapi.yml
+- filename: microsoft-excel-named-items-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Named Items API
+  slug: microsoft-excel-named-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-named-items-api-openapi.yml
+- filename: microsoft-excel-ranges-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Ranges API
+  slug: microsoft-excel-ranges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-ranges-api-openapi.yml
+- filename: microsoft-excel-sessions-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Sessions API
+  slug: microsoft-excel-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-sessions-api-openapi.yml
+- filename: microsoft-excel-table-columns-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Table Columns API
+  slug: microsoft-excel-table-columns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-table-columns-api-openapi.yml
+- filename: microsoft-excel-table-rows-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Table Rows API
+  slug: microsoft-excel-table-rows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-table-rows-api-openapi.yml
+- filename: microsoft-excel-tables-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Tables API
+  slug: microsoft-excel-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-tables-api-openapi.yml
+- filename: microsoft-excel-worksheets-api-openapi.yml
+  format: yaml
+  label: Microsoft Excel Worksheets API
+  slug: microsoft-excel-worksheets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-excel/openapi/microsoft-excel-worksheets-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
 description: ''
@@ -30,6 +84,7 @@ method: searched
 name: Microsoft Excel Scopes
 name_suffix: OAuth Scopes
 note: Baseline (Files.Read, Files.ReadWrite) derived from the OpenAPI oauth2 flow; the .All and Sites.* scopes added from the Microsoft Graph permissions reference — they are the delegated permissions required to reach Excel workbooks beyond the signed-in user's own files (shared files and SharePoint-hosted workbooks).
+oauth_evidence: true
 overview: 'Microsoft Excel publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Excel API on a user''s behalf.
 
 

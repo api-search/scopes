@@ -12,6 +12,7 @@ method: searched
 name: Spocket Scopes
 name_suffix: OAuth Scopes
 note: Two independent OAuth surfaces with two independent scope vocabularies. The MCP scope set comes from the live RFC 8414 authorization-server metadata; the Platform API scope set comes from the provider's published scope table. Spocket publishes no OpenAPI, so derive-oauth-scopes.py has no securitySchemes to read - these are searched, not derived.
+oauth_evidence: true
 overview: 'Spocket publishes 5 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Spocket API on a user''s behalf.
 
 
@@ -77,13 +78,13 @@ summary_line: 5 scopes · authorizationCode/clientCredentials
 tags:
 - Platform-as-a-Service
 - Application Hosting
-- bot-hosting
+- Bot Hosting
 - Developer Tools
 - Agent Infrastructure
 - MCP
 - Deployment
 - Serverless
-- always-on
+- Always on
 token_bound: false
 token_urls:
 - https://www.spocket.dev/oauth/token

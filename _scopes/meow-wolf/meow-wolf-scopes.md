@@ -9,6 +9,7 @@ method: probed
 name: Meow Wolf Scopes
 name_suffix: OAuth Scopes
 note: Meow Wolf publishes no scope or permission reference — there is no developer documentation of any kind. Every scope below is read verbatim from scopes_supported in the live OIDC discovery document served by the company's Auth0 custom-domain tenant. They are the stock OpenID Connect identity scopes plus Auth0's per-claim scopes; NONE of them grants access to a Meow Wolf business API, because no such API is published. Descriptions are the standard OIDC Core 1.0 / Auth0 meanings, not vendor-authored text.
+oauth_evidence: true
 overview: 'Meow Wolf publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Meow Wolf API on a user''s behalf.
 
 

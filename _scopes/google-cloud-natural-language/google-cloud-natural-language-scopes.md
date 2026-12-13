@@ -18,6 +18,7 @@ method: derived
 name: Google Cloud Natural Language Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Cloud Natural Language publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Cloud Natural Language API on a user''s behalf.
 
 

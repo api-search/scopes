@@ -595,6 +595,7 @@ method: searched
 name: Greenhouse Scopes
 name_suffix: OAuth Scopes
 note: Harvest v3 scopes are requested space-separated in the authorization request ("scope=harvest:job_posts:list harvest:candidates:list"); requesting a scope the client is not permitted returns error=invalid_scope, and calling with a missing grant returns 401 "Client application is not authorized to access 1 or more of the requested scopes". Partners request scope changes through Greenhouse and customers must re-authorize (handling-scope-changes). MCP scopes are the same harvest:* family, capped by a Site Admin in Dev Center > MCP Access.
+oauth_evidence: true
 overview: 'Greenhouse publishes 174 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Greenhouse API on a user''s behalf.
 
 

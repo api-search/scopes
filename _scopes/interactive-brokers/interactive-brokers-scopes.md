@@ -48,6 +48,7 @@ method: searched
 name: Interactive Brokers Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply to the OAuth 2.0 client_credentials token request (POST https://api.ibkr.com/oauth2/api/v1/token with private_key_jwt client assertion) documented on IBKR's Account Management Web API page; the trading Web API docs do not publish additional scope values.
+oauth_evidence: true
 overview: 'Interactive Brokers publishes 18 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Interactive Brokers API on a user''s behalf.
 
 

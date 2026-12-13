@@ -6,6 +6,18 @@ api_specs:
   slug: amber-electric-amber-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-amber-api-openapi.yml
+- filename: amber-electric-sites-api-openapi.yml
+  format: yaml
+  label: Amber Electric Sites API
+  slug: amber-electric-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-sites-api-openapi.yml
+- filename: amber-electric-state-api-openapi.yml
+  format: yaml
+  label: Amber Electric State API
+  slug: amber-electric-state-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-state-api-openapi.yml
 authorization_urls:
 - https://public.cdr.amber.com.au/connect/authorize
 description: ''
@@ -19,6 +31,7 @@ method: searched
 name: Amber Electric Scopes
 name_suffix: OAuth Scopes
 note: Amber's own product API has no OAuth surface at all — it uses an unscoped bearer token minted in the customer app, so there are no scopes to record for it. Every scope below belongs to Amber's regulated Consumer Data Right energy data-holder surface and was read verbatim from the anonymously-served OpenID Connect discovery document at the CDR public base URI. The scope names and their meanings are defined by the Australian Data Standards Body; the descriptions here summarise the CDS energy and common data clusters those scopes unlock. Access requires ACCC accreditation as a data recipient — no general developer can obtain any of these.
+oauth_evidence: true
 overview: 'Amber Electric publishes 16 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Amber Electric API on a user''s behalf.
 
 

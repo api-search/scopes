@@ -47,6 +47,7 @@ method: derived
 name: Bank of America Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Bank of America publishes 4 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bank of America API on a user''s behalf.
 
 
@@ -98,7 +99,7 @@ tags:
 - Finance
 - Payments
 - Treasury
-- CashPro
+- Cash Pro
 - Fortune 100
 - Consumer Banking
 token_bound: false

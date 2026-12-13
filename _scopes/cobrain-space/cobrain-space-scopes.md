@@ -9,6 +9,7 @@ method: probed
 name: Cobrain Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as published in the RFC 8414 authorization-server metadata (HTTP 200, 2026-11-04). The docs publish no per-scope permissions reference; tool access is governed by the user's own brain permissions ("All of them work with your permissions"), not by scopes.
+oauth_evidence: true
 overview: 'Cobrain publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cobrain API on a user''s behalf.
 
 

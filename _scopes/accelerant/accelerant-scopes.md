@@ -11,6 +11,7 @@ method: probed
 name: Accelerant Scopes
 name_suffix: OAuth Scopes
 note: Scopes taken verbatim from the scopes_supported array of the Accelerant Risk Exchange platform OpenID Connect discovery document. These are the standard OIDC identity scopes the platform advertises for anonymous discovery; any resource/API scopes for the Member API surface at api.accelerant.ai are not published anonymously and would require the gated developer documentation to enumerate. No scopes have been invented.
+oauth_evidence: true
 overview: 'Accelerant publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Accelerant API on a user''s behalf.
 
 

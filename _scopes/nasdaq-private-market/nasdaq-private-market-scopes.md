@@ -12,6 +12,7 @@ method: searched
 name: Nasdaq Private Market Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Nasdaq Private Market publishes 7 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nasdaq Private Market API on a user''s behalf.
 
 

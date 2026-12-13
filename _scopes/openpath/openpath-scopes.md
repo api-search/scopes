@@ -545,6 +545,7 @@ method: searched
 name: Openpath Scopes
 name_suffix: OAuth Scopes
 note: The Openpath API primarily authorizes with fine-grained JWT scope strings of the form o{orgId}-<resource>:<r|w> (e.g. o123-hw:r, o123-site:w, o:w, s-o:r) issued by the Login API. In addition, an OpenID Connect / OAuth2 authorization server (issuer helium.prod.openpath.com) advertises the standard OIDC scopes below for authorization_code + PKCE flows.
+oauth_evidence: true
 overview: 'Openpath publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Openpath API on a user''s behalf.
 
 

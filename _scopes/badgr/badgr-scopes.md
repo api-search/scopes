@@ -55,6 +55,7 @@ method: derived
 name: Badgr Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Badgr publishes 3 OAuth 2.0 scopes via the password and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Badgr API on a user''s behalf.
 
 

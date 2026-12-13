@@ -11,6 +11,7 @@ method: probed
 name: Glowbar Scopes
 name_suffix: OAuth Scopes
 note: Scopes read verbatim from the `scopes_supported` array of the OIDC discovery document served by glowbar.com for Shopify Customer Accounts shop 44884033689. Glowbar publishes no scope reference page of its own; descriptions below state what each scope grants according to the discovery document and the observed protected resource, and are marked as such rather than quoted from a Glowbar doc.
+oauth_evidence: true
 overview: 'Glowbar publishes 4 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Glowbar API on a user''s behalf.
 
 

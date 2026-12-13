@@ -18,6 +18,7 @@ method: derived
 name: A2 Biotherapeutics Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'A2 Biotherapeutics publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the A2 Biotherapeutics API on a user''s behalf.
 
 

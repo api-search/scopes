@@ -9,6 +9,7 @@ method: probed
 name: Polaris Industries Scopes
 name_suffix: OAuth Scopes
 note: 'These are the scopes_supported advertised by the OpenID Connect discovery document for the Polaris dealer-portal identity tenant. They are standard OIDC/Auth0 identity scopes — there are NO Polaris business/API scopes published anywhere, because Polaris publishes no public API. Do not read this file as an API permission model; it is the identity surface only. The live dealer-portal login requests only: openid profile email offline_access.'
+oauth_evidence: true
 overview: 'Polaris Industries publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Polaris Industries API on a user''s behalf.
 
 

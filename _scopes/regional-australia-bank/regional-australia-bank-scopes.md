@@ -53,6 +53,7 @@ method: derived
 name: Regional Australia Bank Scopes
 name_suffix: OAuth Scopes
 note: Regional Australia Bank participates in Australia's Consumer Data Right (CDR) as an accredited data holder. The public Product Reference Data (PRD) surface is unauthenticated and requires NO scope. The authenticated consumer data sharing operations defined by the shared CDS Banking API contract are secured under the CDR security profile (OAuth2 / OpenID Connect, FAPI-aligned) and are accessible only to accredited data recipients registered on the CDR Register. The scopes below are the CDR banking authorisation scopes carried as `x-scopes` extensions on the operations in the harvested CDS spec; they are the DSB standard scopes, not a Regional-Australia-Bank-proprietary set.
+oauth_evidence: true
 overview: 'Regional Australia Bank publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Regional Australia Bank API on a user''s behalf.
 
 

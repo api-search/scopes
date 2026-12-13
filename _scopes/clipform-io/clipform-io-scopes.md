@@ -72,6 +72,7 @@ method: derived
 name: Clipform Scopes
 name_suffix: OAuth Scopes
 note: No scopes reference page found in the docs; the OAuth docs page listed in llms.txt returned 404. Scopes are from the OpenAPI only.
+oauth_evidence: true
 overview: 'Clipform publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clipform API on a user''s behalf.
 
 

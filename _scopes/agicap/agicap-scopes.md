@@ -90,12 +90,6 @@ api_specs:
   slug: agicap-clients-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-clients-api-openapi.yml
-- filename: agicap-connections-api-openapi.yml
-  format: yaml
-  label: Agicap Connections API
-  slug: agicap-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
 - filename: agicap-cookies-api-openapi.yml
   format: yaml
   label: Agicap Cookies API
@@ -228,12 +222,6 @@ api_specs:
   slug: agicap-purchase-journal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-journal-api-openapi.yml
-- filename: agicap-purchase-orders-api-openapi.yml
-  format: yaml
-  label: Agicap Purchase Orders API
-  slug: agicap-purchase-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 - filename: agicap-redirects-api-openapi.yml
   format: yaml
   label: Agicap Redirects API
@@ -312,6 +300,18 @@ api_specs:
   slug: agicap-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-webhooks-api-openapi.yml
+- filename: agicap-connections-api-openapi.yml
+  format: yaml
+  label: Agicap Connections API
+  slug: agicap-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
+- filename: agicap-purchase-orders-api-openapi.yml
+  format: yaml
+  label: Agicap Purchase Orders API
+  slug: agicap-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 authorization_urls:
 - https://myaccount.agicap.com/connect/authorize
 description: ''
@@ -325,6 +325,7 @@ method: searched
 name: Agicap Scopes
 name_suffix: OAuth Scopes
 note: Public API access is granted through the agicap:public-api scope obtained via the OAuth2 client-credentials flow; a handful of fine-grained public-api:* scopes gate payments and supplier operations. The authorization server (IdentityServer at myaccount.agicap.com) advertises many additional internal/product scopes via OIDC discovery that are not part of the public API surface.
+oauth_evidence: true
 overview: 'Agicap publishes 5 OAuth 2.0 scopes via the clientCredentials and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agicap API on a user''s behalf.
 
 

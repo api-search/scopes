@@ -11,6 +11,7 @@ method: probed
 name: Balbix Scopes
 name_suffix: OAuth Scopes
 note: Balbix's REST API v1 is not OAuth-protected — it uses HTTP Basic token exchange plus a Client-API-Key header (see authentication/balbix-authentication.yml). The scopes recorded here belong to the Okta-hosted OpenID Connect authorization server that fronts the Balbix platform web application, harvested anonymously from its published discovery document. They are the standard OIDC scope set; Balbix publishes no custom API scopes.
+oauth_evidence: true
 overview: 'Balbix publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Balbix API on a user''s behalf.
 
 

@@ -137,6 +137,7 @@ method: probed
 name: Aiera Scopes
 name_suffix: OAuth Scopes
 note: 'The only OAuth surface Aiera publishes is the hosted MCP server at mcp-pub.aiera.com, and the only scopes it advertises are the three OIDC identity scopes. There is no resource-level or permission-level scope vocabulary: authorization to Aiera data is carried by the account''s entitlements, not by OAuth scope. The REST API at premium.aiera.com is API-key authenticated and has no scope surface at all.'
+oauth_evidence: true
 overview: 'Aiera publishes 3 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aiera API on a user''s behalf.
 
 

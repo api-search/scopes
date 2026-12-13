@@ -9,6 +9,7 @@ method: probed
 name: World Fuel Services Scopes
 name_suffix: OAuth Scopes
 note: 'These are the values in `scopes_supported` on World Kinect''s own OIDC discovery document, copied verbatim. There is no published scopes/permissions reference page, and no API-specific (audience) scopes are advertised anonymously — the list is the standard OpenID Connect / Auth0 profile set, which tells an integrator what identity claims the portal''s tokens can carry but nothing about what the underlying fuel, pricing or trip APIs authorize. derive-oauth-scopes.py was not run: it derives from OpenAPI oauth2 securitySchemes and this provider publishes no OpenAPI.'
+oauth_evidence: true
 overview: 'World Fuel Services publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the World Fuel Services API on a user''s behalf.
 
 

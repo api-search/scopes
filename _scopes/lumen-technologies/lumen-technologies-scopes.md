@@ -23,6 +23,7 @@ method: derived
 name: Lumen Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Lumen Technologies publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lumen Technologies API on a user''s behalf.
 
 
@@ -68,6 +69,8 @@ tags:
 - Networking
 - Security
 - Telecommunications
+- Internet Service Provider
+- Historical
 token_bound: false
 token_urls:
 - https://api.lumen.com/oauth2/token

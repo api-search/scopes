@@ -416,6 +416,7 @@ method: derived
 name: Google Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google publishes 18 OAuth 2.0 scopes via the implicit and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google API on a user''s behalf.
 
 

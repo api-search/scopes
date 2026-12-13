@@ -46,6 +46,7 @@ method: searched
 name: Corebee Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.1 (authorization_code + refresh_token, PKCE S256, Dynamic Client Registration at https://corebee.ai/api/v1/mcp/oauth/register). The spec models auth as http bearer, so no oauth2 securityScheme exists to derive from; scopes are read from the authorization-server metadata. voice:bridge is named in the spec but not in scopes_supported (it is an API-key permission chosen when the key is minted).
+oauth_evidence: true
 overview: 'Corebee publishes 12 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Corebee API on a user''s behalf.
 
 

@@ -108,6 +108,7 @@ method: searched
 name: Karrio Scopes
 name_suffix: OAuth Scopes
 note: 'Karrio publishes no scopes or permissions reference page. The three scopes below are the complete set declared in the contract and the only ones documented anywhere. They are coarse: read and write are org-wide, with no per-resource scoping, so an OAuth application granted `write` can purchase labels, cancel shipments and create manifests. No incremental or step-up authorization is offered. No /.well-known/oauth-authorization-server is served (probed 2026-08-27, HTTP 404 on karrio.io), so the endpoints below are only discoverable from the OpenAPI itself, and they are relative paths against the caller''s own instance.'
+oauth_evidence: true
 overview: 'Karrio publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Karrio API on a user''s behalf.
 
 

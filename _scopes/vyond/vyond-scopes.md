@@ -58,6 +58,7 @@ method: searched
 name: Vyond Scopes
 name_suffix: OAuth Scopes
 note: Vyond documents OAuth 2.0 access tokens for its REST API but does NOT declare an oauth2 securityScheme in the OpenAPI — the only scheme in components is `bearer` (http/bearer). The scope names below are therefore not machine-readable from the flows map; they are named explicitly in the 403 response descriptions of the operations that require them, which is the only place Vyond publishes them. There is no published scope-reference page, no authorization/token URL, and no /.well-known/oauth-authorization-server (probed 2026-08-05, 404). Recorded here so the gap is legible rather than absent.
+oauth_evidence: true
 overview: 'Vyond publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vyond API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Darrow Scopes
 name_suffix: OAuth Scopes
 note: 'These are the scopes advertised by Darrow''s Auth0 identity tenant, read from `scopes_supported` in its OpenID Connect discovery document. They are the standard OIDC/Auth0 profile scopes — Darrow publishes no product API and therefore no API-specific permission scopes. Absence of custom scopes here is a finding, not a gap in the probe: no public resource-server metadata or scope reference exists.'
+oauth_evidence: true
 overview: 'Darrow publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Darrow API on a user''s behalf.
 
 

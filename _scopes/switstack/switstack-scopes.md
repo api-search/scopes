@@ -60,6 +60,7 @@ method: searched
 name: Switstack Scopes
 name_suffix: OAuth Scopes
 note: Switstack publishes OAuth 2.0 but no scope vocabulary. Both OpenAPI documents declare the password flow with an empty `scopes` map, and the Switcloud security & authentication page describes authorization as three named roles (Super Admin, Organization Admin, Simple User) rather than delegatable scopes; Swittest documents two (Data, Full). There is no published scopes/permissions reference page. The roles are recorded in authentication/switstack-authentication.yml under authorization_model — an honest zero here, not an omission.
+oauth_evidence: true
 overview: 'Switstack uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 
@@ -99,17 +100,17 @@ tags:
 - Fintech Insurtech
 - Payments
 - EMV
-- emv-level-2
+- Emv Level 2
 - Card Present
 - Point-of-Sale
 - SoftPOS
 - Tap to Pay
 - Payment Terminals
 - In-Store Payments
-- pci-mpoc
-- certification-testing
+- Pci Mpoc
+- Certification Testing
 - Retail Payments
-- estate-management
+- Estate Management
 token_bound: false
 token_urls:
 - auth/token

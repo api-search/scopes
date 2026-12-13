@@ -11,6 +11,7 @@ method: probed
 name: Hero Bread Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read from the live RFC 8414 authorization-server metadata served on Hero Bread's own storefront host. The authorization server itself is Shopify's customer-accounts issuer, scoped to this merchant's shop id (56010965185). No OpenAPI declares these — the discovery document is the only published source.
+oauth_evidence: true
 overview: 'Hero Bread publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hero Bread API on a user''s behalf.
 
 

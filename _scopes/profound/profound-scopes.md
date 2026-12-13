@@ -104,6 +104,7 @@ method: probed
 name: Profound Scopes
 name_suffix: OAuth Scopes
 note: The REST API declares NO oauth2 security scheme — it is API-key only (X-API-Key or Bearer), so derive-oauth-scopes.py correctly found zero scopes in the OpenAPI. The OAuth surface belongs to the hosted MCP server, whose authorization server metadata is anonymously readable. The scopes below are the identity scopes that server advertises; Profound publishes no resource-permission scope vocabulary — MCP authorization is coarse-grained, with every tool call executing as the signed-in user and returning only the data that user can already access.
+oauth_evidence: true
 overview: 'Profound publishes 4 OAuth 2.0 scopes via the authorizationCode, deviceCode, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Profound API on a user''s behalf.
 
 

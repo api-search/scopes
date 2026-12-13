@@ -73,6 +73,7 @@ method: derived
 name: Aladdin Studio Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Aladdin Studio publishes 7 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aladdin Studio API on a user''s behalf.
 
 

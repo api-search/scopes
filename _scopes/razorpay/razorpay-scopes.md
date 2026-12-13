@@ -11,7 +11,7 @@ api_specs:
   label: Razorpay Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/razorpay/asyncapi/razorpay-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/razorpay/refs/heads/main/asyncapi/razorpay-webhooks-asyncapi.yml
 - filename: razorpay-orders-api-openapi.yml
   format: yaml
   label: Razorpay Orders API
@@ -40,6 +40,7 @@ method: searched
 name: Razorpay Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Razorpay publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Razorpay API on a user''s behalf.
 
 

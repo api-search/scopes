@@ -13,6 +13,7 @@ method: searched
 name: Recuro Health Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Recuro Health publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Recuro Health API on a user''s behalf.
 
 

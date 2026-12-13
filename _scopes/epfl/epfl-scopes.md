@@ -28,7 +28,8 @@ method: probed
 name: EPFL Scopes
 name_suffix: OAuth Scopes
 note: EPFL operates NO OAuth 2.0 or OpenID Connect authorization server that is reachable from the public internet — no /.well-known/openid-configuration is served on any EPFL host probed on 2026-08-19, and neither public API declares an oauth2 security scheme. So there are no OAuth scopes to record, and inventing some would be fabrication. What EPFL does operate is a SAML attribute-release surface, and that is the institution's real authorization vocabulary. It is published in the SWITCHaai federation metadata and is recorded here in its place.
-overview: 'EPFL uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for EPFL, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -48,7 +49,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  openapi/_or
   \ oid: 'urn:oid:2.16.756.1.2.5.1.1.10'}\n    - {friendly_name: swissEduPersonMatriculationNumber, oid: 'urn:oid:2.16.756.1.2.5.1.1.11'}\n    - {friendly_name: swissEduPersonCardUID, oid: 'urn:oid:2.16.756.1.2.5.1.1.12'}\n  - entity_id: https://companion.epfl.ch/shibboleth\n    operator: institution\n    status: live\n    status_note: 'companion.epfl.ch resolves to 128.178.218.80 and returns HTTP 200 (probed 2026-08-19).'\n    acs: https://companion.epfl.ch/Shibboleth.sso/SAML2/POST\n    requested_attributes:\n    - {friendly_name: eduPersonAffiliation, oid: 'urn:oid:1.3.6.1.4.1.5923.1.1.1.1'}\n    - {friendly_name: eduPersonScopedAffiliation, oid: 'urn:oid:1.3.6.1.4.1.5923.1.1.1.9'}\n    - {friendly_name: eduPersonTargetedID, oid: 'urn:oid:1.3.6.1.4.1.5923.1.1.1.10'}\n    - {friendly_name: email, oid: urn:oid:0.9.2342.19200300.100.1.3}\n    - {friendly_name: givenName, oid: urn:oid:2.5.4.42}\n    - {friendly_name: surname, oid: urn:oid:2.5.4.4}\n    - {friendly_name: swissEduPersonUniqueID,\
   \ oid: 'urn:oid:2.16.756.1.2.5.1.1.1'}\n    - {friendly_name: swissEduPersonHomeOrganization, oid: 'urn:oid:2.16.756.1.2.5.1.1.4'}\n    - {friendly_name: swissEduPersonHomeOrganizationType, oid: 'urn:oid:2.16.756.1.2.5.1.1.5'}\n"
 source_yaml_url: https://artifacts.apis.io/epfl/scopes/epfl-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

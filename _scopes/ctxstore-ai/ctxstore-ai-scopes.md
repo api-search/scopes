@@ -64,6 +64,7 @@ method: searched
 name: ctxstore.ai Scopes
 name_suffix: OAuth Scopes
 note: OAuth 2.1 is documented for the MCP server only; the REST OpenAPI declares bearer API keys and no oauth2 scheme. Scope descriptions are not published beyond the names.
+oauth_evidence: true
 overview: 'ctxstore.ai publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ctxstore.ai API on a user''s behalf.
 
 

@@ -40,6 +40,7 @@ method: searched
 name: ChatHome Scopes
 name_suffix: OAuth Scopes
 note: Scopes are not declared in the OpenAPI (the agent API uses an http bearer scheme); they are published in the developer portal, llms.txt and the authorization-server metadata scopes_supported (GET 200 on 2026-11-03).
+oauth_evidence: true
 overview: 'ChatHome publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ChatHome API on a user''s behalf.
 
 

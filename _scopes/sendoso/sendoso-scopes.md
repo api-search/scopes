@@ -57,6 +57,7 @@ method: searched
 name: Sendoso Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Sendoso publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sendoso API on a user''s behalf.
 
 
@@ -138,7 +139,7 @@ tags:
 - Sales Engagement
 - Marketing Automation
 - CRM Integration
-- eGifts
+- E Gifts
 - Swag and Merchandise
 - Fulfillment
 - Employee Recognition

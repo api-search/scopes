@@ -792,6 +792,48 @@ api_specs:
   slug: microsoft-azure-api-management-user-token-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-user-token-api-openapi.yml
+- filename: microsoft-azure-api-management-ai-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management AI API
+  slug: microsoft-azure-api-management-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-ai-api-openapi.yml
+- filename: microsoft-azure-api-management-apis-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management APIs API
+  slug: microsoft-azure-api-management-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-apis-api-openapi.yml
+- filename: microsoft-azure-api-management-authentication-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management Authentication API
+  slug: microsoft-azure-api-management-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-authentication-api-openapi.yml
+- filename: microsoft-azure-api-management-health-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management Health API
+  slug: microsoft-azure-api-management-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-health-api-openapi.yml
+- filename: microsoft-azure-api-management-mcp-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management MCP API
+  slug: microsoft-azure-api-management-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-mcp-api-openapi.yml
+- filename: microsoft-azure-api-management-portal-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management Portal API
+  slug: microsoft-azure-api-management-portal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-portal-api-openapi.yml
+- filename: microsoft-azure-api-management-products-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Management Products API
+  slug: microsoft-azure-api-management-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-api-management/openapi/microsoft-azure-api-management-products-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -804,6 +846,7 @@ method: derived
 name: Microsoft Azure API Management Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure API Management publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure API Management API on a user''s behalf.
 
 

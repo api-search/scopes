@@ -439,6 +439,7 @@ method: derived
 name: Acronis Scopes
 name_suffix: OAuth Scopes
 note: Acronis publishes no scope descriptions in the specs — the scope strings are declared with empty descriptions, so every entry here carries the scope verbatim and the APIs that declare it, and nothing invented. Two scope strings are templates rather than literals (urn:acronis.com:event_manager:{cti_query}:publisher / :subscriber and urn:acronis.com::service_plans_manager:|cti.a.p.lic.service_plan.v1.0[type={plan type}]:reader) — the placeholder is filled with a CTI query at request time.
+oauth_evidence: true
 overview: 'Acronis publishes 90 OAuth 2.0 scopes via the client_credentials, authorization_code, and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Acronis API on a user''s behalf.
 
 

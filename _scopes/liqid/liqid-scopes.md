@@ -9,6 +9,7 @@ method: probed
 name: LIQID Investments Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'LIQID Investments publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the LIQID Investments API on a user''s behalf.
 
 
@@ -93,7 +94,7 @@ tags:
 - Asset Management
 - Fintech
 - Germany
-- BaFin
+- BA Fin
 token_bound: false
 token_urls: []
 ---

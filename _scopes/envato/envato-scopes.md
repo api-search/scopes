@@ -12,6 +12,36 @@ api_specs:
   slug: envato-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/envato/openapi/envato-search-api-openapi.yml
+- filename: envato-author-api-openapi.yml
+  format: yaml
+  label: Envato Author API
+  slug: envato-author-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envato/openapi/envato-author-api-openapi.yml
+- filename: envato-catalog-api-openapi.yml
+  format: yaml
+  label: Envato Catalog API
+  slug: envato-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envato/openapi/envato-catalog-api-openapi.yml
+- filename: envato-downloads-api-openapi.yml
+  format: yaml
+  label: Envato Downloads API
+  slug: envato-downloads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envato/openapi/envato-downloads-api-openapi.yml
+- filename: envato-items-api-openapi.yml
+  format: yaml
+  label: Envato Items API
+  slug: envato-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envato/openapi/envato-items-api-openapi.yml
+- filename: envato-user-api-openapi.yml
+  format: yaml
+  label: Envato User API
+  slug: envato-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envato/openapi/envato-user-api-openapi.yml
 authorization_urls:
 - https://api.envato.com/authorization
 description: ''
@@ -24,6 +54,7 @@ method: derived
 name: Envato Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Envato publishes 18 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Envato API on a user''s behalf.
 
 

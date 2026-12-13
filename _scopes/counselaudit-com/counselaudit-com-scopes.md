@@ -9,6 +9,7 @@ method: probed
 name: CounselAudit Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as advertised by the authorization server (Clerk). These are identity scopes; CounselAudit documents no product-level permission scopes — the MCP page says every request runs under the user's own account, scoped to their organization.
+oauth_evidence: true
 overview: 'CounselAudit publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CounselAudit API on a user''s behalf.
 
 

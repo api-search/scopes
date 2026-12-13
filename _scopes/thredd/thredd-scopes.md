@@ -9,6 +9,7 @@ method: searched
 name: Thredd Scopes
 name_suffix: OAuth Scopes
 note: Thredd uses OAuth2 client-credentials; the access-token audience/scope claims select the backing platform services. Scopes are provisioned per client by the Implementation Manager (not requested via a scope parameter in the token call). The scope set below is taken verbatim from the documented example access-token claims (aud + scope arrays).
+oauth_evidence: true
 overview: 'Thredd publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Thredd API on a user''s behalf.
 
 

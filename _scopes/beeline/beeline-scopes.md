@@ -11,6 +11,7 @@ method: searched
 name: Beeline Scopes
 name_suffix: OAuth Scopes
 note: OAuth scopes advertised by the Shopify customer-account OIDC provider on the Beeline storefront. These are Shopify platform scopes for customer-account and UCP MCP access, not first-party Beeline product-API scopes.
+oauth_evidence: true
 overview: 'Beeline publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Beeline API on a user''s behalf.
 
 

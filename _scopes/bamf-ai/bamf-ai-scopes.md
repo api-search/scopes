@@ -250,23 +250,56 @@ method: searched
 name: BAMF.ai Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'BAMF.ai uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'BAMF.ai publishes 8 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the BAMF.ai API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: BAMF.ai
 provider_slug: bamf-ai
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 8
+scope_names:
+- posts:read
+- posts:write
+- posts:schedule
+- posts:boost
+- analytics:read
+- knowledge:write
+- ai:generate
+- images:generate
+scopes:
+- description: ''
+  flows: []
+  scope: posts:read
+- description: ''
+  flows: []
+  scope: posts:write
+- description: ''
+  flows: []
+  scope: posts:schedule
+- description: ''
+  flows: []
+  scope: posts:boost
+- description: ''
+  flows: []
+  scope: analytics:read
+- description: ''
+  flows: []
+  scope: knowledge:write
+- description: ''
+  flows: []
+  scope: ai:generate
+- description: ''
+  flows: []
+  scope: images:generate
 slug: bamf-ai-scopes
 source_filename: bamf-ai-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-11-02'\nmethod: searched\nsource: https://bamf.ai/docs/scopes\nscopes:\n  - posts:read\n  - posts:write\n  - posts:schedule\n  - posts:boost\n  - analytics:read\n  - knowledge:write\n  - ai:generate\n  - images:generate\n"
 source_yaml_url: https://artifacts.apis.io/bamf-ai/scopes/bamf-ai-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 8 scopes
 tags:
 - Artificial Intelligence
 - LinkedIn

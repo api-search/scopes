@@ -58,6 +58,7 @@ method: derived
 name: Westpac Scopes
 name_suffix: OAuth Scopes
 note: Derived from the per-operation x-scopes extensions in the DSB CDR Banking API (v1.36.0) contract held for Westpac. The contract declares no securitySchemes, so derive-oauth-scopes.py found nothing; these scopes are the CDR consent scopes an Accredited Data Recipient obtains through the CDR OAuth 2.0 / FAPI consent flow. They are defined by the Data Standards Body, not by Westpac. listBankingProducts and getBankingProductDetail carry no scope and are public.
+oauth_evidence: true
 overview: 'Westpac publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Westpac API on a user''s behalf.
 
 

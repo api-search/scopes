@@ -172,6 +172,7 @@ method: searched
 name: Commentary Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only an http bearer scheme (no oauth2 securityScheme); scopes are published in the OAuth authorization-server metadata and the ExternalScope schema. Scopes cannot be changed after a token is issued.
+oauth_evidence: true
 overview: 'Commentary publishes 42 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Commentary API on a user''s behalf.
 
 
@@ -362,7 +363,7 @@ summary_line: 42 scopes
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Code Review
 - Document Review
 - Markdown

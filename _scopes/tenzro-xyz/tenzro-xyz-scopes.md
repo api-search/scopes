@@ -142,23 +142,76 @@ method: searched
 name: tenzro-xyz Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'tenzro-xyz uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'tenzro-xyz publishes 13 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the tenzro-xyz API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: tenzro-xyz
 provider_slug: tenzro-xyz
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 13
+scope_names:
+- datasets:read
+- datasets:write
+- fieldwork:read
+- fieldwork:write
+- vision:analyse
+- vision:batch
+- vision:generate
+- voices:admin
+- voices:batch
+- voices:speak
+- voices:train
+- wallets:read
+- wallets:write
+scopes:
+- description: ''
+  flows: []
+  scope: datasets:read
+- description: ''
+  flows: []
+  scope: datasets:write
+- description: ''
+  flows: []
+  scope: fieldwork:read
+- description: ''
+  flows: []
+  scope: fieldwork:write
+- description: ''
+  flows: []
+  scope: vision:analyse
+- description: ''
+  flows: []
+  scope: vision:batch
+- description: ''
+  flows: []
+  scope: vision:generate
+- description: ''
+  flows: []
+  scope: voices:admin
+- description: ''
+  flows: []
+  scope: voices:batch
+- description: ''
+  flows: []
+  scope: voices:speak
+- description: ''
+  flows: []
+  scope: voices:train
+- description: ''
+  flows: []
+  scope: wallets:read
+- description: ''
+  flows: []
+  scope: wallets:write
 slug: tenzro-xyz-scopes
 source_filename: tenzro-xyz-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-29'\nmethod: searched\nsource: https://platform.tenzro.xyz/docs/authentication\nscopes:\n  - datasets:read\n  - datasets:write\n  - fieldwork:read\n  - fieldwork:write\n  - vision:analyse\n  - vision:batch\n  - vision:generate\n  - voices:admin\n  - voices:batch\n  - voices:speak\n  - voices:train\n  - wallets:read\n  - wallets:write\n"
 source_yaml_url: https://artifacts.apis.io/tenzro-xyz/scopes/tenzro-xyz-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 13 scopes
 tags:
 - Company
 - Artificial Intelligence

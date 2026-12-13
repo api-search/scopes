@@ -66,6 +66,7 @@ method: probed
 name: Intelligems Scopes
 name_suffix: OAuth Scopes
 note: Intelligems' OAuth surface is the hosted MCP server, not the External API (which is API-key only — see authentication/intelligems-authentication.yml). The scope set below is read verbatim from the RFC 9728 protected-resource metadata the server publishes anonymously; Intelligems does not document a scopes/permissions reference page, and the metadata advertises exactly one scope. No OpenAPI in this repo declares an oauth2 securityScheme, so nothing here is derived from a spec.
+oauth_evidence: true
 overview: 'Intelligems publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Intelligems API on a user''s behalf.
 
 

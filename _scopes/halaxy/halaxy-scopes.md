@@ -119,6 +119,7 @@ method: none
 name: Halaxy Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one. The docs publish no OAuth scope reference either; access is set per API key in the Halaxy API Key Manager ("Check the API Key Manager in Halaxy - does your API key have appropriate access for the request objective? (You can check this in Settings > Integrations > External)").
+oauth_evidence: true
 overview: 'Halaxy uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

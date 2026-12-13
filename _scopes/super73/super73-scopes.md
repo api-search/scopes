@@ -9,6 +9,7 @@ method: probed
 name: Super73 Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the SUPER73 storefront's own OpenID Connect discovery document advertises as supported. They are Shopify customer-account scopes served per-merchant; SUPER73 publishes no scope reference page of its own, so descriptions below are read from the scope names and Shopify's customer account documentation, not invented.
+oauth_evidence: true
 overview: 'Super73 publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Super73 API on a user''s behalf.
 
 

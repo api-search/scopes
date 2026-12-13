@@ -10,6 +10,7 @@ method: searched
 name: Knewton Scopes
 name_suffix: OAuth Scopes
 note: Knewton runs an OAuth 2.0 client_credentials flow but does NOT publish a permission scope registry. The OAuth `scope` parameter is overloaded to carry the external ID of the user account the returned tokens should be associated with, not a permission string. The real permission surface is the account `entitlements` list, captured below and in authentication/knewton-authentication.yml. No scope values are invented here.
+oauth_evidence: true
 overview: 'Knewton uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

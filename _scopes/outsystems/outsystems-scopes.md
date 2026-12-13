@@ -262,7 +262,8 @@ method: derived
 name: OutSystems Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'OutSystems uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for OutSystems, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -287,7 +288,7 @@ source_yaml: "generated: '2026-08-02'\nmethod: derived\nsource: openapi/*.json (
   \ 2\n- group: Release management\n  permissions:\n  - name: Release management > Deploy assets\n    operations_referencing: 3\n  - name: Release management > Release\n    operations_referencing: 1\n- group: Analyze\n  permissions:\n  - name: Analyze > View Code Quality findings\n    operations_referencing: 9\n  - name: Analyze > Manage code quality findings\n    operations_referencing: 1\n- group: Subscriptions\n  permissions:\n  - name: Subscriptions > View subscription\n    operations_referencing: 4\n  - name: Subscriptions > Manage subscription\n    operations_referencing: 1\ncomposite_requirements:\n- operations_requiring: Stage > View stage AND Subscriptions > View subscription\n  count: 2\n- operations_requiring: User management > View members OR User management > Manage users\n  count: 1\n- operations_requiring: Asset management > Change OR Release management > Release\n  count: 1\n- operations_requiring: at least one permission (unspecified) to fetch entitlements\n  count: 1\n\
   enforcement:\n  insufficient_permission_status: 403\n  invalid_or_expired_token_status: 401\n  note: >-\n    An API Client created without any permissions is placed in a \"Needs attention\"\n    state in the ODC Portal until permissions are assigned.\nderivation:\n  method: >-\n    Regex extraction of \"API Client needs the <X> permission\" phrasing from the\n    description/summary of all 150 operations across the 13 OpenAPI specs, then\n    deduplicated and grouped by the \"<Group> > <Action>\" naming the platform uses.\n  caveat: >-\n    Counts are operations that reference each permission in prose; they are not a\n    machine-declared security requirement, because the specs apply only the bearerAuth\n    scheme uniformly. No published permissions-reference page was found to upgrade this\n    to method: searched.\n"
 source_yaml_url: https://artifacts.apis.io/outsystems/scopes/outsystems-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Low-Code

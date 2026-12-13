@@ -11,6 +11,7 @@ method: probed
 name: Bombas Scopes
 name_suffix: OAuth Scopes
 note: Bombas ships no OpenAPI, so these scopes were not derived from a spec. They are the scopes_supported list published verbatim by the Shopify customer account authorization server that fronts the Bombas storefront (issuer https://shopify.com/authentication/11195850). The UCP / MCP commerce endpoint at /api/ucp/mcp does not use these scopes - it authenticates the calling platform with a UCP-Agent profile URI instead - so this scope set covers customer-account access only.
+oauth_evidence: true
 overview: 'Bombas publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bombas API on a user''s behalf.
 
 

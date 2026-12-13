@@ -34,6 +34,7 @@ method: searched
 name: Lucent Scopes
 name_suffix: OAuth Scopes
 note: Scopes govern the Data API bearer tokens and the OAuth 2.1 authorization server that fronts the MCP endpoint. The OpenAPI declares an http bearer scheme (lucentBearer); the scope model is documented in the auth/OAuth docs and advertised in RFC 8414/9728 metadata.
+oauth_evidence: true
 overview: 'Lucent publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lucent API on a user''s behalf.
 
 

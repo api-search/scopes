@@ -13,6 +13,7 @@ method: probed
 name: Substack Scopes
 name_suffix: OAuth Scopes
 note: 'Substack publishes no human-readable OAuth scope reference. Every scope below was read from the provider''s own machine-readable discovery documents: the RFC 8414 Authorization Server Metadata at the host root and the OpenID Connect Discovery document at /oauth/.well-known/openid-configuration. The two lists differ — the OIDC document additionally advertises apple_podcasts — so the union is recorded with the source of each. Descriptions marked derived are inferred from the scope name and the corresponding product surface; Substack does not document them.'
+oauth_evidence: true
 overview: 'Substack publishes 8 OAuth 2.0 scopes via the authorizationCode, deviceCode, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Substack API on a user''s behalf.
 
 

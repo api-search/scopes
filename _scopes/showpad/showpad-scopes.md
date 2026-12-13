@@ -146,6 +146,7 @@ method: searched
 name: Showpad Scopes
 name_suffix: OAuth Scopes
 note: Baseline derived from the v3 OpenAPI oauth2 flows, then enriched from the published authentication page and the MCP protected-resource metadata. The same seven scopes govern the REST API and the Showpad MCP server; the authentication page adds an eighth, appsdb_online_integrations, which appears in neither the spec nor the MCP metadata.
+oauth_evidence: true
 overview: 'Showpad publishes 8 OAuth 2.0 scopes via the password and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Showpad API on a user''s behalf.
 
 

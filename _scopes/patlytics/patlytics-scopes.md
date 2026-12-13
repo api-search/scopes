@@ -11,6 +11,7 @@ method: searched
 name: Patlytics Scopes
 name_suffix: OAuth Scopes
 note: Scopes are taken verbatim from the live RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata on the MCP host. Patlytics publishes no OpenAPI and no separate scopes/permissions reference page, so descriptions below are the pipeline's plain reading of the scope names against the published read-only tool surface, not provider copy.
+oauth_evidence: true
 overview: 'Patlytics publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Patlytics API on a user''s behalf.
 
 

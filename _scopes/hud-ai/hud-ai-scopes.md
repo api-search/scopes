@@ -154,6 +154,7 @@ method: searched
 name: HUD Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'HUD publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the HUD API on a user''s behalf.
 
 

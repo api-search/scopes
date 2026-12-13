@@ -11,6 +11,7 @@ method: probed
 name: Apollo Education Group Scopes
 name_suffix: OAuth Scopes
 note: 'Apollo Education Group / University of Phoenix publishes no scopes or permissions reference page — there is no developer program to publish one for. This catalogue is taken verbatim from the `scopes_supported` array of the University of Phoenix single sign-on OIDC discovery document (ForgeRock Access Management, realm /alpha), fetched anonymously HTTP 200 on 2026-09-04. These scopes govern institutional sign-on to MyPhoenix / eCampus. They are not scopes a third-party integrator can request: no public client registration path is documented.'
+oauth_evidence: true
 overview: 'Apollo Education Group publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apollo Education Group API on a user''s behalf.
 
 

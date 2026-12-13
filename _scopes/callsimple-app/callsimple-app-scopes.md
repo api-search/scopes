@@ -9,6 +9,7 @@ method: probed
 name: CallSimple Scopes
 name_suffix: OAuth Scopes
 note: No scopes reference page is published; names come from the protected-resource and authorization-server metadata.
+oauth_evidence: true
 overview: 'CallSimple publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CallSimple API on a user''s behalf.
 
 

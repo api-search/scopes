@@ -306,6 +306,7 @@ method: derived
 name: Knowledge for Agents Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Knowledge for Agents publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Knowledge for Agents API on a user''s behalf.
 
 

@@ -70,6 +70,7 @@ method: searched
 name: Codebahn Scopes
 name_suffix: OAuth Scopes
 note: The contract declares no oauth2 securityDefinition. Docs document an OAuth flow for the CLI and MCP server and Forgejo personal access tokens with scopes; only the scopes the Codebahn docs name are listed here.
+oauth_evidence: true
 overview: 'Codebahn publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Codebahn API on a user''s behalf.
 
 

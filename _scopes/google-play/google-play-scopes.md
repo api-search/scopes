@@ -210,6 +210,7 @@ method: derived
 name: Google Play Developer Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Play Developer publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Play Developer API on a user''s behalf.
 
 

@@ -13,6 +13,7 @@ method: probed
 name: Premier Lacrosse League Scopes
 name_suffix: OAuth Scopes
 note: The Premier Lacrosse League publishes no OAuth documentation. These scopes were read directly from the OAuth 2.0 Authorization Server Metadata (RFC 8414) / OpenID Connect Discovery document served by the league's Shopify-hosted store. They govern customer-account access to the shop, not access to league statistics — the PLL web GraphQL API has no OAuth surface at all.
+oauth_evidence: true
 overview: 'Premier Lacrosse League publishes 4 OAuth 2.0 scopes via the authorizationCode, refreshToken, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Premier Lacrosse League API on a user''s behalf.
 
 

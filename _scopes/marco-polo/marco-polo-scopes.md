@@ -9,6 +9,7 @@ method: searched
 name: Marco Polo Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by the MarcoPolo authorization server (WorkOS AuthKit) via RFC 8414 metadata. These are the standard OIDC/OAuth scopes; MarcoPolo does not publish application-specific resource scopes.
+oauth_evidence: true
 overview: 'Marco Polo publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Marco Polo API on a user''s behalf.
 
 

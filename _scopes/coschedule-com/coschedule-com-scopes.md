@@ -9,6 +9,7 @@ method: probed
 name: CoSchedule Scopes
 name_suffix: OAuth Scopes
 note: Read from the MCP server's published OAuth protected-resource metadata (HTTP 200). No scopes reference page in the docs; access mirrors the signing-in user's calendar permissions and is read-only per https://coschedule.com/support/integrations/ai-chat-apps/use-claude-and-chatgpt-with-coschedule.
+oauth_evidence: true
 overview: 'CoSchedule publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CoSchedule API on a user''s behalf.
 
 

@@ -54,6 +54,18 @@ api_specs:
   slug: microsoft-azure-front-door-webapplicationfirewallpolicies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-front-door/openapi/microsoft-azure-front-door-webapplicationfirewallpolicies-api-openapi.yml
+- filename: microsoft-azure-front-door-operations-api-openapi.yml
+  format: yaml
+  label: Azure Front Door Operations API
+  slug: microsoft-azure-front-door-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-front-door/openapi/microsoft-azure-front-door-operations-api-openapi.yml
+- filename: microsoft-azure-front-door-profiles-api-openapi.yml
+  format: yaml
+  label: Azure Front Door Profiles API
+  slug: microsoft-azure-front-door-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-front-door/openapi/microsoft-azure-front-door-profiles-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -66,6 +78,7 @@ method: derived
 name: Azure Front Door Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Front Door publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Front Door API on a user''s behalf.
 
 

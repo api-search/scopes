@@ -12,6 +12,7 @@ method: probed
 name: Klarys Scopes
 name_suffix: OAuth Scopes
 note: Klarys publishes its OAuth 2.0 scope list anonymously in the RFC 8414 authorization-server metadata document, but publishes no scopes/permissions reference page, so descriptions below are recorded as unpublished rather than guessed. Six scopes are advertised. Two of them — mcp:read and mcp:write — are the only public evidence that Klarys operates a Model Context Protocol surface; no MCP endpoint was reachable anonymously (see mcp/klarys-mcp.yml).
+oauth_evidence: true
 overview: 'Klarys publishes 6 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Klarys API on a user''s behalf.
 
 

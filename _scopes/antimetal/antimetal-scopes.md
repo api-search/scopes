@@ -32,6 +32,7 @@ method: searched
 name: Antimetal Scopes
 name_suffix: OAuth Scopes
 note: The Antimetal External REST API uses bearer API keys only and declares no oauth2 security scheme, so derive-oauth-scopes.py found nothing in openapi/. The OAuth surface belongs to the remote MCP server, whose RFC 8414 authorization-server metadata is anonymously readable and is the source below.
+oauth_evidence: true
 overview: 'Antimetal publishes 4 OAuth 2.0 scopes via the authorizationCode, deviceCode, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Antimetal API on a user''s behalf.
 
 

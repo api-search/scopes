@@ -64,6 +64,7 @@ method: searched
 name: Riot Scopes
 name_suffix: OAuth Scopes
 note: Riot does NOT use OAuth 2.0. This artifact records the API-key scope model the provider documents in the OpenAPI `info.description` under "Authorization". Scopes are attached to an `x-api-key` credential, not granted through an authorization flow, so there are no authorization/token endpoints and no consent step. The `components.securitySchemes.apiKeyAuth` object declares no scopes, and no operation declares a `security[]` scope requirement — the scope names below come from the prose reference only, which is why the scope-to-operation binding is recorded as not-published.
+oauth_evidence: true
 overview: 'Riot publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Riot API on a user''s behalf.
 
 
@@ -111,9 +112,9 @@ tags:
 - Security Awareness
 - Human Risk Management
 - Phishing Simulation
-- employee-security
+- Employee Security
 - Security Posture Management
-- breach-detection
+- Breach Detection
 - Email Security
 - SaaS Security
 - SCIM

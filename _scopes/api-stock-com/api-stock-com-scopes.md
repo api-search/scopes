@@ -52,6 +52,7 @@ method: probed
 name: API Stock Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'API Stock publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the API Stock API on a user''s behalf.
 
 

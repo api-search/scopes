@@ -181,6 +181,7 @@ method: derived
 name: Cynergy Bank Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cynergy Bank publishes 3 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cynergy Bank API on a user''s behalf.
 
 

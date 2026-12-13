@@ -94,7 +94,8 @@ method: probed
 name: Aaron's Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Aaron''s uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Aaron''s, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -113,7 +114,7 @@ source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: >-\n  https://log
   \ interclient_access\n        standard: custom\n        owner: aarons\n        description: >-\n          Aaron's own custom scope on the default authorization server. Its meaning is not\n          documented anywhere public; the name and the application that requests it are the only\n          available evidence. Recorded as observed, not interpreted.\n      - name: openid\n        standard: oidc\n      - name: profile\n        standard: oidc\n      - name: email\n        standard: oidc\n      - name: address\n        standard: oidc\n      - name: phone\n        standard: oidc\n      - name: offline_access\n        standard: oauth2\n      - name: device_sso\n        standard: okta\n      - name: okta.myAccount.appAuthenticator.manage\n        standard: okta\n      - name: okta.myAccount.appAuthenticator.read\n        standard: okta\n      - name: okta.myAccount.appAuthenticator.maintenance.manage\n        standard: okta\n      - name: okta.myAccount.appAuthenticator.maintenance.read\n\
   \        standard: okta\nscope_count: 8\ncustom_scope_count: 1\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/aarons/scopes/aarons-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Lease-to-Own
 - Retail

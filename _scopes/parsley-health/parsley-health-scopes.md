@@ -9,6 +9,7 @@ method: probed
 name: Parsley Health Scopes
 name_suffix: OAuth Scopes
 note: These are the OAuth 2.0 / OIDC scopes advertised by the authorization server discovered on Parsley Health's store hostname. They govern customer accounts for the Parsley Health supplement store only. The authorization server is Shopify's per-shop issuer (shop 24996151350) — Parsley Health publishes no scope reference of its own, and there are no clinical, member or medical-record scopes anywhere on its public surface. Descriptions below are the platform's documented meaning; only the scope STRINGS are verbatim from the discovery document.
+oauth_evidence: true
 overview: 'Parsley Health publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Parsley Health API on a user''s behalf.
 
 

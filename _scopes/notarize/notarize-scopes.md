@@ -113,6 +113,7 @@ method: searched
 name: Notarize Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Notarize publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Notarize API on a user''s behalf.
 
 

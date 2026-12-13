@@ -130,7 +130,8 @@ method: searched
 name: Payt Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Payt uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Payt, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -148,7 +149,7 @@ source_yaml: "generated: '2026-07-20'\nmethod: searched\nsource: https://docs.pa
   \ below captures the scopes explicitly evidenced in the\n    documentation plus the resource families exposed by the API.\nconfirmed_scopes:\n- scope: debtors:read\n  evidence: authorize-URL example and webhook payload scoping note\n- scope: invoices:read\n  evidence: authorize-URL / token-response example (scope \"invoices:read debtors:read\")\n- scope: invoices:write\n  evidence: '403 error example (Missing permission: invoices:write)'\nresource_families:\n  note: >-\n    Each API resource family below is a candidate scope prefix under the\n    <resource>:read / <resource>:write model. Only the three scopes in\n    confirmed_scopes are documented verbatim; the rest are inferred from the API\n    surface and MUST be confirmed against the in-app application form before use.\n  prefixes:\n  - administrations\n  - companies\n  - contacts\n  - credit_cases\n  - debtors\n  - files\n  - invoices\n  - messages\n  - notes\n  - notifications\n  - order_lines\n  - orders\n  - payment_conditions\n\
   \  - payment_plans\n  - payments\n  - psp_mandates\n  - psp_transactions\n  - tasks\n  - vat_rates\nlifecycle:\n  add: >-\n    Adding a scope to an application does not retroactively grant it; users must\n    re-authorize to grant newly requested scopes.\n  remove: >-\n    Removing a scope immediately invalidates it across all existing tokens; those\n    endpoints then return 403 even for previously valid tokens.\n"
 source_yaml_url: https://artifacts.apis.io/payt/scopes/payt-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Applicative Saas

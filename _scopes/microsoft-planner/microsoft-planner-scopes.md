@@ -42,6 +42,36 @@ api_specs:
   slug: microsoft-planner-users-planneruser-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-users-planneruser-api-openapi.yml
+- filename: microsoft-planner-buckets-api-openapi.yml
+  format: yaml
+  label: Microsoft Planner Buckets API
+  slug: microsoft-planner-buckets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-buckets-api-openapi.yml
+- filename: microsoft-planner-plan-details-api-openapi.yml
+  format: yaml
+  label: Microsoft Planner Plan Details API
+  slug: microsoft-planner-plan-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-plan-details-api-openapi.yml
+- filename: microsoft-planner-plans-api-openapi.yml
+  format: yaml
+  label: Microsoft Planner Plans API
+  slug: microsoft-planner-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-plans-api-openapi.yml
+- filename: microsoft-planner-task-details-api-openapi.yml
+  format: yaml
+  label: Microsoft Planner Task Details API
+  slug: microsoft-planner-task-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-task-details-api-openapi.yml
+- filename: microsoft-planner-tasks-api-openapi.yml
+  format: yaml
+  label: Microsoft Planner Tasks API
+  slug: microsoft-planner-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-planner/openapi/microsoft-planner-tasks-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
 description: ''
@@ -54,6 +84,7 @@ method: derived
 name: Microsoft Planner Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Planner publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Planner API on a user''s behalf.
 
 

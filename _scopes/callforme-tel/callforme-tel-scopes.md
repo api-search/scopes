@@ -46,6 +46,7 @@ method: probed
 name: CallForMe Scopes
 name_suffix: OAuth Scopes
 note: Read from the saved discovery documents (fetched by GET); no OAuth endpoint was called. The MCP docs describe "standard MCP authorization (OAuth)" and publish no scopes reference page.
+oauth_evidence: true
 overview: 'CallForMe publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CallForMe API on a user''s behalf.
 
 

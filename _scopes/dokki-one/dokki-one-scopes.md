@@ -58,7 +58,8 @@ method: searched
 name: Dokki Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Dokki uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Dokki, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -99,7 +100,7 @@ source_yaml: "generated: '2026-09-19'\nmethod: searched\nsource: https://dokki.o
   \ it on each endpoint page)\n    documented_description: false\n    operations:\n    - getWorkspaceTemplate\n    - listWorkspaceTemplates\n  - scope: workspace_template:write\n    resource: workspace_template\n    action: write\n    description: write access to workspace template endpoints (inferred from the resource:action name; the reference\n      documents the scope only by naming it on each endpoint page)\n    documented_description: false\n    operations:\n    - createWorkspaceTemplate\n    - deleteWorkspaceTemplate\nno_scope_required:\n  operations:\n  - getCapabilities\n  - getMe\n  note: GET /api/v1/me and GET /api/v1/capabilities still require a valid credential; they need no specific scope.\noauth_scopes:\n  authorization_server: https://dokki.one (metadata at /.well-known/oauth-authorization-server; endpoints on Dokki's\n    Supabase Auth tenant)\n  scopes_supported:\n  - openid\n  - profile\n  - email\n  - phone\n  - offline_access\n  protected_resource_scopes_supported:\n\
   \  - openid\n  - email\n  - profile\n  grant_types_supported:\n  - authorization_code\n  - refresh_token\n  code_challenge_methods_supported:\n  - S256\n  - plain\n  registration_endpoint: https://schcrwqbgkcmhdltwgcz.supabase.co/auth/v1/oauth/clients/register\n  consent_model: Personal / Organization / Workspace selection on the consent screen; reconnect to change the grant\n    — \"Do not assume that passing a different workspace_id can expand an existing grant.\"\nintegration_patterns_from_docs:\n  read_only_indexer:\n  - workspace:read\n  - resource:read\n  - content:read\n  - search:read\n  content_synchronizer:\n  - workspace:read\n  - resource:read\n  - content:read\n  - search:read\n  - content:write\n  ai_agent: start with read scopes, add one write scope at a time, require approval for publishing, sharing, deletion\n    or billing\n"
 source_yaml_url: https://artifacts.apis.io/dokki-one/scopes/dokki-one-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Collaboration
 - Knowledge Management

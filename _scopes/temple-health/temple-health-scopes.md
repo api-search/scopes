@@ -66,6 +66,7 @@ method: probed
 name: Temple Health Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Temple Health publishes 15 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Temple Health API on a user''s behalf.
 
 
@@ -250,7 +251,7 @@ tags:
 - HL7
 - Healthcare
 - Hospital System
-- MyChart
+- My Chart
 - OAuth
 - Patient Access
 - Price Transparency

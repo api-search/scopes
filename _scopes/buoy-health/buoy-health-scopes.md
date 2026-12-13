@@ -48,6 +48,7 @@ method: searched
 name: Buoy Health Scopes
 name_suffix: OAuth Scopes
 note: 'The OpenAPI declares a single oauth2 authorizationCode scheme ("Bearer") with an EMPTY scopes map, and no operation carries a scope requirement — the Symptom Checker API is scope-flat: a valid bearer token grants the whole 19-operation surface. The scopes below are the ones the authorization server itself advertises in its anonymous RFC 8414 / OIDC discovery documents; they are OIDC identity scopes issued by the Auth0-backed issuer, NOT Buoy API resource scopes. No public Buoy scope or permissions reference page was found.'
+oauth_evidence: true
 overview: 'Buoy Health publishes 14 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Buoy Health API on a user''s behalf.
 
 
@@ -139,7 +140,7 @@ source_yaml_url: https://artifacts.apis.io/buoy-health/scopes/buoy-health-scopes
 summary_line: 14 scopes · authorizationCode
 tags:
 - Symptom Checker
-- medical-triage
+- Medical Triage
 - Digital Health
 - Healthcare
 - Clinical AI

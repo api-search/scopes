@@ -100,6 +100,7 @@ method: searched
 name: Open Mobility Foundation Scopes
 name_suffix: OAuth Scopes
 note: The specs declare http bearer (not oauth2) securitySchemes. Only the Metrics API names scopes; General Information says OAuth 2.0 client_credentials is RECOMMENDED and producers MAY choose to specify token scopes, so other scopes are implementation-defined.
+oauth_evidence: true
 overview: 'Open Mobility Foundation publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Open Mobility Foundation API on a user''s behalf.
 
 

@@ -22,6 +22,7 @@ method: probed
 name: TranscriptFetch Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'TranscriptFetch publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the TranscriptFetch API on a user''s behalf.
 
 
@@ -73,7 +74,7 @@ tags:
 - Instagram
 - Podcasts
 - MCP
-- Llms.txt
+- llms.txt
 - OpenAPI
 - Transcription
 - Video

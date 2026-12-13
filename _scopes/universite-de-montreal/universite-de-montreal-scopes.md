@@ -34,7 +34,8 @@ method: probed
 name: Université de Montréal Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Université de Montréal uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Université de Montréal, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -53,7 +54,7 @@ source_yaml: "---\nspecification: API Commons Scopes\nspecificationVersion: '0.1
   \ record carries a `consentement` object naming\n    the UdeM showcases the person agreed to appear in (\"Vitrine de la recherche\", \"Répertoire des\n    experts à l'intention des médias\") with a `statutConsentement` flag, and an `affichageWeb`\n    block giving the URLs where that consent applies. Each affiliation also carries `exclusion`\n    and `exclusionTel` flags. The API returns the data regardless; honouring the flags is left\n    entirely to the consumer.\n  evidence:\n    url: https://www.recherche.umontreal.ca/vitrine/rest/api/1.8/umontreal/info/individu?idsadvr=in13593\n    status: 200\n- mechanism: Dataverse API token\n  x-operator: tenant\n  surface: https://borealisdata.ca/api\n  detail: >-\n    Borealis issues per-account Dataverse API tokens with permissions derived from the Dataverse\n    role model, not from a scope string. UdeM does not define or issue these.\nnotes: >-\n  Recording an empty `scopes` list is the honest measurement here. It is not a gap in the probe\
   \ —\n  it is the finding.\n"
 source_yaml_url: https://artifacts.apis.io/universite-de-montreal/scopes/universite-de-montreal-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

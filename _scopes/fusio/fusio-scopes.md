@@ -265,6 +265,7 @@ method: searched
 name: Fusio Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Fusio publishes 58 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fusio API on a user''s behalf.
 
 

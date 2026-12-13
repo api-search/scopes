@@ -58,6 +58,7 @@ method: searched
 name: Jotform Scopes
 name_suffix: OAuth Scopes
 note: 'Scope descriptions are not published; the names are read from the served authorization-server metadata and the MCP docs (Scopes: readOnly, full).'
+oauth_evidence: true
 overview: 'Jotform publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jotform API on a user''s behalf.
 
 

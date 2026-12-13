@@ -12,6 +12,18 @@ api_specs:
   slug: microsoft-azure-bastion-bastionshareablelink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastionshareablelink-api-openapi.yml
+- filename: microsoft-azure-bastion-bastion-hosts-api-openapi.yml
+  format: yaml
+  label: Azure Bastion Bastion Hosts API
+  slug: microsoft-azure-bastion-bastion-hosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastion-hosts-api-openapi.yml
+- filename: microsoft-azure-bastion-operations-api-openapi.yml
+  format: yaml
+  label: Azure Bastion Operations API
+  slug: microsoft-azure-bastion-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-operations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -24,6 +36,7 @@ method: derived
 name: Azure Bastion Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Bastion publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Bastion API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: American Eagle Outfitters Scopes
 name_suffix: OAuth Scopes
 note: These are the OpenID Connect scopes Shopify advertises for customer accounts on the AEO brand storefront www.unsubscribed.com. American Eagle Outfitters publishes no OAuth scope reference of its own — there is no developer programme on www.ae.com to have one. The scopes are read verbatim from scopes_supported in the live discovery document; no descriptions are published by the provider, so the descriptions below are stated as derived readings of the scope names and are marked as such.
+oauth_evidence: true
 overview: 'American Eagle Outfitters publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the American Eagle Outfitters API on a user''s behalf.
 
 

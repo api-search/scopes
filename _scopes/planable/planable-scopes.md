@@ -76,7 +76,8 @@ method: probed
 name: Planable Scopes
 name_suffix: OAuth Scopes
 note: Planable runs TWO distinct authorization models and they do not share a scope vocabulary. The REST Public API uses opaque `pln_` bearer tokens with a two-value scope (read / write) chosen in the UI at token-creation time — no OAuth flow, no scope parameter, so derive-oauth-scopes.py correctly found no oauth2 securityScheme in the OpenAPI. The MCP server is a real OAuth 2.0 protected resource and publishes six scopes in its RFC 8414 metadata. Both are recorded below.
-overview: 'Planable uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Planable, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -96,7 +97,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: https://api.plana
   \ >-\n        Independent of scope, a token is scoped to all company workspaces or to an explicit subset\n        chosen at creation. Planable frames this as blast-radius control.\n    token_policy:\n      who_can_create: Company Owners and Administrators only (not delegatable)\n      max_active_tokens_per_company: 10\n      expiry_options: [30 days, 60 days, 90 days, 6 months, 1 year, Never]\n      rotation: manual — generate new, update the tool, revoke the old; no automated rotation in v1\n      revocation: immediate; revoked tokens are removed and cannot be restored\n      visibility: all Owners/Admins see all company tokens; there is no per-user token isolation\n\nx-evidence:\n  fetched: '2026-08-13'\n  probes:\n    - url: https://api.planable.io/.well-known/oauth-authorization-server\n      http_status: 200\n    - url: https://api.planable.io/.well-known/oauth-protected-resource/mcp\n      http_status: 200\n    - url: https://planable.io/guides/planable-public-api/\n      http_status:\
   \ 200\n"
 source_yaml_url: https://artifacts.apis.io/planable/scopes/planable-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Social Media
 - Content Collaboration

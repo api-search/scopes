@@ -172,7 +172,8 @@ method: searched
 name: Tackle.io Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Tackle.io uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Tackle.io, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -189,7 +190,7 @@ source_url: ''
 source_yaml: "generated: '2026-07-21'\nmethod: searched\nsource: https://developers.tackle.io/reference + https://auth.tackle.io/.well-known/openid-configuration\ndocs: https://developers.tackle.io/docs/getting-an-access-token\nmodel: OAuth 2.0 client-credentials issues a JWT whose fine-grained RBAC permissions gate each operation;\n  the OIDC provider (Auth0) also advertises standard OpenID scopes for interactive login.\noidc_scopes:\n- openid\n- profile\n- email\n- offline_access\n- name\n- given_name\n- family_name\n- nickname\n- email_verified\n- picture\n- phone\n- address\nrbac_permissions:\n- name: cosell:ListOpportunities\n  description: List co-sell opportunities.\n- name: cosell:CreateOpportunity\n  description: Create a co-sell opportunity.\n- name: cosell:GetOpportunity\n  description: Retrieve a co-sell opportunity.\n- name: cosell:UpdateOpportunity\n  description: Update a co-sell opportunity.\n- name: cosell:StartEngagement\n  description: Submit / start engagement on a co-sell\
   \ opportunity.\n- name: cosell:ListOpportunityEvents\n  description: List the event history for an opportunity.\n- name: cosell:GetPicklistOptions\n  description: Read acceptable picklist values for opportunity fields.\n- name: offers:ListOffers\n  description: List private offers.\n- name: offers:GetOffer\n  description: Retrieve a private offer.\n- name: offers:CreateDraftOffer\n  description: Create/update a draft private offer; also gates agreements, products, pricing, currencies\n    and partner lookups.\n- name: offers:UpdateOffer\n  description: Update/delete/archive/unarchive a private offer.\n- name: offers:CancelOffer\n  description: Cancel a private offer pushed to the marketplace.\n- name: offers:CreateOfferOnMarketplace\n  description: Push/submit a draft offer to the cloud marketplace.\n- name: offers:ListProducts\n  description: List marketplace product listings.\n"
 source_yaml_url: https://artifacts.apis.io/tackleio/scopes/tackleio-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Cloud

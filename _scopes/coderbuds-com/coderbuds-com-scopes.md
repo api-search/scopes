@@ -16,6 +16,7 @@ method: searched
 name: Coderbuds Scopes
 name_suffix: OAuth Scopes
 note: The REST API uses API-token permissions rather than OAuth scopes. Only the read permission is documented as relevant; "Granting more permissions does not unlock anything here — every endpoint on this page is a GET." The MCP server's OAuth scope set is not documented on https://coderbuds.com/docs/mcp.
+oauth_evidence: true
 overview: 'Coderbuds publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coderbuds API on a user''s behalf.
 
 

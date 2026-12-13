@@ -9,7 +9,8 @@ method: probed
 name: Funnel Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Funnel uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Funnel, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -28,7 +29,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: >-\n  https://mcp
   - openid\n- profile\n- offline_access\n- name\n- given_name\n- family_name\n- nickname\n- email\n- email_verified\n- picture\n- created_at\n- identities\n- phone\n- address\nauthorization_server_note: >-\n  The list above is what the Auth0 tenant advertises in scopes_supported; only the four scopes in\n  the MCP protected-resource metadata are actually requested for the Funnel MCP resource.\nauthorization_model:\n  granularity: identity-only\n  detail: >-\n    Funnel does not publish any resource- or action-scoped OAuth scopes. Authorization for MCP is\n    entirely delegated to the signed-in Funnel user's own workspace permissions, and the whole MCP\n    surface is read-only by construction. There is therefore no way for a consumer to request a\n    narrower grant than \"everything this user can read\".\nnotes: >-\n  Probed anonymously from the RFC 9728 Protected Resource Metadata documents Funnel serves on both\n  regional MCP hosts. Nothing here is derived from an OpenAPI spec — Funnel\
   \ publishes none.\n"
 source_yaml_url: https://artifacts.apis.io/funnel/scopes/funnel-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Marketing

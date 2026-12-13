@@ -25,6 +25,7 @@ method: searched
 name: Deployxa Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no oauth2 securitySchemes; scopes are searched from the provider's live RFC 8414 authorization-server metadata. The primary-domain auth server advertises OIDC-style scopes; the MCP auth server advertises the resource scopes. No per-scope prose descriptions are published — names only.
+oauth_evidence: true
 overview: 'Deployxa publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deployxa API on a user''s behalf.
 
 
@@ -119,8 +120,8 @@ tags:
 - Cloud Deployment
 - DevOps
 - CI/CD
-- containers-docker
-- edge-hosting
+- Containers Docker
+- Edge Hosting
 - Managed Database
 - AIOps
 - Developer Tools

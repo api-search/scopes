@@ -162,6 +162,7 @@ method: probed
 name: Flume Health Scopes
 name_suffix: OAuth Scopes
 note: 'Upgraded from the spec-only derivation. Flume Health publishes NO scopes or permissions reference page — there is nothing to search — so the scope inventory below is assembled from three machine-readable sources: the securityDefinitions block of the published contract (3 scopes), the live authorization-server metadata (14 scopes), and the MCP protected-resource metadata (4 scopes). The important finding is that all of them are standard OIDC identity scopes. Flume declares NO resource or permission scopes of its own — no read/write scope, no per-resource scope, nothing that constrains what a bearer token may do to accounts, endpoints, source files, or the Context knowledge graph. Authorization is not expressed in the token''s scope; it is enforced server-side through the X-Flume-Account-ID account scoping and the Context Discovery approval/session model. An agent cannot request least privilege from this API, because least privilege is not expressible in its scopes.'
+oauth_evidence: true
 overview: 'Flume Health publishes 14 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flume Health API on a user''s behalf.
 
 

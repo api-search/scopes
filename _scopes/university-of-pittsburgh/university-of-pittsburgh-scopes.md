@@ -22,7 +22,8 @@ method: probed
 name: University of Pittsburgh Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Pittsburgh uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Pittsburgh, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -40,7 +41,7 @@ source_yaml: "# authorship: API Evangelist. Not published by the University of P
   \ surface and\n  publishes no scope model. There is nothing to enumerate here, and this file exists to say so\n  rather than to be filled.\n\n  Each institution-operated surface uses an all-or-nothing credential instead of scopes. Project\n  Tycho issues one API key per registered account, carried in the query string, granting the same\n  read access to every path; the published reference names no scope, permission or role. The WPRDC\n  CKAN Action API is anonymously readable with no credential and offers no public write path. The\n  University Library System's OAI-PMH providers are anonymously harvestable, and OAI-PMH has no\n  authorization model of its own. The OJS REST API alongside them is closed entirely — HTTP 403\n  api.403.unauthorized to any unauthenticated caller — behind a per-user token issued inside each\n  journal, not a scoped grant.\n\n  Pitt Passport (https://passport.pitt.edu/idp/shibboleth) is a SAML 2.0 identity provider, and SAML\n  attribute release is the nearest\
   \ thing to a scope model the university publishes. It is not an\n  OAuth scope model and it governs attributes released to relying service providers, not access to\n  an API, so it is recorded in authentication/ rather than fabricated into a scope list here.\nprobes:\n- url: https://www.pitt.edu/.well-known/oauth-authorization-server\n  status: 404\n- url: https://developer.pitt.edu\n  status: 0\n  note: Does not resolve.\n- url: https://apis.pitt.edu\n  status: 0\n  note: Does not resolve.\n- url: https://www.tycho.pitt.edu/dataset/api/\n  status: 200\n  note: The full published API reference; contains no scope, role or permission vocabulary.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-pittsburgh/scopes/university-of-pittsburgh-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

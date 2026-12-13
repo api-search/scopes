@@ -154,6 +154,7 @@ method: probed
 name: Flagsmith Scopes
 name_suffix: OAuth Scopes
 note: 'Read from the provider''s own RFC 8414 metadata rather than derived — derive-oauth-scopes.py finds nothing because the OpenAPI declares its security schemes as apiKey/http and never as oauth2, so the OAuth surface is invisible from the contract alone. It is only discoverable from the .well-known documents, which is exactly why they were probed. Two scopes, coarse-grained: there is no per-resource or read/write split, so an agent granted `mcp` can reach every tool the deployment exposes, and one granted `admin-api` can reach the Management API within the granting user''s own permissions. Fine-grained restriction is done with Flagsmith''s RBAC roles and permission groups, not with OAuth scopes.'
+oauth_evidence: true
 overview: 'Flagsmith publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flagsmith API on a user''s behalf.
 
 

@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: jam-discovery-api-openapi.yml
+  format: yaml
+  label: Jam Discovery API
+  slug: jam-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-discovery-api-openapi.yml
+- filename: jam-health-api-openapi.yml
+  format: yaml
+  label: Jam Health API
+  slug: jam-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-health-api-openapi.yml
+- filename: jam-identity-api-openapi.yml
+  format: yaml
+  label: Jam Identity API
+  slug: jam-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-identity-api-openapi.yml
+- filename: jam-oauth-api-openapi.yml
+  format: yaml
+  label: Jam OAuth API
+  slug: jam-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-oauth-api-openapi.yml
+- filename: jam-openapi-json-api-openapi.yml
+  format: yaml
+  label: Jam Openapi.json API
+  slug: jam-openapi-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-openapi-json-api-openapi.yml
 authorization_urls:
 - https://api.jam.dev/oauth/authorize
 description: ''
@@ -11,6 +42,7 @@ method: searched
 name: Jam Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Jam publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jam API on a user''s behalf.
 
 

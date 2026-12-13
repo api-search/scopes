@@ -9,7 +9,8 @@ method: searched
 name: Bluma Scopes
 name_suffix: OAuth Scopes
 note: Bluma publishes two disjoint scope vocabularies. The REST API keys carry eight product scopes, granted as a default set on every new key. The MCP server's OAuth tokens carry Clerk identity scopes instead, and nothing published maps one onto the other. Neither vocabulary is derivable from a spec — the advertised OpenAPI at https://api.getbluma.com/api/v1/openapi.json returns 401 — so both lists are read verbatim from Bluma's own documentation and from live anonymous OAuth metadata.
-overview: 'Bluma uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Bluma, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -28,7 +29,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: searched\nsource: https://docs.ge
   \ Issue a refresh token for long-lived agent sessions\n  supported_by_authorization_server:\n    source: https://clerk.getbluma.com/.well-known/oauth-authorization-server\n    scopes:\n    - name: openid\n      description: OpenID Connect authentication\n    - name: profile\n      description: Basic profile claims\n    - name: email\n      description: Email claim\n    - name: public_metadata\n      description: Clerk public user metadata\n    - name: private_metadata\n      description: Clerk private user metadata\n    - name: offline_access\n      description: Refresh token issuance\n  service_documentation: https://clerk.com/docs/oauth/scoped-access\nsummary:\n  api_key_scope_count: 8\n  oauth_scope_count: 3\n  oauth_scope_count_supported_by_as: 6\n  scopes_mapped_across_models: false\ngaps:\n- The OAuth vocabulary is identity-only. No published scope expresses authority over\n  Bluma resources (videos, templates, credits) for an MCP-authenticated agent, so the\n  blast radius of an\
   \ MCP token is not stated.\n- API key scopes are granted as a fixed default set; the docs describe no self-service\n  way to issue a reduced-scope key outside Enterprise, so least-privilege is not\n  available to Free/Starter/Pro customers.\n"
 source_yaml_url: https://artifacts.apis.io/bluma/scopes/bluma-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Artificial Intelligence

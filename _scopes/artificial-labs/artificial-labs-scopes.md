@@ -12,6 +12,7 @@ method: searched
 name: Artificial Labs Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the Artificial Labs Auth0 tenant advertises in its anonymous discovery document — standard OpenID Connect scopes and claim-scopes only. No product or insurance-domain scopes (underwriting, placement, contract, submission, quote, bind) are published anywhere public; any API-level authorization model for Smart Underwriting, Smart Placement or Contract Builder lives behind the partner contract and cannot be harvested. The documentation client observed in the wild (docs.artificial.io via oauth2-proxy) requests only "openid profile email".
+oauth_evidence: true
 overview: 'Artificial Labs publishes 14 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Artificial Labs API on a user''s behalf.
 
 

@@ -196,23 +196,144 @@ method: derived
 name: linkbreakers-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'linkbreakers-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'linkbreakers-com publishes 30 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the linkbreakers-com API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: linkbreakers-com
 provider_slug: linkbreakers-com
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 30
+scope_names:
+- analytics:read
+- analytics:write
+- assistant:read
+- assistant:write
+- billing:write
+- domains:read
+- domains:write
+- integrations:read
+- integrations:write
+- links:read
+- links:write
+- mcp:tools
+- media:read
+- media:write
+- members:read
+- members:write
+- page_themes:read
+- page_themes:write
+- qrcodes:read
+- qrcodes:write
+- tokens:read
+- tokens:write
+- visitors:read
+- visitors:write
+- webhooks:read
+- webhooks:write
+- workflows:read
+- workflows:write
+- workspace:read
+- workspace:write
+scopes:
+- description: ''
+  flows: []
+  scope: analytics:read
+- description: ''
+  flows: []
+  scope: analytics:write
+- description: ''
+  flows: []
+  scope: assistant:read
+- description: ''
+  flows: []
+  scope: assistant:write
+- description: ''
+  flows: []
+  scope: billing:write
+- description: ''
+  flows: []
+  scope: domains:read
+- description: ''
+  flows: []
+  scope: domains:write
+- description: ''
+  flows: []
+  scope: integrations:read
+- description: ''
+  flows: []
+  scope: integrations:write
+- description: ''
+  flows: []
+  scope: links:read
+- description: ''
+  flows: []
+  scope: links:write
+- description: ''
+  flows: []
+  scope: mcp:tools
+- description: ''
+  flows: []
+  scope: media:read
+- description: ''
+  flows: []
+  scope: media:write
+- description: ''
+  flows: []
+  scope: members:read
+- description: ''
+  flows: []
+  scope: members:write
+- description: ''
+  flows: []
+  scope: page_themes:read
+- description: ''
+  flows: []
+  scope: page_themes:write
+- description: ''
+  flows: []
+  scope: qrcodes:read
+- description: ''
+  flows: []
+  scope: qrcodes:write
+- description: ''
+  flows: []
+  scope: tokens:read
+- description: ''
+  flows: []
+  scope: tokens:write
+- description: ''
+  flows: []
+  scope: visitors:read
+- description: ''
+  flows: []
+  scope: visitors:write
+- description: ''
+  flows: []
+  scope: webhooks:read
+- description: ''
+  flows: []
+  scope: webhooks:write
+- description: ''
+  flows: []
+  scope: workflows:read
+- description: ''
+  flows: []
+  scope: workflows:write
+- description: ''
+  flows: []
+  scope: workspace:read
+- description: ''
+  flows: []
+  scope: workspace:write
 slug: linkbreakers-com-scopes
 source_filename: linkbreakers-com-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-30'\nmethod: derived\nsource: openapi/linkbreakers-com-openapi.json\nscopes:\n  - analytics:read\n  - analytics:write\n  - assistant:read\n  - assistant:write\n  - billing:write\n  - domains:read\n  - domains:write\n  - integrations:read\n  - integrations:write\n  - links:read\n  - links:write\n  - mcp:tools\n  - media:read\n  - media:write\n  - members:read\n  - members:write\n  - page_themes:read\n  - page_themes:write\n  - qrcodes:read\n  - qrcodes:write\n  - tokens:read\n  - tokens:write\n  - visitors:read\n  - visitors:write\n  - webhooks:read\n  - webhooks:write\n  - workflows:read\n  - workflows:write\n  - workspace:read\n  - workspace:write"
 source_yaml_url: https://artifacts.apis.io/linkbreakers-com/scopes/linkbreakers-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 30 scopes
 tags:
 - QR Codes
 - Lead Capture

@@ -9,6 +9,7 @@ method: probed
 name: Cluvi AI Scopes
 name_suffix: OAuth Scopes
 note: Both scopes are read from the published discovery metadata (HTTP 200). The docs publish no scope reference page.
+oauth_evidence: true
 overview: 'Cluvi AI publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cluvi AI API on a user''s behalf.
 
 

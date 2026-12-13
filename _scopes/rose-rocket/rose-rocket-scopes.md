@@ -34,7 +34,8 @@ method: searched
 name: Rose Rocket Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Rose Rocket uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Rose Rocket, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -55,7 +56,7 @@ source_yaml: "generated: '2026-08-26'\nmethod: searched\nsource: >-\n  https://r
   \  - {name: Customer (Guest), description: Limited access for your customers.}\n  - {name: Partner (Guest), description: Limited access to tracking and providing updates.}\n  - {name: Guest, description: Provides guests with limited access.}\n  - {name: External, description: For public viewing of shared information.}\n  - {name: Custom, description: Organizations can define additional roles; every built-in role is editable by an Admin.}\nscope_count: 0\nscope_count_note: >-\n  Zero API authorization scopes are published. Counted deliberately: the three OIDC\n  scopes above are identity scopes and are recorded separately so they are not\n  mistaken for resource permissions.\ngaps:\n  - The OpenAPI declares no components.securitySchemes at all, so no scope list is machine-readable.\n  - No token introspection surface is documented, so a client cannot enumerate its own effective permissions.\n  - The permissions write endpoint (POST /permissions/roles/{role}/objectKey/{object}) is documented\
   \ in prose but absent from the contract.\n"
 source_yaml_url: https://artifacts.apis.io/rose-rocket/scopes/rose-rocket-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Transportation
 - Logistics

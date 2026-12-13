@@ -1,11 +1,29 @@
 ---
 api_specs:
-- filename: taskbullet-com-api-openapi.json
-  format: json
-  label: TaskBullet Agent API API
-  slug: taskbullet-agent-api-api
+- filename: taskbullet-com-actions-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Actions API
+  slug: taskbullet-com-actions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/taskbullet-com/openapi/_original/taskbullet-com-api-openapi.json
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-actions-api-openapi.yml
+- filename: taskbullet-com-balance-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Balance API
+  slug: taskbullet-com-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-balance-api-openapi.yml
+- filename: taskbullet-com-delegate-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Delegate API
+  slug: taskbullet-com-delegate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-delegate-api-openapi.yml
+- filename: taskbullet-com-tasks-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Tasks API
+  slug: taskbullet-com-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-tasks-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -16,7 +34,8 @@ method: none
 name: taskbullet-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'taskbullet-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for taskbullet-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -38,7 +57,7 @@ source_yaml: 'generated: ''2026-10-30''
 
   '
 source_yaml_url: https://artifacts.apis.io/taskbullet-com/scopes/taskbullet-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Virtual Assistant

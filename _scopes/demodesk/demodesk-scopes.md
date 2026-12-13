@@ -36,6 +36,7 @@ method: searched
 name: Demodesk Scopes
 name_suffix: OAuth Scopes
 note: Demodesk's REST API authenticates with a Bearer API key and declares no OAuth2 scopes in its OpenAPI. OAuth2 is used by the hosted MCP server (https://demodesk.com/mcp); its authorization-server metadata publishes a single scope. Captured from the live well-known document, not the OpenAPI.
+oauth_evidence: true
 overview: 'Demodesk publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Demodesk API on a user''s behalf.
 
 

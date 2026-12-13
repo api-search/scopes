@@ -256,7 +256,8 @@ method: probed
 name: Xpansiv Scopes
 name_suffix: OAuth Scopes
 note: 'derive-oauth-scopes.py returned "providers with oauth2: 0" — none of the eleven OpenAPI descriptions declares an oauth2 securityScheme, so there is nothing to derive from the contracts. Every scope below was read from a discovery document that was actually fetched, or from the provider''s own authentication pages. THERE IS NO PUBLISHED API-PERMISSION SCOPE REFERENCE: Xpansiv does not document a scope vocabulary that grants or restricts access to Connect, registry, Optimal or Managed Solutions operations. Authorisation is carried by the account and credentials Xpansiv issues, not by a scope string the client chooses. An integrator cannot request least privilege.'
-overview: 'Xpansiv uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Xpansiv, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -276,7 +277,7 @@ source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: >-\n  https://aut
   \  scope_kind: fixed single value\n  source: https://developer.xpansiv.com/developer-portal/nar-registry/authentication and\n    https://developer.xpansiv.com/developer-portal/xpansiv-power/rest_api/authentication\n- issuer: https://auth.cloud.redocly.com\n  discovery: https://developer.xpansiv.com/.well-known/oauth-authorization-server\n  serves: the developer portal and its MCP server at https://developer.xpansiv.com/mcp\n  protected_resource_metadata: https://developer.xpansiv.com/.well-known/oauth-protected-resource/mcp\n  scopes_supported:\n  - openid\n  - profile\n  - email\n  - offline_access\n  scope_kind: identity\n  note: >-\n    Docs-platform authentication (Redocly) reached through Xpansiv's own host. Governs\n    the documentation MCP server, not any Xpansiv business API. tools/list answered\n    anonymously.\n- issuer: https://support.xpansiv.com\n  discovery: https://support.xpansiv.com/.well-known/openid-configuration\n  serves: the Salesforce Experience Cloud support community\n\
   \  scope_kind: identity\n  note: Support portal sign-in; unrelated to API authorisation.\nnon_oauth_credentials:\n- api: Xpansiv Managed Solutions API\n  model: bearer API key\n  issued_at: https://www.ms.xpansiv.com/app/api_access/manage\n  scope_model: >-\n    None. The provider states the key \"is linked to a user and an account, and has the\n    same rights as\" that user — a full-privilege credential with no scoping, no\n    per-endpoint restriction and no read-only variant. This is the widest-blast-radius\n    credential in the Xpansiv catalog and is worth flagging to any integrator.\n  source: https://developer.xpansiv.com/developer-portal/xpansiv-managed-solutions/authorization\n- api: Xpansiv Data API\n  model: Basic auth exchanged for a JWT + refresh token, or an NG_API_KEY, or Auth0 SSO\n  scope_model: none published\n  source: https://developer.xpansiv.com/developer-portal/xpansiv-data/authorization\n"
 source_yaml_url: https://artifacts.apis.io/xpansiv/scopes/xpansiv-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Environmental Commodities

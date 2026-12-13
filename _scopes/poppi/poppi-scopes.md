@@ -9,6 +9,7 @@ method: probed
 name: Poppi Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from scopes_supported in the store's OIDC discovery document. This is the Shopify Customer Accounts scope set for poppi's own authentication tenant (issuer https://shopify.com/authentication/22399731). poppi publishes no scope reference page of its own and the UCP MCP endpoint at /api/ucp/mcp is anonymous, so no scopes apply there.
+oauth_evidence: true
 overview: 'Poppi publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Poppi API on a user''s behalf.
 
 

@@ -478,6 +478,7 @@ method: probed
 name: Britive Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Britive publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Britive API on a user''s behalf.
 
 

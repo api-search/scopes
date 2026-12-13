@@ -210,6 +210,18 @@ api_specs:
   slug: altruist-user-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/altruist/openapi/altruist-user-profile-api-openapi.yml
+- filename: altruist-demo-pre-release-api-openapi.yml
+  format: yaml
+  label: Altruist Demo Pre-Release API
+  slug: altruist-demo-pre-release-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-demo-pre-release-api-openapi.yml
+- filename: altruist-health-api-openapi.yml
+  format: yaml
+  label: Altruist Health API
+  slug: altruist-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-health-api-openapi.yml
 authorization_urls:
 - https://oauth.stage1.altruistnet.tech/api/oauth2/authorize
 description: ''
@@ -222,6 +234,7 @@ method: searched
 name: Altruist Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Altruist publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Altruist API on a user''s behalf.
 
 

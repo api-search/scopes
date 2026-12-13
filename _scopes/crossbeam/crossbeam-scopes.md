@@ -16,6 +16,7 @@ method: searched
 name: Crossbeam Scopes
 name_suffix: OAuth Scopes
 note: Crossbeam Partner API OAuth 2.0 scopes. Each endpoint's per-endpoint doc page states the scope it requires. Request `openid` at minimum plus the scope(s) for the endpoints you need.
+oauth_evidence: true
 overview: 'Crossbeam publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Crossbeam API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: Comuna Scopes
 name_suffix: OAuth Scopes
 note: These are the only scopes the protected-resource metadata advertises; they are identity scopes, not resource permissions. The docs state access is bounded by the user's row-level-security permissions rather than by fine-grained OAuth scopes. No scopes reference page is published.
+oauth_evidence: true
 overview: 'Comuna publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Comuna API on a user''s behalf.
 
 

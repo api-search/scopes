@@ -9,7 +9,8 @@ method: searched
 name: LendInvest Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'LendInvest uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for LendInvest, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -29,7 +30,7 @@ source_yaml: "generated: '2026-07-19'\nmethod: searched\nsource: https://custome
   \ (Wave) APIs.\n- name: eclair_api\n  description: Access CRM Analytics chart / Eclair APIs.\n- name: interaction_api\n  description: Access the interaction (flow orchestration) API.\n- name: chatbot_api\n  description: Access the Einstein Bots runtime API.\n- name: scrt_api\n  description: Access the Service Cloud real-time messaging API.\n- name: mcp_api\n  description: Access the Salesforce Model Context Protocol API surface advertised by the platform.\ndata_cloud_and_ai_scopes:\n- name: cdp_api\n  description: Access Salesforce Data Cloud (CDP) APIs.\n- name: cdp_ingest_api\n  description: Ingest records into Data Cloud.\n- name: cdp_query_api\n  description: Query Data Cloud data.\n- name: cdp_profile_api\n  description: Read unified Data Cloud customer profiles.\n- name: cdp_segment_api\n  description: Manage Data Cloud segments.\n- name: cdp_identityresolution_api\n  description: Access Data Cloud identity-resolution rulesets.\n- name: cdp_calculated_insight_api\n  description:\
   \ Access Data Cloud calculated insights.\n- name: data_cloud_user_claims\n  description: Include Data Cloud user claims in the token.\n- name: einstein_gpt_api\n  description: Access Einstein generative AI APIs.\n- name: sfap_api\n  description: Access the Salesforce AI platform API.\n- name: pardot_api\n  description: Access Account Engagement (Pardot) marketing automation APIs.\nrelated:\n  authentication: authentication/lendinvest-authentication.yml\n  well_known: well-known/lendinvest-well-known.yml\n"
 source_yaml_url: https://artifacts.apis.io/lendinvest/scopes/lendinvest-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Fintech

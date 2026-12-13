@@ -14,6 +14,7 @@ method: searched
 name: Marshmallow Scopes
 name_suffix: OAuth Scopes
 note: Marshmallow runs a real OAuth 2.0 / OpenID Connect authorization server but publishes only the `openid` scope in its discovery metadata. No product scopes are advertised anonymously and there is no public scopes or permissions reference page. Any partner-specific scopes are provisioned out of band with the client and are not recorded here — nothing is inferred.
+oauth_evidence: true
 overview: 'Marshmallow publishes 1 OAuth 2.0 scope via the authorizationCode, clientCredentials, refreshToken, and tokenExchange flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Marshmallow API on a user''s behalf.
 
 

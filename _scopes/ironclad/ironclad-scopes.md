@@ -85,6 +85,7 @@ method: derived
 name: Ironclad Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Ironclad publishes 60 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ironclad API on a user''s behalf.
 
 
@@ -486,7 +487,7 @@ tags:
 - Contract Lifecycle Management
 - Contracts
 - Legal Tech
-- LegalOps
+- Legal Ops
 - Enterprise
 - Workflows
 - E-Signature

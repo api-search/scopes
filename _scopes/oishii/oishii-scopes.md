@@ -13,6 +13,7 @@ method: searched
 name: Oishii Scopes
 name_suffix: OAuth Scopes
 note: Scopes are declared by the Shopify customer-account authorization server that oishii.com delegates identity to. Oishii publishes no OpenAPI, so these are read verbatim from the RFC 8414 / OIDC discovery documents served on the oishii.com host — not derived from a spec. The two customer-account scopes are coarse-grained (":full"); there is no per-resource scope surface.
+oauth_evidence: true
 overview: 'Oishii publishes 4 OAuth 2.0 scopes via the authorizationCode, refreshToken, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Oishii API on a user''s behalf.
 
 

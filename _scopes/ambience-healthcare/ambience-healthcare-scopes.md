@@ -13,6 +13,7 @@ method: searched
 name: Ambience Healthcare Scopes
 name_suffix: OAuth Scopes
 note: Scopes are taken verbatim from the `scopes_supported` array of the provider's live OpenID Connect discovery document. These are the standard OIDC scopes and claim-scopes the Ambience identity tenant advertises anonymously; Ambience publishes no product or resource scope reference (the Integration API is access-gated), so no application-level scopes such as read:encounters or write:notes are recorded here. Absence is the honest result, not an omission.
+oauth_evidence: true
 overview: 'Ambience Healthcare publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ambience Healthcare API on a user''s behalf.
 
 

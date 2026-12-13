@@ -9,6 +9,7 @@ method: probed
 name: Custodio Legal Scopes
 name_suffix: OAuth Scopes
 note: Scope names come verbatim from the protected-resource document's scopes_supported; descriptions paraphrase the permissions paragraph of the docs page, which does not name scopes one by one.
+oauth_evidence: true
 overview: 'Custodio Legal publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Custodio Legal API on a user''s behalf.
 
 

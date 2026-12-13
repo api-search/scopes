@@ -107,6 +107,7 @@ method: searched
 name: Cyclr Scopes
 name_suffix: OAuth Scopes
 note: The Cyclr OpenAPI document declares an OAuth 2.0 clientCredentials flow with no scopes[] list. The Cyclr docs describe two scope mechanisms. Account-level Client Credentials carry an "OAuth Client Scope" that must be chosen when the credentials are created (Webhook, MCP, or Data On Demand). Console-level Client Credentials additionally accept an optional scope=account:{API_ID} parameter on the token request to restrict the resulting Access Token to a single Cyclr Account. No finer-grained per-operation scopes are published.
+oauth_evidence: true
 overview: 'Cyclr publishes 4 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cyclr API on a user''s behalf.
 
 

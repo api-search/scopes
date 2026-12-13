@@ -9,6 +9,7 @@ method: probed
 name: Cookie Compliance Scopes
 name_suffix: OAuth Scopes
 note: Scopes and descriptions are copied from the signIn.scopes block of the MCP server's landing metadata (saved as examples/cookie-compliance-co-mcp-landing-metadata.json). They apply to https://mcp.cookie-compliance.co/mcp/account.
+oauth_evidence: true
 overview: 'Cookie Compliance publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cookie Compliance API on a user''s behalf.
 
 

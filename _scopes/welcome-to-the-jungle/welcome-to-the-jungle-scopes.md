@@ -9,6 +9,7 @@ method: searched
 name: Welcome to the Jungle Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Welcome to the Jungle publishes 29 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Welcome to the Jungle API on a user''s behalf.
 
 

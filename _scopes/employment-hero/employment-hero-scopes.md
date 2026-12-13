@@ -478,6 +478,7 @@ method: searched
 name: Employment Hero Scopes
 name_suffix: OAuth Scopes
 note: 'HR API: no scope list is published. "The scope list will be provided by Employment Hero. NOTE: For security and data sensitivity concerns, scopes are a one-time selection on application creation." The HR OpenAPI declares no scopes. The two scopes below come from the Payroll API swagger (oauth2 securityDefinition).'
+oauth_evidence: true
 overview: 'Employment Hero publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Employment Hero API on a user''s behalf.
 
 

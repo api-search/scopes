@@ -382,6 +382,7 @@ method: searched
 name: Ironfang Scopes
 name_suffix: OAuth Scopes
 note: 'derive-oauth-scopes.py found no oauth2 securityScheme in the OpenAPI - the published contract declares only the apiKey bearer scheme, so nothing was derivable. Every scope below was read from Ironfang''s own published scope tables. Two scope systems share one vocabulary: API-key scopes chosen at key creation (REST), and OAuth scopes granted at MCP consent.'
+oauth_evidence: true
 overview: 'Ironfang publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ironfang API on a user''s behalf.
 
 

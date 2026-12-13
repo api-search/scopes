@@ -11,6 +11,7 @@ method: searched
 name: Boat Lifestyle Scopes
 name_suffix: OAuth Scopes
 note: Scopes are published in the OIDC/RFC 8414 discovery document served from the boAt Lifestyle storefront host. There is no OpenAPI declaring oauth2 securitySchemes; this is the authoritative published scope list for the surface.
+oauth_evidence: true
 overview: 'Boat Lifestyle publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Boat Lifestyle API on a user''s behalf.
 
 

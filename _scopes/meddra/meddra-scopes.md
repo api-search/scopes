@@ -102,6 +102,7 @@ method: searched
 name: Meddra Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares one scope, meddraapi. The provider's own OIDC discovery document advertises three API-bearing scopes on the same issuer; the other two are named there but are not referenced by the harvested MedDRA API contract, so their exact grant is not documented publicly. The full scope list below is verbatim from scopes_supported.
+oauth_evidence: true
 overview: 'Meddra publishes 3 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Meddra API on a user''s behalf.
 
 

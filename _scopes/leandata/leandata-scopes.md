@@ -66,6 +66,7 @@ method: probed
 name: LeanData Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'LeanData publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the LeanData API on a user''s behalf.
 
 
@@ -133,7 +134,7 @@ tags:
 - Signal Orchestration
 - Go-To-Market
 - CRM
-- AppExchange
+- App Exchange
 token_bound: false
 token_urls:
 - https://mcp.leandata.com/token

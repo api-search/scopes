@@ -232,6 +232,7 @@ method: searched
 name: Equinor Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI exports declare no oauth2 securityScheme; these permissions come from the OmniaPlant wiki.
+oauth_evidence: true
 overview: 'Equinor publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Equinor API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: searched
 name: Daily Harvest Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported taken verbatim from the live OIDC discovery document served on the provider host. These are Shopify Customer Account API scopes for account.daily-harvest.com (issuer https://shopify.com/authentication/73275670826).
+oauth_evidence: true
 overview: 'Daily Harvest publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Daily Harvest API on a user''s behalf.
 
 

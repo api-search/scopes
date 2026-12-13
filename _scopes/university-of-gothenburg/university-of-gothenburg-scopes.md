@@ -166,7 +166,8 @@ method: derived
 name: University of Gothenburg Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Gothenburg uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Gothenburg, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -185,7 +186,7 @@ source_yaml: "# x-method: derived\n# x-source-url: https://ws.spraakbanken.gu.se
   \    scheme: basicAuth (HTTP Basic, declared globally in the Korp specification)\n    grants: >-\n      Query the corpora Korp reports as protected in its /info response. The corpus set is\n      licence-restricted material, not a paid tier.\n    obtained_by: >-\n      NOT PUBLISHED. The specification declares the scheme but no issuance, application or\n      contact flow for credentials is documented in it.\n  - id: mink-resource-owner\n    surfaces: [https://ws.spraakbanken.gu.se/ws/mink/v3]\n    scheme: OAuth2PasswordBearer + APIKeyHeader (declared; `scopes` object is empty)\n    grants: >-\n      Create, upload to, configure, run, list, publish and delete YOUR OWN corpora and metadata\n      resources — the 63-path write surface. Access is per-resource ownership, not per-scope.\n    obtained_by: >-\n      A Språkbanken Text account, which is a federated login through SWAMID/eduGAIN. This is the\n      one place the institution's own identity federation is a prerequisite for calling\
   \ its own API.\n  - id: karp-editor\n    surfaces: [https://spraakbanken4.it.gu.se/karp/v7]\n    scheme: HTTPBearer + APIKeyQuery\n    grants: Create, update, delete and diff entries in a lexical resource; read entry history.\n    obtained_by: >-\n      NOT PUBLISHED. Karp editing rights are granted internally to lexicographers; no public\n      application route is documented in the specification.\n  - id: sparv-job-submitter\n    surfaces: [https://ws.spraakbanken.gu.se/ws/sparv/v3]\n    scheme: ApiKeyAuth\n    grants: Upload a corpus, run the annotation pipeline, download results, force cleanup.\n    obtained_by: NOT PUBLISHED in the specification.\n  - id: dspace-write\n    surfaces: [https://gupea.ub.gu.se/server/api]\n    scheme: DSpace JWT via the `authn` link advertised in the HAL root\n    grants: Deposit and edit items in GUPEA.\n    obtained_by: A University of Gothenburg library account. Staff surface, not a public API tier.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-gothenburg/scopes/university-of-gothenburg-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

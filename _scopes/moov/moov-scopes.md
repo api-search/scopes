@@ -244,6 +244,7 @@ method: searched
 name: Moov Scopes
 name_suffix: OAuth Scopes
 note: Moov follows the OAuth2 flow; access tokens are requested with these scopes (the OpenAPI declares only BasicAuth).
+oauth_evidence: true
 overview: 'Moov publishes 27 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Moov API on a user''s behalf.
 
 

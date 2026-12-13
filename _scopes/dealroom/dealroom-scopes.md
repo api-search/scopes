@@ -125,6 +125,7 @@ method: derived
 name: Dealroom Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Dealroom publishes 12 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dealroom API on a user''s behalf.
 
 

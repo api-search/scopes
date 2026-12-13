@@ -37,6 +37,7 @@ method: derived
 name: Microsoft Playwright Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Playwright publishes 2 OAuth 2.0 scopes via the implicit and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Playwright API on a user''s behalf.
 
 

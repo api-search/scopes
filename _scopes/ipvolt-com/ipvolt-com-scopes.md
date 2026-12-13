@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: ipvolt-com-openapi-generated.yml
+- filename: ipvolt-com-beta-api-openapi.yml
   format: yaml
-  label: ipvolt-com API
-  slug: ipvolt-com-api
+  label: ipvolt Beta API
+  slug: ipvolt-com-beta-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/ipvolt-com/openapi/_ae-authored/ipvolt-com-openapi-generated.yml
+  url: https://artifacts.apis.io/ipvolt-com/openapi/ipvolt-com-beta-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -13,14 +13,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: none
-name: ipvolt-com Scopes
+name: ipvolt Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'ipvolt-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for ipvolt, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: ipvolt-com
+provider_name: ipvolt
 provider_slug: ipvolt-com
 schemes: []
 scope_count: 0
@@ -38,7 +39,7 @@ source_yaml: 'generated: ''2026-10-31''
 
   '
 source_yaml_url: https://artifacts.apis.io/ipvolt-com/scopes/ipvolt-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Proxy
 - Developer Tools

@@ -13,6 +13,7 @@ method: searched
 name: Agiloft Scopes
 name_suffix: OAuth Scopes
 note: Agiloft's scope model has two distinct halves and neither is a conventional OAuth scope string namespace. (1) The OAuth 2.0 authorization request carries exactly one scope value of the form permissions_for:{CONTACT_ID}, naming the Agiloft contact record whose permissions the token will carry — the permission set itself lives on that user, not in the scope string. (2) A separate Scope parameter, configured at Setup > Integration > Access Token API > Configure, restricts which REST operations a given access token may invoke. A blank Scope parameter grants every operation, which the docs flag as a hazard. Both are documented publicly; no scope catalogue was derived from a spec because Agiloft's OpenAPI is generated per knowledgebase behind KB login.
+oauth_evidence: true
 overview: 'Agiloft publishes 1 OAuth 2.0 scope via the authorizationCode, authorizationCodePKCE, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agiloft API on a user''s behalf.
 
 

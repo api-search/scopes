@@ -12,6 +12,7 @@ method: searched
 name: Ofgem Scopes
 name_suffix: OAuth Scopes
 note: 'Ofgem publishes no API and therefore no developer-facing scope reference. The scopes recorded here are the OAuth 2.0 / OpenID Connect scopes the two internal register applications request of their own identity providers. They are not grantable to third-party clients: neither register offers client registration, an application route or a partner programme. This artifact exists so the auth surface is recorded honestly, not because a scope catalogue is on offer.'
+oauth_evidence: true
 overview: 'Ofgem publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ofgem API on a user''s behalf.
 
 

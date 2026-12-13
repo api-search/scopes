@@ -35,6 +35,7 @@ method: derived
 name: Playable Scopes
 name_suffix: OAuth Scopes
 note: 'All 37 scopes come from the OAuth2 clientCredentials flow declared in the provider OpenAPI. Playable publishes NO separate scopes/permissions reference page — the spec is the only source, and every scope description it carries is the placeholder string "Grant right to" with no object and no semantics (preserved verbatim as provider_description). The description field on each entry below is DERIVED by API Evangelist from the summary of the operation(s) that require that scope, and each entry lists those operations by METHOD + path because the spec declares no operationId. Nothing is invented: a scope with no operation gets a null description. Scope granularity itself is genuinely good — 37 scopes across list/view/modify/delete verbs — so publishing real scope descriptions would be a cheap, high-value fix for Playable.'
+oauth_evidence: true
 overview: 'Playable publishes 37 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Playable API on a user''s behalf.
 
 
@@ -259,8 +260,8 @@ source_yaml_url: https://artifacts.apis.io/playable/scopes/playable-scopes.yml
 summary_line: 37 scopes · clientCredentials
 tags:
 - Company
-- marketing-gamification
-- interactive-marketing
+- Marketing Gamification
+- Interactive Marketing
 - Campaign Management
 - Zero-Party Data
 - Lead Generation

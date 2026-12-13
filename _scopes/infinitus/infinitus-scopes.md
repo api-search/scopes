@@ -11,6 +11,7 @@ method: probed
 name: Infinitus Scopes
 name_suffix: OAuth Scopes
 note: Not derived from OpenAPI — Infinitus publishes none. These scopes come from the RFC 8414 Authorization Server Metadata document and the RFC 9728 Protected Resource Metadata document that Infinitus serves at www.infinitus.ai. Exactly one scope is advertised, and it governs the MCP server on the WordPress marketing host — not the healthcare product API at api.infinitusai.com, which publishes no scope reference at all.
+oauth_evidence: true
 overview: 'Infinitus publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Infinitus API on a user''s behalf.
 
 

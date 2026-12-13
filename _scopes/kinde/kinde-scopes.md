@@ -190,7 +190,8 @@ method: searched
 name: Kinde Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Kinde uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Kinde, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -214,7 +215,7 @@ source_yaml: "generated: '2026-09-12'\nmethod: searched\ndocs: https://docs.kind
   \ 'delete:webhooks', description: Delete webhooks}\n    - group: Properties and subscribers\n      note: >-\n        Named in the MCP operations reference rather than the main scopes table; included here\n        because the MCP reference states them explicitly.\n      scopes:\n        - {name: 'read:properties', description: Read custom properties}\n        - {name: 'create:properties', description: Create custom properties}\n        - {name: 'read:subscribers', description: Read subscribers}\n        - {name: 'create:subscribers', description: Create subscribers}\n    - group: APIs and MCP connections\n      scopes:\n        - {name: 'read:apis', description: View MCP connections, tools and audit}\n        - {name: 'update:apis', description: Create, delete and authorize APIs; configure backend auth}\nmcp_scope_subset:\n  docs: https://docs.kinde.com/mcp-servers/operations-and-scopes/\n  policy: read-and-create-only\n  rationale: >-\n    Kinde will not grant update: or delete: scopes\
   \ to an MCP server, stating that AI clients can\n    misinterpret requests or hallucinate.\n  scopes:\n    - 'read:users'\n    - 'read:user_identities'\n    - 'read:organizations'\n    - 'read:organization_users'\n    - 'read:feature_flags'\n    - 'read:roles'\n    - 'create:roles'\n    - 'read:permissions'\n    - 'create:permissions'\n    - 'read:role_permissions'\n    - 'read:environments'\n    - 'read:properties'\n    - 'create:properties'\n    - 'create:feature_flags'\n    - 'create:environment_variables'\n    - 'read:subscribers'\n    - 'create:subscribers'\ncounts:\n  oidc_scopes: 7\n  management_scopes: 53\n  mcp_scopes: 17\n"
 source_yaml_url: https://artifacts.apis.io/kinde/scopes/kinde-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Authentication
 - Authorization

@@ -72,6 +72,7 @@ method: searched
 name: EMIS Health Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'EMIS Health publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the EMIS Health API on a user''s behalf.
 
 

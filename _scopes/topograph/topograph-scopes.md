@@ -54,6 +54,7 @@ method: searched
 name: Topograph Scopes
 name_suffix: OAuth Scopes
 note: The Topograph REST API authenticates with an x-api-key header and declares no OAuth2 scopes. These OAuth 2.1 / OIDC scopes govern the designer / MCP surface, whose authorization server is Clerk (clerk.topograph.co). Captured verbatim from the RFC 8414 metadata.
+oauth_evidence: true
 overview: 'Topograph publishes 7 OAuth 2.0 scopes via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Topograph API on a user''s behalf.
 
 

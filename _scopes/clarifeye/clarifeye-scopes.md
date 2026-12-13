@@ -204,6 +204,7 @@ method: searched
 name: Clarifeye Scopes
 name_suffix: OAuth Scopes
 note: Clarifeye's OAuth surface backs the hosted MCP server, not the REST API (the REST OpenAPI declares only Bearer token / Token apiKey auth). Scopes are enumerated by the OAuth authorization-server discovery document and by the MCP authentication guide. Dynamic Client Registration (RFC 7591) is supported at /o/register/; PKCE S256 required.
+oauth_evidence: true
 overview: 'Clarifeye publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clarifeye API on a user''s behalf.
 
 

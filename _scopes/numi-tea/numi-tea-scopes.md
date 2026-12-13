@@ -9,6 +9,7 @@ method: probed
 name: Numi Tea Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from the scopes_supported array of the OAuth/OIDC discovery documents Numi Tea serves at numitea.com and account.numitea.com. Numi Tea publishes no scope reference page of its own -- these four are the complete advertised set.
+oauth_evidence: true
 overview: 'Numi Tea publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Numi Tea API on a user''s behalf.
 
 

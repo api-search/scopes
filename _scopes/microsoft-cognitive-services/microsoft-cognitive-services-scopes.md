@@ -198,6 +198,12 @@ api_specs:
   slug: microsoft-cognitive-services-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-cognitive-services/openapi/microsoft-cognitive-services-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-cognitive-services-image-analysis-api-openapi.yml
+  format: yaml
+  label: Microsoft Cognitive Services Image Analysis API
+  slug: microsoft-cognitive-services-image-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-cognitive-services/openapi/microsoft-cognitive-services-image-analysis-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -209,6 +215,7 @@ method: derived
 name: Microsoft Cognitive Services Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Cognitive Services publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Cognitive Services API on a user''s behalf.
 
 

@@ -12,6 +12,7 @@ method: searched
 name: Singular Scopes
 name_suffix: OAuth Scopes
 note: Singular's REST APIs are API-key authenticated and have no scope surface at all. The only OAuth scopes Singular publishes belong to its two MCP endpoints, and both are declared in RFC 8414 authorization-server metadata fetched anonymously. Singular publishes no scopes reference page; these are read from the metadata documents themselves, which is why the descriptions below are derived from the published server behaviour rather than quoted.
+oauth_evidence: true
 overview: 'Singular publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Singular API on a user''s behalf.
 
 

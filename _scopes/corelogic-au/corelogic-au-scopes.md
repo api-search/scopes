@@ -74,6 +74,7 @@ method: searched
 name: CoreLogic Australia Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CoreLogic Australia publishes 5 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the CoreLogic Australia API on a user''s behalf.
 
 

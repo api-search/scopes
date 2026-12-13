@@ -9,6 +9,7 @@ method: probed
 name: Corroborum Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported from the MCP protected-resource metadata; the docs publish no scopes reference page and no tool-level permissions.
+oauth_evidence: true
 overview: 'Corroborum publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Corroborum API on a user''s behalf.
 
 

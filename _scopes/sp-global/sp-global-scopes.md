@@ -55,6 +55,7 @@ method: searched
 name: S&P Global Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'S&P Global publishes 2 OAuth 2.0 scopes via the authorizationCode and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the S&P Global API on a user''s behalf.
 
 

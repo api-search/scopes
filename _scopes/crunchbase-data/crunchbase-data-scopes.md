@@ -42,6 +42,7 @@ method: probed
 name: Crunchbase Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Crunchbase publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Crunchbase API on a user''s behalf.
 
 
@@ -100,7 +101,7 @@ tags:
 - Funding Data
 - Firmographics
 - B2B Data
-- investor-data
+- Investor Data
 - Reference Data
 - Private Markets
 - Predictions

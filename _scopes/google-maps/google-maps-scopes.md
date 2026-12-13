@@ -100,6 +100,7 @@ method: searched
 name: Google Maps Platform Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI contracts in this repo declare only apiKey security. The docs state that Places API (New) also accepts OAuth 2.0 tokens and name a single required scope. The dedicated oauth-token page returned HTTP 404 to a direct fetch from here on 2026-11-05.
+oauth_evidence: true
 overview: 'Google Maps Platform publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Maps Platform API on a user''s behalf.
 
 

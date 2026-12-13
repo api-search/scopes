@@ -9,6 +9,7 @@ method: probed
 name: Sygnum Scopes
 name_suffix: OAuth Scopes
 note: Two scope surfaces exist and only one of them is public. The OIDC scopes below are the identity scopes the Auth0 tenant advertises anonymously. The API scopes that actually gate the Banking/Trading/Custody/Staking/Connect/Protect/Market Data resources are served from https://api.sygnum.com/b2b/v1/available-scopes, which returns HTTP 401 to an anonymous caller — they are enumerable only inside the developer portal's Access Management screen after a client login. Nothing about the API scope names is asserted here because nothing about them is published.
+oauth_evidence: true
 overview: 'Sygnum publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sygnum API on a user''s behalf.
 
 

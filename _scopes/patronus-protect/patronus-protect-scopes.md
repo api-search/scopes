@@ -16,6 +16,7 @@ method: probed
 name: Patronus Protect Scopes
 name_suffix: OAuth Scopes
 note: Both scopes are declared in scopes_supported of the authorization-server and protected-resource metadata. Descriptions are inferred from the scope names and the Scan API surface; the provider does not publish a reachable scope-reference page, so they are not verbatim.
+oauth_evidence: true
 overview: 'Patronus Protect publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Patronus Protect API on a user''s behalf.
 
 

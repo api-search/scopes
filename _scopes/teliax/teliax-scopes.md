@@ -298,6 +298,7 @@ method: searched
 name: Teliax Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Teliax publishes 22 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Teliax API on a user''s behalf.
 
 

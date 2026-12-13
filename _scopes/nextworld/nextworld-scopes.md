@@ -9,6 +9,7 @@ method: probed
 name: Nextworld Scopes
 name_suffix: OAuth Scopes
 note: These are not derived from an OpenAPI securityScheme — Nextworld publishes no OpenAPI. They are read verbatim from the RFC 9728 protected-resource metadata the MCP endpoint serves anonymously, captured at well-known/nextworld-oauth-protected-resource.json (HTTP 200, 2026-08-26). The authorization server is an AWS Cognito user pool, whose OIDC discovery document advertises only the four standard OIDC scopes; the resource-specific scope is declared by the resource server.
+oauth_evidence: true
 overview: 'Nextworld publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nextworld API on a user''s behalf.
 
 

@@ -97,6 +97,7 @@ method: searched
 name: Con Edison Scopes
 name_suffix: OAuth Scopes
 note: 'Con Edison''s Swagger 2.0 definition declares no securityDefinitions, so derive-oauth-scopes.py produced nothing. The scope model below is transcribed from section 3.2.3 "Functional Blocks and its description" of the Third-Party Technical Onboarding Document v4.4 (last updated 2026-05-07). Scopes are NAESB REQ.21 ESPI functional blocks (FB), not free-form strings: a single scope value is a semicolon-delimited string carrying the FB list plus interval/history qualifiers.'
+oauth_evidence: true
 overview: 'Con Edison publishes 17 OAuth 2.0 scopes via the authorizationCode, refreshToken, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Con Edison API on a user''s behalf.
 
 

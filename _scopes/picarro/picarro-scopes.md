@@ -21,6 +21,7 @@ method: probed
 name: Picarro Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Picarro publishes 9 OAuth 2.0 scopes via the authorizationCode, implicit, password, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Picarro API on a user''s behalf.
 
 

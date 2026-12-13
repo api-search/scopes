@@ -11,6 +11,7 @@ method: searched
 name: Tecovas Scopes
 name_suffix: OAuth Scopes
 note: Scopes come from the RFC 8414 authorization-server metadata Tecovas serves from its checkout host for Shopify customer accounts. Tecovas publishes no scope reference page of its own; these are the scopes the issuer advertises as supported. The public read APIs use no scopes.
+oauth_evidence: true
 overview: 'Tecovas publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tecovas API on a user''s behalf.
 
 

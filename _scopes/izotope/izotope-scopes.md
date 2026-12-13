@@ -11,6 +11,7 @@ method: probed
 name: iZotope Scopes
 name_suffix: OAuth Scopes
 note: Read from the live OIDC/RFC 8414 discovery documents iZotope serves; there is no OpenAPI to derive from and iZotope publishes no human-readable scope reference page of its own. The scope vocabulary is Shopify's customer-accounts vocabulary as exposed by iZotope's tenant.
+oauth_evidence: true
 overview: 'iZotope publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the iZotope API on a user''s behalf.
 
 
@@ -71,7 +72,7 @@ tags:
 - Post‑Production
 - Plugins
 - VST
-- AudioUnit
+- Audio Unit
 - AAX
 - AI Audio
 - Machine Learning Audio

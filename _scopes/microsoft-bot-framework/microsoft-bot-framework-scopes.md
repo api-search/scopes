@@ -60,6 +60,42 @@ api_specs:
   slug: microsoft-bot-framework-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-bot-framework-activities-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework Activities API
+  slug: microsoft-bot-framework-activities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-activities-api-openapi.yml
+- filename: microsoft-bot-framework-attachments-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework Attachments API
+  slug: microsoft-bot-framework-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-attachments-api-openapi.yml
+- filename: microsoft-bot-framework-botsignin-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework Bot Sign In API
+  slug: microsoft-bot-framework-botsignin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-botsignin-api-openapi.yml
+- filename: microsoft-bot-framework-conversations-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework Conversations API
+  slug: microsoft-bot-framework-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-conversations-api-openapi.yml
+- filename: microsoft-bot-framework-members-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework Members API
+  slug: microsoft-bot-framework-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-members-api-openapi.yml
+- filename: microsoft-bot-framework-user-token-api-openapi.yml
+  format: yaml
+  label: Microsoft Bot Framework User Token API
+  slug: microsoft-bot-framework-user-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-bot-framework/openapi/microsoft-bot-framework-user-token-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -72,6 +108,7 @@ method: derived
 name: Microsoft Bot Framework Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Bot Framework publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Bot Framework API on a user''s behalf.
 
 

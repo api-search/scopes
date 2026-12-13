@@ -90,6 +90,7 @@ method: derived
 name: D2L Brightspace Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'D2L Brightspace publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the D2L Brightspace API on a user''s behalf.
 
 

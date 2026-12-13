@@ -54,6 +54,7 @@ method: searched
 name: Alex Bank Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by Alex Bank's CDR OpenID Provider (scopes_supported). These gate the ACCC-accredited-data-recipient (ADR) consumer-data-sharing surface; the public Product Reference Data endpoints require NO scope. Scope semantics are defined by the DSB Consumer Data Standards, not by Alex Bank.
+oauth_evidence: true
 overview: 'Alex Bank publishes 12 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Alex Bank API on a user''s behalf.
 
 

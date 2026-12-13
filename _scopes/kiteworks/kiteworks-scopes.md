@@ -259,6 +259,7 @@ method: searched
 name: Kiteworks Scopes
 name_suffix: OAuth Scopes
 note: 'Kiteworks does not publish a fixed enumerated scope list. Scopes are configured per custom application in the Admin console and requested as a space-separated list. The scope grammar is hierarchical and pattern-based: {HTTP_METHOD}/{resource}/{qualifier}, where * is a wildcard in any position. The derive-oauth-scopes.py baseline returns nothing because the published v28 OpenAPI declares no securitySchemes.'
+oauth_evidence: true
 overview: 'Kiteworks uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

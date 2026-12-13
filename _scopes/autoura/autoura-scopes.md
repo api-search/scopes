@@ -11,6 +11,7 @@ method: probed
 name: Autoura Scopes
 name_suffix: OAuth Scopes
 note: 'Derived from the provider''s live discovery documents, not from an OpenAPI -- Autoura publishes none. The three documents disagree slightly and that disagreement is recorded rather than smoothed over: the RFC 8414 authorization-server document advertises two scopes, the OIDC document and the RFC 9728 protected-resource document both advertise three. Autoura publishes no prose scope reference page, so the descriptions below are the scope names'' plain meaning and are marked as such.'
+oauth_evidence: true
 overview: 'Autoura publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Autoura API on a user''s behalf.
 
 

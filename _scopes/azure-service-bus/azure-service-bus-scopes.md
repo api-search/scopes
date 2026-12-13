@@ -72,6 +72,12 @@ api_specs:
   slug: azure-service-bus-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-service-bus/openapi/azure-service-bus-private-endpoint-connections-api-openapi.yml
+- filename: azure-service-bus-messages-api-openapi.yml
+  format: yaml
+  label: Azure Service Bus Messages API
+  slug: azure-service-bus-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-service-bus/openapi/azure-service-bus-messages-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -84,6 +90,7 @@ method: derived
 name: Azure Service Bus Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Service Bus publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Service Bus API on a user''s behalf.
 
 

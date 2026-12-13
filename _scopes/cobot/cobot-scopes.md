@@ -264,6 +264,7 @@ method: searched
 name: Cobot Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cobot publishes 60 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cobot API on a user''s behalf.
 
 

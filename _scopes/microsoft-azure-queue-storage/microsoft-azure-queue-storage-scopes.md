@@ -12,6 +12,36 @@ api_specs:
   slug: microsoft-azure-queue-storage-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-messages-api-openapi.yml
+- filename: microsoft-azure-queue-storage-message-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Message API
+  slug: microsoft-azure-queue-storage-message-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-message-api-openapi.yml
+- filename: microsoft-azure-queue-storage-messageid-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Message ID API
+  slug: microsoft-azure-queue-storage-messageid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-messageid-api-openapi.yml
+- filename: microsoft-azure-queue-storage-queue-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Queue API
+  slug: microsoft-azure-queue-storage-queue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-queue-api-openapi.yml
+- filename: microsoft-azure-queue-storage-queues-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Queues API
+  slug: microsoft-azure-queue-storage-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-queues-api-openapi.yml
+- filename: microsoft-azure-queue-storage-service-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Service API
+  slug: microsoft-azure-queue-storage-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-service-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -24,6 +54,7 @@ method: derived
 name: Azure Queue Storage Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Queue Storage publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Queue Storage API on a user''s behalf.
 
 

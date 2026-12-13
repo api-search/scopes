@@ -94,6 +94,7 @@ method: searched
 name: Fillo Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Fillo publishes 17 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fillo API on a user''s behalf.
 
 

@@ -50,6 +50,7 @@ method: probed
 name: LeadIQ Scopes
 name_suffix: OAuth Scopes
 note: LeadIQ's OpenAPI and GraphQL surfaces declare no oauth2 security scheme — they are API-key surfaces (Basic for GraphQL, X-API-Key for Prospector REST). The only OAuth surface on the estate is the MCP connector at mcp.leadiq.com, and its scopes are published anonymously in RFC 9728 protected-resource metadata rather than in a spec or a docs page. `derive-oauth-scopes.py` found zero oauth2 schemes across the specs; everything below comes from the live well-known probe.
+oauth_evidence: true
 overview: 'LeadIQ publishes 2 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the LeadIQ API on a user''s behalf.
 
 

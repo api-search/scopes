@@ -19,6 +19,7 @@ method: searched
 name: Rill Data Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Rill Data publishes 1 OAuth 2.0 scope via the authorizationCode and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Rill Data API on a user''s behalf.
 
 

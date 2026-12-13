@@ -168,6 +168,7 @@ method: searched
 name: Adapter Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Adapter publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adapter API on a user''s behalf.
 
 

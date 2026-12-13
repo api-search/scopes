@@ -11,6 +11,7 @@ method: probed
 name: Fabric8Labs Scopes
 name_suffix: OAuth Scopes
 note: 'Fabric8Labs publishes no scopes reference page — there is no developer portal or documentation host to search. This artifact is therefore built entirely from the machine-readable RFC 8414 and RFC 9728 metadata the site actually serves, both saved verbatim under well-known/. Running 0-working/derive-oauth-scopes.py returned zero, correctly: the seven OpenAPI documents under openapi/ describe the anonymous read surface and declare no oauth2 securityScheme, so the only OAuth surface on this domain is the one the well-known metadata advertises for the MCP endpoint. One scope is published. It was not possible to exercise it — the token endpoint requires a client identity and there is no anonymous path to a grant — so no scope-to-capability mapping is claimed.'
+oauth_evidence: true
 overview: 'Fabric8Labs publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fabric8Labs API on a user''s behalf.
 
 

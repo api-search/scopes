@@ -59,6 +59,7 @@ method: searched
 name: Transmit Security Scopes
 name_suffix: OAuth Scopes
 note: Mosaic documents only standard OIDC scopes (openid, offline_access, email, phone) for user authentication; API access for client-credentials tokens is governed by client roles and requested resources rather than named scopes (see https://developer.transmitsecurity.com/openapi/client_access_tokens).
+oauth_evidence: true
 overview: 'Transmit Security publishes 4 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Transmit Security API on a user''s behalf.
 
 

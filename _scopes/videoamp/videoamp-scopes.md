@@ -97,6 +97,7 @@ method: derived
 name: VideoAmp Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'VideoAmp publishes 4 OAuth 2.0 scopes via the authorizationCode and deviceAuthorization flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the VideoAmp API on a user''s behalf.
 
 
@@ -155,7 +156,7 @@ tags:
 - Media Measurement
 - Advertising
 - AdTech
-- tv-currency
+- TV Currency
 - Audience Measurement
 - Media Planning
 - Streaming

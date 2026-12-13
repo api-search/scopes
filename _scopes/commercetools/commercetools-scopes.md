@@ -94,6 +94,7 @@ method: searched
 name: commercetools Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'commercetools publishes 87 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the commercetools API on a user''s behalf.
 
 

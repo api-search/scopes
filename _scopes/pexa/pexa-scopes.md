@@ -42,12 +42,6 @@ api_specs:
   slug: pexa-notification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pexa/openapi/pexa-notification-api-openapi.yml
-- filename: pexa-notification-service-api-openapi.yml
-  format: yaml
-  label: PEXA Notification Service [$] API
-  slug: pexa-notification-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pexa/openapi/pexa-notification-service-api-openapi.yml
 - filename: pexa-notificationregistration-api-openapi.yml
   format: yaml
   label: PEXA Notification Registration API
@@ -108,6 +102,12 @@ api_specs:
   slug: pexa-health-check-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pexa/openapi/pexa-health-check-api-openapi.yml
+- filename: pexa-notification-service-api-openapi.yml
+  format: yaml
+  label: PEXA Notification Service API
+  slug: pexa-notification-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pexa/openapi/pexa-notification-service-api-openapi.yml
 authorization_urls:
 - https://host.kubernetes.internal/auth/realms/pexa/protocol/openid-connect/auth
 - https://'{{auth2_env}}'/authorize
@@ -122,6 +122,7 @@ method: searched
 name: PEXA Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'PEXA publishes 11 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the PEXA API on a user''s behalf.
 
 

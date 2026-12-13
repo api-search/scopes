@@ -10,6 +10,7 @@ method: probed
 name: Maisonette Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py was not usable here — it reads OpenAPI oauth2 securitySchemes and Maisonette publishes no OpenAPI. These scopes are read verbatim from the store's own machine-readable authorization-server metadata. The authorization server is Shopify's hosted customer-account issuer for Maisonette's shop (id 58323238975), which is why the scope names carry Shopify's customer-account naming.
+oauth_evidence: true
 overview: 'Maisonette publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Maisonette API on a user''s behalf.
 
 

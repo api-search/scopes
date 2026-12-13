@@ -143,6 +143,7 @@ method: derived
 name: CoreLogic (Cotality) Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CoreLogic (Cotality) publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the CoreLogic (Cotality) API on a user''s behalf.
 
 
@@ -185,7 +186,7 @@ tags:
 - Mortgage Data
 - MLS
 - OData
-- OneHome
+- One Home
 - Participant Reporting
 - Property Data
 - Real Estate
@@ -194,6 +195,13 @@ tags:
 - RETS
 - Tax Data
 - Trestle
+- United States
+- RESO
+- Property Listings
+- IDX
+- PropTech
+- Data Distribution
+- Listing Syndication
 token_bound: false
 token_urls:
 - https://api.cotality.com/trestle/oidc/connect/token

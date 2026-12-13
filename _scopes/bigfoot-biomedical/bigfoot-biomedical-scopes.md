@@ -12,6 +12,7 @@ method: probed
 name: Bigfoot Biomedical Scopes
 name_suffix: OAuth Scopes
 note: Bigfoot Biomedical publishes no OAuth scope reference and no API. These scopes are the scopes_supported list advertised by the Salesforce Experience Cloud identity provider behind the Bigfoot Clinic Hub healthcare-professional portal, captured verbatim from that org's OIDC discovery document. They are Salesforce PLATFORM scopes, not scopes of a Bigfoot product API, and no Bigfoot documentation describes them. Recorded for completeness with their provenance stated; do not read this as a Bigfoot authorization model.
+oauth_evidence: true
 overview: 'Bigfoot Biomedical publishes 36 OAuth 2.0 scopes via the authorizationCode and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bigfoot Biomedical API on a user''s behalf.
 
 

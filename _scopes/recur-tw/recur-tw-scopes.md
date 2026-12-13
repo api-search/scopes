@@ -42,6 +42,7 @@ method: derived
 name: Recur Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Recur publishes 13 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Recur API on a user''s behalf.
 
 
@@ -148,9 +149,9 @@ summary_line: 13 scopes · authorizationCode
 tags:
 - Subscription
 - Payments
-- CreatorEconomy
+- Creator Economy
 - Taiwan
-- SaaS
+- Software-as-a-Service
 token_bound: false
 token_urls:
 - https://app.recur.tw/api/auth/oauth2/token

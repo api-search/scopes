@@ -154,6 +154,7 @@ method: searched
 name: CortexPlus Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only an http bearer scheme (no oauth2 securitySchemes). The scope below is named in 29 operation descriptions ("Requires the cortex.write scope."); the docs describe it as a key "allowed to write" and say apps can connect read-only. No published scopes reference page was found.
+oauth_evidence: true
 overview: 'CortexPlus publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CortexPlus API on a user''s behalf.
 
 

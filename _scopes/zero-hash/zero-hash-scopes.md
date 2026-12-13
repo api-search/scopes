@@ -190,6 +190,7 @@ method: derived
 name: Zero Hash Scopes
 name_suffix: OAuth Scopes
 note: The core zerohash REST API has no OAuth surface — it is authenticated with HMAC-signed API keys, so no scopes exist for it. The scopes below belong to the Connect API behind the zerohash Auth product. They are real, published values taken from the OpenAPI, but the spec models the token endpoint with an http/bearer securityScheme rather than an oauth2 scheme with a flows block, so no authorizationUrl/tokenUrl scope map is machine-discoverable; the derive pass therefore reads them from the operation contract instead.
+oauth_evidence: true
 overview: 'Zero Hash publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zero Hash API on a user''s behalf.
 
 

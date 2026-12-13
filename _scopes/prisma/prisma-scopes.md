@@ -186,6 +186,7 @@ method: searched
 name: Prisma Scopes
 name_suffix: OAuth Scopes
 note: 'The scope surface is DELIBERATELY minimal: two scopes, one of which (workspace:admin) is all-or-nothing full access to every workspace resource, and one (offline_access) that only controls refresh tokens. There is no read-only scope and no per-resource scope, so an agent given API access to create one database is given the ability to delete every database, every bucket and every service token in the workspace. Confirmed identical in three places: the OpenAPI securityScheme, the docs Available Scopes table, and scopes_supported in https://mcp.prisma.io/.well-known/oauth-authorization-server (HTTP 200).'
+oauth_evidence: true
 overview: 'Prisma publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Prisma API on a user''s behalf.
 
 

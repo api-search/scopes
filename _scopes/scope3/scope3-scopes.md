@@ -317,6 +317,7 @@ method: probed
 name: Scope3 Scopes
 name_suffix: OAuth Scopes
 note: Neither published OpenAPI declares an oauth2 securityScheme — both use HTTP bearer (`bearerAuth`), so 0-working/derive-oauth-scopes.py finds nothing to derive. The OAuth scope surface is published outside the specs, in the discovery documents the Interchange MCP endpoints advertise. Everything below was read from those documents on 2026-08-13, not inferred from the specs.
+oauth_evidence: true
 overview: 'Scope3 publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Scope3 API on a user''s behalf.
 
 

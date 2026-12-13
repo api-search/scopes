@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: eaton-rack-pdu-g4-api-openapi.yml
+  format: yaml
+  label: Eaton Rack PDU G4 REST API
+  slug: eaton-rack-pdu-g4-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eaton/openapi/eaton-rack-pdu-g4-api-openapi.yml
 - filename: eaton-authorization-api-openapi.yml
   format: yaml
   label: Eaton Authorization API
@@ -59,6 +65,7 @@ method: none
 name: Eaton Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Eaton uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

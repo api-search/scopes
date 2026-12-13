@@ -10,6 +10,7 @@ method: probed
 name: Evolve Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Evolve publishes 36 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Evolve API on a user''s behalf.
 
 

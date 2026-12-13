@@ -214,7 +214,8 @@ method: searched
 name: Sigma Computing Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Sigma Computing uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Sigma Computing, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -232,7 +233,7 @@ source_yaml: "generated: '2026-08-27'\nmethod: searched\nsource: https://api.sig
   \ https://api.sigmacomputing.com/.well-known/oauth-authorization-server\n  scopes:\n  - name: mcp:access\n    description: Access the Sigma MCP server. Named as the required scope in the RFC 9728 WWW-Authenticate challenge returned\n      by POST https://api.sigmacomputing.com/mcp.\n  - name: api:access\n    description: Access the Sigma REST API through the same authorization server. Advertised in scopes_supported; not required\n      by the MCP protected-resource metadata.\nauthorization_model:\n  primary: Sigma account types (Admin, Creator, Explorer, Viewer and custom types) gate which API operations a member may\n    call at all.\n  object_level: Folder and document permissions (Can view / Can explore / Can edit / Owner) and connection permissions (Can\n    use / Can annotate / Can write) gate which objects those operations may touch.\n  row_and_column: User attributes drive row-level security; column-level security rules are set per data model element.\n  docs:\n  - https://help.sigmacomputing.com/docs/account-type-and-license-overview\n\
   \  - https://help.sigmacomputing.com/docs/folder-and-document-permissions\n  - https://help.sigmacomputing.com/docs/user-attributes\n  - https://help.sigmacomputing.com/docs/column-level-security\n"
 source_yaml_url: https://artifacts.apis.io/sigma-computing/scopes/sigma-computing-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Business Intelligence
 - Analytics

@@ -11,6 +11,7 @@ method: searched
 name: Artisight Scopes
 name_suffix: OAuth Scopes
 note: Derived scopes were not available (no OpenAPI in this repo). These scopes are taken verbatim from the live RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata Artisight serves from artisight.com. Artisight publishes no scopes/permissions reference page.
+oauth_evidence: true
 overview: 'Artisight publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Artisight API on a user''s behalf.
 
 

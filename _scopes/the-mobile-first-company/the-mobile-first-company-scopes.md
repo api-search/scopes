@@ -88,6 +88,7 @@ method: searched
 name: The Mobile First Company Scopes
 name_suffix: OAuth Scopes
 note: Scopes are attached to Allo API keys (created in Settings > API) and to OAuth clients / the MCP server. The 19 scopes below are advertised verbatim in the OAuth authorization-server metadata; WEBHOOKS_READ_WRITE, BILLING and PARTNER are documented in the API-key scope reference / partner endpoints but are not listed in scopes_supported.
+oauth_evidence: true
 overview: 'The Mobile First Company publishes 22 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the The Mobile First Company API on a user''s behalf.
 
 

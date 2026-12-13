@@ -182,6 +182,7 @@ method: searched
 name: Coinme Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Coinme publishes 3 OAuth 2.0 scopes via the authorization_code, refresh_token, client_credentials, and device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coinme API on a user''s behalf.
 
 

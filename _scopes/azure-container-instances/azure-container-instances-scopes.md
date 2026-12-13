@@ -18,6 +18,12 @@ api_specs:
   slug: azure-container-instances-sandboxgroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-container-instances/openapi/azure-container-instances-sandboxgroups-api-openapi.yml
+- filename: azure-container-instances-container-groups-api-openapi.yml
+  format: yaml
+  label: Azure Container Instances Container Groups API
+  slug: azure-container-instances-container-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-container-instances/openapi/azure-container-instances-container-groups-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -30,6 +36,7 @@ method: derived
 name: Azure Container Instances Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Container Instances publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Container Instances API on a user''s behalf.
 
 

@@ -13,6 +13,7 @@ method: probed
 name: Adaptive Insurance Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the Adaptive Insurance identity tenant advertises in its own OIDC discovery document. They are the standard OpenID Connect claim scopes exposed by the tenant, not a documented API permission model — Adaptive publishes no public API and no scope/permission reference page. Recorded because they were fetched, not because they constitute an authorization contract for third-party integrators.
+oauth_evidence: true
 overview: 'Adaptive Insurance publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adaptive Insurance API on a user''s behalf.
 
 

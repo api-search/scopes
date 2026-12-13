@@ -149,6 +149,7 @@ method: searched
 name: Cadasto Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cadasto publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cadasto API on a user''s behalf.
 
 

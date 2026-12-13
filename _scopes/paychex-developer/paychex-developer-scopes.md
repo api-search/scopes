@@ -18,6 +18,42 @@ api_specs:
   slug: paychex-developer-workers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-workers-api-openapi.yml
+- filename: paychex-developer-authentication-api-openapi.yml
+  format: yaml
+  label: Paychex Authentication API
+  slug: paychex-developer-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-authentication-api-openapi.yml
+- filename: paychex-developer-company-api-openapi.yml
+  format: yaml
+  label: Paychex Company API
+  slug: paychex-developer-company-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-company-api-openapi.yml
+- filename: paychex-developer-management-api-openapi.yml
+  format: yaml
+  label: Paychex Management API
+  slug: paychex-developer-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-management-api-openapi.yml
+- filename: paychex-developer-payroll-api-openapi.yml
+  format: yaml
+  label: Paychex Payroll API
+  slug: paychex-developer-payroll-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-payroll-api-openapi.yml
+- filename: paychex-developer-webhooks-api-openapi.yml
+  format: yaml
+  label: Paychex Webhooks API
+  slug: paychex-developer-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-webhooks-api-openapi.yml
+- filename: paychex-developer-worker-api-openapi.yml
+  format: yaml
+  label: Paychex Worker API
+  slug: paychex-developer-worker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paychex-developer/openapi/paychex-developer-worker-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -29,6 +65,7 @@ method: none
 name: Paychex Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Paychex uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

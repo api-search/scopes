@@ -46,7 +46,8 @@ method: probed
 name: Tongji University Open Platform Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Tongji University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Tongji University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -78,7 +79,7 @@ source_yaml: "generated: '2026-09-01'\nmethod: probed\nsource: Live fetch on 202
   \  description: Resource-family scopes named after the interface group they unlock.\n  examples:\n  - vl\n- prefix: weather\n  count: 1\n  description: Resource-family scopes named after the interface group they unlock.\n  examples:\n  - weather\n- prefix: wecom\n  count: 1\n  description: Resource-family scopes named after the interface group they unlock.\n  examples:\n  - wecom\n- prefix: welcome-task\n  count: 1\n  description: Resource-family scopes named after the interface group they unlock.\n  examples:\n  - welcome-task\n- prefix: welcome\n  count: 1\n  description: Resource-family scopes named after the interface group they unlock.\n  examples:\n  - welcome_task\nnotes: The `openplatform_*` family (54 scopes) governs the platform console's own administrative API —\n  adding documents, backends, data sources, business codes and call quotas. Those are operator scopes,\n  not campus-data scopes, and their presence in the public discovery document is a disclosure observation,\n  not\
   \ an access grant.\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/tongji/scopes/tongji-open-platform-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

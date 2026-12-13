@@ -22,7 +22,8 @@ method: probed
 name: University of Oxford Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Oxford uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Oxford, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -39,7 +40,7 @@ source_url: ''
 source_yaml: "name: University of Oxford — authorization scopes\ndescription: >-\n  There are none, and the absence is the finding rather than a gap in our research. No\n  institution-operated Oxford API uses OAuth, OIDC or any token-based authorization, so there\n  is no scope vocabulary to record. This file exists so that a reader does not have to wonder\n  whether scopes were simply never looked for.\ngenerated: '2026-08-19'\nmethod: probed\nsource: >-\n  Live probes of every surface in apis.yml. No .well-known/oauth-authorization-server,\n  .well-known/openid-configuration, token endpoint or client-registration page was found on\n  any ox.ac.uk host examined.\nscopes: []\nnotes:\n  - >-\n    The nearest equivalent to authorization at Oxford is SAML attribute release through the\n    Shibboleth IdP to 35 federated service providers. SAML attribute bundles are not API\n    scopes and are deliberately not recorded as such here.\n  - >-\n    The tenant surfaces in apis.yml (Figshare, Ex\
   \ Libris Primo VE, Instructure Canvas, CoreHR)\n    do have OAuth scope vocabularies. Those belong to the vendors' own catalog entries, not to\n    Oxford, and are not reproduced here.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-oxford/scopes/university-of-oxford-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

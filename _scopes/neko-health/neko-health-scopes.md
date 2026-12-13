@@ -11,6 +11,7 @@ method: searched
 name: Neko Health Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by the Neko patient-app OIDC provider (Duende IdentityServer). These are consumer/patient authentication scopes, not a third-party API permission surface. Descriptions are standard OIDC meanings; api.backend is Neko's own backend resource scope.
+oauth_evidence: true
 overview: 'Neko Health publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Neko Health API on a user''s behalf.
 
 

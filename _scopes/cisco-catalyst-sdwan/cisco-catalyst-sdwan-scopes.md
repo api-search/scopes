@@ -120,12 +120,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-cloud-on-ramp-saas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloud-on-ramp-saas-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - CloudExpress API
-  slug: cisco-catalyst-sdwan-configuration-cloudexpress-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-configuration-group-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - Configuration Group API
@@ -222,12 +216,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-feature-profile-sd-routing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sd-routing-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Feature Profile (SDWAN) API
-  slug: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-fqdn-list-builder-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - FQDN List Builder API
@@ -240,12 +228,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-general-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-general-template-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Ise Server API
-  slug: cisco-catalyst-sdwan-configuration-ise-server-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-maintenance-window-flag-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - Maintenance window flag API
@@ -810,12 +792,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-template-master-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-template-master-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Topology API
-  slug: cisco-catalyst-sdwan-configuration-topology-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-vedge-template-policy-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - vEdge Template Policy API
@@ -2286,6 +2262,30 @@ api_specs:
   slug: cisco-catalyst-sdwan-workflows-controllers-upgrade-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-workflows-controllers-upgrade-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - CloudExpress API
+  slug: cisco-catalyst-sdwan-configuration-cloudexpress-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Feature Profile (SDWAN) API
+  slug: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Ise Server API
+  slug: cisco-catalyst-sdwan-configuration-ise-server-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Topology API
+  slug: cisco-catalyst-sdwan-configuration-topology-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
 - filename: cisco-catalyst-sdwan-resourcepool-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Resourcepool API
@@ -2302,21 +2302,2194 @@ method: derived
 name: Cisco Catalyst SD-WAN Scopes
 name_suffix: OAuth Scopes
 note: 'Cisco Catalyst SD-WAN Manager does NOT use OAuth 2.0, so there is no OAuth scope surface. It ships a role-based authorization model instead: every one of the 4,138 harvested operations carries an x-roles-required extension naming the SD-WAN Manager user-group permission(s) required, in "<Area>-read" / "<Area>-write" form (UX 2.0 feature-profile operations use "Feature Profile > <Area> > <Parcel>-read|write"). Recorded here because it is the authorization surface an agent must reason about; NOT wired as type: OAuthScopes, because it is not OAuth.'
-overview: 'Cisco Catalyst SD-WAN uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Cisco Catalyst SD-WAN publishes 543 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cisco Catalyst SD-WAN API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: Cisco Catalyst SD-WAN
 provider_slug: cisco-catalyst-sdwan
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 543
+scope_names:
+- Policy Configuration-write
+- Template Deploy-write
+- Template Deploy-read
+- Policy Configuration-read
+- Policy Deploy-read
+- Policy Deploy-write
+- System-read
+- System-write
+- Device Monitoring-read
+- default
+- Policy-read
+- Routing-read
+- Routing-write
+- Policy-write
+- dca
+- Device Monitoring-write
+- Security-read
+- Security-write
+- Cloud OnRamp-read
+- Template Configuration-read
+- Cloud OnRamp-write
+- Template Configuration-write
+- admin
+- Software Upgrade-write
+- Software Upgrade > Controller-write
+- Software Upgrade > Edge-write
+- Alarms-read
+- Certificates-write
+- Interface-read
+- Interface-write
+- Tools-read
+- Disaster Recovery-write
+- RBAC VPN-read
+- Feature Profile > Service > Lan/Vpn-write
+- Software Upgrade > Controller-read
+- Software Upgrade > Edge-read
+- Software Upgrade-read
+- Tools-write
+- Settings-write
+- Device Inventory-write
+- Feature Profile > SD-Routing Service > VRF-write
+- Integration Management-write
+- Topology Policy-write
+- RBAC VPN-write
+- Tenant Management-write
+- Feature Profile > SD-Routing Transport > Global VRF-write
+- Feature Profile > Transport > Wan/Vpn-write
+- Device Inventory-read
+- Feature Profile > SD-Routing Transport > VRF-write
+- Feature Profile > Service > Lan/Vpn-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Cellular-write
+- Manage Users-write
+- Feature Profile > Transport > Wan/Vpn/Interface/Ethernet-write
+- Settings-read
+- Feature Profile > SD-Routing Service > VRF-read
+- Feature Profile > SD-Routing Transport > Cellular Controller-write
+- Feature Profile > SSE > Secure Private Access-write
+- Feature Profile > Service > Lan/Vpn/Interface/Ethernet-write
+- Feature Profile > Transport > Cellular Controller-write
+- Certificates-read
+- Feature Profile > Transport > Wan/Vpn-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Cellular-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Ethernet-read
+- Tenant Management-read
+- ACL Policy-write
+- AppRoute Policy-write
+- Device Inventory > Edge-write
+- Feature Profile > SD-Routing Transport > Global VRF-read
+- Feature Profile > SD-Routing Transport > VRF-read
+- Feature Profile > SSE > Secure Private Access-read
+- Feature Profile > System > Ignition-write
+- QoSMap Policy-write
+- CXP-write
+- Device Reboot-write
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/Cellular-write
+- Feature Profile > Service > Lan/Vpn/Interface/Ethernet-read
+- Feature Profile > Transport > Cellular Controller-read
+- Integration Management-read
+- CXP-read
+- Config Group-read
+- Device Reboot-read
+- Disaster Recovery-read
+- Events-read
+- Feature Profile > SD-Routing Transport > Cellular Controller-read
+- Policy Group-read
+- Security Policy Configuration-read
+- Security Policy Configuration-write
+- Traffic Data Policy-write
+- Cortex-write
+- Feature Profile > Service > Lan/Vpn/Interface/Svi-write
+- Manage Users-read
+- Secure Device Onboarding-read
+- vmanage-http-stream
+- Control Component Settings-write
+- Device Access Policy-write
+- Device Inventory > Controller-read
+- Device Inventory > Edge-read
+- Energy Management-read
+- Feature Profile > Embedded Security > NgFirewall-write
+- Feature Profile > Embedded Security > Policy-write
+- Feature Profile > Nfvirtual System-write
+- Feature Profile > SD-Routing Service > VRF > Interface/Ethernet-write
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/Cellular-read
+- Feature Profile > Service > Lan/Vpn/Interface/Ipsec-write
+- Feature Profile > Transport > Cellular Profile-write
+- Feature Profile > Transport > Wan/Vpn/Interface/Gre-write
+- Feature Profile > Transport > Wan/Vpn/Interface/Ipsec-write
+- Topology Policy-read
+- AppRoute Policy-read
+- Application Monitoring-read
+- Application Monitoring-write
+- CFlowD Policy-write
+- Feature Profile > Nfvirtual System-read
+- Feature Profile > Service > Lan/Vpn/Interface/Ipsec-read
+- Feature Profile > Transport > Cellular Profile-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Gre-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Ipsec-read
+- Rewrite Policy-write
+- Route Policy-write
+- Tenant Status-write
+- Traffic Data Policy-read
+- VPN Membership Policy-write
+- ACL Policy-read
+- Config Group-write
+- Device Access Policy-readDevice Access Policy-write
+- Feature Profile > CLI Add On-read
+- Feature Profile > Embedded Security > NgFirewall-read
+- Feature Profile > Embedded Security > Policy-read
+- Feature Profile > Policy Object > App List-read
+- Feature Profile > Policy Object > App Probe-read
+- Feature Profile > Policy Object > As Path-read
+- Feature Profile > Policy Object > Class-read
+- Feature Profile > Policy Object > Color List-read
+- Feature Profile > Policy Object > Community-read
+- Feature Profile > Policy Object > Data Ipv6-read
+- Feature Profile > Policy Object > Data Prefix-read
+- Feature Profile > Policy Object > Ext Community-read
+- Feature Profile > Policy Object > Ipv6 Prefix-read
+- Feature Profile > Policy Object > Mirror-read
+- Feature Profile > Policy Object > Object Group-read
+- Feature Profile > Policy Object > Policer-read
+- Feature Profile > Policy Object > Preferred Color Group-read
+- Feature Profile > Policy Object > Prefix-read
+- Feature Profile > Policy Object > SLA Class-read
+- Feature Profile > Policy Object > Security Data IP Prefix-read
+- Feature Profile > Policy Object > Security Data IPv6 Prefix-read
+- Feature Profile > Policy Object > Security FQDN Prefix-read
+- Feature Profile > Policy Object > Security Geo Location-read
+- Feature Profile > Policy Object > Security IPS Signature Set-read
+- Feature Profile > Policy Object > Security IPS Signature-read
+- Feature Profile > Policy Object > Security Identity-read
+- Feature Profile > Policy Object > Security Local App-read
+- Feature Profile > Policy Object > Security Local Domain-read
+- Feature Profile > Policy Object > Security Object Group-read
+- Feature Profile > Policy Object > Security Port-read
+- Feature Profile > Policy Object > Security Protocol Name-read
+- Feature Profile > Policy Object > Security Rule Set-read
+- Feature Profile > Policy Object > Security Scalable Group Tag-read
+- Feature Profile > Policy Object > Security URL List-read
+- Feature Profile > Policy Object > Security Zone-read
+- Feature Profile > Policy Object > Standard Community-read
+- Feature Profile > Policy Object > TLOC-read
+- Feature Profile > Policy Object > VPN Group-read
+- Feature Profile > SD-Routing Service > VRF > Interface/Ethernet-read
+- Feature Profile > Service > Lan/Vpn/Interface/Svi-read
+- Feature Profile > System > Ignition-read
+- FedRamp-read
+- Policy Group-write
+- QoSMap Policy-read
+- Secure Device Onboarding-write
+- Config Group > Device-write
+- Control Component Settings-read
+- Device Reboot > Edge-write
+- Feature Profile > CLI Add On > Config-read
+- Feature Profile > CLI Add On > Config-write
+- Feature Profile > CLI Add On-write
+- Feature Profile > Dns Security > Dns Policy-write
+- Feature Profile > Dns Security-write
+- Feature Profile > Embedded Security-write
+- Feature Profile > Nfvirtual CLI Add On > Cli-write
+- Feature Profile > Nfvirtual CLI Add On-write
+- Feature Profile > Nfvirtual Networks > Lan-write
+- Feature Profile > Nfvirtual Networks > Ovsnetwork-write
+- Feature Profile > Nfvirtual Networks > Routes-write
+- Feature Profile > Nfvirtual Networks > Switch-write
+- Feature Profile > Nfvirtual Networks > Vnf attributes > Vnf-write
+- Feature Profile > Nfvirtual Networks > Vnf attributes-write
+- Feature Profile > Nfvirtual Networks > Wan-write
+- Feature Profile > Nfvirtual System > Aaa-write
+- Feature Profile > Nfvirtual System > Banner-write
+- Feature Profile > Nfvirtual System > Logging-write
+- Feature Profile > Nfvirtual System > Ntp-write
+- Feature Profile > Nfvirtual System > Snmp-write
+- Feature Profile > Nfvirtual System > System Settings-write
+- Feature Profile > Other > Cyber Vision-write
+- Feature Profile > Other > Thousandeyes-read
+- Feature Profile > Other > Thousandeyes-write
+- Feature Profile > Other > TrustSec-write
+- Feature Profile > Other > UCSE-write
+- Feature Profile > Other-write
+- Feature Profile > Policy Object > Advanced Inspection Profile > Advanced Malware Protection-read
+- Feature Profile > Policy Object > Advanced Inspection Profile > Advanced Malware Protection-write
+- Feature Profile > Policy Object > Advanced Inspection Profile > Intrusion Prevention-read
+- Feature Profile > Policy Object > Advanced Inspection Profile > Intrusion Prevention-write
+- Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption Profile-read
+- Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption Profile-write
+- Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption-read
+- Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption-write
+- Feature Profile > Policy Object > Advanced Inspection Profile > Url Filtering-read
+- Feature Profile > Policy Object > Advanced Inspection Profile > Url Filtering-write
+- Feature Profile > Policy Object > Advanced Inspection Profile-read
+- Feature Profile > Policy Object > Advanced Inspection Profile-write
+- Feature Profile > Policy Object > App List-write
+- Feature Profile > Policy Object > App Probe-write
+- Feature Profile > Policy Object > As Path-write
+- Feature Profile > Policy Object > Class-write
+- Feature Profile > Policy Object > Color List-write
+- Feature Profile > Policy Object > Community-write
+- Feature Profile > Policy Object > Data Ipv6-write
+- Feature Profile > Policy Object > Data Prefix-write
+- Feature Profile > Policy Object > Ext Community-write
+- Feature Profile > Policy Object > Ipv6 Prefix-write
+- Feature Profile > Policy Object > Mirror-write
+- Feature Profile > Policy Object > Object Group-write
+- Feature Profile > Policy Object > Policer-write
+- Feature Profile > Policy Object > Preferred Color Group-write
+- Feature Profile > Policy Object > Prefix-write
+- Feature Profile > Policy Object > SLA Class-write
+- Feature Profile > Policy Object > Security Data IP Prefix-write
+- Feature Profile > Policy Object > Security Data IPv6 Prefix-write
+- Feature Profile > Policy Object > Security FQDN Prefix-write
+- Feature Profile > Policy Object > Security Geo Location-write
+- Feature Profile > Policy Object > Security IPS Signature Set-write
+- Feature Profile > Policy Object > Security IPS Signature-write
+- Feature Profile > Policy Object > Security Identity-write
+- Feature Profile > Policy Object > Security Local App-write
+- Feature Profile > Policy Object > Security Local Domain-write
+- Feature Profile > Policy Object > Security Object Group-write
+- Feature Profile > Policy Object > Security Port-write
+- Feature Profile > Policy Object > Security Protocol Name-write
+- Feature Profile > Policy Object > Security Rule Set-write
+- Feature Profile > Policy Object > Security Scalable Group Tag-write
+- Feature Profile > Policy Object > Security URL List-write
+- Feature Profile > Policy Object > Security Zone-write
+- Feature Profile > Policy Object > Standard Community-write
+- Feature Profile > Policy Object > TLOC-write
+- Feature Profile > Policy Object > VPN Group-write
+- Feature Profile > SD-Routing CLI Add On > Config-write
+- Feature Profile > SD-Routing CLI Add On > Full Config-write
+- Feature Profile > SD-Routing CLI Add On > Ios Config-write
+- Feature Profile > SD-Routing CLI Add On-read
+- Feature Profile > SD-Routing CLI Add On-write
+- Feature Profile > SD-Routing Other > Cyber Vision-write
+- Feature Profile > SD-Routing Service > ACL-write
+- Feature Profile > SD-Routing Service > DHCP Server-write
+- Feature Profile > SD-Routing Service > IPSec Profile-write
+- Feature Profile > SD-Routing Service > OSPF-write
+- Feature Profile > SD-Routing Service > OSPFv3 IPv4-write
+- Feature Profile > SD-Routing Service > OSPFv3 IPv6-write
+- Feature Profile > SD-Routing Service > Object Tracker Group-write
+- Feature Profile > SD-Routing Service > Object Tracker-write
+- Feature Profile > SD-Routing Service > Route Policy-write
+- Feature Profile > SD-Routing Service > VRF > BGP-write
+- Feature Profile > SD-Routing Service > VRF > DMVPN Tunnel-write
+- Feature Profile > SD-Routing Service > VRF > EIGRP-write
+- Feature Profile > SD-Routing Service > VRF > Interface/IPSec-write
+- Feature Profile > SD-Routing Service-write
+- Feature Profile > SD-Routing System > AAA-write
+- Feature Profile > SD-Routing System > Banner-write
+- Feature Profile > SD-Routing System > Certificate-write
+- Feature Profile > SD-Routing System > Flexible Port Speed-write
+- Feature Profile > SD-Routing System > Global Settings-write
+- Feature Profile > SD-Routing System > Logging-write
+- Feature Profile > SD-Routing System > NTP-write
+- Feature Profile > SD-Routing System > SNMP-write
+- Feature Profile > SD-Routing System-write
+- Feature Profile > SD-Routing Transport > ACL-write
+- Feature Profile > SD-Routing Transport > Cellular Band Select-write
+- Feature Profile > SD-Routing Transport > GPS-write
+- Feature Profile > SD-Routing Transport > Global VRF > BGP-write
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/Ethernet-write
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/IPSec-write
+- Feature Profile > SD-Routing Transport > Management VRF > Interface/Ethernet-write
+- Feature Profile > SD-Routing Transport > Management VRF-write
+- Feature Profile > SD-Routing Transport > OSPF-write
+- Feature Profile > SD-Routing Transport > OSPFv3 IPv4-write
+- Feature Profile > SD-Routing Transport > OSPFv3 IPv6-write
+- Feature Profile > SD-Routing Transport > Object Tracker Group-write
+- Feature Profile > SD-Routing Transport > Object Tracker-write
+- Feature Profile > SD-Routing Transport > Route Policy-write
+- Feature Profile > SD-Routing Transport > Tracker Group-write
+- Feature Profile > SD-Routing Transport > Tracker-write
+- Feature Profile > SD-Routing Transport > VRF > BGP-write
+- Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-write
+- Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-write
+- Feature Profile > SD-Routing Transport-write
+- Feature Profile > SSE > Cisco SSE-write
+- Feature Profile > SSE-write
+- Feature Profile > Service > Appqoe-write
+- Feature Profile > Service > Dhcp-read
+- Feature Profile > Service > Dhcp-write
+- Feature Profile > Service > Lan/Vpn/Interface/Gre-write
+- Feature Profile > Service > Lan/Vpn/RawSocket-write
+- Feature Profile > Service > MultiCloudConnection-write
+- Feature Profile > Service > Routing/Bgp-read
+- Feature Profile > Service > Routing/Bgp-write
+- Feature Profile > Service > Routing/Eigrp-write
+- Feature Profile > Service > Routing/Multicast-read
+- Feature Profile > Service > Routing/Multicast-write
+- Feature Profile > Service > Routing/Ospf-write
+- Feature Profile > Service > Routing/Ospfv3 IPv4-write
+- Feature Profile > Service > Routing/Ospfv3 IPv6-write
+- Feature Profile > Service > Switchport-read
+- Feature Profile > Service > Switchport-write
+- Feature Profile > Service > Tracker Group-read
+- Feature Profile > Service > Tracker Group-write
+- Feature Profile > Service > Tracker-read
+- Feature Profile > Service > Tracker-write
+- Feature Profile > Service > VRF > RawSocket-write
+- Feature Profile > Service > Wirelesslan-read
+- Feature Profile > Service > Wirelesslan-write
+- Feature Profile > Service-write
+- Feature Profile > Sig Security > Sig Policy-write
+- Feature Profile > Sig Security-write
+- Feature Profile > System > Aaa-read
+- Feature Profile > System > Aaa-write
+- Feature Profile > System > Banner-read
+- Feature Profile > System > Banner-write
+- Feature Profile > System > Basic-read
+- Feature Profile > System > Basic-write
+- Feature Profile > System > Bfd-read
+- Feature Profile > System > Bfd-write
+- Feature Profile > System > Global-read
+- Feature Profile > System > Global-write
+- Feature Profile > System > Logging-read
+- Feature Profile > System > Logging-write
+- Feature Profile > System > Mrf-read
+- Feature Profile > System > Mrf-write
+- Feature Profile > System > Ntp-read
+- Feature Profile > System > Ntp-write
+- Feature Profile > System > Omp-read
+- Feature Profile > System > Omp-write
+- Feature Profile > System > Security-write
+- Feature Profile > System > Snmp-read
+- Feature Profile > System > Snmp-write
+- Feature Profile > System-write
+- Feature Profile > Teleworker > AaaServers-write
+- Feature Profile > Teleworker > Basic-read
+- Feature Profile > Teleworker > Basic-write
+- Feature Profile > Teleworker > Cellular-write
+- Feature Profile > Teleworker > Ethernet-write
+- Feature Profile > Teleworker > Logging-write
+- Feature Profile > Teleworker > NetworkProtocol-write
+- Feature Profile > Teleworker > Qos-write
+- Feature Profile > Teleworker > SecurityPolicy-write
+- Feature Profile > Teleworker > Vpn-write
+- Feature Profile > Teleworker > Wifi-write
+- Feature Profile > Teleworker > eSimCellular-write
+- Feature Profile > Teleworker CLI Add On > Config-write
+- Feature Profile > Transport > Cellular Band Select-write
+- Feature Profile > Transport > Global VRF > RawSocket-write
+- Feature Profile > Transport > Gps-write
+- Feature Profile > Transport > Ipv6 Tracker Group-read
+- Feature Profile > Transport > Ipv6 Tracker Group-write
+- Feature Profile > Transport > Ipv6 Tracker-read
+- Feature Profile > Transport > Ipv6 Tracker-write
+- Feature Profile > Transport > Management/Vpn-read
+- Feature Profile > Transport > Management/Vpn-write
+- Feature Profile > Transport > Management/Vpn/Interface/Ethernet-read
+- Feature Profile > Transport > Management/Vpn/Interface/Ethernet-write
+- Feature Profile > Transport > MultiCloudConnection-write
+- Feature Profile > Transport > Routing/Bgp-read
+- Feature Profile > Transport > Routing/Bgp-write
+- Feature Profile > Transport > Routing/Ospf-write
+- Feature Profile > Transport > Routing/Ospfv3 IPv4-write
+- Feature Profile > Transport > Routing/Ospfv3 IPv6-write
+- Feature Profile > Transport > T1E1 Controller-read
+- Feature Profile > Transport > T1E1 Controller-write
+- Feature Profile > Transport > Tracker Group-read
+- Feature Profile > Transport > Tracker Group-write
+- Feature Profile > Transport > Tracker-read
+- Feature Profile > Transport > Tracker-write
+- Feature Profile > Transport > Wan/Vpn/Interface/Serial-read
+- Feature Profile > Transport > Wan/Vpn/Interface/Serial-write
+- Feature Profile > Transport > Wan/Vpn/RawSocket-write
+- Feature Profile > Transport > eSimCellular Controller-write
+- Feature Profile > Transport > eSimCellular Profile-write
+- Feature Profile > Transport-write
+- FedRamp-write
+- Policy Configuration-writeAppRoute Policy-write
+- Policy Group > Device-write
+- Tenant Status-read
+- Topology Group-write
+- CFlowD Policy-read
+- Device Reboot > Controller-read
+- Device Reboot > Edge-read
+- Feature Profile > Application Priority > Traffic Policy-write
+- Feature Profile > Dns Security > Dns Policy-read
+- Feature Profile > Dns Security-read
+- Feature Profile > Embedded Security-read
+- Feature Profile > Nfvirtual CLI Add On-read
+- Feature Profile > Other > Cyber Vision-read
+- Feature Profile > Other > TrustSec-read
+- Feature Profile > Other > UCSE-read
+- Feature Profile > Other-read
+- Feature Profile > SD-Routing CLI Add On > Config-read
+- Feature Profile > SD-Routing CLI Add On > Full Config-read
+- Feature Profile > SD-Routing CLI Add On > Ios Config-read
+- Feature Profile > SD-Routing Other > Cyber Vision-read
+- Feature Profile > SD-Routing Service > ACL-read
+- Feature Profile > SD-Routing Service > DHCP Server-read
+- Feature Profile > SD-Routing Service > IPSec Profile-read
+- Feature Profile > SD-Routing Service > OSPF-read
+- Feature Profile > SD-Routing Service > OSPFv3 IPv4-read
+- Feature Profile > SD-Routing Service > OSPFv3 IPv6-read
+- Feature Profile > SD-Routing Service > Object Tracker Group-read
+- Feature Profile > SD-Routing Service > Object Tracker-read
+- Feature Profile > SD-Routing Service > Route Policy-read
+- Feature Profile > SD-Routing Service > VRF > BGP-read
+- Feature Profile > SD-Routing Service > VRF > DMVPN Tunnel-read
+- Feature Profile > SD-Routing Service > VRF > EIGRP-read
+- Feature Profile > SD-Routing Service > VRF > Interface/IPSec-read
+- Feature Profile > SD-Routing Service-read
+- Feature Profile > SD-Routing System > AAA-read
+- Feature Profile > SD-Routing System > Banner-read
+- Feature Profile > SD-Routing System > Certificate-read
+- Feature Profile > SD-Routing System > Flexible Port Speed-read
+- Feature Profile > SD-Routing System > Global Settings-read
+- Feature Profile > SD-Routing System > Logging-read
+- Feature Profile > SD-Routing System > NTP-read
+- Feature Profile > SD-Routing System > SNMP-read
+- Feature Profile > SD-Routing System-read
+- Feature Profile > SD-Routing Transport > ACL-read
+- Feature Profile > SD-Routing Transport > Cellular Band Select-read
+- Feature Profile > SD-Routing Transport > GPS-read
+- Feature Profile > SD-Routing Transport > Global VRF > BGP-read
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/Ethernet-read
+- Feature Profile > SD-Routing Transport > Global VRF > Interface/IPSec-read
+- Feature Profile > SD-Routing Transport > Management VRF > Interface/Ethernet-read
+- Feature Profile > SD-Routing Transport > Management VRF-read
+- Feature Profile > SD-Routing Transport > OSPF-read
+- Feature Profile > SD-Routing Transport > OSPFv3 IPv4-read
+- Feature Profile > SD-Routing Transport > OSPFv3 IPv6-read
+- Feature Profile > SD-Routing Transport > Object Tracker Group-read
+- Feature Profile > SD-Routing Transport > Object Tracker-read
+- Feature Profile > SD-Routing Transport > Route Policy-read
+- Feature Profile > SD-Routing Transport > Tracker Group-read
+- Feature Profile > SD-Routing Transport > Tracker-read
+- Feature Profile > SD-Routing Transport > VRF > BGP-read
+- Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-read
+- Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-read
+- Feature Profile > SD-Routing Transport-read
+- Feature Profile > SSE > Cisco SSE-read
+- Feature Profile > SSE-read
+- Feature Profile > Service > Appqoe-read
+- Feature Profile > Service > Lan/Vpn/Interface/Gre-read
+- Feature Profile > Service > Lan/Vpn/RawSocket-read
+- Feature Profile > Service > MultiCloudConnection-read
+- Feature Profile > Service > Routing/Eigrp-read
+- Feature Profile > Service > Routing/Ospf-read
+- Feature Profile > Service > Routing/Ospfv3 IPv4-read
+- Feature Profile > Service > Routing/Ospfv3 IPv6-read
+- Feature Profile > Service > VRF > RawSocket-read
+- Feature Profile > Service-read
+- Feature Profile > Sig Security > Sig Policy-read
+- Feature Profile > Sig Security-read
+- Feature Profile > System > Security-read
+- Feature Profile > System-read
+- Feature Profile > Teleworker > AaaServers-read
+- Feature Profile > Teleworker > Cellular-read
+- Feature Profile > Teleworker > Ethernet-read
+- Feature Profile > Teleworker > Logging-read
+- Feature Profile > Teleworker > NetworkProtocol-read
+- Feature Profile > Teleworker > Qos-read
+- Feature Profile > Teleworker > SecurityPolicy-read
+- Feature Profile > Teleworker > Vpn-read
+- Feature Profile > Teleworker > Wifi-read
+- Feature Profile > Teleworker > eSimCellular-read
+- Feature Profile > Teleworker CLI Add On > Config-read
+- Feature Profile > Teleworker CLI Add On-read
+- Feature Profile > Teleworker-read
+- Feature Profile > Transport > Cellular Band Select-read
+- Feature Profile > Transport > Global VRF > RawSocket-read
+- Feature Profile > Transport > Gps-read
+- Feature Profile > Transport > MultiCloudConnection-read
+- Feature Profile > Transport > Routing/Ospf-read
+- Feature Profile > Transport > Routing/Ospfv3 IPv4-read
+- Feature Profile > Transport > Routing/Ospfv3 IPv6-read
+- Feature Profile > Transport > Wan/Vpn/RawSocket-read
+- Feature Profile > Transport > eSimCellular Controller-read
+- Feature Profile > Transport > eSimCellular Profile-read
+- Feature Profile > Transport-read
+- Lawful Interception-read
+- Lawful Interception-write
+- License Management-read
+- License Management-write
+- Network Settings > CVC-read
+- Network Settings > CVC-write
+- Policy Deploy-writeAppRoute Policy-read
+- Rewrite Policy-read
+- Route Policy-read
+- Topology Group-read
+- VPN Membership Policy-read
+- viptela-reserved-cloud
+- Alarms-write
+- Cellular Profile Reset-write
+- Config Group > Device > Deploy-read
+- Config Group > Device > Deploy-write
+- Config Group > Device-read
+- Cortex-read
+- DNAC SDA-read
+- DNAC SDA-write
+- Device Reboot > Controller-write
+- Feature Profile > Application Priority > Cloud Probe-read
+- Feature Profile > Application Priority > Cloud Probe-write
+- Feature Profile > Application Priority > Traffic Policy-read
+- Feature Profile > Nfvirtual CLI Add On > Cli-read
+- Feature Profile > Nfvirtual Networks > Lan-read
+- Feature Profile > Nfvirtual Networks > Ovsnetwork-read
+- Feature Profile > Nfvirtual Networks > Routes-read
+- Feature Profile > Nfvirtual Networks > Switch-read
+- Feature Profile > Nfvirtual Networks > Vnf attributes > Vnf-read
+- Feature Profile > Nfvirtual Networks > Vnf attributes-read
+- Feature Profile > Nfvirtual Networks > Wan-read
+- Feature Profile > Nfvirtual System > Aaa-read
+- Feature Profile > Nfvirtual System > Banner-read
+- Feature Profile > Nfvirtual System > Logging-read
+- Feature Profile > Nfvirtual System > Ntp-read
+- Feature Profile > Nfvirtual System > Snmp-read
+- Feature Profile > Nfvirtual System > System Settings-read
+- Feature Profile > Service > Lan/Vpn/Interface/Svi
+- Feature Profile-read
+- Manage LI-read
+- Policy
+- Policy Group > Device > Deploy-read
+- Policy Group > Device > Deploy-write
+- Policy Group > Device-read
+- System360 Diagnostic-read
+- System360 Diagnostic-write
+- Topology Group > Device > Activate-read
+- Topology Group > Device > Activate-write
+- vAnalytics-readvAnalytics-write
+- vAnalytics-readvAnalytics-writedca
+scopes:
+- description: ''
+  flows: []
+  scope: Policy Configuration-write
+- description: ''
+  flows: []
+  scope: Template Deploy-write
+- description: ''
+  flows: []
+  scope: Template Deploy-read
+- description: ''
+  flows: []
+  scope: Policy Configuration-read
+- description: ''
+  flows: []
+  scope: Policy Deploy-read
+- description: ''
+  flows: []
+  scope: Policy Deploy-write
+- description: ''
+  flows: []
+  scope: System-read
+- description: ''
+  flows: []
+  scope: System-write
+- description: ''
+  flows: []
+  scope: Device Monitoring-read
+- description: ''
+  flows: []
+  scope: default
+- description: ''
+  flows: []
+  scope: Policy-read
+- description: ''
+  flows: []
+  scope: Routing-read
+- description: ''
+  flows: []
+  scope: Routing-write
+- description: ''
+  flows: []
+  scope: Policy-write
+- description: ''
+  flows: []
+  scope: dca
+- description: ''
+  flows: []
+  scope: Device Monitoring-write
+- description: ''
+  flows: []
+  scope: Security-read
+- description: ''
+  flows: []
+  scope: Security-write
+- description: ''
+  flows: []
+  scope: Cloud OnRamp-read
+- description: ''
+  flows: []
+  scope: Template Configuration-read
+- description: ''
+  flows: []
+  scope: Cloud OnRamp-write
+- description: ''
+  flows: []
+  scope: Template Configuration-write
+- description: ''
+  flows: []
+  scope: admin
+- description: ''
+  flows: []
+  scope: Software Upgrade-write
+- description: ''
+  flows: []
+  scope: Software Upgrade > Controller-write
+- description: ''
+  flows: []
+  scope: Software Upgrade > Edge-write
+- description: ''
+  flows: []
+  scope: Alarms-read
+- description: ''
+  flows: []
+  scope: Certificates-write
+- description: ''
+  flows: []
+  scope: Interface-read
+- description: ''
+  flows: []
+  scope: Interface-write
+- description: ''
+  flows: []
+  scope: Tools-read
+- description: ''
+  flows: []
+  scope: Disaster Recovery-write
+- description: ''
+  flows: []
+  scope: RBAC VPN-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn-write
+- description: ''
+  flows: []
+  scope: Software Upgrade > Controller-read
+- description: ''
+  flows: []
+  scope: Software Upgrade > Edge-read
+- description: ''
+  flows: []
+  scope: Software Upgrade-read
+- description: ''
+  flows: []
+  scope: Tools-write
+- description: ''
+  flows: []
+  scope: Settings-write
+- description: ''
+  flows: []
+  scope: Device Inventory-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF-write
+- description: ''
+  flows: []
+  scope: Integration Management-write
+- description: ''
+  flows: []
+  scope: Topology Policy-write
+- description: ''
+  flows: []
+  scope: RBAC VPN-write
+- description: ''
+  flows: []
+  scope: Tenant Management-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn-write
+- description: ''
+  flows: []
+  scope: Device Inventory-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Cellular-write
+- description: ''
+  flows: []
+  scope: Manage Users-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Settings-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Cellular Controller-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE > Secure Private Access-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Controller-write
+- description: ''
+  flows: []
+  scope: Certificates-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Cellular-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Tenant Management-read
+- description: ''
+  flows: []
+  scope: ACL Policy-write
+- description: ''
+  flows: []
+  scope: AppRoute Policy-write
+- description: ''
+  flows: []
+  scope: Device Inventory > Edge-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE > Secure Private Access-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Ignition-write
+- description: ''
+  flows: []
+  scope: QoSMap Policy-write
+- description: ''
+  flows: []
+  scope: CXP-write
+- description: ''
+  flows: []
+  scope: Device Reboot-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/Cellular-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Controller-read
+- description: ''
+  flows: []
+  scope: Integration Management-read
+- description: ''
+  flows: []
+  scope: CXP-read
+- description: ''
+  flows: []
+  scope: Config Group-read
+- description: ''
+  flows: []
+  scope: Device Reboot-read
+- description: ''
+  flows: []
+  scope: Disaster Recovery-read
+- description: ''
+  flows: []
+  scope: Events-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Cellular Controller-read
+- description: ''
+  flows: []
+  scope: Policy Group-read
+- description: ''
+  flows: []
+  scope: Security Policy Configuration-read
+- description: ''
+  flows: []
+  scope: Security Policy Configuration-write
+- description: ''
+  flows: []
+  scope: Traffic Data Policy-write
+- description: ''
+  flows: []
+  scope: Cortex-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Svi-write
+- description: ''
+  flows: []
+  scope: Manage Users-read
+- description: ''
+  flows: []
+  scope: Secure Device Onboarding-read
+- description: ''
+  flows: []
+  scope: vmanage-http-stream
+- description: ''
+  flows: []
+  scope: Control Component Settings-write
+- description: ''
+  flows: []
+  scope: Device Access Policy-write
+- description: ''
+  flows: []
+  scope: Device Inventory > Controller-read
+- description: ''
+  flows: []
+  scope: Device Inventory > Edge-read
+- description: ''
+  flows: []
+  scope: Energy Management-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security > NgFirewall-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security > Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/Cellular-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Ipsec-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Profile-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Gre-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Ipsec-write
+- description: ''
+  flows: []
+  scope: Topology Policy-read
+- description: ''
+  flows: []
+  scope: AppRoute Policy-read
+- description: ''
+  flows: []
+  scope: Application Monitoring-read
+- description: ''
+  flows: []
+  scope: Application Monitoring-write
+- description: ''
+  flows: []
+  scope: CFlowD Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Ipsec-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Profile-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Gre-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Ipsec-read
+- description: ''
+  flows: []
+  scope: Rewrite Policy-write
+- description: ''
+  flows: []
+  scope: Route Policy-write
+- description: ''
+  flows: []
+  scope: Tenant Status-write
+- description: ''
+  flows: []
+  scope: Traffic Data Policy-read
+- description: ''
+  flows: []
+  scope: VPN Membership Policy-write
+- description: ''
+  flows: []
+  scope: ACL Policy-read
+- description: ''
+  flows: []
+  scope: Config Group-write
+- description: ''
+  flows: []
+  scope: Device Access Policy-readDevice Access Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > CLI Add On-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security > NgFirewall-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security > Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > App List-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > App Probe-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > As Path-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Class-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Color List-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Community-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Data Ipv6-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Data Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Ext Community-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Ipv6 Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Mirror-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Object Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Policer-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Preferred Color Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > SLA Class-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Data IP Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Data IPv6 Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security FQDN Prefix-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Geo Location-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security IPS Signature Set-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security IPS Signature-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Identity-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Local App-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Local Domain-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Object Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Port-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Protocol Name-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Rule Set-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Scalable Group Tag-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security URL List-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Zone-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Standard Community-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > TLOC-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > VPN Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Svi-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Ignition-read
+- description: ''
+  flows: []
+  scope: FedRamp-read
+- description: ''
+  flows: []
+  scope: Policy Group-write
+- description: ''
+  flows: []
+  scope: QoSMap Policy-read
+- description: ''
+  flows: []
+  scope: Secure Device Onboarding-write
+- description: ''
+  flows: []
+  scope: Config Group > Device-write
+- description: ''
+  flows: []
+  scope: Control Component Settings-read
+- description: ''
+  flows: []
+  scope: Device Reboot > Edge-write
+- description: ''
+  flows: []
+  scope: Feature Profile > CLI Add On > Config-read
+- description: ''
+  flows: []
+  scope: Feature Profile > CLI Add On > Config-write
+- description: ''
+  flows: []
+  scope: Feature Profile > CLI Add On-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Dns Security > Dns Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Dns Security-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual CLI Add On > Cli-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual CLI Add On-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Lan-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Ovsnetwork-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Routes-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Switch-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Vnf attributes > Vnf-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Vnf attributes-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Wan-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Aaa-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Banner-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Logging-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Ntp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Snmp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > System Settings-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > Cyber Vision-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > Thousandeyes-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > Thousandeyes-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > TrustSec-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > UCSE-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Other-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Advanced Malware Protection-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Advanced Malware Protection-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Intrusion Prevention-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Intrusion Prevention-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption Profile-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption Profile-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > SSL Decryption-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Url Filtering-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile > Url Filtering-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Advanced Inspection Profile-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > App List-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > App Probe-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > As Path-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Class-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Color List-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Community-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Data Ipv6-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Data Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Ext Community-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Ipv6 Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Mirror-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Object Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Policer-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Preferred Color Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > SLA Class-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Data IP Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Data IPv6 Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security FQDN Prefix-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Geo Location-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security IPS Signature Set-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security IPS Signature-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Identity-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Local App-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Local Domain-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Object Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Port-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Protocol Name-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Rule Set-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Scalable Group Tag-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security URL List-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Security Zone-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > Standard Community-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > TLOC-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Policy Object > VPN Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Config-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Full Config-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Ios Config-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Other > Cyber Vision-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > ACL-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > DHCP Server-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > IPSec Profile-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPF-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPFv3 IPv4-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPFv3 IPv6-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Object Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Object Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Route Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > BGP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > DMVPN Tunnel-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > EIGRP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > Interface/IPSec-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > AAA-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Banner-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Certificate-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Flexible Port Speed-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Global Settings-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Logging-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > NTP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > SNMP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > ACL-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Cellular Band Select-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > GPS-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > BGP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/IPSec-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Management VRF > Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Management VRF-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPF-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPFv3 IPv4-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPFv3 IPv6-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Object Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Object Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Route Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > BGP-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE > Cisco SSE-write
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Appqoe-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Dhcp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Dhcp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Gre-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/RawSocket-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > MultiCloudConnection-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Bgp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Bgp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Eigrp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Multicast-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Multicast-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospf-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospfv3 IPv4-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospfv3 IPv6-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Switchport-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Switchport-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > VRF > RawSocket-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Wirelesslan-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Wirelesslan-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Service-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Sig Security > Sig Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Sig Security-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Aaa-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Aaa-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Banner-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Banner-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Basic-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Basic-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Bfd-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Bfd-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Global-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Global-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Logging-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Logging-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Mrf-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Mrf-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Ntp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Ntp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Omp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Omp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Security-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Snmp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Snmp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > System-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > AaaServers-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Basic-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Basic-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Cellular-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Logging-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > NetworkProtocol-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Qos-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > SecurityPolicy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Vpn-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Wifi-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > eSimCellular-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker CLI Add On > Config-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Band Select-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Global VRF > RawSocket-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Gps-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Ipv6 Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Ipv6 Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Ipv6 Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Ipv6 Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Management/Vpn-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Management/Vpn-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Management/Vpn/Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Management/Vpn/Interface/Ethernet-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > MultiCloudConnection-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Bgp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Bgp-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospf-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospfv3 IPv4-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospfv3 IPv6-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > T1E1 Controller-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > T1E1 Controller-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Tracker Group-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Tracker-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Serial-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/Interface/Serial-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/RawSocket-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > eSimCellular Controller-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > eSimCellular Profile-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport-write
+- description: ''
+  flows: []
+  scope: FedRamp-write
+- description: ''
+  flows: []
+  scope: Policy Configuration-writeAppRoute Policy-write
+- description: ''
+  flows: []
+  scope: Policy Group > Device-write
+- description: ''
+  flows: []
+  scope: Tenant Status-read
+- description: ''
+  flows: []
+  scope: Topology Group-write
+- description: ''
+  flows: []
+  scope: CFlowD Policy-read
+- description: ''
+  flows: []
+  scope: Device Reboot > Controller-read
+- description: ''
+  flows: []
+  scope: Device Reboot > Edge-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Application Priority > Traffic Policy-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Dns Security > Dns Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Dns Security-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Embedded Security-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual CLI Add On-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > Cyber Vision-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > TrustSec-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Other > UCSE-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Other-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Config-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Full Config-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing CLI Add On > Ios Config-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Other > Cyber Vision-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > ACL-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > DHCP Server-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > IPSec Profile-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPFv3 IPv4-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > OSPFv3 IPv6-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Object Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Object Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > Route Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > BGP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > DMVPN Tunnel-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > EIGRP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service > VRF > Interface/IPSec-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Service-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > AAA-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Banner-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Certificate-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Flexible Port Speed-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Global Settings-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > Logging-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > NTP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System > SNMP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing System-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > ACL-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Cellular Band Select-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > GPS-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > BGP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Global VRF > Interface/IPSec-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Management VRF > Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Management VRF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPF-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPFv3 IPv4-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > OSPFv3 IPv6-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Object Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Object Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Route Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Tracker Group-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > Tracker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > BGP-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SD-Routing Transport-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE > Cisco SSE-read
+- description: ''
+  flows: []
+  scope: Feature Profile > SSE-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Appqoe-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Gre-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/RawSocket-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > MultiCloudConnection-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Eigrp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospf-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospfv3 IPv4-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Routing/Ospfv3 IPv6-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > VRF > RawSocket-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Sig Security > Sig Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Sig Security-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System > Security-read
+- description: ''
+  flows: []
+  scope: Feature Profile > System-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > AaaServers-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Cellular-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Ethernet-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Logging-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > NetworkProtocol-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Qos-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > SecurityPolicy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Vpn-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > Wifi-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker > eSimCellular-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker CLI Add On > Config-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker CLI Add On-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Teleworker-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Cellular Band Select-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Global VRF > RawSocket-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Gps-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > MultiCloudConnection-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospf-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospfv3 IPv4-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Routing/Ospfv3 IPv6-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > Wan/Vpn/RawSocket-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > eSimCellular Controller-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport > eSimCellular Profile-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Transport-read
+- description: ''
+  flows: []
+  scope: Lawful Interception-read
+- description: ''
+  flows: []
+  scope: Lawful Interception-write
+- description: ''
+  flows: []
+  scope: License Management-read
+- description: ''
+  flows: []
+  scope: License Management-write
+- description: ''
+  flows: []
+  scope: Network Settings > CVC-read
+- description: ''
+  flows: []
+  scope: Network Settings > CVC-write
+- description: ''
+  flows: []
+  scope: Policy Deploy-writeAppRoute Policy-read
+- description: ''
+  flows: []
+  scope: Rewrite Policy-read
+- description: ''
+  flows: []
+  scope: Route Policy-read
+- description: ''
+  flows: []
+  scope: Topology Group-read
+- description: ''
+  flows: []
+  scope: VPN Membership Policy-read
+- description: ''
+  flows: []
+  scope: viptela-reserved-cloud
+- description: ''
+  flows: []
+  scope: Alarms-write
+- description: ''
+  flows: []
+  scope: Cellular Profile Reset-write
+- description: ''
+  flows: []
+  scope: Config Group > Device > Deploy-read
+- description: ''
+  flows: []
+  scope: Config Group > Device > Deploy-write
+- description: ''
+  flows: []
+  scope: Config Group > Device-read
+- description: ''
+  flows: []
+  scope: Cortex-read
+- description: ''
+  flows: []
+  scope: DNAC SDA-read
+- description: ''
+  flows: []
+  scope: DNAC SDA-write
+- description: ''
+  flows: []
+  scope: Device Reboot > Controller-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Application Priority > Cloud Probe-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Application Priority > Cloud Probe-write
+- description: ''
+  flows: []
+  scope: Feature Profile > Application Priority > Traffic Policy-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual CLI Add On > Cli-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Lan-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Ovsnetwork-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Routes-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Switch-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Vnf attributes > Vnf-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Vnf attributes-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual Networks > Wan-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Aaa-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Banner-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Logging-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Ntp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > Snmp-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Nfvirtual System > System Settings-read
+- description: ''
+  flows: []
+  scope: Feature Profile > Service > Lan/Vpn/Interface/Svi
+- description: ''
+  flows: []
+  scope: Feature Profile-read
+- description: ''
+  flows: []
+  scope: Manage LI-read
+- description: ''
+  flows: []
+  scope: Policy
+- description: ''
+  flows: []
+  scope: Policy Group > Device > Deploy-read
+- description: ''
+  flows: []
+  scope: Policy Group > Device > Deploy-write
+- description: ''
+  flows: []
+  scope: Policy Group > Device-read
+- description: ''
+  flows: []
+  scope: System360 Diagnostic-read
+- description: ''
+  flows: []
+  scope: System360 Diagnostic-write
+- description: ''
+  flows: []
+  scope: Topology Group > Device > Activate-read
+- description: ''
+  flows: []
+  scope: Topology Group > Device > Activate-write
+- description: ''
+  flows: []
+  scope: vAnalytics-readvAnalytics-write
+- description: ''
+  flows: []
+  scope: vAnalytics-readvAnalytics-writedca
 slug: cisco-catalyst-sdwan-scopes
 source_filename: cisco-catalyst-sdwan-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-08-19'\nmethod: derived\nsource: openapi/*.json (x-roles-required on every operation)\nmodel: rbac\nnote: 'Cisco Catalyst SD-WAN Manager does NOT use OAuth 2.0, so there is no OAuth scope surface. It ships\n  a role-based authorization model instead: every one of the 4,138 harvested operations carries an x-roles-required\n  extension naming the SD-WAN Manager user-group permission(s) required, in \"<Area>-read\" / \"<Area>-write\"\n  form (UX 2.0 feature-profile operations use \"Feature Profile > <Area> > <Parcel>-read|write\"). Recorded\n  here because it is the authorization surface an agent must reason about; NOT wired as type: OAuthScopes,\n  because it is not OAuth.'\ncounts:\n  operations_with_roles: 3019\n  distinct_role_expressions: 515\n  distinct_atomic_permissions: 544\npermissions:\n- role: Policy Configuration-write\n  operations: 619\n- role: Template Deploy-write\n  operations: 393\n- role: Template Deploy-read\n  operations: 369\n- role: Policy\
+source_yaml: "generated: '2026-08-19'\nmethod: derived\nsource: openapi/*.json (x-roles-required on every operation)\nmodel: rbac\nnote: 'Cisco Catalyst SD-WAN Manager does NOT use OAuth 2.0, so there is no OAuth scope surface. It ships a role-based\n  authorization model instead: every one of the 4,138 harvested operations carries an x-roles-required extension\n  naming the SD-WAN Manager user-group permission(s) required, in \"<Area>-read\" / \"<Area>-write\" form (UX 2.0 feature-profile\n  operations use \"Feature Profile > <Area> > <Parcel>-read|write\"). Recorded here because it is the authorization\n  surface an agent must reason about; NOT wired as type: OAuthScopes, because it is not OAuth.'\ncounts:\n  operations_with_roles: 3019\n  distinct_role_expressions: 515\n  distinct_atomic_permissions: 544\npermissions:\n- role: Policy Configuration-write\n  operations: 619\n- role: Template Deploy-write\n  operations: 393\n- role: Template Deploy-read\n  operations: 369\n- role: Policy\
   \ Configuration-read\n  operations: 331\n- role: Policy Deploy-read\n  operations: 318\n- role: Policy Deploy-write\n  operations: 316\n- role: System-read\n  operations: 235\n- role: System-write\n  operations: 222\n- role: Device Monitoring-read\n  operations: 221\n- role: default\n  operations: 162\n- role: Policy-read\n  operations: 111\n- role: Routing-read\n  operations: 106\n- role: Routing-write\n  operations: 106\n- role: Policy-write\n  operations: 104\n- role: dca\n  operations: 63\n- role: Device Monitoring-write\n  operations: 60\n- role: Security-read\n  operations: 57\n- role: Security-write\n  operations: 53\n- role: Cloud OnRamp-read\n  operations: 52\n- role: Template Configuration-read\n  operations: 43\n- role: Cloud OnRamp-write\n  operations: 40\n- role: Template Configuration-write\n  operations: 37\n- role: admin\n  operations: 36\n- role: Software Upgrade-write\n  operations: 35\n- role: Software Upgrade > Controller-write\n  operations: 33\n- role: Software Upgrade\
   \ > Edge-write\n  operations: 33\n- role: Alarms-read\n  operations: 32\n- role: Certificates-write\n  operations: 29\n- role: Interface-read\n  operations: 27\n- role: Interface-write\n  operations: 27\n- role: Tools-read\n  operations: 27\n- role: Disaster Recovery-write\n  operations: 23\n- role: RBAC VPN-read\n  operations: 22\n- role: Feature Profile > Service > Lan/Vpn-write\n  operations: 21\n- role: Software Upgrade > Controller-read\n  operations: 20\n- role: Software Upgrade > Edge-read\n  operations: 20\n- role: Software Upgrade-read\n  operations: 20\n- role: Tools-write\n  operations: 20\n- role: Settings-write\n  operations: 19\n- role: Device Inventory-write\n  operations: 18\n- role: Feature Profile > SD-Routing Service > VRF-write\n  operations: 18\n- role: Integration Management-write\n  operations: 18\n- role: Topology Policy-write\n  operations: 18\n- role: RBAC VPN-write\n  operations: 17\n- role: Tenant Management-write\n  operations: 17\n- role: Feature Profile >\
   \ SD-Routing Transport > Global VRF-write\n  operations: 16\n- role: Feature Profile > Transport > Wan/Vpn-write\n  operations: 16\n- role: Device Inventory-read\n  operations: 15\n- role: Feature Profile > SD-Routing Transport > VRF-write\n  operations: 15\n- role: Feature Profile > Service > Lan/Vpn-read\n  operations: 15\n- role: Feature Profile > Transport > Wan/Vpn/Interface/Cellular-write\n  operations: 15\n- role: Manage Users-write\n  operations: 15\n- role: Feature Profile > Transport > Wan/Vpn/Interface/Ethernet-write\n  operations: 14\n- role: Settings-read\n  operations: 14\n- role: Feature Profile > SD-Routing Service > VRF-read\n  operations: 12\n- role: Feature Profile > SD-Routing Transport > Cellular Controller-write\n  operations: 12\n- role: Feature Profile > SSE > Secure Private Access-write\n  operations: 12\n- role: Feature Profile > Service > Lan/Vpn/Interface/Ethernet-write\n  operations: 12\n- role: Feature Profile > Transport > Cellular Controller-write\n  operations:\
@@ -2349,9 +4522,9 @@ source_yaml: "generated: '2026-08-19'\nmethod: derived\nsource: openapi/*.json (
   \ Profile > SD-Routing Service > ACL-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > DHCP Server-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > IPSec Profile-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > OSPF-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > OSPFv3 IPv4-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > OSPFv3 IPv6-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > Object Tracker Group-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > Object Tracker-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > Route Policy-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > VRF > BGP-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > VRF > DMVPN Tunnel-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service > VRF > EIGRP-read\n  operations: 2\n- role: Feature Profile >\
   \ SD-Routing Service > VRF > Interface/IPSec-read\n  operations: 2\n- role: Feature Profile > SD-Routing Service-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > AAA-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > Banner-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > Certificate-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > Flexible Port Speed-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > Global Settings-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > Logging-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > NTP-read\n  operations: 2\n- role: Feature Profile > SD-Routing System > SNMP-read\n  operations: 2\n- role: Feature Profile > SD-Routing System-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > ACL-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Cellular Band Select-read\n  operations: 2\n\
   - role: Feature Profile > SD-Routing Transport > GPS-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Global VRF > BGP-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Global VRF > Interface/Ethernet-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Global VRF > Interface/IPSec-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Management VRF > Interface/Ethernet-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Management VRF-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > OSPF-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > OSPFv3 IPv4-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > OSPFv3 IPv6-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Object Tracker Group-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Object Tracker-read\n  operations: 2\n- role: Feature\
-  \ Profile > SD-Routing Transport > Route Policy-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Tracker Group-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Tracker-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > BGP-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport-read\n  operations: 2\n\n\n# --- truncated at 32 KB (42 KB total) ---\n# Full source: https://artifacts.apis.io/cisco-catalyst-sdwan/scopes/cisco-catalyst-sdwan-scopes.yml\n"
+  \ Profile > SD-Routing Transport > Route Policy-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Tracker Group-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > Tracker-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > BGP-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > Interface/Ethernet-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport > VRF > Interface/IPSec-read\n  operations: 2\n- role: Feature Profile > SD-Routing Transport-read\n  operations: 2\n\n\n# --- truncated at 32 KB (107 KB total) ---\n# Full source: https://artifacts.apis.io/cisco-catalyst-sdwan/scopes/cisco-catalyst-sdwan-scopes.yml\n"
 source_yaml_url: https://artifacts.apis.io/cisco-catalyst-sdwan/scopes/cisco-catalyst-sdwan-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 543 scopes
 tags:
 - SD-WAN
 - Networking

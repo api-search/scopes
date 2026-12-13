@@ -520,6 +520,7 @@ method: searched
 name: Cisco Umbrella Scopes
 name_suffix: OAuth Scopes
 note: 'Cisco documents 61 granular OAuth 2.0 scopes across five groups. The scopes reference page also documents coarse admin:read / admin:write style grants. Scopes present in the OpenAPI securitySchemes are flagged in_spec: true.'
+oauth_evidence: true
 overview: 'Cisco Umbrella publishes 61 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cisco Umbrella API on a user''s behalf.
 
 

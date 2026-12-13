@@ -13,6 +13,7 @@ method: searched
 name: Arist Scopes
 name_suffix: OAuth Scopes
 note: Arist publishes no OpenAPI and no product-level permission/scope reference, so these are the scopes advertised by its own OIDC authorization server (an Auth0 tenant on the auth.arist.app hostname). They are the standard OIDC / Auth0 claim-release scope set — identity scopes, not Arist product scopes. No documented scope governs access to the gated platform API at api.arist.app.
+oauth_evidence: true
 overview: 'Arist publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arist API on a user''s behalf.
 
 

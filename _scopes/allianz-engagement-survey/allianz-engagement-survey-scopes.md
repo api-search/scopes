@@ -41,6 +41,7 @@ method: derived
 name: Allianz Engagement Survey Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Allianz Engagement Survey publishes 5 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Allianz Engagement Survey API on a user''s behalf.
 
 

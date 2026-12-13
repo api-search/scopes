@@ -529,6 +529,7 @@ method: searched
 name: Shopify Scopes
 name_suffix: OAuth Scopes
 note: Shopify OAuth 2.0 access scopes, read verbatim from the published access-scopes reference (markdown twin of the HTML page, fetched 2026-08-27, HTTP 200). Three disjoint scope families, one per API surface. The OAuth endpoints themselves are UNVERSIONED per https://shopify.dev/docs/api/usage/versioning.
+oauth_evidence: true
 overview: 'Shopify publishes 137 OAuth 2.0 scopes via the authorization_code and token_exchange flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Shopify API on a user''s behalf.
 
 

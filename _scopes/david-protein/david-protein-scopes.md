@@ -13,6 +13,7 @@ method: probed
 name: David Protein Scopes
 name_suffix: OAuth Scopes
 note: Probed from the live OpenID Connect / RFC 8414 discovery documents rather than derived from an OpenAPI - David publishes no spec. Four scopes are advertised; two of them are coarse ":full" grants, so an agent that needs order status alone cannot ask for less than full customer-account access.
+oauth_evidence: true
 overview: 'David Protein publishes 4 OAuth 2.0 scopes via the authorizationCode, refreshToken, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the David Protein API on a user''s behalf.
 
 

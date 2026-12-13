@@ -374,6 +374,7 @@ method: probed
 name: Matomo Scopes
 name_suffix: OAuth Scopes
 note: Read from the RFC 8414 Authorization Server Metadata document that Matomo core serves when the first-party OAuth2 plugin is installed and enabled. Because Matomo is self-hosted / Matomo Cloud, the issuer and endpoint URLs below are the CUSTOMER'S OWN instance; the values captured here were probed against Matomo's public demo instance. Scope DESCRIPTIONS are ours (the metadata document carries names only) and are derived from Matomo's documented role model (view / write / admin).
+oauth_evidence: true
 overview: 'Matomo publishes 3 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Matomo API on a user''s behalf.
 
 
@@ -443,7 +444,7 @@ tags:
 - Web Analytics
 - Open Source
 - Privacy
-- DataOwnership
+- Data Ownership
 - Self-Hosted
 - GDPR
 - Tag Management

@@ -12,6 +12,30 @@ api_specs:
   slug: microsoft-to-do-users-todo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-users-todo-api-openapi.yml
+- filename: microsoft-to-do-checklist-items-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Checklist Items API
+  slug: microsoft-to-do-checklist-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-checklist-items-api-openapi.yml
+- filename: microsoft-to-do-linkedresources-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Linked Resources API
+  slug: microsoft-to-do-linkedresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-linkedresources-api-openapi.yml
+- filename: microsoft-to-do-tasklists-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Task Lists API
+  slug: microsoft-to-do-tasklists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-tasklists-api-openapi.yml
+- filename: microsoft-to-do-tasks-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Tasks API
+  slug: microsoft-to-do-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-tasks-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://learn.microsoft.com/en-us/graph/permissions-reference
@@ -22,6 +46,7 @@ method: searched
 name: Microsoft To Do Scopes
 name_suffix: OAuth Scopes
 note: Microsoft Graph permissions governing todo, todoTaskList and todoTask resources (Microsoft identity platform OAuth 2.0). The Graph OpenAPI declares no securitySchemes; the scopes come from the permissions reference.
+oauth_evidence: true
 overview: 'Microsoft To Do publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft To Do API on a user''s behalf.
 
 

@@ -40,7 +40,8 @@ method: searched
 name: Triple Whale Scopes
 name_suffix: OAuth Scopes
 note: Two independent scope systems exist and they are not the same vocabulary. The REST API uses named scopes attached to an API key at creation time in the app (Data > APIs); the hosted MCP server uses OAuth 2.1 scopes advertised in its RFC 9728 protected-resource metadata. Neither appears in any published OpenAPI — the derive pass over openapi/ found zero oauth2 security schemes, so every scope below was read from the provider's own documentation or from live metadata.
-overview: 'Triple Whale uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Triple Whale, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -59,7 +60,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: https://triplew
   \ Data-In endpoint.\n    operations: [create-product-record, enrich-products-data]\n  - scope: 'PPS: Write'\n    description: Upload post-purchase survey records to the PPS Data-In endpoint.\n    operations: [create-pps-record]\n  - scope: 'Subscriptions: Write'\n    description: Upload subscription records to the Subscriptions Data-In endpoint.\n    operations: [create-subscription-record]\n  - scope: 'Compliance: Write'\n    description: Submit data deletion requests to the Compliance endpoint.\n    operations: [create-compliance-request]\n  undocumented_scope_note: >-\n    The troubleshooting guide also references a \"Data Out\" scope covering the SQL\n    and Moby endpoints, but that name does not appear in the scope-selection list on\n    the key-creation page. Recorded as an inconsistency rather than resolved.\n\noauth2:\n  surface: https://mcp.triplewhale.com/sse\n  metadata:\n    authorization_server: https://mcp.triplewhale.com/.well-known/oauth-authorization-server\n    protected_resource:\
   \ https://mcp.triplewhale.com/.well-known/oauth-protected-resource\n    file: well-known/triple-whale-oauth-authorization-server.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://mcp.triplewhale.com/authorize\n    tokenUrl: https://mcp.triplewhale.com/token\n    registrationUrl: https://mcp.triplewhale.com/register\n    pkce: S256\n  grant_types: [authorization_code, refresh_token]\n  scopes:\n  - scope: moby:read\n    description: Read access to Triple Whale data through the Moby MCP server.\n  - scope: offline\n    description: Issue a refresh token.\n  - scope: offline_access\n    description: Issue a refresh token (RFC 6749 / OIDC spelling).\n  method: probed\n  probed: '2026-08-13'\n"
 source_yaml_url: https://artifacts.apis.io/triple-whale/scopes/triple-whale-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - E-Commerce
 - Analytics

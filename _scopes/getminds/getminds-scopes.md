@@ -130,6 +130,7 @@ method: searched
 name: Minds Scopes
 name_suffix: OAuth Scopes
 note: OAuth scopes apply to the Minds MCP server (protected resource https://getminds.ai/mcp). The REST v1 API authenticates with a personal API key and declares no oauth2 scopes. Scopes below are read verbatim from the provider's published authorization-server and protected-resource metadata.
+oauth_evidence: true
 overview: 'Minds publishes 8 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Minds API on a user''s behalf.
 
 
@@ -186,7 +187,7 @@ tags:
 - Surveys
 - User Research
 - Marketing Analytics
-- ai-personas
+- AI Personas
 - MCP
 - Agent-Native
 - GDPR

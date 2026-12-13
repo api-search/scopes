@@ -66,6 +66,7 @@ method: searched
 name: Landgate Scopes
 name_suffix: OAuth Scopes
 note: Landgate publishes no scopes/permissions reference page. This scope catalogue is taken verbatim from the `scopes_supported` array of the MyLandgate PingFederate discovery documents (both the OIDC discovery doc and the RFC 8414 authorization-server metadata advertise the same six values, fetched HTTP 200 anonymously on 2026-07-26). The public SLIP and Data WA CKAN surfaces carry NO OAuth scopes — they are anonymous. These scopes govern MyLandgate / Land Enquiry Services sign-on only.
+oauth_evidence: true
 overview: 'Landgate publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Landgate API on a user''s behalf.
 
 

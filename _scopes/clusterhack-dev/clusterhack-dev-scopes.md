@@ -467,6 +467,7 @@ method: probed
 name: ClusterHack Scopes
 name_suffix: OAuth Scopes
 note: The REST OpenAPI declares no oauth2 scheme; these scopes are published in the OAuth authorization-server metadata used by the MCP server (OAuth 2.1 + PKCE). The docs say the permissions ticked at sign-in can only narrow the account's own site permissions.
+oauth_evidence: true
 overview: 'ClusterHack publishes 25 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ClusterHack API on a user''s behalf.
 
 

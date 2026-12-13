@@ -9,6 +9,7 @@ method: searched
 name: Conduit Mail Scopes
 name_suffix: OAuth Scopes
 note: Scope list from scopes_supported in https://connect.conduitmail.app/.well-known/oauth-authorization-server (HTTP 200); descriptions from the "What an agent can do" section of /agents. A grant covers every mailbox the user has linked to Conduit.
+oauth_evidence: true
 overview: 'Conduit Mail publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Conduit Mail API on a user''s behalf.
 
 

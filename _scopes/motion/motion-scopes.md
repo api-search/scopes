@@ -9,6 +9,7 @@ method: probed
 name: Motion Scopes
 name_suffix: OAuth Scopes
 note: 'Read straight from Motion''s live RFC 8414 authorization-server metadata (HTTP 200) and its RFC 9728 protected-resource metadata. Motion publishes NO prose scopes/permissions reference page — the scope list below exists only as machine metadata on the authorization server. Descriptions marked `inferred: true` are our plain reading of the scope string and its OIDC/product context, not provider copy; nothing has been invented beyond what the strings themselves say. There is no OpenAPI to derive from, so derive-oauth-scopes.py was not run.'
+oauth_evidence: true
 overview: 'Motion publishes 11 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Motion API on a user''s behalf.
 
 

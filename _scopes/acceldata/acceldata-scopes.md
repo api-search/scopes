@@ -226,7 +226,8 @@ method: searched
 name: Acceldata Scopes
 name_suffix: OAuth Scopes
 note: 'Acceldata does NOT authorize its platform APIs with OAuth 2.0 scopes. Authentication is a static accessKey/secretKey header pair, and authorization is an RBAC permission model attached to the calling identity. The permissions below are not invented: every one is named verbatim in a published operation description ("Requires MODIFY_USERS permission", "Authorization: requires ASSET_VIEW and ASSET_METADATA_VIEW"), and the count is the number of published operations that name it. Roles are assembled from these permissions in the ADOC UI at Control Center > Access Management. derive-oauth-scopes.py was run first and correctly reported 0 oauth2 schemes; this file is the searched replacement that records the authorization model that actually exists.'
-overview: 'Acceldata uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Acceldata, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -248,7 +249,7 @@ source_yaml: "generated: '2026-08-29'\nmethod: searched\nsource: openapi/_origin
   \ CREATE_SERVICE_USERS\n  domain: administration\n  action: create\n  operations: 1\n  description: Create a service user.\n- name: MODIFY_SERVICE_USERS\n  domain: administration\n  action: modify\n  operations: 5\n  description: Update, disable or delete a service user and its role mappings.\n- name: VIEW_API_KEYS\n  domain: administration\n  action: view\n  operations: 1\n  description: List issued API keys and their metadata.\n- name: MODIFY_API_KEYS\n  domain: administration\n  action: modify\n  operations: 3\n  description: Issue and revoke API keys.\n- name: VIEW_ROLE\n  domain: administration\n  action: view\n  operations: 6\n  description: Read tenant and domain role definitions and their permission sets.\noauth_scopes:\n- scope: mcp\n  issuer: https://documentation.acceldata.io\n  applies_to: https://documentation.acceldata.io/mcp/rpc\n  source: https://documentation.acceldata.io/.well-known/oauth-authorization-server\n  note: >-\n    The only OAuth scope Acceldata publishes anywhere.\
   \ It protects the documentation MCP\n    endpoint, not the ADOC platform APIs, and the endpoint currently answers anonymously.\nsummary:\n  oauth2_scopes_on_platform_api: 0\n  rbac_permissions: 25\n  permission_named_operations: 140\n"
 source_yaml_url: https://artifacts.apis.io/acceldata/scopes/acceldata-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - AI Agents
 - Data Management

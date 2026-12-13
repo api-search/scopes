@@ -34,6 +34,7 @@ method: searched
 name: Clipia.ai Scopes
 name_suffix: OAuth Scopes
 note: These are API-key permissions, not OAuth scopes. Every key is created with both; they cannot be chosen at key creation. A request without the required permission returns 403 insufficient_scope.
+oauth_evidence: true
 overview: 'Clipia.ai publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clipia.ai API on a user''s behalf.
 
 

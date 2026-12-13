@@ -66,12 +66,6 @@ api_specs:
   slug: mef-event-listeners-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-event-listeners-api-openapi.yml
-- filename: mef-events-subscription-api-openapi.yml
-  format: yaml
-  label: MEF events subscription API
-  slug: mef-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
 - filename: mef-eventsubscriptionhub-api-openapi.yml
   format: yaml
   label: MEF Event Subscription Hub API
@@ -126,12 +120,6 @@ api_specs:
   slug: mef-modifytestjob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-modifytestjob-api-openapi.yml
-- filename: mef-notification-listeners-api-openapi.yml
-  format: yaml
-  label: MEF Notification listeners API
-  slug: mef-notification-listeners-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performancejob-api-openapi.yml
   format: yaml
   label: MEF Performance Job API
@@ -276,12 +264,6 @@ api_specs:
   slug: mef-topic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-topic-api-openapi.yml
-- filename: mef-trackingrecord-api-openapi.yml
-  format: yaml
-  label: MEF Tracking Record API
-  slug: mef-trackingrecord-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-troubleticket-operations-api-openapi.yml
   format: yaml
   label: MEF troubleTicket operations API
@@ -294,6 +276,18 @@ api_specs:
   slug: mef-workorder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-workorder-api-openapi.yml
+- filename: mef-events-subscription-api-openapi.yml
+  format: yaml
+  label: MEF events subscription API
+  slug: mef-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
+- filename: mef-notification-listeners-api-openapi.yml
+  format: yaml
+  label: MEF Notification listeners API
+  slug: mef-notification-listeners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performance-report-api-openapi.yml
   format: yaml
   label: MEF Performance Report API
@@ -318,6 +312,12 @@ api_specs:
   slug: mef-test-result-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-test-result-api-openapi.yml
+- filename: mef-trackingrecord-api-openapi.yml
+  format: yaml
+  label: MEF Tracking Record API
+  slug: mef-trackingrecord-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-trouble-ticket-api-openapi.yml
   format: yaml
   label: MEF Trouble Ticket API
@@ -335,6 +335,7 @@ method: searched
 name: MEF Scopes
 name_suffix: OAuth Scopes
 note: Mplify ships two variants of every LSO API document. The canonical productApi/ and serviceApi/ definitions carry NO securitySchemes at all — they are contracts for implementers to secure. The generated/security/ variants add a single scheme, oauth2MEFLSOAPI (OAuth 2.0 client credentials, m2m), and attach a PER-OPERATION scope named after the operationId. The scope list below is harvested verbatim from those 88 published security variants. The tokenUrl/refreshUrl in the published documents are placeholders (http://mef.net/example/token, http://mef.net/example/refresh) — the implementing Seller supplies the real authorization server.
+oauth_evidence: true
 overview: 'MEF publishes 218 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the MEF API on a user''s behalf.
 
 

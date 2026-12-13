@@ -11,6 +11,7 @@ method: searched
 name: Starfish Space Scopes
 name_suffix: OAuth Scopes
 note: Scopes come from the provider's own RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata, not from an OpenAPI. The WordPress REST API itself declares no oauth2 security scheme; OAuth here guards the MCP server only.
+oauth_evidence: true
 overview: 'Starfish Space publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Starfish Space API on a user''s behalf.
 
 

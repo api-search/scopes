@@ -48,6 +48,7 @@ method: derived
 name: Tenet Healthcare Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Tenet Healthcare publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tenet Healthcare API on a user''s behalf.
 
 

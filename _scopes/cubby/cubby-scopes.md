@@ -9,7 +9,8 @@ method: probed
 name: Cubby Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Cubby uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Cubby, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -27,7 +28,7 @@ source_yaml: "generated: '2026-08-11'\nmethod: probed\nsource: https://api.cubby
   \ coarse\n  note: >-\n    A single undifferentiated `mcp` scope means consent for an agent is all-or-nothing.\n    Given the underlying REST surface writes leases, charges cards, starts liens and sends\n    tenant messages, this is the most consequential authorization gap on the profile.\nkey_roles:\n  model: role-per-API-key (not OAuth scopes)\n  count: 8\n  values:\n  - name: Manager\n    access: read+write across nearly all resources; read on access codes, discounts, facilities,\n      facility groups, ledgers, organizations, payment methods\n  - name: Search\n  - name: Storefront\n  - name: Report\n  - name: Coverages\n  - name: Access Codes\n  - name: Communication\n  - name: Locks\n  source: https://cubbystorage.github.io/docs/api/#roles\n  note: >-\n    Roles are documented with a per-resource endpoint table in the API reference, added in\n    the May 2026 changelog entry \"Documentation: roles and permissions\".\npii:\n  separate_entitlement: true\n  note: PII visibility is an\
   \ independent flag on the key, orthogonal to the role.\nx-evidence:\n  fetched: '2026-08-11'\n  probes:\n  - url: https://api.cubbystorage.com/.well-known/oauth-authorization-server\n    http_status: 200\n  - url: https://api.cubbystorage.com/.well-known/oauth-protected-resource\n    http_status: 200\n  - url: https://cubbystorage.github.io/docs/api/\n    http_status: 200\n"
 source_yaml_url: https://artifacts.apis.io/cubby/scopes/cubby-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Self Storage

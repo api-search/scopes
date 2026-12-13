@@ -162,6 +162,7 @@ method: searched
 name: Azure Data Factory Scopes
 name_suffix: OAuth Scopes
 note: Azure Data Factory has effectively ONE OAuth scope and it is not where the authorization decision is made. user_impersonation is the single delegated permission on the Azure Service Management API; the real permission model is Azure RBAC role assignment plus the Microsoft.DataFactory/* resource-provider actions those roles carry. Searching Microsoft documentation for a Data Factory scope reference page confirms none exists, because there is no scope catalogue to publish. The rows below record that honestly rather than padding the artifact with invented scopes.
+oauth_evidence: true
 overview: 'Azure Data Factory publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Data Factory API on a user''s behalf.
 
 

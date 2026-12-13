@@ -142,6 +142,7 @@ method: searched
 name: Yorkshire Building Society Scopes
 name_suffix: OAuth Scopes
 note: Scope set and endpoints upgraded from the live OBIE OpenID Provider discovery documents (well-known/*-openid-configuration.json). Production issuers are https://ob-ybs.api.ybs.co.uk (YBS/CBS) and https://ob-che.api.ybs.co.uk (Chelsea). The OpenAPI files ship placeholder authserver.example URLs; the real authorization/token endpoints are recorded below. All access tokens are mutual-TLS certificate-bound (tls_client_certificate_bound_access_tokens).
+oauth_evidence: true
 overview: 'Yorkshire Building Society publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Yorkshire Building Society API on a user''s behalf.
 
 

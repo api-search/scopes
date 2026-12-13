@@ -112,7 +112,8 @@ method: probed
 name: University of Texas at Austin Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Texas at Austin uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Texas at Austin, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -130,7 +131,7 @@ source_yaml: "---\nname: University of Texas at Austin — authorization scopes\
   \        standard: true\n        description: Refresh-token issuance.\n      - name: iidasmail\n        standard: false\n        description: >-\n          Institution-defined. Mail attribute released from the UT Austin\n          identity store. Semantics are not published publicly.\n      - name: memberof\n        standard: false\n        description: Institution-defined group membership claim.\n      - name: groups\n        standard: false\n        description: Institution-defined group claim.\n      - name: utexas_profile\n        standard: false\n        description: Institution-defined extended UT Austin profile claims.\n      - name: utexas_restrict\n        standard: false\n        description: >-\n          Institution-defined. Name implies restricted/FERPA-sensitive\n          attribute release; semantics are not published publicly.\n      - name: utexas_student_extended\n        standard: false\n        description: >-\n          Institution-defined extended student attributes.\
   \ Almost certainly\n          FERPA-governed; release is by institutional agreement, not self-service.\n  - surface: Tapis v3 platform — TACC production tenant\n    x-operator: institution\n    generated: '2026-08-30'\n    method: probed\n    source: https://tacc.tapis.io/v3/systems\n    scopes: []\n    note: >-\n      Tapis v3 does not expose an OAuth scope catalog at the tenant. Access is a\n      tenant-issued JWT plus per-resource permissions (READ / MODIFY) and a\n      sharing model, both defined in the Systems, Files and Apps contracts under\n      openapi/. No scope list is published, so none is recorded here.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-texas-at-austin/scopes/university-of-texas-at-austin-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

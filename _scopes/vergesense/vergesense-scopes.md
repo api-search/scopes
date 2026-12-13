@@ -52,7 +52,8 @@ method: probed
 name: VergeSense Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'VergeSense uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for VergeSense, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -70,7 +71,7 @@ source_yaml: "generated: '2026-09-02'\nmethod: probed\nsource: https://vergesens
   \ key holds every capability the API exposes for its buildings.\n  source: https://vergesense.readme.io/reference/reference-getting-started\nmcp_authorization_server:\n  issuer: https://vergesense.auth0.com/\n  discovery: https://vergesense.auth0.com/.well-known/openid-configuration\n  protected_resource: https://mcp.vergesense.com/mcp\n  scopes_supported:\n  - {name: openid, description: OIDC authentication}\n  - {name: profile, description: basic profile claims}\n  - {name: offline_access, description: refresh-token issuance}\n  - {name: email, description: email address claim}\n  - {name: email_verified, description: email verification state claim}\n  - {name: name, description: full name claim}\n  - {name: given_name, description: given name claim}\n  - {name: family_name, description: family name claim}\n  - {name: nickname, description: nickname claim}\n  - {name: picture, description: profile picture claim}\n  - {name: created_at, description: account creation timestamp claim}\n\
   \  - {name: identities, description: linked identity claim}\n  - {name: phone, description: phone number claim}\n  - {name: address, description: address claim}\n  grant_types_supported:\n  - authorization_code\n  - client_credentials\n  - refresh_token\n  - 'urn:ietf:params:oauth:grant-type:device_code'\n  - 'urn:ietf:params:oauth:grant-type:token-exchange'\n  dynamic_client_registration: https://vergesense.auth0.com/oidc/register\n  caveat: >-\n    Every scope above is an Auth0 platform default identity scope. NONE is a VergeSense product\n    permission — there is no vergesense:read, no metrics:read, no webhooks:write. Whatever\n    authorization the MCP server applies to its tools is either audience-based or internal, and is\n    not discoverable anonymously.\ngaps:\n- No product scope vocabulary on either surface.\n- No read-only credential option for the REST API — every key is full-capability for its buildings.\n- No published scope reference page.\nchecked: '2026-09-02'\n"
 source_yaml_url: https://artifacts.apis.io/vergesense/scopes/vergesense-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Occupancy Intelligence
 - Workplace Analytics

@@ -862,7 +862,8 @@ method: probed
 name: cPanel Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'cPanel uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for cPanel, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -882,7 +883,7 @@ source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: >-\n  https://mcp
   \      - name: openid\n        description: OpenID Connect authentication against auth.cloud.redocly.com.\n        standard: true\n      - name: profile\n        description: Standard OIDC profile claims.\n        standard: true\n      - name: email\n        description: Standard OIDC email claim.\n        standard: true\n      - name: offline_access\n        description: Refresh-token issuance.\n        standard: true\nrest_api_authorization:\n  model: api-token-privileges\n  note: >-\n    UAPI and WHM API 1 authorize by ACCOUNT and by API-token privileges, not by OAuth scope. A\n    cPanel API token is created with full access via UAPI Tokens-create_full_access, and WHM\n    tokens are created and revoked via WHM API 1 Tokens-api_token_create and\n    Tokens-api_token_revoke; restriction is expressed as the privileges attached to the token\n    and the reseller/root permission model, plus server-profile roles which DISABLE whole\n    modules. See authentication/cpanel-authentication.yml.\n\
   \  references:\n    - https://api.docs.cpanel.net/cpanel/tokens/\n    - https://api.docs.cpanel.net/whm/tokens/\n    - https://api.docs.cpanel.net/guides/guide-to-api-privilege-escalation/\nsummary:\n  oauth_surfaces: 2\n  scope_count: 5\n  rest_operations_under_oauth: 0\n"
 source_yaml_url: https://artifacts.apis.io/cpanel/scopes/cpanel-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Control Panel
 - DNS

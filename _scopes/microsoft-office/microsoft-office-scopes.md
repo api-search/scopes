@@ -30,6 +30,7 @@ method: searched
 name: Microsoft Office Scopes
 name_suffix: OAuth Scopes
 note: The 7 scopes below the OpenAPI subset are supplemented by additional commonly used delegated Microsoft Graph permissions relevant to the Office 365 surface, taken from the Graph permissions reference. Microsoft Graph documents hundreds of delegated and application permissions; see docs for the full registry.
+oauth_evidence: true
 overview: 'Microsoft Office publishes 16 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Office API on a user''s behalf.
 
 

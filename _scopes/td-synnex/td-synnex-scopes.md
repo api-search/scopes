@@ -71,6 +71,7 @@ method: derived
 name: TD SYNNEX Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'TD SYNNEX publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the TD SYNNEX API on a user''s behalf.
 
 
@@ -112,7 +113,7 @@ tags:
 - IT Distribution
 - Cloud
 - Reseller
-- StreamOne
+- Stream One
 - Fortune 100
 - B2B
 token_bound: false

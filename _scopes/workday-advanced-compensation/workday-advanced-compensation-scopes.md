@@ -84,6 +84,7 @@ method: searched
 name: Workday Advanced Compensation Scopes
 name_suffix: OAuth Scopes
 note: 'Workday REST authorization is scoped by named FUNCTIONAL AREAS (Workday calls them "Scopes") combined with a security DOMAIN that the Integration System User or API Client must be granted. Every operation description in Workday''s published compensation OpenAPI names both, e.g. "Secured By Domain: Set Up: Merit and Bonus" / "Scope: Advanced Compensation". These are the real scope strings an API Client is registered with in Workday; they are NOT OAuth scope tokens in the flows[].scopes map, which Workday publishes empty.'
+oauth_evidence: true
 overview: 'Workday Advanced Compensation publishes 3 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Workday Advanced Compensation API on a user''s behalf.
 
 

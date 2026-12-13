@@ -15,6 +15,7 @@ method: probed
 name: Liquid Instruments Scopes
 name_suffix: OAuth Scopes
 note: There is no OpenAPI declaring oauth2 securitySchemes for Liquid Instruments, so derive-oauth-scopes.py has nothing to read. These scopes were taken verbatim from the live OpenID Connect discovery document at auth.liquidinstruments.com (HTTP 200, application/json, fetched 2026-08-04). Only the standard OIDC scope set is advertised — no product- or resource-specific scopes are published. Liquid Instruments does not publish a scopes/permissions reference page.
+oauth_evidence: true
 overview: 'Liquid Instruments publishes 5 OAuth 2.0 scopes via the authorizationCode, clientCredentials, deviceCode, implicit, and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Liquid Instruments API on a user''s behalf.
 
 

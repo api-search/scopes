@@ -13,6 +13,7 @@ method: probed
 name: Cure Hydration Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cure Hydration publishes 4 OAuth 2.0 scopes via the authorization_code, refresh_token, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cure Hydration API on a user''s behalf.
 
 

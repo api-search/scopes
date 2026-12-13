@@ -10,6 +10,7 @@ method: searched
 name: Ximalaya Scopes
 name_suffix: OAuth Scopes
 note: 'Derived by SEARCH, not by derive-oauth-scopes.py: Ximalaya publishes no OpenAPI, so there are no oauth2 securityScheme flows to read. The scope list below is quoted verbatim from the scope string returned in the documented /oauth2/v2/access_token response example.'
+oauth_evidence: true
 overview: 'Ximalaya publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ximalaya API on a user''s behalf.
 
 

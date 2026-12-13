@@ -55,6 +55,7 @@ method: searched
 name: Safello Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Safello publishes 8 OAuth 2.0 scopes via the urn:safello:params:oauth:grant-type:bankid, clientCredentials, and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Safello API on a user''s behalf.
 
 

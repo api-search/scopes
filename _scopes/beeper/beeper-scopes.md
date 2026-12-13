@@ -54,6 +54,7 @@ method: searched
 name: Beeper Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Beeper publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Beeper API on a user''s behalf.
 
 

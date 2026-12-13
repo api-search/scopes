@@ -9,7 +9,8 @@ method: probed
 name: Blackstone Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Blackstone uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Blackstone, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -28,7 +29,7 @@ source_yaml: "generated: '2026-08-10'\nmethod: probed\nsource: >-\n  https://aut
   \        description: Address claim.\n      - scope: phone\n        description: Phone-number claim.\n      - scope: offline_access\n        description: Issues a refresh token so a session can be renewed without re-prompting.\n      - scope: groups\n        description: >-\n          Releases the user's Okta group memberships — the claim that drives entitlement to\n          gated Blackstone surfaces such as docs.blackstone.com.\nnotes:\n  - >-\n    The org-level authorization server at https://login.bx.com/.well-known/oauth-authorization-server\n    additionally advertises Okta's own management-API scope catalog (okta.users.read,\n    okta.apps.manage, okta.logs.read, and ~60 more). Those are Okta platform scopes present on\n    every Okta tenant, NOT a Blackstone API. They are deliberately not enumerated here so the\n    catalog does not read as if Blackstone published sixty business scopes.\n  - >-\n    No scopes/permissions reference page exists on any public Blackstone property;\
   \ the\n    documentation site that might carry one (docs.blackstone.com) is behind Okta visitor auth.\ndocs: null\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/blackstone/scopes/blackstone-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Alternative Assets
 - Finance

@@ -145,6 +145,7 @@ method: derived
 name: Tebra Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Tebra publishes 27 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tebra API on a user''s behalf.
 
 
@@ -326,7 +327,7 @@ tags:
 - Medical Billing
 - Patient Engagement
 - Kareo
-- PatientPop
+- Patient Pop
 token_bound: false
 token_urls:
 - https://fhir.prd.cloud.tebra.com/smartauth/oauth/token

@@ -42,6 +42,7 @@ method: probed
 name: Spekit Scopes
 name_suffix: OAuth Scopes
 note: The OAuth surface is the MCP connector, not the REST API — the published OpenAPI declares only an apiKey scheme and no oauth2 flows, so derive-oauth-scopes.py found nothing. These scopes come from Spekit's own RFC 8414 and RFC 9728 discovery documents, fetched anonymously. Spekit publishes no scopes/permissions reference page in its help center; the scope set below is what the authorization server itself advertises.
+oauth_evidence: true
 overview: 'Spekit publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Spekit API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: searched
 name: Agentio Scopes
 name_suffix: OAuth Scopes
 note: 'Agentio publishes no scope reference page. The single scope below is the only scope advertised by either discovery document — both the RFC 9728 protected-resource metadata and the RFC 8414 authorization-server metadata list scopes_supported = ["brand-connector:read"]. The connector documentation corroborates it: "Every connection is read-only and scoped to one brand."'
+oauth_evidence: true
 overview: 'Agentio publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agentio API on a user''s behalf.
 
 

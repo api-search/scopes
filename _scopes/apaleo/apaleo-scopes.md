@@ -74,7 +74,7 @@ api_specs:
   url: https://artifacts.apis.io/apaleo/openapi/apaleo-types-api-openapi.yml
 - filename: apaleo-payment-account-api-openapi.yml
   format: yaml
-  label: apaleo Payment Account API
+  label: Apaleo Payment Account API
   slug: apaleo-payment-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apaleo/openapi/apaleo-payment-account-api-openapi.yml
@@ -88,17 +88,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: derived
-name: apaleo Scopes
+name: Apaleo Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'apaleo publishes 10 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the apaleo API on a user''s behalf.
+oauth_evidence: true
+overview: 'Apaleo publishes 10 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Apaleo API on a user''s behalf.
 
 
   Tokens are issued from https://identity.apaleo.com/connect/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: apaleo
+provider_name: Apaleo
 provider_slug: apaleo
 schemes:
 - description: apaleo uses OAuth 2.0. Obtain a bearer access token from the apaleo identity provider and send it in the Authorization header as 'Bearer {token}'. The client-credentials and authorization-code grants are supported.

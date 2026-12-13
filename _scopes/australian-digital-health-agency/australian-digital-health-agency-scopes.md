@@ -11,6 +11,7 @@ method: searched
 name: Australian Digital Health Agency Scopes
 name_suffix: OAuth Scopes
 note: The NCTS FHIR terminology server authenticates with SMART-on-FHIR OAuth2. Its SMART discovery document advertises OpenID Connect scopes only (openid, profile); as a read-oriented terminology service it does not expose SMART clinical resource scopes. The national record systems (My Health Record, HI Service, e-prescribing) use NASH PKI mutual TLS rather than OAuth scopes.
+oauth_evidence: true
 overview: 'Australian Digital Health Agency publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Australian Digital Health Agency API on a user''s behalf.
 
 

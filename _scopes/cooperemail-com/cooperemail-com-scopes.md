@@ -148,6 +148,7 @@ method: searched
 name: Cooper Email Scopes
 name_suffix: OAuth Scopes
 note: The OAuth authorization server metadata (HTTP 200) advertises scopes_supported ["email"]. The OpenAPI declares no oauth2 scheme. API keys use a separate permissions list (names collected from the docs; the docs publish no single permissions table, so this list may be incomplete).
+oauth_evidence: true
 overview: 'Cooper Email publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cooper Email API on a user''s behalf.
 
 

@@ -400,6 +400,7 @@ method: searched
 name: Lone Wolf Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Lone Wolf Technologies publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lone Wolf Technologies API on a user''s behalf.
 
 
@@ -488,7 +489,7 @@ tags:
 - Commissions
 - Forms
 - zipForm
-- TransactionDesk
+- Transaction Desk
 - E-Signature
 - CMA
 - Valuation

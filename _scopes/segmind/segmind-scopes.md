@@ -34,7 +34,8 @@ method: searched
 name: Segmind Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Segmind uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Segmind, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -52,7 +53,7 @@ source_yaml: "generated: '2026-08-27'\nmethod: searched\nsource: https://docs.se
   \ 'read:models'\n      description: >-\n        Appears in the documented POST /api/keys request body example. No definition is\n        published.\n      source: 'https://docs.segmind.com/docs/get-started/authentication#api-key-management'\n    - name: 'write:inference'\n      description: >-\n        Appears in the same example. No definition is published.\n      source: 'https://docs.segmind.com/docs/get-started/authentication#api-key-management'\nidentity_provider_scopes:\n  note: >-\n    These are requested BY Segmind AT the identity provider during social login. They are\n    Google/Microsoft/Discord scopes, not Segmind API scopes, and are recorded here only so\n    they are not mistaken for one.\n  providers:\n    - provider: Google\n      scopes: [email, profile]\n    - provider: Microsoft\n      scopes: ['user.read', profile, email]\n    - provider: Discord\n      scopes: [identify, email, guilds]\noauth21_server:\n  status: announced\n  scopes_published: false\n  note: >-\n \
   \   The June 2026 release notes describe an OAuth 2.1 authorization server granting\n    \"scoped, user-authorized access\" to third-party applications and MCP clients. No scope\n    vocabulary for it is published, and no authorization-server metadata document exists\n    to enumerate scopes_supported. Probed 2026-08-27:\n    platform.segmind.com/.well-known/oauth-authorization-server -> 404.\n  source: https://docs.segmind.com/docs/platform/release-notes/2026-06-21-weekly\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/segmind/scopes/segmind-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Artificial Intelligence
 - Machine Learning

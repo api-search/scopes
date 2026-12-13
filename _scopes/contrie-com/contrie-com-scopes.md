@@ -70,6 +70,7 @@ method: searched
 name: Contrie Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only an http bearer scheme; OAuth scopes are documented for the hosted MCP sign-in flow.
+oauth_evidence: true
 overview: 'Contrie publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Contrie API on a user''s behalf.
 
 

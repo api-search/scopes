@@ -100,6 +100,7 @@ method: probed
 name: Clari Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Clari publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clari API on a user''s behalf.
 
 

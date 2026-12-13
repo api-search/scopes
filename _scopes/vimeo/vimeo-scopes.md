@@ -5,7 +5,7 @@ api_specs:
   label: Vimeo Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/vimeo/openapi/vimeo-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/vimeo/refs/heads/main/openapi/vimeo-asyncapi.yml
 - filename: vimeo-albums-api-openapi.yml
   format: yaml
   label: Vimeo Albums API
@@ -43,6 +43,7 @@ method: derived
 name: Vimeo Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Vimeo publishes 6 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vimeo API on a user''s behalf.
 
 

@@ -60,6 +60,18 @@ api_specs:
   slug: smklog-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-webhooks-api-openapi.yml
+- filename: smklog-com-checkout-api-openapi.yml
+  format: yaml
+  label: SMKlog Checkout API
+  slug: smklog-com-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-checkout-api-openapi.yml
+- filename: smklog-com-quotes-api-openapi.yml
+  format: yaml
+  label: SMKlog Quotes API
+  slug: smklog-com-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-quotes-api-openapi.yml
 authorization_urls: []
 description: The OpenAPI declares no securitySchemes (0-working/derive-oauth-scopes.py found nothing to derive), because the API is open; OAuth exists only as an optional rate-limit tier. The RFC 8414 metadata publishes one scope, quote, one grant (client_credentials) and two token-endpoint auth methods. Registration is manual by email; there is no authorization endpoint, no user identity and no dynamic client registration.
 docs: https://smklog.com/auth.md
@@ -71,6 +83,7 @@ method: searched
 name: SMKlog Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'SMKlog publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the SMKlog API on a user''s behalf.
 
 
@@ -126,7 +139,7 @@ tags:
 - Shipping
 - Logistics
 - Parcel Shipping
-- shipping-rates
+- Shipping Rates
 - Shipping Labels
 - E-Commerce
 - Agents

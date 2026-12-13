@@ -28,6 +28,7 @@ method: searched
 name: Constellation Space Scopes
 name_suffix: OAuth Scopes
 note: ConstellationOS uses scoped static bearer tokens (not an OAuth2 authorization flow). Scopes are selected when a token is created in the console and gate the API operations below.
+oauth_evidence: true
 overview: 'Constellation Space publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Constellation Space API on a user''s behalf.
 
 

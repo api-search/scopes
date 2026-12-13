@@ -124,6 +124,7 @@ method: searched
 name: Augustus Scopes
 name_suffix: OAuth Scopes
 note: Augustus does not use OAuth. Scopes gate scoped bearer API keys (not OAuth access tokens). Every API key carries one or more scopes of the shape resource:action, enforced on every request. GET /v1/scopes is the live, public (no-auth) source of truth, filtered by the request's api-version header. A 403 insufficient_scope response carries a required_scopes array.
+oauth_evidence: true
 overview: 'Augustus publishes 16 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Augustus API on a user''s behalf.
 
 

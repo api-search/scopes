@@ -59,6 +59,7 @@ method: searched
 name: Pismo Scopes
 name_suffix: OAuth Scopes
 note: Pismo uses OAuth 2.0 client-credentials tokens with permission-group scopes of the form pismo-v1:<resource>:<access>; only three example scopes are publicly documented, and the complete list of API permission groups is only viewable by customers inside Control Center per https://developers.pismo.io/pismo-docs/docs/cc-api-permission-groups.
+oauth_evidence: true
 overview: 'Pismo publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Pismo API on a user''s behalf.
 
 

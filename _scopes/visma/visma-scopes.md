@@ -1165,6 +1165,7 @@ method: derived
 name: Visma Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Visma publishes 5 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Visma API on a user''s behalf.
 
 

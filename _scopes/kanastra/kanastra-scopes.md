@@ -130,6 +130,7 @@ method: searched
 name: Kanastra Scopes
 name_suffix: OAuth Scopes
 note: Kanastra issues Bearer tokens (private_key_jwt) carrying a space-delimited OAuth-style scope claim. The OpenAPI declares http bearer rather than a formal oauth2 scheme, so scopes are captured from the published token response rather than a flow scopes map.
+oauth_evidence: true
 overview: 'Kanastra publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kanastra API on a user''s behalf.
 
 

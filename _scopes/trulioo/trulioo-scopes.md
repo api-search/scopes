@@ -125,6 +125,7 @@ method: searched
 name: Trulioo Scopes
 name_suffix: OAuth Scopes
 note: Trulioo uses the OAuth2 client_credentials flow with service- and region-scoped values (for example docv.api.us for DocV in the US region); only the scopes above are documented publicly, and no full scope catalog is published (https://developer.trulioo.com/reference/authorization-2).
+oauth_evidence: true
 overview: 'Trulioo publishes 12 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Trulioo API on a user''s behalf.
 
 

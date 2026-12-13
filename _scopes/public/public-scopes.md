@@ -9,6 +9,7 @@ method: searched
 name: Public Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised by Public's hosted MCP server via its RFC 9728 OAuth 2.0 Protected Resource metadata. The MCP OAuth flow (used by Claude/ChatGPT connectors) authorizes against the Public authorization server below. The direct Trading API (api.public.com) instead uses personal secret keys exchanged for short-lived bearer JWTs (see authentication/).
+oauth_evidence: true
 overview: 'Public publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Public API on a user''s behalf.
 
 

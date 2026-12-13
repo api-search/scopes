@@ -156,6 +156,7 @@ method: probed
 name: Braze Scopes
 name_suffix: OAuth Scopes
 note: Braze's REST API has no OAuth surface and therefore no scopes — it authorizes with a static workspace REST API key whose permissions are set per key in the dashboard and are not exposed anywhere machine-readable. The only OAuth scopes Braze publishes belong to the Braze MCP server, and they were read from live RFC 9728 / RFC 8414 metadata rather than from a docs page. derive-oauth-scopes.py found zero oauth2 schemes in openapi/, which is correct.
+oauth_evidence: true
 overview: 'Braze publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Braze API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: searched
 name: Anthra Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Anthra publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Anthra API on a user''s behalf.
 
 
@@ -52,7 +53,7 @@ source_yaml_url: https://artifacts.apis.io/anthra-com/scopes/anthra-com-scopes.y
 summary_line: 6 scopes
 tags:
 - Artificial Intelligence
-- BookCreation
+- Book Creation
 - Writing
 - Illustration
 - Audiobook

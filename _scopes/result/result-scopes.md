@@ -11,6 +11,7 @@ method: probed
 name: Result Scopes
 name_suffix: OAuth Scopes
 note: 'Result declares exactly one OAuth scope. Both the RFC 9728 protected-resource metadata for the MCP server and the RFC 8414 authorization-server metadata it delegates to publish scopes_supported: ["full-access"] and nothing else. There is no scope-reference or permissions page in the documentation, and no finer-grained scope exists to enrich this with — that coarseness IS the finding, and it is recorded rather than padded. Result''s own /mcp page describes the compensating controls in prose: authorization grants read and write, every call re-checks that the business belongs to the authenticated account, and sensitive actions (publishing, filing, outreach) are pushed to a client-side approval prompt rather than being separated by scope. 0-working/derive-oauth-scopes.py was not the source here — it reads OpenAPI oauth2 securitySchemes, and Result publishes no OpenAPI.'
+oauth_evidence: true
 overview: 'Result publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Result API on a user''s behalf.
 
 

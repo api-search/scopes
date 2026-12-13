@@ -18,6 +18,7 @@ method: derived
 name: Skyhigh Security Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Skyhigh Security publishes 3 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Skyhigh Security API on a user''s behalf.
 
 

@@ -82,6 +82,7 @@ method: searched
 name: Nomos Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares http Bearer (JWT) + Basic security schemes, but the bearer token is minted through an OAuth 2.0 flow (RFC 6749). Scopes are documented on the authentication page, not in the spec's securitySchemes, so this artifact is searched from the docs.
+oauth_evidence: true
 overview: 'Nomos publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nomos API on a user''s behalf.
 
 

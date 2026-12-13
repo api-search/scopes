@@ -3292,7 +3292,8 @@ method: none
 name: Procore Scopes
 name_suffix: OAuth Scopes
 note: Procore documents OAuth 2.0 (Authorization Code and Client Credentials grants) but publishes no OAuth scope list, and the OpenAPI declares only http bearer with no scopes (derive-oauth-scopes.py found 0). What a token can reach is governed by the Procore permissions of the authorizing user or Developer Managed Service Account (see https://developers.procore.com/documentation/tutorial-user-permissions), not by scopes.
-overview: 'Procore uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Procore, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -3322,7 +3323,7 @@ source_yaml: 'name: Procore OAuth scopes
 
   '
 source_yaml_url: https://artifacts.apis.io/procore/scopes/procore-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Construction
 - Project Management

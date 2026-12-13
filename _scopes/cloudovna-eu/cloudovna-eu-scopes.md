@@ -106,6 +106,7 @@ method: searched
 name: Cloudovňa Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only http bearer; OAuth scopes apply to the MCP server and mirror the personal-token access levels. scopes_supported read via GET (HTTP 200) from both well-known metadata documents.
+oauth_evidence: true
 overview: 'Cloudovňa publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cloudovňa API on a user''s behalf.
 
 

@@ -9,7 +9,8 @@ method: probed
 name: Wellfound Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Wellfound uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Wellfound, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -29,7 +30,7 @@ source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: >-\n  https://wel
   \ candidates\n    described_by_provider: false\n    write: false\n  - name: candidates:write\n    description: create or modify candidates\n    described_by_provider: false\n    write: true\n  - name: company_lists:read\n    description: read company lists\n    described_by_provider: false\n    write: false\n  - name: company_lists:write\n    description: create or modify company lists\n    described_by_provider: false\n    write: true\n\nanalysis:\n  total_scopes: 16\n  granularity: >-\n    The Reach server is cleanly resource:action scoped (7 scopes over 4 resources, read and\n    write split on each). The wellfound.com server is not: six of its nine scopes are bare\n    verbs or nouns inherited from the AngelList era with no separator and no published\n    definition, and only the three colon-scoped applications:* entries belong to the live MCP\n    resource. An agent asking for consent on this server cannot tell a user what \"dealflow\"\n    or \"invest\" would let it do.\n  least_privilege_possible:\
   \ true\n  least_privilege_note: >-\n    Both servers do split read from write, so a read-only agent can be granted read-only\n    access. On the applications server the split is finer than usual - accept and reject are\n    separate scopes, so an agent can be permitted to accept but not reject, or the reverse.\n"
 source_yaml_url: https://artifacts.apis.io/wellfound/scopes/wellfound-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Recruiting
 - Hiring

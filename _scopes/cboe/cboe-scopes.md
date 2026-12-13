@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: cboe-openapi-generated.yml
+  format: yaml
+  label: Cboe Global Markets API
+  slug: cboe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cboe/openapi/_ae-authored/cboe-openapi-generated.yml
 authorization_urls:
 - https://id.livevol.com/connect/authorize
 description: OAuth scopes for the Cboe LiveVol platform, taken verbatim from the scopes_supported list in the OpenID Connect discovery document published by the Cboe LiveVol IdentityServer (id.livevol.com). Cboe does not publish a public per-scope reference, so descriptions are only given where the scope maps to a documented API product; all other scopes are listed without interpretation.
@@ -12,6 +19,7 @@ method: searched
 name: Cboe Global Markets Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cboe Global Markets publishes 42 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cboe Global Markets API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: probed
 name: cloudresume.io Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as published in the authorization server metadata; no docs page describes them, and none is specific to resume operations.
+oauth_evidence: true
 overview: 'cloudresume.io publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the cloudresume.io API on a user''s behalf.
 
 

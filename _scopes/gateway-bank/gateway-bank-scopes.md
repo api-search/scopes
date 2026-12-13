@@ -53,6 +53,7 @@ method: derived
 name: Gateway Bank Scopes
 name_suffix: OAuth Scopes
 note: Scopes are the standard CDR banking authorisation scopes carried on the CDS operations via the x-scopes extension (the DSB spec does not declare OpenAPI securitySchemes; it expresses authorisation via x-scopes). They apply only to the authenticated consumer-data surface; the public PRD endpoints require no scope.
+oauth_evidence: true
 overview: 'Gateway Bank publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Gateway Bank API on a user''s behalf.
 
 

@@ -36,6 +36,7 @@ method: searched
 name: Superlog Scopes
 name_suffix: OAuth Scopes
 note: The Management REST API (/api/v1/*) uses opaque Bearer management keys, not OAuth, and has no scope surface. OAuth 2.0 applies to the Superlog MCP server, whose authorization-server metadata advertises authorization-code + PKCE (S256), refresh tokens, and dynamic client registration. Token-level scoping is also documented for Personal Access Tokens.
+oauth_evidence: true
 overview: 'Superlog publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Superlog API on a user''s behalf.
 
 

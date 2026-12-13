@@ -120,6 +120,36 @@ api_specs:
   slug: azure-ai-speech-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-operations-api-openapi.yml
+- filename: azure-ai-speech-azure-ai-speech-api-api-openapi.yml
+  format: yaml
+  label: Azure AI Speech Azure AI Speech API
+  slug: azure-ai-speech-azure-ai-speech-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-azure-ai-speech-api-api-openapi.yml
+- filename: azure-ai-speech-swagger-api-openapi.yml
+  format: yaml
+  label: Azure AI Speech Swagger API
+  slug: azure-ai-speech-swagger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-swagger-api-openapi.yml
+- filename: azure-ai-speech-to-dos-api-openapi.yml
+  format: yaml
+  label: Azure AI Speech To Dos API
+  slug: azure-ai-speech-to-dos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-to-dos-api-openapi.yml
+- filename: azure-ai-speech-todoitems-api-openapi.yml
+  format: yaml
+  label: Azure AI Speech Todoitems API
+  slug: azure-ai-speech-todoitems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-todoitems-api-openapi.yml
+- filename: azure-ai-speech-weatherforecast-api-openapi.yml
+  format: yaml
+  label: Azure AI Speech Weatherforecast API
+  slug: azure-ai-speech-weatherforecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-speech/openapi/azure-ai-speech-weatherforecast-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -133,6 +163,7 @@ method: derived
 name: Azure AI Speech Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure AI Speech publishes 1 OAuth 2.0 scope via the implicit and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure AI Speech API on a user''s behalf.
 
 

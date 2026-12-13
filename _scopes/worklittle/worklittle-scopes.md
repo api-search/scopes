@@ -108,6 +108,7 @@ method: searched
 name: Worklittle Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only bearer keys, but the provider both documents key scopes and serves RFC 8414 authorization-server metadata (saved at well-known/worklittle-oauth-authorization-server.json) used for MCP Connect OAuth. Scope list below is the union of the discovery document's scopes_supported and the scope tables on the API-keys and pricing docs pages.
+oauth_evidence: true
 overview: 'Worklittle publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Worklittle API on a user''s behalf.
 
 

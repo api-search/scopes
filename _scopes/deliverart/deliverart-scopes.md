@@ -107,6 +107,7 @@ method: derived
 name: Deliverart Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Deliverart publishes 44 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deliverart API on a user''s behalf.
 
 

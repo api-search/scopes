@@ -107,6 +107,7 @@ method: searched
 name: Immutable Scopes
 name_suffix: OAuth Scopes
 note: 'Neither published OpenAPI declares an oauth2 securityScheme, so derive-oauth-scopes.py found nothing to derive (it reported "providers with oauth2: 0"). The scope surface is real but lives one layer out, in the Passport OpenID Connect provider''s anonymous discovery document at auth.immutable.com. These are OIDC standard claim-scopes, not per-resource API permissions: Immutable''s REST authorisation is API-key based (publishable vs secret), and there is no published per-endpoint permission catalogue.'
+oauth_evidence: true
 overview: 'Immutable publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Immutable API on a user''s behalf.
 
 

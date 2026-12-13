@@ -349,6 +349,7 @@ method: derived
 name: Cvent Scopes
 name_suffix: OAuth Scopes
 note: The 238 scopes are read from the securitySchemes of the OpenAPI Cvent publishes at https://developers.cvent.com/documentation (both the clientCredentials and authorizationCode flows declare the same set, each with a Cvent-written description). Cvent documents the scope MODEL — read/write/delete per data domain, granted to an application inside a workspace — on the Concepts page, but publishes no separate scope reference list, so the contract is the reference.
+oauth_evidence: true
 overview: 'Cvent publishes 238 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cvent API on a user''s behalf.
 
 

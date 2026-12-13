@@ -94,6 +94,7 @@ method: searched
 name: Sadq Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only BearerAuth (JWT), but the docs host publishes full OAuth 2.0 authorization-server metadata (RFC 8414), OIDC discovery, and an auth.md. Scopes are captured from those searched discovery documents.
+oauth_evidence: true
 overview: 'Sadq publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sadq API on a user''s behalf.
 
 

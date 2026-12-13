@@ -1435,6 +1435,7 @@ method: searched
 name: Telnyx Scopes
 name_suffix: OAuth Scopes
 note: The contract declares a single `admin` scope; the served RFC 9728 protected-resource document lists 24 product-level read/write scopes (account_management, ai, authentication_and_access, billing, edge_compute, enterprise_integrations, fax, messaging, networking, ...). Descriptions are not published alongside the scope names.
+oauth_evidence: true
 overview: 'Telnyx publishes 33 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Telnyx API on a user''s behalf.
 
 

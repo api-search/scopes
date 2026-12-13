@@ -11,6 +11,7 @@ method: probed
 name: Virtuix Scopes
 name_suffix: OAuth Scopes
 note: Derived from no OpenAPI — Virtuix publishes none. These are the scopes the OIDC discovery document served on Virtuix's own host advertises for its Shopify customer-account authorization server.
+oauth_evidence: true
 overview: 'Virtuix publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Virtuix API on a user''s behalf.
 
 

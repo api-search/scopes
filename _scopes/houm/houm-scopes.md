@@ -9,6 +9,7 @@ method: probed
 name: Houm Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from scopes_supported in the OpenID Connect discovery document Houm's Auth0 custom domain serves at auth.houm.com. These are the standard OIDC scopes an Auth0 tenant advertises — Houm publishes no API-specific or product-specific scope reference, because it publishes no public API. No scope descriptions are provided by the issuer; the descriptions below are the OpenID Connect Core 1.0 / Auth0 standard meanings of each claim scope, not Houm's own text.
+oauth_evidence: true
 overview: 'Houm publishes 14 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Houm API on a user''s behalf.
 
 

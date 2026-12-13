@@ -9,6 +9,7 @@ method: probed
 name: Binske Scopes
 name_suffix: OAuth Scopes
 note: Scopes are advertised by the Shopify customer-account authorization server that binske's storefront delegates to via RFC 9728 protected-resource metadata. binske publishes no scope reference of its own; these are read verbatim from `scopes_supported` in the RFC 8414 metadata document.
+oauth_evidence: true
 overview: 'Binske publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Binske API on a user''s behalf.
 
 

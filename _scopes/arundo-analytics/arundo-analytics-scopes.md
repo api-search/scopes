@@ -13,6 +13,7 @@ method: probed
 name: Arundo Analytics Scopes
 name_suffix: OAuth Scopes
 note: 'These are the scopes the Arundo Auth0 tenant advertises in its OIDC discovery document — the standard OpenID Connect identity scopes and claim-scopes. Arundo publishes NO API-resource scope vocabulary (no read:/write: style permissions), because the Foundation APIs have no public reference. Anything beyond this list would require an authenticated look at the tenant''s API (audience) definitions.'
+oauth_evidence: true
 overview: 'Arundo Analytics publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arundo Analytics API on a user''s behalf.
 
 

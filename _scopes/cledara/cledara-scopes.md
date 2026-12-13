@@ -25,6 +25,7 @@ method: probed
 name: Cledara Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cledara publishes 1 OAuth 2.0 scope via the authorization_code and client_credentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cledara API on a user''s behalf.
 
 

@@ -55,6 +55,7 @@ method: searched
 name: Accelo Scopes
 name_suffix: OAuth Scopes
 note: Accelo documents a scope template rather than a fixed scope list — read()/write() wrapping "all" or any API resource name (e.g. companies, contacts, staff); scope is optional and defaults to read(all) (https://api.accelo.com/docs/#scope).
+oauth_evidence: true
 overview: 'Accelo publishes 4 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Accelo API on a user''s behalf.
 
 

@@ -40,23 +40,84 @@ method: searched
 name: BetSlip Doctor Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'BetSlip Doctor uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'BetSlip Doctor publishes 15 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the BetSlip Doctor API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: BetSlip Doctor
 provider_slug: betslipdoctor-ai
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 15
+scope_names:
+- account.preferences
+- slips.read
+- slips.grade
+- slips.track
+- history.read
+- reports.read
+- odds.read
+- doctor.use
+- tail.read
+- tail.post
+- sportsbooks.read
+- sportsbooks.manage
+- clubs.manage
+- clubs.earnings
+- clubs.read
+scopes:
+- description: ''
+  flows: []
+  scope: account.preferences
+- description: ''
+  flows: []
+  scope: slips.read
+- description: ''
+  flows: []
+  scope: slips.grade
+- description: ''
+  flows: []
+  scope: slips.track
+- description: ''
+  flows: []
+  scope: history.read
+- description: ''
+  flows: []
+  scope: reports.read
+- description: ''
+  flows: []
+  scope: odds.read
+- description: ''
+  flows: []
+  scope: doctor.use
+- description: ''
+  flows: []
+  scope: tail.read
+- description: ''
+  flows: []
+  scope: tail.post
+- description: ''
+  flows: []
+  scope: sportsbooks.read
+- description: ''
+  flows: []
+  scope: sportsbooks.manage
+- description: ''
+  flows: []
+  scope: clubs.manage
+- description: ''
+  flows: []
+  scope: clubs.earnings
+- description: ''
+  flows: []
+  scope: clubs.read
 slug: betslipdoctor-ai-scopes
 source_filename: betslipdoctor-ai-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-11-02'\nmethod: searched\nsource: https://api.betslipdoctor.ai/.well-known/oauth-protected-resource\nscopes:\n  - account.preferences\n  - slips.read\n  - slips.grade\n  - slips.track\n  - history.read\n  - reports.read\n  - odds.read\n  - doctor.use\n  - tail.read\n  - tail.post\n  - sportsbooks.read\n  - sportsbooks.manage\n  - clubs.manage\n  - clubs.earnings\n  - clubs.read"
 source_yaml_url: https://artifacts.apis.io/betslipdoctor-ai/scopes/betslipdoctor-ai-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 15 scopes
 tags:
 - Company
 - Sports

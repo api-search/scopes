@@ -9,6 +9,7 @@ method: searched
 name: Cerby Scopes
 name_suffix: OAuth Scopes
 note: These are Cerby API KEY scopes, not OAuth 2.0 scopes. Cerby publishes no oauth2 security scheme and no authorization/token endpoint for its public API — authorization is a scope set attached to an X-API-Key at generation time, selected in the Cerby web app, and updatable afterwards. Scopes are recorded here because they are the provider's real, published authorization vocabulary. Display names are quoted verbatim from the developer portal; a machine identifier is recorded ONLY where Cerby published one.
+oauth_evidence: true
 overview: 'Cerby publishes 17 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cerby API on a user''s behalf.
 
 

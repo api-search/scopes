@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: ory-courier-api-openapi.yml
-  format: yaml
-  label: Ory Courier API
-  slug: ory-courier-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ory/openapi/ory-courier-api-openapi.yml
 - filename: ory-frontend-api-openapi.yml
   format: yaml
   label: Ory Frontend API
@@ -24,12 +18,6 @@ api_specs:
   slug: ory-jwk-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-jwk-api-openapi.yml
-- filename: ory-metadata-api-openapi.yml
-  format: yaml
-  label: Ory Metadata API
-  slug: ory-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ory/openapi/ory-metadata-api-openapi.yml
 - filename: ory-oidc-api-openapi.yml
   format: yaml
   label: Ory Oidc API
@@ -138,6 +126,48 @@ api_specs:
   slug: ory-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-rules-api-openapi.yml
+- filename: ory-elements-api-openapi.yml
+  format: yaml
+  label: Ory Elements API
+  slug: ory-elements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-elements-api-openapi.yml
+- filename: ory-events-api-openapi.yml
+  format: yaml
+  label: Ory Events API
+  slug: ory-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-events-api-openapi.yml
+- filename: ory-project-api-openapi.yml
+  format: yaml
+  label: Ory Project API
+  slug: ory-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-project-api-openapi.yml
+- filename: ory-workspace-api-openapi.yml
+  format: yaml
+  label: Ory Workspace API
+  slug: ory-workspace-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-workspace-api-openapi.yml
+- filename: ory-api-keys-api-openapi.yml
+  format: yaml
+  label: Ory API Keys API
+  slug: ory-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-api-keys-api-openapi.yml
+- filename: ory-courier-api-openapi.yml
+  format: yaml
+  label: Ory Courier API
+  slug: ory-courier-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-courier-api-openapi.yml
+- filename: ory-metadata-api-openapi.yml
+  format: yaml
+  label: Ory Metadata API
+  slug: ory-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-metadata-api-openapi.yml
 authorization_urls:
 - https://hydra.demo.ory.sh/oauth2/auth
 description: ''
@@ -150,6 +180,7 @@ method: derived
 name: Ory Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Ory publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ory API on a user''s behalf.
 
 

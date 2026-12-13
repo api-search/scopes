@@ -37,6 +37,7 @@ method: searched
 name: Buildertrend Scopes
 name_suffix: OAuth Scopes
 note: The API has no resource-level scopes. What a token can read or write is the permissions of the Buildertrend user (linked account for client credentials; the signed-in person for PKCE). The four scopes above are sign-in (OIDC) scopes from the documented authorize URL.
+oauth_evidence: true
 overview: 'Buildertrend publishes 4 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Buildertrend API on a user''s behalf.
 
 

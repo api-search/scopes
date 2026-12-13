@@ -65,6 +65,7 @@ method: searched
 name: Flexport Scopes
 name_suffix: OAuth Scopes
 note: The core Flexport REST API (api.flexport.com) uses OAuth 2.0 client credentials with per-credential access controls and publishes no scopes (https://apidocs.flexport.com/v2/tag/Authentication/); the scopes below are the documented permission scopes for the Flexport Logistics API OAuth authorization code flow (https://docs.logistics-api.flexport.com/2026-02/tag/OAuth/).
+oauth_evidence: true
 overview: 'Flexport publishes 22 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flexport API on a user''s behalf.
 
 

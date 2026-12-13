@@ -10,6 +10,7 @@ method: probed
 name: Reflexivity Scopes
 name_suffix: OAuth Scopes
 note: 'Read verbatim from Reflexivity''s own RFC 8414 Authorization Server Metadata document, which is served anonymously and enumerates scopes_supported. This is NOT derived from an OpenAPI spec — Reflexivity publishes no public OpenAPI, and the Theneo-hosted API reference is password-protected. Every scope below is the exact string the authorization server advertises. Descriptions are left empty rather than invented: the AS metadata carries no scope descriptions and the scope reference page is behind the documentation password. The naming is the finding — all 23 published scopes are namespaced `mcp:`, meaning Reflexivity''s authorization surface is organised around Model Context Protocol services rather than around REST resources.'
+oauth_evidence: true
 overview: 'Reflexivity publishes 23 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Reflexivity API on a user''s behalf.
 
 

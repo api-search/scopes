@@ -9,6 +9,7 @@ method: probed
 name: Clootrack Scopes
 name_suffix: OAuth Scopes
 note: Scopes as advertised in the MCP server's OAuth metadata. The protected-resource document (https://mcp.clootrack.com/.well-known/oauth-protected-resource) lists openid and profile; the authorization-server document adds offline_access. Clootrack documents no product-level permission scopes; data access follows platform RBAC.
+oauth_evidence: true
 overview: 'Clootrack publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clootrack API on a user''s behalf.
 
 

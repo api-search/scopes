@@ -76,7 +76,8 @@ method: probed
 name: FLORA Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'FLORA uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for FLORA, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -95,7 +96,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: >-\n  Live probes
   \        access; it takes whatever the user already has.\n    documented_authorization_model:\n      basis: the signed-in FLORA user's role in the connected workspace\n      granted_by_default:\n        - List and read Techniques, Projects, Workspaces, Assets, Models\n        - Create runs (billed in USD to the workspace)\n        - Upload assets\n      conditional:\n        - Create or modify Projects — only if the user's FLORA role allows it\n      never_granted:\n        - Manage billing\n        - Manage workspace members\n      denial_error: 403 forbidden\n  - surface: FLORA application sign-in\n    base_url: https://app.florafauna.ai\n    auth: OpenID Connect (Clerk, issuer https://clerk.flora.ai)\n    oauth2: true\n    scope_count: 6\n    evidence:\n      url: https://app.florafauna.ai/.well-known/openid-configuration\n      status: 200\n    scopes:\n      - {name: openid, description: 'OIDC: request an ID token.'}\n      - {name: profile, description: 'OIDC: basic profile claims\
   \ (name, preferred_username, picture).'}\n      - {name: email, description: 'OIDC: email and email_verified claims.'}\n      - {name: offline_access, description: 'OIDC: issue a refresh token.'}\n      - {name: public_metadata, description: 'Clerk: read the user''s public metadata object.'}\n      - {name: private_metadata, description: 'Clerk: read the user''s private metadata object.'}\n    note: >-\n      These are Clerk's scoped-access vocabulary (the document links\n      https://clerk.com/docs/oauth/scoped-access), not FLORA API permissions.\n      Recorded for completeness; do not read them as API authorization.\nsummary:\n  api_scope_count: 0\n  mcp_scope_count: 0\n  application_oidc_scope_count: 6\n  finding: >-\n    Neither callable FLORA surface publishes a scope vocabulary. The gap that\n    matters most is the MCP one: a code-execution server whose single `execute`\n    tool can spend real money on the user's workspace, granted with no scope\n    negotiation at all.\n"
 source_yaml_url: https://artifacts.apis.io/flora-fauna/scopes/flora-fauna-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Creative AI
 - Generative AI

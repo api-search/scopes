@@ -9,6 +9,7 @@ method: searched
 name: CongressMCP Scopes
 name_suffix: OAuth Scopes
 note: Scope table copied from the docs "Scope / What it allows / Availability" table. Default connection permissions are legislative.read, personal.read, personal.write, workspace.read, workspace.write and browser.drive; automation.run stays opt-in. The legacy `read` scope is an alias of legislative.read.
+oauth_evidence: true
 overview: 'CongressMCP publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CongressMCP API on a user''s behalf.
 
 

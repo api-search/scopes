@@ -53,6 +53,7 @@ method: derived
 name: LinkedMash Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'LinkedMash publishes 7 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the LinkedMash API on a user''s behalf.
 
 

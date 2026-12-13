@@ -72,6 +72,7 @@ method: probed
 name: 2X Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI for the Knownwell REST API declares no oauth2 security scheme, so derive-oauth-scopes.py found nothing there. The OAuth surface belongs to the remote MCP server on mcp.knownwell.com, whose RFC 8414 authorization-server metadata publishes the scope list below. Recorded from that live document, not from the spec. 2X publishes no human-readable scopes reference page, so the descriptions are the plain reading of the scope name and are marked as such.
+oauth_evidence: true
 overview: '2X publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 2X API on a user''s behalf.
 
 

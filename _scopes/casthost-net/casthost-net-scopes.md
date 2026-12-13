@@ -9,6 +9,7 @@ method: probed
 name: CastHost Scopes
 name_suffix: OAuth Scopes
 note: Scopes read verbatim from scopes_supported in the protected-resource metadata (identical 64-entry list in the authorization-server metadata). The provider publishes no per-scope descriptions; descriptions are omitted rather than invented.
+oauth_evidence: true
 overview: 'CastHost publishes 64 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CastHost API on a user''s behalf.
 
 

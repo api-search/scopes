@@ -9,6 +9,7 @@ method: probed
 name: 7Learnings Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '7Learnings publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the 7Learnings API on a user''s behalf.
 
 

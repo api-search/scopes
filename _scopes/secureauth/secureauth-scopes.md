@@ -528,6 +528,7 @@ method: derived
 name: SecureAuth (incl. Cloudentity) Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'SecureAuth (incl. Cloudentity) publishes 44 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the SecureAuth (incl. Cloudentity) API on a user''s behalf.
 
 

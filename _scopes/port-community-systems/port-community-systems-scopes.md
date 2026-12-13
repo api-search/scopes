@@ -41,6 +41,7 @@ method: derived
 name: Port Community Systems Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Port Community Systems publishes 4 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Port Community Systems API on a user''s behalf.
 
 

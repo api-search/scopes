@@ -71,6 +71,7 @@ method: searched
 name: Paylocity Scopes
 name_suffix: OAuth Scopes
 note: Paylocity's Next Gen Integrations API authentication docs (https://developer.paylocity.com/integrations/reference/authentication) use the OAuth 2.0 client credentials grant without documenting granular scopes; WebLinkAPI is the only documented scope value, required for the legacy Weblink API token request.
+oauth_evidence: true
 overview: 'Paylocity publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Paylocity API on a user''s behalf.
 
 

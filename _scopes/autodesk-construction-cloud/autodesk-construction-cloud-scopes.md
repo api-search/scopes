@@ -122,6 +122,7 @@ method: searched
 name: Autodesk Construction Cloud Scopes
 name_suffix: OAuth Scopes
 note: ACC APIs use the shared Autodesk Platform Services (APS) OAuth 2.0 scope set. "Individual endpoint reference pages list the required scopes." Descriptions in docs_description are copied from the APS scopes page.
+oauth_evidence: true
 overview: 'Autodesk Construction Cloud publishes 16 OAuth 2.0 scopes via the clientCredentials, implicit, and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Autodesk Construction Cloud API on a user''s behalf.
 
 

@@ -29,6 +29,7 @@ method: searched
 name: Xoxoday Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply to Xoxoday's StoreFront authorization-code OAuth flow; the Rewards API client-credentials flow (https://developers.xoxoday.com/docs/authentication-2) documents no scopes, with access controlled by client credentials and IP whitelisting.
+oauth_evidence: true
 overview: 'Xoxoday publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xoxoday API on a user''s behalf.
 
 

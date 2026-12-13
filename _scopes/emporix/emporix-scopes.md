@@ -869,6 +869,7 @@ method: derived
 name: Emporix Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Emporix publishes 170 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Emporix API on a user''s behalf.
 
 

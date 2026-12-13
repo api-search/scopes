@@ -11,6 +11,7 @@ method: searched
 name: Rouje Scopes
 name_suffix: OAuth Scopes
 note: OAuth/OIDC scopes advertised by the Shopify Customer Account API OIDC discovery fronting Rouje's storefront. Not a Rouje-specific scope registry.
+oauth_evidence: true
 overview: 'Rouje publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Rouje API on a user''s behalf.
 
 

@@ -186,6 +186,7 @@ method: searched
 name: Chariot Scopes
 name_suffix: OAuth Scopes
 note: The two FDX scopes are mutually exclusive per authorization. OIDC discovery (/.well-known/openid-configuration) additionally advertises openid and offline_access, and grant types authorization_code, refresh_token, client_credentials, and token-exchange.
+oauth_evidence: true
 overview: 'Chariot publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chariot API on a user''s behalf.
 
 

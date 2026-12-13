@@ -55,6 +55,7 @@ method: searched
 name: Tripleseat Scopes
 name_suffix: OAuth Scopes
 note: Tripleseat OAuth 2.0 applications request the coarse read and write scopes in the authorization flow; the migration guide's token exchange example also shows granular per-resource scopes (events:read, events:write, leads:read, leads:write, ...) determined by the OAuth 2.0 application's configuration, but no exhaustive list of the granular scopes is published.
+oauth_evidence: true
 overview: 'Tripleseat publishes 6 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tripleseat API on a user''s behalf.
 
 

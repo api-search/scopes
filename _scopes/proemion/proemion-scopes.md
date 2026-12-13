@@ -10,6 +10,7 @@ method: searched
 name: Proemion Scopes
 name_suffix: OAuth Scopes
 note: OpenID Connect realm scopes advertised by the Proemion Keycloak authorization server (scopes_supported). These are the standard OIDC/service-account scopes; fine-grained DataPlatform permissions are governed by the API client's assigned role/organization in the DataPortal rather than by request scopes.
+oauth_evidence: true
 overview: 'Proemion publishes 12 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Proemion API on a user''s behalf.
 
 

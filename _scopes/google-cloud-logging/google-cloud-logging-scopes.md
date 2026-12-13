@@ -84,6 +84,7 @@ method: searched
 name: Google Cloud Logging Scopes
 name_suffix: OAuth Scopes
 note: Upgraded from the 2026-07-11 derived pass, which read the four scopes in the local OpenAPI and used short names. The names below are the full scope URIs exactly as Google publishes them in the Discovery document's auth.oauth2.scopes block (revision 20260818), with Google's own descriptions verbatim. cloud-platform.read-only was missing from the derived file.
+oauth_evidence: true
 overview: 'Google Cloud Logging publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Cloud Logging API on a user''s behalf.
 
 

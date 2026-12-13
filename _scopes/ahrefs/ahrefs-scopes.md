@@ -264,6 +264,7 @@ method: searched
 name: Ahrefs Scopes
 name_suffix: OAuth Scopes
 note: 'The Ahrefs OpenAPI declares only an `http` bearer scheme, so derive-oauth-scopes.py found no oauth2 flows in the spec. The scope surface is real but lives outside the spec: it is documented in the Ahrefs Connect OAuth guide and advertised anonymously in the RFC 8414 authorization-server metadata at https://api.ahrefs.com/.well-known/oauth-authorization-server. Ahrefs does not publish a fine-grained permission catalog — access is coarse (one scope per program), and what a token can reach is governed by the connected account''s plan and API-unit allowance rather than by scopes.'
+oauth_evidence: true
 overview: 'Ahrefs publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ahrefs API on a user''s behalf.
 
 

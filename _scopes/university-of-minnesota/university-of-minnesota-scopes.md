@@ -52,7 +52,8 @@ method: probed
 name: University of Minnesota Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Minnesota uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Minnesota, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -70,7 +71,7 @@ source_yaml: "---\nname: University of Minnesota — authorization scopes\ndescr
   \ deployment behind the same gateway and the key\n      is presented as an `apikey` header. No scope, role or claim vocabulary is published; the\n      contracts declare no security scheme at all.\n  - surface: Common Good APIs\n    model: data-classification-tiers\n    granularity: per-API, per-data-custodian\n    detail: >-\n      The University does not sell scopes here — it grades APIs by institutional data\n      classification and approves access per requester. The four published tiers are the closest\n      thing to a scope vocabulary the institution operates.\n    tiers:\n      - public\n      - private\n      - restricted\n      - highly restricted\n    evidence:\n      - url: https://sites.google.com/umn.edu/integration-apis/common-good-apis\n        status: 200\n  - surface: UMedia Digital Collections JSON API\n    model: anonymous-read\n    granularity: none\n    detail: Fully open read; there is nothing to scope.\n  - surface: UMN Digital Conservancy / DRUM\n    model: dspace-groups\n\
   \    granularity: collection and item level, via DSpace's own authorization model\n    detail: >-\n      Discovery is anonymous, item-level reads require authentication, and the group model is\n      DSpace's, not a University-authored one.\n  - surface: Institutional identity (Shibboleth IdP)\n    model: saml-attribute-release\n    granularity: per-service-provider attribute release, eduPerson attributes scoped to umn.edu\n    detail: >-\n      For the great majority of University systems this — not an OAuth scope — is the real\n      authorization surface, and it is the one the institution genuinely operates.\n    evidence:\n      - url: https://mdq.incommon.org/entities/urn%3Amace%3Aincommon%3Aumn.edu\n        status: 200\n"
 source_yaml_url: https://artifacts.apis.io/university-of-minnesota/scopes/university-of-minnesota-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

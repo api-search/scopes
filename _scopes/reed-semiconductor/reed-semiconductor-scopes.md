@@ -13,6 +13,7 @@ method: probed
 name: Reed Semiconductor Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Reed Semiconductor publishes 1 OAuth 2.0 scope via the authorization_code, refresh_token, and device_code flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Reed Semiconductor API on a user''s behalf.
 
 

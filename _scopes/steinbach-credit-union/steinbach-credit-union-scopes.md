@@ -9,6 +9,7 @@ method: searched
 name: Steinbach Credit Union Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Steinbach Credit Union publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Steinbach Credit Union API on a user''s behalf.
 
 

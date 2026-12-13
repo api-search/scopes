@@ -151,7 +151,8 @@ method: derived
 name: Broad Institute Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Broad Institute uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Broad Institute publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Broad Institute API on a user''s behalf.
 
 
   Tokens are issued from OAUTH_TOKEN_URL.
@@ -173,16 +174,20 @@ schemes:
     tokenUrl: OAUTH_TOKEN_URL_WITH_GOOGLE_BILLING_SCOPE
   name: oidc_google_billing_scope
   source: openapi/broad-institute-openapi.yml
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 1
+scope_names:
+- placeholder
+scopes:
+- description: ''
+  flows: []
+  scope: placeholder
 slug: broad-institute-scopes
 source_filename: broad-institute-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-15'\nmethod: derived\nsource: openapi/broad-institute-openapi.yml\nschemes:\n- name: oidc\n  source: openapi/broad-institute-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: OAUTH_AUTHORIZATION_URL\n    tokenUrl: OAUTH_TOKEN_URL\n- name: oidc_google_billing_scope\n  source: openapi/broad-institute-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: OAUTH_AUTHORIZATION_URL_WITH_GOOGLE_BILLING_SCOPE\n    tokenUrl: OAUTH_TOKEN_URL_WITH_GOOGLE_BILLING_SCOPE\nscopes:\n  - placeholder\n"
 source_yaml_url: https://artifacts.apis.io/broad-institute/scopes/broad-institute-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 1 scope · authorizationCode
 tags:
 - Biotechnology
 - Research

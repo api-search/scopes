@@ -6,6 +6,42 @@ api_specs:
   slug: lastlook-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-openapi.json
+- filename: lastlookdata-com-bundles-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Bundles API
+  slug: lastlookdata-com-bundles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-bundles-api-openapi.yml
+- filename: lastlookdata-com-calendar-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Calendar API
+  slug: lastlookdata-com-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-calendar-api-openapi.yml
+- filename: lastlookdata-com-derived-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Derived API
+  slug: lastlookdata-com-derived-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-derived-api-openapi.yml
+- filename: lastlookdata-com-fred-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com FRED API
+  slug: lastlookdata-com-fred-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-fred-api-openapi.yml
+- filename: lastlookdata-com-free-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Free API
+  slug: lastlookdata-com-free-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-free-api-openapi.yml
+- filename: lastlookdata-com-fx-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com FX API
+  slug: lastlookdata-com-fx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-fx-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -16,7 +52,8 @@ method: none
 name: lastlookdata-com Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'lastlookdata-com uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for lastlookdata-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -38,7 +75,7 @@ source_yaml: 'generated: ''2026-10-31''
 
   '
 source_yaml_url: https://artifacts.apis.io/lastlookdata-com/scopes/lastlookdata-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Finance

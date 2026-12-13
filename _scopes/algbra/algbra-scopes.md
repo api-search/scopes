@@ -91,6 +91,7 @@ method: searched
 name: Algbra Scopes
 name_suffix: OAuth Scopes
 note: OAuth2 schemes/scope 'accounts' derived from the harvested AIS spec; the additional OBIE scopes (openid, payments, fundsconfirmations) are documented in Algbra's Open Banking security model and the OBIE Read/Write Standard for the PIS/CBPII surfaces, which are not separately specified.
+oauth_evidence: true
 overview: 'Algbra publishes 4 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Algbra API on a user''s behalf.
 
 

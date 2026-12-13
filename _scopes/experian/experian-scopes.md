@@ -64,7 +64,8 @@ method: probed
 name: Experian Scopes
 name_suffix: OAuth Scopes
 note: 'Experian publishes no API scope reference — no page names a scope that grants access to a product. What it does serve is discovery metadata on ten hosts, and the scopes_supported arrays in those documents are the only authoritative scope data that exists publicly. They say something worth recording: on the Global Developer Platform, the ONLY supported scope is `openid`. Access to a product is not expressed as a scope at all — it is granted per application in the Developer Portal and enforced server-side, so an access token carries no readable statement of what it may do. On the Aperture side, entitlement is carried entirely by the Auth-Token header plus per-integration domain and IP allowlists, with the standard OIDC profile scopes available from the Okta issuer for user authentication only. In short: scope-based authorization is effectively absent from Experian''s public API surface, and that is a finding, not a gap in the search.'
-overview: 'Experian uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Experian, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -85,7 +86,7 @@ source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: the OAuth/OIDC di
   \  grant_types_supported: [password]\n- issuer: https://sandbox-in-api.experian.com\n  platform: Experian Global Developer Platform (India sandbox)\n  document: well-known/experian-sandbox-in-api-openid-configuration.json\n  scopes_supported: [openid]\n  grant_types_supported: [password]\n- issuer: https://api.experian.com.au\n  platform: Experian Global Developer Platform (Australia production)\n  document: well-known/experian-api-au-openid-configuration.json\n  scopes_supported: [openid]\n  grant_types_supported: [password]\n- issuer: https://sandbox-api.experian.com.au\n  platform: Experian Global Developer Platform (Australia sandbox)\n  document: well-known/experian-sandbox-api-au-openid-configuration.json\n  scopes_supported: [openid]\n  grant_types_supported: [password]\n- issuer: https://sandbox-api.experian.com.sg\n  platform: Experian Global Developer Platform (Singapore sandbox)\n  document: well-known/experian-sandbox-api-sg-openid-configuration.json\n  scopes_supported: [openid]\n\
   \  grant_types_supported: [password]\nscopes: []\nscopes_note: The scopes[] list is deliberately empty. No Experian product scope exists to record, and\n  listing the OIDC profile scopes or the Okta admin scopes here would misrepresent them as API\n  permissions.\nagent_readiness_implication: 'An agent holding an Experian access token cannot determine from the\n  token, or from any discovery document, which products it may call. It finds out by calling and\n  reading the 403. The published 403 causes confirm this is the intended design — \"the token is valid,\n  but it is associated with another product or you have insufficient credits.\"'\n"
 source_yaml_url: https://artifacts.apis.io/experian/scopes/experian-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Credit Bureau

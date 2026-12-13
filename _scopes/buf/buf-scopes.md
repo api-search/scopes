@@ -11,6 +11,7 @@ method: probed
 name: Buf Scopes
 name_suffix: OAuth Scopes
 note: 'Derived from the provider''s own RFC 8414 and RFC 9728 discovery documents, both fetched anonymously and saved verbatim under well-known/. There is no broader scope catalogue: the BSR''s non-MCP surface uses unscoped user API tokens, so this file describes the whole of Buf''s OAuth scope surface rather than a subset of it.'
+oauth_evidence: true
 overview: 'Buf publishes 1 OAuth 2.0 scope via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Buf API on a user''s behalf.
 
 

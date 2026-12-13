@@ -12,6 +12,7 @@ method: probed
 name: Redefine Meat Scopes
 name_suffix: OAuth Scopes
 note: Redefine Meat publishes no scope reference page - it runs no developer program. The single scope below is read verbatim from the RFC 8414 authorization-server metadata the site serves for its Model Context Protocol endpoints. No OpenAPI on this host declares an oauth2 securityScheme, so nothing was derived from a spec.
+oauth_evidence: true
 overview: 'Redefine Meat publishes 1 OAuth 2.0 scope via the authorizationCode and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Redefine Meat API on a user''s behalf.
 
 

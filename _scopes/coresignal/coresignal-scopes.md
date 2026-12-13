@@ -26,6 +26,7 @@ method: probed
 name: Coresignal Scopes
 name_suffix: OAuth Scopes
 note: 'Coresignal''s REST data APIs use an api-key header and have NO scope surface at all. The only OAuth on the estate authenticates the MCP v2 server, and it is a sign-in flow, not a permissioning model: the four scopes below are the standard OIDC identity set, and the protected resource itself advertises scopes_supported: [] — meaning once a user signs in, the server resolves their team''s API key and the token carries the team''s full data entitlement. There is no read/write split, no per-dataset scope, and no way for an agent to request less than everything the team can see.'
+oauth_evidence: true
 overview: 'Coresignal publishes 4 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coresignal API on a user''s behalf.
 
 

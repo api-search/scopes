@@ -112,7 +112,8 @@ method: searched
 name: Spare Scopes
 name_suffix: OAuth Scopes
 note: Spare authenticates with OAuth2 client-credentials (see authentication/), but data access is governed by an open-banking CONSENT permission model rather than token scopes. When creating a Consent the client requests a set of AccountInformationPermission values; the end user authorises them in their bank app, and each AIS operation requires specific permissions on the active consent (the API reference lists the required permissions per endpoint). These consent permissions are the effective scope surface and are enumerated verbatim below.
-overview: 'Spare uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Spare, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -130,7 +131,7 @@ source_yaml: "generated: '2026-07-21'\nmethod: searched\nsource: openapi Account
   - ReadBalances\n- ReadBeneficiariesBasic\n- ReadBeneficiariesDetail\n- ReadDirectDebits\n- ReadTransactionsBasic\n- ReadTransactionsDetail\n- ReadTransactionsCredits\n- ReadTransactionsDebits\n- ReadStatementsBasic\n- ReadStatementsDetail\n- ReadSupplementaryAccountInfo\n- ReadOffers\n- ReadParty\n- ReadPartyCustomer\n- ReadFutureDatedPaymentsBasic\n- ReadFutureDatedPaymentsDetail\n- ReadPAN\n- ReadPartyPSU\n- ReadPartyPSUIdentity\n- ReadScheduledPaymentsBasic\n- ReadScheduledPaymentsDetail\n- ReadStandingOrdersBasic\n- ReadStandingOrdersDetail\nexample_required_permissions:\n- operation: GET /api/v1.0/ais/Account/List\n  permissions: [ReadAccountsBasic, ReadAccountsDetail]\n- operation: GET /api/v1.0/ais/Balance/Get\n  permissions: [ReadAccountsBasic, ReadAccountsDetail, ReadBalances]\n- operation: GET /api/v1.0/ais/Balance/History\n  permissions: [ReadAccountsBasic, ReadAccountsDetail, ReadBalances, ReadTransactionsBasic, ReadTransactionsDetail, ReadTransactionsDebits, ReadTransactionsCredits]\n\
   - operation: GET /api/v1.0/ais/Beneficiary/Get\n  permissions: [ReadBeneficiariesBasic, ReadBeneficiariesDetail]\n"
 source_yaml_url: https://artifacts.apis.io/spare/scopes/spare-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Open Banking
 - Open Finance

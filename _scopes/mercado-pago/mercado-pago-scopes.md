@@ -5,7 +5,7 @@ api_specs:
   label: Mercado Pago Webhooks / Notifications
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/mercado-pago/asyncapi/mercado-pago-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/mercado-pago/refs/heads/main/asyncapi/mercado-pago-asyncapi.yml
 - filename: mercado-pago-authentication-api-openapi.yml
   format: yaml
   label: Mercado Pago Authentication API
@@ -114,6 +114,7 @@ method: derived
 name: Mercado Pago Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Mercado Pago publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Mercado Pago API on a user''s behalf.
 
 

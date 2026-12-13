@@ -9,6 +9,7 @@ method: searched
 name: Manifest Scopes
 name_suffix: OAuth Scopes
 note: Write tools are not exposed at all to a token without mcp:write. The gateway proxy itself uses harness bearer keys, not scopes.
+oauth_evidence: true
 overview: 'Manifest publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Manifest API on a user''s behalf.
 
 

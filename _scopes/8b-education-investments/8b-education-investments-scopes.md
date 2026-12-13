@@ -11,6 +11,7 @@ method: probed
 name: 8B Education Investments Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '8B Education Investments publishes 1 OAuth 2.0 scope via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 8B Education Investments API on a user''s behalf.
 
 

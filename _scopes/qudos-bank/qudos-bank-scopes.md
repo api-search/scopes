@@ -52,6 +52,7 @@ method: derived
 name: Qudos Bank Scopes
 name_suffix: OAuth Scopes
 note: The public Product Reference Data operations (listBankingProducts, getBankingProductDetail) are unauthenticated and carry no scope. All other CDR banking operations require an ACCC-accredited data recipient to hold the scope shown, granted via the customer's CDR consent under the Data Standards Body FAPI security profile (OAuth 2.0 authorization code + OIDC, PKCE/PAR, mutual TLS). Scopes and their consumer-facing data-language descriptions are standardized across all Australian ADIs by the Consumer Data Standards; they are not Qudos-specific. Discovery/trust is brokered by the ACCC CDR Register, not a per-holder /.well-known/openid-configuration.
+oauth_evidence: true
 overview: 'Qudos Bank publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Qudos Bank API on a user''s behalf.
 
 

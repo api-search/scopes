@@ -9,6 +9,7 @@ method: searched
 name: Adaptive Automation Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Adaptive Automation Technologies publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adaptive Automation Technologies API on a user''s behalf.
 
 

@@ -114,6 +114,7 @@ method: searched
 name: Google Display & Video 360 Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Display & Video 360 publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Display & Video 360 API on a user''s behalf.
 
 

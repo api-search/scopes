@@ -11,6 +11,7 @@ method: probed
 name: Deep Instinct Scopes
 name_suffix: OAuth Scopes
 note: Deep Instinct publishes no OpenAPI with oauth2 securitySchemes, so there is no spec to derive from. These scopes were read verbatim from the live RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata on portal.deepinstinct.com, which front the portal MCP server. The DSX management REST API uses an API key rather than OAuth and contributes no scopes.
+oauth_evidence: true
 overview: 'Deep Instinct publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deep Instinct API on a user''s behalf.
 
 
@@ -57,7 +58,7 @@ summary_line: 2 scopes · authorizationCode
 tags:
 - Cybersecurity
 - Endpoint Security
-- malware-prevention
+- Malware Prevention
 - Ransomware
 - Deep Learning
 - Threat Prevention

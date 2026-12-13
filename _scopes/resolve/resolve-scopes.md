@@ -82,6 +82,7 @@ method: searched
 name: Resolve Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI models auth as HTTP basic + bearer (JWT), but Resolve's OAuth access keys (M2M) carry coarse-grained scopes documented in the auth guide and the MCP tool reference. Read tools require merchant:read; write tools require merchant:write.
+oauth_evidence: true
 overview: 'Resolve publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Resolve API on a user''s behalf.
 
 

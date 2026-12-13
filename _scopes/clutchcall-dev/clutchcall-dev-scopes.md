@@ -9,6 +9,7 @@ method: searched
 name: ClutchCall Scopes
 name_suffix: OAuth Scopes
 note: Scope form is mcp:<domain>:<action>; "There is no scope that permits everything." List is scopes_supported from the live Protected Resource Metadata (HTTP 200, 2026-11-04). Control-plane API-key capability scopes are not enumerated in the docs.
+oauth_evidence: true
 overview: 'ClutchCall publishes 41 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ClutchCall API on a user''s behalf.
 
 
@@ -204,7 +205,7 @@ tags:
 - Live Streaming
 - Robotics
 - Inference
-- WebTransport
+- Web Transport
 token_bound: false
 token_urls: []
 ---

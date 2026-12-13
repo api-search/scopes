@@ -6,6 +6,12 @@ api_specs:
   slug: microsoft-azure-load-balancer-load-balancers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-load-balancer/openapi/microsoft-azure-load-balancer-load-balancers-api-openapi.yml
+- filename: microsoft-azure-load-balancer-operations-api-openapi.yml
+  format: yaml
+  label: Azure Load Balancer Operations API
+  slug: microsoft-azure-load-balancer-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-load-balancer/openapi/microsoft-azure-load-balancer-operations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -18,6 +24,7 @@ method: derived
 name: Azure Load Balancer Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Load Balancer publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Load Balancer API on a user''s behalf.
 
 

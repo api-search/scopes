@@ -11,6 +11,7 @@ method: probed
 name: Underdog Scopes
 name_suffix: OAuth Scopes
 note: Scopes advertised in scopes_supported by the authorization server Underdog's storefront names for shopper accounts (Shopify customer accounts, issuer https://shopify.com/authentication/69142905142, endpoints on account.underdog.shop). They govern a signed-in shopper's own account, not a developer programme — Underdog publishes none. Only the four strings the document returns are recorded; descriptions state the scope semantics conservatively.
+oauth_evidence: true
 overview: 'Underdog publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Underdog API on a user''s behalf.
 
 

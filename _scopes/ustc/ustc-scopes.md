@@ -22,7 +22,8 @@ method: probed
 name: University of Science and Technology of China Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Science and Technology of China uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Science and Technology of China, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -41,7 +42,7 @@ source_yaml: "specification: API Evangelist Scopes\nspecificationVersion: '0.1'\
   \nclaims_supported:\n- sub\n- name\n- preferred_username\n- family_name\n- given_name\n- middle_name\n- profile\n- picture\n- nickname\n- website\n- zoneinfo\n- locale\n- updated_at\n- birthdate\n- email\n- email_verified\n- phone_number\n- phone_number_verified\n- address\n- gender\n\nobservations:\n- >-\n  `given_name` appears twice in the live `claims_supported` array. Harmless, but it is a\n  hand-edited configuration artifact rather than a generated one.\n- >-\n  The advertised claim set includes birthdate, gender, phone_number and address — direct\n  personal data about students and staff. Combined with an administrator-configured release\n  policy and no public client registration, the practical control on that data is the manual\n  onboarding process, which USTC documents and restricts to on-campus applications.\n- >-\n  The enrollment status API at /doc/api/ has no scope model at all: a token either carries\n  access or it does not, and the second control is the source-IP allowlist.\
   \ Its documented\n  design deliberately returns only a status code rather than a person record.\n"
 source_yaml_url: https://artifacts.apis.io/ustc/scopes/ustc-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

@@ -150,6 +150,7 @@ method: searched
 name: Klaviyo Scopes
 name_suffix: OAuth Scopes
 note: 'Klaviyo''s OpenAPI declares only the apiKey scheme (Klaviyo-API-Key), so a securitySchemes-only derivation finds zero scopes — derive-oauth-scopes.py correctly reported ''providers with oauth2: 0''. The real scope vocabulary is published by Klaviyo as an x-klaviyo-scopes vendor extension on each operation, and this file is derived from that plus the OAuth setup docs. All 46 scopes below are provider-published, not inferred.'
+oauth_evidence: true
 overview: 'Klaviyo publishes 46 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Klaviyo API on a user''s behalf.
 
 

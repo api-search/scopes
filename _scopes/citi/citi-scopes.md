@@ -639,6 +639,7 @@ method: derived
 name: Citi Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Citi publishes 24 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Citi API on a user''s behalf.
 
 

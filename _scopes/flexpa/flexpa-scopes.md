@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: flexpa-openapi.yml
+  format: yaml
+  label: Flexpa API
+  slug: flexpa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flexpa/openapi/flexpa-openapi.yml
 - filename: flexpa-access-tokens-api-openapi.yml
   format: yaml
   label: Flexpa Access Tokens API
@@ -20,7 +26,7 @@ api_specs:
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-fhir-api-openapi.yml
 - filename: flexpa-link-api-openapi.yml
   format: yaml
-  label: Flexpa Link API
+  label: Flexpa Consent Authorization API
   slug: flexpa-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-link-api-openapi.yml
@@ -38,6 +44,7 @@ method: searched
 name: Flexpa Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Flexpa publishes 2 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flexpa API on a user''s behalf.
 
 

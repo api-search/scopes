@@ -9,7 +9,8 @@ method: searched
 name: Granica Scopes
 name_suffix: OAuth Scopes
 note: These are NOT OAuth 2.0 scopes. Granica calls them "Access Policies" and "Scope keys" - they are attached to a long-lived bearer API key at creation time and enforced on every request in addition to the caller's RBAC role. They are recorded here because they are the provider's own published, named permission surface and read exactly like scopes. Granica does not run an OAuth authorization server; the only OAuth/OIDC in the product is inbound Console SSO against the customer's own identity provider.
-overview: 'Granica uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Granica, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -28,7 +29,7 @@ source_yaml: "generated: '2026-08-22'\nmethod: searched\nsource: https://docs.gr
   \ schedules:read\n    description: View automated crunch schedules.\n  - key: schedules:write\n    description: Create, update, and delete crunch schedules.\n- id: vacuum\n  name: Vacuum\n  scopes:\n  - key: vacuum:read\n    description: View vacuum job status and cleanup metrics.\n  - key: vacuum:write\n    description: Run on-demand vacuum to expire snapshots and delete orphaned files.\n  - key: vacuum_policy:read\n    description: View retention settings and vacuum policy configuration.\n  - key: vacuum_policy:write\n    description: Update vacuum retention policy.\n- id: partition_expiration\n  name: Partition Expiration\n  scopes:\n  - key: partition_exp_policy:read\n    description: View partition retention rules.\n  - key: partition_exp_policy:write\n    description: Create and update partition expiration policies.\n- id: platform_administration\n  name: Platform Administration\n  scopes:\n  - key: config:read\n    description: Read platform configuration and health status.\n  -\
   \ key: config:write\n    description: Modify platform-level configuration settings.\npresets:\n- name: Read Only\n  description: >-\n    View everything across all groups - tables, crunch jobs, vacuum history, schedules, policies, and config.\n    No write access.\n- name: Full Maintenance\n  description: >-\n    Complete table maintenance - crunch, vacuum, partition expiration, and schedule management. Excludes\n    catalog management and platform admin.\n- name: Vacuum Only\n  description: Snapshot expiration and orphan file cleanup - vacuum read, write, and policy scopes only.\nscope_count: 20\n"
 source_yaml_url: https://artifacts.apis.io/granica/scopes/granica-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Data

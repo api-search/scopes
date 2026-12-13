@@ -60,6 +60,7 @@ method: searched
 name: Socialbakers Scopes
 name_suffix: OAuth Scopes
 note: The Emplifi (Socialbakers) Public API v3 supports OAuth 2.0 authorization code flow (Custom integration in Emplifi Settings). The published documentation does not enumerate a named OAuth scope catalog — access is governed by the integration's granted product permissions rather than request-time scopes. Recorded here so the OAuth surface is discoverable; no fabricated scope strings are included.
+oauth_evidence: true
 overview: 'Emplifi uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

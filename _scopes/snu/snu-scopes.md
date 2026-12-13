@@ -22,7 +22,8 @@ method: probed
 name: Seoul National University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Seoul National University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Seoul National University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -40,7 +41,7 @@ source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: >-\n  Derived fro
   \  scope: snu.ac.kr\n  entity_categories:\n    - id: http://refeds.org/category/research-and-scholarship\n      name: REFEDS Research and Scholarship\n      description: >-\n        By supporting the R&S entity category, SNU's IdP commits to releasing the R&S\n        minimal attribute bundle — persistent non-reassigned identifier, person name,\n        email address, and eduPersonScopedAffiliation — to any R&S-tagged Service\n        Provider in the federation without a bilateral agreement. This is the closest\n        thing SNU operates to a published authorization scope, and it is the mechanism\n        by which an SNU identity works at a research service run by someone else.\n      source: authentication/snu-kafe-saml-idp-metadata.xml\n  assurance:\n    - id: https://refeds.org/sirtfi\n      name: Sirtfi v1\n      description: >-\n        Security Incident Response Trust Framework for Federated Identity. SNU asserts\n        Sirtfi compliance and publishes a security contact (ym0427@snu.ac.kr)\
   \ in its\n        metadata — a real, machine-readable incident-response commitment.\n      source: authentication/snu-kafe-saml-idp-metadata.xml\n  name_id_formats:\n    - urn:oasis:names:tc:SAML:2.0:nameid-format:transient\n  notes: >-\n    Only the transient NameID format is advertised, so SNU does not hand a relying party\n    a stable subject identifier through NameID; persistent correlation, where R&S applies,\n    comes through released attributes instead.\npublic_surfaces:\n  - url: https://s-space.snu.ac.kr/oai/request\n    scopes: []\n    note: Anonymous. No authorization model — every record the repository publishes is world-readable.\n  - url: https://kossda.snu.ac.kr/oai/request\n    scopes: []\n    note: Anonymous.\n"
 source_yaml_url: https://artifacts.apis.io/snu/scopes/snu-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

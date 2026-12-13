@@ -244,6 +244,7 @@ method: searched
 name: Eliq Scopes
 name_suffix: OAuth Scopes
 note: Eliq does NOT publish a scope reference page. The scopes below are the ones the provider's own documentation and Auth API contract show by name in request examples and token-claim examples — they are transcribed, not enumerated from a catalogue, and the real per-client scope set is only visible inside the Client Admin Portal. `scopes_supported` is absent from the OIDC discovery document too. NO SCOPE HERE WAS INVENTED and this list is not claimed to be complete.
+oauth_evidence: true
 overview: 'Eliq publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Eliq API on a user''s behalf.
 
 

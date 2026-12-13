@@ -83,6 +83,7 @@ method: searched
 name: Australian Taxation Office Scopes
 name_suffix: OAuth Scopes
 note: '"Scopes will vary for each API and will be available in the corresponding API documentation of each API" and "Scopes will be the same for sandbox testing and production use." Product pages confirm ato.healthcheck.*.* (Health Check) and ato.idp.relyingParties.c (OAuth DCR).'
+oauth_evidence: true
 overview: 'Australian Taxation Office publishes 4 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Australian Taxation Office API on a user''s behalf.
 
 

@@ -134,6 +134,7 @@ method: probed
 name: Salesflare Scopes
 name_suffix: OAuth Scopes
 note: 'Salesflare''s OpenAPI declares no oauth2 securityScheme, so 0-working/derive-oauth-scopes.py returns nothing. The OAuth surface is real but lives outside the spec: it authorizes the hosted MCP server, and it advertises its scopes through RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata. Both were fetched live. Salesflare publishes no scopes/permissions reference page — the only scopes it advertises are the two OIDC baseline scopes below, which means the MCP connection is an all-or-nothing grant over the user''s CRM rather than a least-privilege one. The REST API uses unscoped account-level API keys and has no scope surface at all.'
+oauth_evidence: true
 overview: 'Salesflare publishes 2 OAuth 2.0 scopes via the authorizationCode, implicit, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Salesflare API on a user''s behalf.
 
 

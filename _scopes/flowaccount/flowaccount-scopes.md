@@ -84,6 +84,96 @@ api_specs:
   slug: flowaccount-taxinvoice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-taxinvoice-api-openapi.yml
+- filename: flowaccount-purchase-order-api-openapi.yml
+  format: yaml
+  label: FlowAccount Purchase Order API
+  slug: flowaccount-purchase-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-purchase-order-api-openapi.yml
+- filename: flowaccount-authentication-api-openapi.yml
+  format: yaml
+  label: FlowAccount Authentication API
+  slug: flowaccount-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-authentication-api-openapi.yml
+- filename: flowaccount-bank-channel-api-openapi.yml
+  format: yaml
+  label: FlowAccount Bank Channel API
+  slug: flowaccount-bank-channel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-bank-channel-api-openapi.yml
+- filename: flowaccount-billing-notes-api-openapi.yml
+  format: yaml
+  label: FlowAccount Billing Notes API
+  slug: flowaccount-billing-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-billing-notes-api-openapi.yml
+- filename: flowaccount-business-infomation-api-openapi.yml
+  format: yaml
+  label: FlowAccount Business Infomation API
+  slug: flowaccount-business-infomation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-business-infomation-api-openapi.yml
+- filename: flowaccount-cash-invoice-api-openapi.yml
+  format: yaml
+  label: FlowAccount Cash Invoice API
+  slug: flowaccount-cash-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-cash-invoice-api-openapi.yml
+- filename: flowaccount-chart-of-accounts-api-openapi.yml
+  format: yaml
+  label: FlowAccount Chart Of Accounts API
+  slug: flowaccount-chart-of-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-chart-of-accounts-api-openapi.yml
+- filename: flowaccount-contacts-api-openapi.yml
+  format: yaml
+  label: FlowAccount Contacts API
+  slug: flowaccount-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-contacts-api-openapi.yml
+- filename: flowaccount-expenses-api-openapi.yml
+  format: yaml
+  label: FlowAccount Expenses API
+  slug: flowaccount-expenses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-expenses-api-openapi.yml
+- filename: flowaccount-journal-entry-api-openapi.yml
+  format: yaml
+  label: FlowAccount Journal Entry API
+  slug: flowaccount-journal-entry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-journal-entry-api-openapi.yml
+- filename: flowaccount-product-master-api-openapi.yml
+  format: yaml
+  label: FlowAccount Product Master API
+  slug: flowaccount-product-master-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-product-master-api-openapi.yml
+- filename: flowaccount-quotations-api-openapi.yml
+  format: yaml
+  label: FlowAccount Quotations API
+  slug: flowaccount-quotations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-quotations-api-openapi.yml
+- filename: flowaccount-receiving-inventory-api-openapi.yml
+  format: yaml
+  label: FlowAccount Receiving Inventory API
+  slug: flowaccount-receiving-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-receiving-inventory-api-openapi.yml
+- filename: flowaccount-tax-invoice-api-openapi.yml
+  format: yaml
+  label: FlowAccount Tax Invoice API
+  slug: flowaccount-tax-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-tax-invoice-api-openapi.yml
+- filename: flowaccount-withholding-tax-api-openapi.yml
+  format: yaml
+  label: FlowAccount Withholding Tax API
+  slug: flowaccount-withholding-tax-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-withholding-tax-api-openapi.yml
 - filename: flowaccount-batch-import-api-openapi.yml
   format: yaml
   label: FlowAccount Batch Import API
@@ -108,12 +198,6 @@ api_specs:
   slug: flowaccount-product-inventory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-product-inventory-api-openapi.yml
-- filename: flowaccount-purchase-order-api-openapi.yml
-  format: yaml
-  label: FlowAccount Purchase Order API
-  slug: flowaccount-purchase-order-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/flowaccount/openapi/flowaccount-purchase-order-api-openapi.yml
 authorization_urls: []
 description: 'FlowAccount Open API authorizes with OAuth 2.0 client credentials. Access is granted through a single coarse API scope, flowaccount-api, requested at the token endpoint; per-resource scopes are not published. Evidence: flowaccount/open-api apps/api/flowaccount-webhook/env.json (CLIENT_SCOPE=flowaccount-api).'
 docs: https://developers.flowaccount.com/
@@ -124,6 +208,7 @@ method: searched
 name: FlowAccount Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'FlowAccount publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the FlowAccount API on a user''s behalf.
 
 

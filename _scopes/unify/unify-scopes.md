@@ -41,6 +41,7 @@ name: Unify Scopes
 name_suffix: OAuth Scopes
 note: 'None of Unify''s four OpenAPI documents declares an oauth2 securityScheme - the REST APIs are x-api-key (Data/Sequences/Tasks) and HTTP Basic (Analytics), so derive-oauth-scopes.py has nothing to read from the specs. OAuth exists on a different surface: the hosted MCP server at https://mcp.unifygtm.com/mcp returns an RFC 9728 protected-resource document naming https://auth.unifygtm.com/ as its authorization server. The scopes below are read from that server''s live RFC 8414 metadata, saved verbatim at well-known/unify-oauth-authorization-server.json. IMPORTANT: scopes_supported here is the standard OIDC identity set advertised by the Auth0 tenant. Unify publishes NO product-permission scopes (nothing of the form read:sequences / write:records). Authorization for MCP tool calls is enforced by the identity of the logged-in user and their Unify tenant, not by scope - "every tool call is scoped to the Unify user and tenant that authenticated the connection. A tool can only read or act
   on data that user can already see in Unify." Do not read this file as a permission model for the REST APIs; there is none.'
+oauth_evidence: true
 overview: 'Unify publishes 14 OAuth 2.0 scopes via the authorizationCode, deviceCode, clientCredentials, refreshToken, tokenExchange, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unify API on a user''s behalf.
 
 

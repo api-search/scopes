@@ -16,6 +16,7 @@ method: searched
 name: ComOS Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares no securitySchemes; scopes are published in the RFC 8414 authorization-server metadata (scopes_supported) and described in the MCP server card. Scopes marked (irreversible) are so labelled by the provider.
+oauth_evidence: true
 overview: 'ComOS publishes 72 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the ComOS API on a user''s behalf.
 
 

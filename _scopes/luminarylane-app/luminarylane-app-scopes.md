@@ -9,7 +9,8 @@ method: probed
 name: Luminary Lane Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Luminary Lane uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Luminary Lane, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -27,7 +28,7 @@ source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: https://mcp.lumin
   \ authorization server co-hosted with\n  the MCP resource. Authorization is workspace/brand-membership based, not scope based.\nauthorization_server:\n  issuer: https://mcp.luminarylane.app/\n  vendor: first-party (Express)\n  metadata_url: https://mcp.luminarylane.app/.well-known/oauth-authorization-server\n  http_status: 200\n  authorization_endpoint: https://mcp.luminarylane.app/authorize\n  token_endpoint: https://mcp.luminarylane.app/token\n  revocation_endpoint: https://mcp.luminarylane.app/revoke\n  registration_endpoint: https://mcp.luminarylane.app/register\n  grant_types_supported:\n    - authorization_code\n    - refresh_token\n  response_types_supported:\n    - code\n  code_challenge_methods_supported:\n    - S256\n  token_endpoint_auth_methods_supported:\n    - client_secret_post\n    - none\n  revocation_endpoint_auth_methods_supported:\n    - client_secret_post\n  scopes_supported: null\n  jwks_uri: null\nprotected_resource:\n  metadata_url: https://mcp.luminarylane.app/.well-known/oauth-protected-resource/mcp\n\
   \  http_status: 200\n  resource: https://mcp.luminarylane.app/mcp\n  resource_name: Luminary Lane MCP Server\n  authorization_servers:\n    - https://mcp.luminarylane.app/\n  scopes_supported: null\n  bearer_methods_supported: null\nscopes: []\n"
 source_yaml_url: https://artifacts.apis.io/luminarylane-app/scopes/luminarylane-app-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Marketing

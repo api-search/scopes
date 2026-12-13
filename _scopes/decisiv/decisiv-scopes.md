@@ -427,6 +427,7 @@ method: probed
 name: Decisiv Scopes
 name_suffix: OAuth Scopes
 note: Decisiv's OpenAPI security schemes declare oauth2 flows with EMPTY scope maps in all six specs, so the spec-derived pass produced zero scopes. The real scope list comes from the provider's own OAuth 2.0 / OIDC discovery document at login.decisiv.net, which publishes scopes_supported. Decisiv does not publish a per-resource scope reference page; authorization is granted per OAuth Application through account provisioning (a request to an unprovisioned module returns 428 with decisiv:access:003 "OAuth Application does not have appropriate provisioning to access this resource"), which means the coarse scopes below are the whole published scope vocabulary.
+oauth_evidence: true
 overview: 'Decisiv publishes 5 OAuth 2.0 scopes via the authorizationCode and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Decisiv API on a user''s behalf.
 
 
@@ -497,12 +498,12 @@ source_yaml_url: https://artifacts.apis.io/decisiv/scopes/decisiv-scopes.yml
 summary_line: 5 scopes · authorizationCode/password
 tags:
 - Company
-- commercial-vehicle
+- Commercial Vehicle
 - Fleet Management
-- service-relationship-management
+- Service Relationship Management
 - Telematics
 - Asset Management
-- maintenance-and-repair
+- Maintenance and Repair
 - Heavy Duty Trucking
 - Transportation
 - Dealer Management

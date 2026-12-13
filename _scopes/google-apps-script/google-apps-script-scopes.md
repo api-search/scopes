@@ -28,6 +28,7 @@ method: searched
 name: Google Apps Script Scopes
 name_suffix: OAuth Scopes
 note: scripts.run requires an OAuth token covering all scopes used by the script (https://developers.google.com/apps-script/api/how-tos/execute).
+oauth_evidence: true
 overview: 'Google Apps Script publishes 18 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Apps Script API on a user''s behalf.
 
 

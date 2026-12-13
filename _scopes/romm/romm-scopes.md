@@ -209,6 +209,7 @@ method: derived
 name: RomM Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'RomM publishes 22 OAuth 2.0 scopes via the password flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the RomM API on a user''s behalf.
 
 

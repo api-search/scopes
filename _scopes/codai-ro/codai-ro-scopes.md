@@ -223,6 +223,7 @@ method: searched
 name: codai Scopes
 name_suffix: OAuth Scopes
 note: Resource indicators per RFC 8707 (resource parameter, default https://ai.codai.ro/v1). Scopes list and consent texts read from the docs scopes page.
+oauth_evidence: true
 overview: 'codai publishes 9 OAuth 2.0 scopes via the authorizationCode and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the codai API on a user''s behalf.
 
 

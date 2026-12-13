@@ -114,6 +114,7 @@ method: searched
 name: Mireye Scopes
 name_suffix: OAuth Scopes
 note: Scopes captured from the RFC 8414 authorization-server metadata and the auth docs; the OpenAPI declares no oauth2 securitySchemes so nothing was derivable from the spec.
+oauth_evidence: true
 overview: 'Mireye publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Mireye API on a user''s behalf.
 
 

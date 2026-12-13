@@ -187,6 +187,7 @@ method: derived
 name: Xcel Energy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Xcel Energy publishes 2 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Xcel Energy API on a user''s behalf.
 
 

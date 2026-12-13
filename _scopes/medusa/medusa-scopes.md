@@ -388,6 +388,7 @@ method: probed
 name: Medusa Scopes
 name_suffix: OAuth Scopes
 note: There is no per-tool or per-resource scope. Access to the MCP server is all-or-nothing on a Medusa Cloud account, so an agent cannot be granted the documentation-search tool without also being granted the feedback-submission tool.
+oauth_evidence: true
 overview: 'Medusa publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Medusa API on a user''s behalf.
 
 

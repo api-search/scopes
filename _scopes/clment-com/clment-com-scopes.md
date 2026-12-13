@@ -76,6 +76,7 @@ method: searched
 name: Clment Scopes
 name_suffix: OAuth Scopes
 note: Scopes apply to the OAuth 2.1 flow of the remote MCP server only; the REST API uses bearer API keys and declares no oauth2 scheme in the OpenAPI.
+oauth_evidence: true
 overview: 'Clment publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clment API on a user''s behalf.
 
 

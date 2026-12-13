@@ -58,6 +58,7 @@ method: searched
 name: JuriSign Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'JuriSign publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the JuriSign API on a user''s behalf.
 
 
@@ -110,7 +111,7 @@ tags:
 - Legal Tech
 - Identity Verification
 - Audit Trail
-- data-residency-eu
+- Data Residency EU
 token_bound: false
 token_urls: []
 ---

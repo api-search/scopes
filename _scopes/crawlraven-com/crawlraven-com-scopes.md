@@ -9,6 +9,7 @@ method: searched
 name: CrawlRaven Scopes
 name_suffix: OAuth Scopes
 note: Scopes for the OAuth-protected MCP server. "A paid connection can approve up to 11 scopes. Existing grants keep their approved scopes. Reconnect to add a newly available scope such as technical_seo:read or a write scope; CrawlRaven never widens a connection silently."
+oauth_evidence: true
 overview: 'CrawlRaven publishes 11 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CrawlRaven API on a user''s behalf.
 
 

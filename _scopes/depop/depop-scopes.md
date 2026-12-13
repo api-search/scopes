@@ -72,18 +72,18 @@ api_specs:
   slug: depop-shop-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depop/openapi/depop-shop-management-api-openapi.yml
-- filename: depop-seller-api-api-openapi.yml
-  format: yaml
-  label: depop Seller API
-  slug: depop-seller-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depop/openapi/depop-seller-api-api-openapi.yml
 - filename: depop-webhook-configuration-api-openapi.yml
   format: yaml
   label: depop Webhook Configuration API
   slug: depop-webhook-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depop/openapi/depop-webhook-configuration-api-openapi.yml
+- filename: depop-seller-api-api-openapi.yml
+  format: yaml
+  label: depop Seller API
+  slug: depop-seller-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/depop/openapi/depop-seller-api-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: https://partnerapi.depop.com/api-docs/concepts/authentication/
@@ -95,6 +95,7 @@ method: searched
 name: depop Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'depop publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the depop API on a user''s behalf.
 
 

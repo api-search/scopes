@@ -11,6 +11,7 @@ method: probed
 name: Cleo Scopes
 name_suffix: OAuth Scopes
 note: Scopes read verbatim from the scopes_supported array of Cleo's published RFC 8414 Authorization Server Metadata document. Cleo publishes no scope reference page and no OpenAPI, so no description text exists — the descriptions below are deliberately left null rather than invented. The three scope strings themselves are exactly as Cleo serves them.
+oauth_evidence: true
 overview: 'Cleo publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cleo API on a user''s behalf.
 
 

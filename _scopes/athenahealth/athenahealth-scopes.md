@@ -145,6 +145,7 @@ method: derived
 name: athenahealth Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'athenahealth publishes 1 OAuth 2.0 scope via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the athenahealth API on a user''s behalf.
 
 

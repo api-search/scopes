@@ -196,7 +196,8 @@ method: probed
 name: Relevance AI Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Relevance AI uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Relevance AI, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -214,7 +215,7 @@ source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: >-\n  https://mcp
   \ — so\n    there is no way to issue a least-privilege REST credential.\nmcp:\n  authorization_server: https://mcp.relevanceai.com/\n  scopes_supported:\n    - name: claudeai\n      description: >-\n        The only scope the authorization server advertises, in both the authorization-server\n        and protected-resource metadata. It carries no capability semantics.\n  grant_types: [authorization_code, refresh_token]\n  pkce: S256\n  dynamic_client_registration: true\n  effective_authorization:\n    model: project role, enforced server-side\n    detail: >-\n      Because there is one scope, the real permission boundary is the caller's Relevance AI\n      project role, applied at consent time. Write and destructive tools are REMOVED from the\n      tool list server-side for restricted sessions rather than merely hidden client-side.\n    roles:\n      - role: Admin\n        access: full\n        can_opt_into_run_only: true\n      - role: Editor\n        access: full\n        can_opt_into_run_only:\
   \ true\n      - role: Member\n        access: full\n        can_opt_into_run_only: true\n      - role: Viewer\n        access: run-only\n        can_opt_into_run_only: forced\n      - role: Chat\n        access: chat-only\n        can_opt_into_run_only: forced\n    consent_toggle: >-\n      The OAuth consent screen shows a Run-Only mode toggle for Member, Editor and Admin,\n      defaulting to off (full access).\n    limitation: >-\n      Chat-role users cannot set up dynamic (user-level) OAuth connections via MCP.\n  session_scope: one Relevance AI project per authenticated connection\ndocs: https://relevanceai.com/docs/integrations/mcp/mcp-server#access-control\ngaps:\n  - REST API keys cannot be scoped or least-privileged; they are all-or-nothing per project.\n  - A single OAuth scope means a client cannot request narrower access than its role allows.\n  - No scope reference page is published; the scope name was read from the metadata document.\n"
 source_yaml_url: https://artifacts.apis.io/relevance-ai/scopes/relevance-ai-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - AI Agents
 - AI Automation

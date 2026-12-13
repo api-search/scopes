@@ -30,6 +30,7 @@ method: derived
 name: Google Cloud Speech-To-Text Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Cloud Speech-To-Text publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Cloud Speech-To-Text API on a user''s behalf.
 
 

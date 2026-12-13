@@ -96,30 +96,12 @@ api_specs:
   slug: att-network-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-network-metrics-api-openapi.yml
-- filename: att-number-verification-api-openapi.yml
-  format: yaml
-  label: AT&T Number Verification API
-  slug: att-number-verification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
 - filename: att-qod-sessions-api-openapi.yml
   format: yaml
   label: AT&T Quality on Demand API
   slug: att-qod-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-qod-sessions-api-openapi.yml
-- filename: att-sim-swap-api-openapi.yml
-  format: yaml
-  label: AT&T SIM Swap API
-  slug: att-sim-swap-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
-- filename: att-threat-detection-api-openapi.yml
-  format: yaml
-  label: AT&T Threat Detection API
-  slug: att-threat-detection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 - filename: att-threat-subscriptions-api-openapi.yml
   format: yaml
   label: AT&T Threat Subscriptions API
@@ -156,6 +138,30 @@ api_specs:
   slug: att-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-oauth-api-openapi.yml
+- filename: att-chatgptapps-api-openapi.yml
+  format: yaml
+  label: AT&T Chatgptapps API
+  slug: att-chatgptapps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-chatgptapps-api-openapi.yml
+- filename: att-number-verification-api-openapi.yml
+  format: yaml
+  label: AT&T Number Verification API
+  slug: att-number-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
+- filename: att-sim-swap-api-openapi.yml
+  format: yaml
+  label: AT&T SIM Swap API
+  slug: att-sim-swap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
+- filename: att-threat-detection-api-openapi.yml
+  format: yaml
+  label: AT&T Threat Detection API
+  slug: att-threat-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 authorization_urls:
 - https://api.att.com/oauth/v4/authorize
 description: ''
@@ -169,6 +175,7 @@ method: derived
 name: AT&T Scopes
 name_suffix: OAuth Scopes
 note: AT&T publishes no OAuth scopes for the Developer Hub's invite-only CAMARA network APIs, which use a client_credentials flow (https://devex-web.att.com/developer-hub/docs/network-api-accelerator-program); the OAuth 2.0 scope documentation at https://developer.att.com/oauth-2/docs covers only legacy APIs (SMS, MMS, ADS, Speech).
+oauth_evidence: true
 overview: 'AT&T publishes 10 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the AT&T API on a user''s behalf.
 
 

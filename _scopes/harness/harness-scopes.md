@@ -2866,16 +2866,25 @@ method: searched
 name: Harness Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Harness uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'Harness publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Harness API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: Harness
 provider_slug: harness
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 2
+scope_names:
+- method
+- note
+scopes:
+- description: ''
+  flows: []
+  scope: method
+- description: ''
+  flows: []
+  scope: note
 slug: harness-scopes
 source_filename: harness-scopes.yml
 source_heading: OAuth Scopes
@@ -2899,7 +2908,7 @@ source_yaml: "generated: '2026-09-12'\nmethod: searched\nsource: https://develop
   \ Approve Exemptions\n  - id: sto_exemption_create\n    description: Create Exemptions\n  - id: sto_exemption_view\n    description: View Exemptions\n  - id: sto_issue_view\n    description: View Security Issues\n  - id: sto_scan_view\n    description: View Security Scans\n  - id: sto_testtarget_edit\n    description: Edit Test Targets\n  - id: sto_testtarget_view\n    description: View Test Targets\n- domain: Templates\n  permissions:\n  - id: core_template_access\n    description: Access Templates\n  - id: core_template_copy\n    description: Copy Templates\n  - id: core_template_delete\n    description: Delete Templates\n  - id: core_template_edit\n    description: Edit Templates\n  - id: core_template_view\n    description: View Templates\n- domain: Variables\n  permissions:\n  - id: core_variable_delete\n    description: Delete variables\n  - id: core_variable_edit\n    description: Create/edit variables\n  - id: core_variable_view\n    description: View variables\n- domain: Database\
   \ DevOps\n  permissions:\n  - id: dbops_instance_delete\n    description: Delete Instances\n  - id: dbops_instance_edit\n    description: Create or Edit Instances\n  - id: dbops_instance_view\n    description: View Instances\n  - id: dbops_schema_delete\n    description: Delete Schemas\n  - id: dbops_schema_edit\n    description: Create or Edit Schemas\n  - id: dbops_schema_view\n    description: View Schemas\n\nscopes:\n  method: none\n  note: No explicit scopes list provided.\n"
 source_yaml_url: https://artifacts.apis.io/harness/scopes/harness-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 2 scopes
 tags:
 - DevOps
 - GitOps

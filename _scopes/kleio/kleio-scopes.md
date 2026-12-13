@@ -11,6 +11,7 @@ method: probed
 name: Kleio Scopes
 name_suffix: OAuth Scopes
 note: 'Kleio publishes no scopes or permissions reference. The scopes below are the scopes_supported array from the OpenID Connect discovery document served by Kleio''s Auth0 tenant — captured because it is the only published scope surface, but read it for what it is: these are the standard OIDC identity scopes an Auth0 tenant advertises by default, not Kleio product scopes. No scope governing the Kleio platform API itself (catalog, knowledge engine, agents, quoting, CRM write-back) is publicly named anywhere. Kleio''s own API gateway metadata at api.kleio.ai omits scopes_supported entirely.'
+oauth_evidence: true
 overview: 'Kleio publishes 14 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kleio API on a user''s behalf.
 
 

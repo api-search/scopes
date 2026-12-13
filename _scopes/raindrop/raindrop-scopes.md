@@ -10,6 +10,7 @@ method: searched
 name: Raindrop Scopes
 name_suffix: OAuth Scopes
 note: OAuth/OIDC scopes advertised by Raindrop's PropelAuth-backed authorization server (used for MCP OAuth 2.1 and dashboard sign-in). The ingest and query REST APIs use bearer API keys rather than OAuth scopes.
+oauth_evidence: true
 overview: 'Raindrop publishes 3 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Raindrop API on a user''s behalf.
 
 

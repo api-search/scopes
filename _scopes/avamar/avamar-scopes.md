@@ -13,6 +13,7 @@ method: searched
 name: Avamar Scopes
 name_suffix: OAuth Scopes
 note: Scopes are issued by the customer's own Avamar server, not by a Dell-hosted authorization server. Dell's documentation publishes a coarse read/write model rather than a per-resource scope registry; fine-grained authorization is carried by the Avamar role assigned to the authenticating user (the token response returns `role`, `domain` and `authorized_domain`).
+oauth_evidence: true
 overview: 'Avamar publishes 5 OAuth 2.0 scopes via the password, authorizationCode, clientCredentials, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Avamar API on a user''s behalf.
 
 

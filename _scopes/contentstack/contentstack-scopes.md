@@ -209,6 +209,7 @@ method: searched
 name: Contentstack Scopes
 name_suffix: OAuth Scopes
 note: 10 scopes appear in the MCP tool catalogue but not on the published OAuth Scopes page — a gap between what the server requests and what the reference documents.
+oauth_evidence: true
 overview: 'Contentstack publishes 105 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Contentstack API on a user''s behalf.
 
 

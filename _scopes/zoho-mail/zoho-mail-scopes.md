@@ -36,6 +36,7 @@ method: derived
 name: Zoho Mail Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Zoho Mail publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zoho Mail API on a user''s behalf.
 
 
@@ -51,7 +52,25 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://accounts.zoho.com/oauth/v2/token
   name: OAuth2
-  source: openapi/openapi.json
+  source: openapi/zoho-mail-accounts-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: OAuth2
+  source: openapi/zoho-mail-folders-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: OAuth2
+  source: openapi/zoho-mail-messages-api-openapi.yml
+- flows:
+  - authorizationUrl: https://accounts.zoho.com/oauth/v2/auth
+    flow: authorizationCode
+    tokenUrl: https://accounts.zoho.com/oauth/v2/token
+  name: OAuth2
+  source: openapi/zoho-mail-organization-api-openapi.yml
 scope_count: 11
 scope_names:
 - ZohoMail.accounts
@@ -114,8 +133,11 @@ slug: zoho-mail-scopes
 source_filename: zoho-mail-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.json\nschemes:\n- name: OAuth2\n  source: openapi/openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\nscopes:\n- scope: ZohoMail.accounts\n  description: Access account settings\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.accounts.READ\n  description: Read account details\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.bookmarks\n  description: Access bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.folders\n  description: Access folders\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.labels\n  description: Access labels\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.messages\n\
-  \  description: Access email messages\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.notes\n  description: Access notes\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.organization\n  description: Access organization settings\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.organization.accounts\n  description: Admin access to user accounts\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.signatures\n  description: Access signatures\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n- scope: ZohoMail.tasks\n  description: Access tasks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.json\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/zoho-mail-accounts-api-openapi.yml, openapi/zoho-mail-folders-api-openapi.yml,\n  openapi/zoho-mail-messages-api-openapi.yml, openapi/zoho-mail-organization-api-openapi.yml\nschemes:\n- name: OAuth2\n  source: openapi/zoho-mail-accounts-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: OAuth2\n  source: openapi/zoho-mail-folders-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: OAuth2\n  source: openapi/zoho-mail-messages-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n- name: OAuth2\n  source: openapi/zoho-mail-organization-api-openapi.yml\n\
+  \  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\nscopes:\n- scope: ZohoMail.accounts\n  description: Access account settings\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.accounts.READ\n  description: Read account details\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.bookmarks\n  description: Access bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n\
+  \  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.folders\n  description: Access folders\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.labels\n  description: Access labels\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.messages\n  description: Access email messages\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.notes\n  description: Access\
+  \ notes\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.organization\n  description: Access organization settings\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.organization.accounts\n  description: Admin access to user accounts\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.signatures\n  description: Access signatures\n  flows:\n  - authorizationCode\n  sources:\n\
+  \  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n- scope: ZohoMail.tasks\n  description: Access tasks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/zoho-mail/scopes/zoho-mail-scopes.yml
 summary_line: 11 scopes · authorizationCode
 tags:

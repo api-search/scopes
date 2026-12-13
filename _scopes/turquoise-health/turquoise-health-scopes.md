@@ -17,6 +17,7 @@ method: searched
 name: Turquoise Health Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py found no oauth2 securityScheme in the OpenAPI (the spec declares only http/bearer schemes and no flow scopes), so there is no derived baseline to build on. Every scope below comes from the provider's own published documentation — the llms.txt MCP block and the MCP reference — not from the spec. Turquoise does not publish a dedicated scopes/permissions reference page; these are the only two scopes named anywhere in the public docs, so this list is documented-complete rather than registry-complete.
+oauth_evidence: true
 overview: 'Turquoise Health publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Turquoise Health API on a user''s behalf.
 
 

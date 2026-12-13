@@ -139,6 +139,7 @@ method: searched
 name: Acquia Scopes
 name_suffix: OAuth Scopes
 note: 'Acquia runs two OAuth surfaces with completely different scope models. (1) Cloud Platform API: OAuth 2.0 client_credentials tied to per-user API tokens, with access governed by Teams and Permissions ROLES rather than a scope catalog; the only documented scope is organization:{uuid}, required when the organization uses Federated Authentication. That is why the OpenAPI declares 19 oauth2 securitySchemes carrying ZERO scopes. (2) Source CMS Content API and MCP server: a real 22-scope vocabulary, selected as checkboxes on each API client, published in full at dev.acquia.com. The Source CMS vocabulary is recorded below and was NOT present in earlier rounds.'
+oauth_evidence: true
 overview: 'Acquia publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Acquia API on a user''s behalf.
 
 

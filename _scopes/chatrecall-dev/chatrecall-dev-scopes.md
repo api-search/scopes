@@ -9,6 +9,7 @@ method: probed
 name: chat-recall Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as advertised by the authorization server metadata; descriptions are the standard OIDC meanings. No product-specific scopes (e.g. read-only vs write tool access) are published.
+oauth_evidence: true
 overview: 'chat-recall publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the chat-recall API on a user''s behalf.
 
 

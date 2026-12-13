@@ -9,6 +9,7 @@ method: searched
 name: Cornelius Scopes
 name_suffix: OAuth Scopes
 note: These are OIDC identity scopes only; the docs name no per-tool or resource scopes. Tool access (six read, one write) is fixed, not scope-gated.
+oauth_evidence: true
 overview: 'Cornelius publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cornelius API on a user''s behalf.
 
 

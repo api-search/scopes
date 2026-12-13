@@ -30,6 +30,7 @@ method: derived
 name: FinData Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'FinData publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the FinData API on a user''s behalf.
 
 
@@ -67,6 +68,8 @@ tags:
 - SEC Fundamentals
 - Market Data
 - Research
+- SEC Filings
+- MCP
 token_bound: false
 token_urls:
 - https://ep-proud-butterfly-beqp77bl.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/oauth2/token

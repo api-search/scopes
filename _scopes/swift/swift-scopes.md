@@ -132,6 +132,7 @@ method: derived
 name: SWIFT Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'SWIFT publishes 2 OAuth 2.0 scopes via the password and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the SWIFT API on a user''s behalf.
 
 

@@ -14,6 +14,7 @@ method: searched
 name: Vault12 Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Vault12 publishes 4 OAuth 2.0 scopes via the authorizationCode, implicit, password, and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vault12 API on a user''s behalf.
 
 

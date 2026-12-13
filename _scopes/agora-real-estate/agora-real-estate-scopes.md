@@ -9,6 +9,7 @@ method: probed
 name: Agora Real Estate Scopes
 name_suffix: OAuth Scopes
 note: 'Derived from the discovery documents rather than from an OpenAPI — Agora''s specs declare no oauth2 securityScheme, because the one public specification in this repo describes the anonymous website content API. No scope reference page exists to upgrade this file to method: searched.'
+oauth_evidence: true
 overview: 'Agora Real Estate publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agora Real Estate API on a user''s behalf.
 
 

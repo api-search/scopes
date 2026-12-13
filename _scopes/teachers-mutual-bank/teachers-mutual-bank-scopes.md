@@ -53,6 +53,7 @@ method: derived
 name: Teachers Mutual Bank Scopes
 name_suffix: OAuth Scopes
 note: The public Product Reference Data (PRD) surface is unauthenticated and carries no scopes. The consumer data-sharing channel (accounts, balances, transactions, direct debits, scheduled payments, payees) is authorised via the CDR OAuth2 / OpenID Connect FAPI 1.0 profile. Each protected operation declares its required authorisation scope through the CDR `x-scopes` OpenAPI extension in the captured contract. The five banking scopes below are the standard DSB Consumer Data Standards authorisation scopes; scope strings and per-operation requirements are taken verbatim from the harvested spec, and descriptions follow the published Consumer Data Standards. Teachers Mutual Bank does not define custom scopes beyond the shared DSB banking scope set.
+oauth_evidence: true
 overview: 'Teachers Mutual Bank publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Teachers Mutual Bank API on a user''s behalf.
 
 

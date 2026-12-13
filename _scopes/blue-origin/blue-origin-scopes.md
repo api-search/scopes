@@ -12,6 +12,7 @@ method: probed
 name: Blue Origin Scopes
 name_suffix: OAuth Scopes
 note: Blue Origin declares no API scopes anywhere it publishes — there is no OpenAPI, no developer portal and no scopes/permissions reference page. Every scope below was read from scopes_supported in an OIDC discovery document served anonymously by a vendor platform bound to a blueorigin.com host. The shop scopes are Shopify customer-account scopes; the portal scopes are the stock Salesforce platform scope catalogue, identical on payloads.blueorigin.com and bodp.blueorigin.com because both communities sit on the same Salesforce org. Neither set contains a Blue-Origin-specific resource scope (there is no read:payloads, no launch:manifest). Treat these as platform scopes, not as a product authorization model.
+oauth_evidence: true
 overview: 'Blue Origin publishes 38 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Blue Origin API on a user''s behalf.
 
 

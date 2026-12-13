@@ -1699,6 +1699,7 @@ method: searched
 name: Fenergo Scopes
 name_suffix: OAuth Scopes
 note: 'Fenergo publishes a complete fenx.* scope registry on its documentation portal and a live OpenID Connect discovery document. The two are recorded separately: `scopes` below is the DOCUMENTED registry (105 scopes, verbatim names/display names/descriptions from the docs table); `discovery_only_scopes` are values the live /.well-known/openid-configuration advertises that the docs table does not list. The harvested OpenAPI contracts themselves declare almost no oauth2 scopes — the CLM services use a bearer apiKey scheme — so the scope model lives in the docs and the IdP, not in the specs.'
+oauth_evidence: true
 overview: 'Fenergo publishes 105 OAuth 2.0 scopes via the clientCredentials, authorizationCode, and external-token-exchange flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fenergo API on a user''s behalf.
 
 

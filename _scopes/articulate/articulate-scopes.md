@@ -11,6 +11,7 @@ method: searched
 name: Articulate Scopes
 name_suffix: OAuth Scopes
 note: OpenID Connect scopes advertised by the Articulate identity provider (id.articulate.com) for user authentication / SSO. These are the standard OIDC claim scopes, not permissions on a public Articulate REST API (Articulate does not publish one). The oauth-authorization-server document additionally advertises the default Okta management scopes (okta.*), which govern the underlying Okta org rather than an Articulate product API, and are omitted here.
+oauth_evidence: true
 overview: 'Articulate publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Articulate API on a user''s behalf.
 
 

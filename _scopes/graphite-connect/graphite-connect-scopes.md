@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: graphite-connect-openapi-generated.yml
-  format: yaml
-  label: Graphite Connect API
-  slug: graphite-connect-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/graphite-connect/openapi/_ae-authored/graphite-connect-openapi-generated.yml
 - filename: graphite-connect-oauth-api-openapi.yml
   format: yaml
   label: Graphite Connect OAuth API
@@ -35,6 +29,7 @@ method: derived
 name: Graphite Connect Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Graphite Connect publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Graphite Connect API on a user''s behalf.
 
 

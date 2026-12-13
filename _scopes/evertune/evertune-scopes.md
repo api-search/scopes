@@ -13,6 +13,7 @@ method: probed
 name: Evertune Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes_supported advertised by Evertune's Auth0 tenant at auth.evertune.ai. They are the standard OpenID Connect identity/profile scopes plus Auth0's offline_access -- they govern sign-in to the Evertune web application, not access to any product API. Evertune publishes no developer API and therefore no API permission/scope reference; there is no scopes or permissions page on evertune.ai or docs.evertune.ai to search. Recorded verbatim from the discovery document, with nothing added.
+oauth_evidence: true
 overview: 'Evertune publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Evertune API on a user''s behalf.
 
 

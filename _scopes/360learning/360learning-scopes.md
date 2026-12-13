@@ -148,6 +148,7 @@ method: searched
 name: 360Learning Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '360Learning publishes 45 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 360Learning API on a user''s behalf.
 
 

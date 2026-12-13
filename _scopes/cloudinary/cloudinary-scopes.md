@@ -276,6 +276,7 @@ method: derived
 name: Cloudinary Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cloudinary publishes 6 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cloudinary API on a user''s behalf.
 
 

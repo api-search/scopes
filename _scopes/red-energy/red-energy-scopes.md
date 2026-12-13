@@ -65,6 +65,7 @@ method: searched
 name: Red Energy Scopes
 name_suffix: OAuth Scopes
 note: These are the CDR authorisation scopes Red Energy is bound to honour as a designated energy data holder. They apply ONLY to the consumer-authorised half of the surface, requested by an accredited data recipient in an OIDC authorisation request and granted by the individual customer. The anonymous half — listEnergyPlans, getEnergyPlanDetail, getStatus, getOutages — carries no scope at all. Scope-to-endpoint binding is the standard's, not Red Energy's; Red Energy publishes no scope documentation of its own.
+oauth_evidence: true
 overview: 'Red Energy publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Red Energy API on a user''s behalf.
 
 

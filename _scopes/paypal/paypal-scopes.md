@@ -108,12 +108,6 @@ api_specs:
   slug: paypal-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-templates-api-openapi.yml
-- filename: paypal-trackers-api-openapi.yml
-  format: yaml
-  label: PayPal Trackers API
-  slug: paypal-trackers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 - filename: paypal-trackers-batch-api-openapi.yml
   format: yaml
   label: PayPal Trackers-Batch API
@@ -162,6 +156,12 @@ api_specs:
   slug: paypal-webhooks-lookup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-webhooks-lookup-api-openapi.yml
+- filename: paypal-trackers-api-openapi.yml
+  format: yaml
+  label: PayPal Trackers API
+  slug: paypal-trackers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -173,6 +173,7 @@ method: derived
 name: PayPal Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'PayPal publishes 39 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the PayPal API on a user''s behalf.
 
 

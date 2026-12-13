@@ -37,6 +37,7 @@ method: probed
 name: Fullcast Scopes
 name_suffix: OAuth Scopes
 note: Fullcast's OpenAPI declares no oauth2 security scheme, so the mechanical derive pass found nothing. The scopes below were read directly from live RFC 8414 / RFC 9728 metadata on the MCP hosts, which is where Fullcast's real OAuth surface is described. No human-readable scopes reference page is published; descriptions below are the standard meaning of each registered scope, marked as such.
+oauth_evidence: true
 overview: 'Fullcast publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fullcast API on a user''s behalf.
 
 

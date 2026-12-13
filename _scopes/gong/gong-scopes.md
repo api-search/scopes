@@ -160,6 +160,7 @@ method: searched
 name: Gong Scopes
 name_suffix: OAuth Scopes
 note: 'Gong runs TWO disjoint OAuth 2.0 scope families against two different token endpoints. The api:* family authorizes the REST v2 surface at api.gong.io/v2; the mcp:* family authorizes the MCP server at mcp.gong.io/mcp. The complete api:* scope catalogue is NOT published: Gong''s own OAuth guide says "Check the API documentation to see which APIs use which scopes", and that API documentation sits behind a Gong login at app.gong.io/settings/api/documentation. Only the scopes Gong states in public documentation are recorded as provider-published below; scopes attested only by integrators are kept in a separate, clearly-labelled block and are NOT presented as Gong''s own list. derive-oauth-scopes.py returned nothing because the harvested OpenAPI files declare HTTP basic/bearer securitySchemes rather than an oauth2 scheme with a scopes map.'
+oauth_evidence: true
 overview: 'Gong publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Gong API on a user''s behalf.
 
 

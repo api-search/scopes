@@ -84,6 +84,7 @@ method: searched
 name: Instructure Scopes
 name_suffix: OAuth Scopes
 note: In addition to the named scopes below, every Canvas REST API endpoint has an auto-generated granular token scope of the form "url:<HTTP verb>|<endpoint path>" (e.g. url:GET|/api/v1/courses); the full list is enumerable via GET /api/v1/accounts/:account_id/scopes and is documented per endpoint at https://developerdocs.instructure.com/services/canvas/resources/api_token_scopes.
+oauth_evidence: true
 overview: 'Instructure publishes 17 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Instructure API on a user''s behalf.
 
 

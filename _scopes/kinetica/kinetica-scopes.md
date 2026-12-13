@@ -11,6 +11,7 @@ method: probed
 name: Kinetica Scopes
 name_suffix: OAuth Scopes
 note: Kinetica's database REST API uses HTTP Basic / bearer tokens and has no OAuth scope surface. The scopes below belong to the Toolbelt MCP server, and were read from live RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata — not from documentation prose.
+oauth_evidence: true
 overview: 'Kinetica publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kinetica API on a user''s behalf.
 
 
@@ -57,7 +58,7 @@ summary_line: 2 scopes · authorizationCode
 tags:
 - Database
 - Analytics
-- gpu-acceleration
+- Gpu Acceleration
 - Real-Time Analytics
 - Vector Search
 - Graph Analytics

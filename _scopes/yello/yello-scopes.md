@@ -11,6 +11,7 @@ method: probed
 name: Yello Scopes
 name_suffix: OAuth Scopes
 note: The authorization server advertises exactly one scope. No scopes/permissions reference page was found on wayup.com or yello.co, so no descriptions beyond the observed value are asserted.
+oauth_evidence: true
 overview: 'Yello publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Yello API on a user''s behalf.
 
 

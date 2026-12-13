@@ -9,6 +9,7 @@ method: probed
 name: Cloziq Scopes
 name_suffix: OAuth Scopes
 note: scopes_supported as advertised by the MCP server's OAuth authorization-server and protected-resource metadata (both HTTP 200). They are identity scopes only; the docs say access is scoped to the user's own workspace and the consent screen lists write, publish and delete, but no finer-grained API scopes are published.
+oauth_evidence: true
 overview: 'Cloziq publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cloziq API on a user''s behalf.
 
 

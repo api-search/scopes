@@ -22,6 +22,7 @@ method: searched
 name: National Yang Ming Chiao Tung University Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'National Yang Ming Chiao Tung University publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the National Yang Ming Chiao Tung University API on a user''s behalf.
 
 

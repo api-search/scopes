@@ -9,6 +9,7 @@ method: probed
 name: Vanderhall Motor Works Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Vanderhall Motor Works publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vanderhall Motor Works API on a user''s behalf.
 
 

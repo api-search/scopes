@@ -426,6 +426,12 @@ api_specs:
   slug: arthurai-discovery-sources-v1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthurai/openapi/arthurai-discovery-sources-v1-api-openapi.yml
+- filename: arthurai-validation-api-openapi.yml
+  format: yaml
+  label: ArthurAI Validation API
+  slug: arthurai-validation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthurai/openapi/arthurai-validation-api-openapi.yml
 authorization_urls:
 - https://platform-auth.arthur.ai/realms/arthur/protocol/openid-connect/auth
 description: ''
@@ -438,6 +444,7 @@ method: derived
 name: ArthurAI Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'ArthurAI publishes 191 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the ArthurAI API on a user''s behalf.
 
 

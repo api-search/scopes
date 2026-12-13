@@ -9,6 +9,7 @@ method: probed
 name: Collimer Scopes
 name_suffix: OAuth Scopes
 note: Scopes read from the advertised RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata; per-operation scope from x-mcp-required-scope in the v0 OpenAPI. The v1 OAuth2 scheme declares an empty scopes map; docs state both v1 scan routes require scans:write.
+oauth_evidence: true
 overview: 'Collimer publishes 13 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Collimer API on a user''s behalf.
 
 

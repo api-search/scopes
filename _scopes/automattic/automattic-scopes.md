@@ -2312,6 +2312,7 @@ method: searched
 name: Automattic Scopes
 name_suffix: OAuth Scopes
 note: The scope list is taken verbatim from the WordPress.com OAuth 2.0 authorization server metadata (scopes_supported), and the descriptions from Automattic's published OAuth2 documentation. The same list is repeated in the RFC 9728 protected-resource metadata that guards the MCP server. This file supersedes the derived pass, which only saw the scope names carried into the OpenAPI security schemes.
+oauth_evidence: true
 overview: 'Automattic publishes 21 OAuth 2.0 scopes via the authorizationCode, refreshToken, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Automattic API on a user''s behalf.
 
 

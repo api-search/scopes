@@ -9,6 +9,7 @@ method: searched
 name: Class Technologies Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Class Technologies publishes 12 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Class Technologies API on a user''s behalf.
 
 

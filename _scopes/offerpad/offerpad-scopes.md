@@ -11,6 +11,7 @@ method: searched
 name: Offerpad Scopes
 name_suffix: OAuth Scopes
 note: Offerpad publishes no scope reference page. Every scope below is taken verbatim from the scopes_supported array of an anonymously fetchable RFC 8414 / OpenID Connect discovery document. Descriptions are the standard OpenID Connect and Okta meanings for these scope names — Offerpad documents none of them. The helix backend advertises only the three OIDC scopes; the underlying Okta custom authorization server advertises a wider set that includes Okta's own MyAccount scopes, which are platform scopes rather than Offerpad business scopes.
+oauth_evidence: true
 overview: 'Offerpad publishes 9 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Offerpad API on a user''s behalf.
 
 

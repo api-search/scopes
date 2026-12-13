@@ -11,6 +11,7 @@ method: probed
 name: Abcoffee Scopes
 name_suffix: OAuth Scopes
 note: abcoffee publishes no OpenAPI, so these scopes are read verbatim from the OpenID Connect discovery document served at abcoffee.in. The authorization server is the Shopify Customer Account platform hosted for this store (issuer https://shopify.com/authentication/54968025206).
+oauth_evidence: true
 overview: 'Abcoffee publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Abcoffee API on a user''s behalf.
 
 

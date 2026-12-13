@@ -9,7 +9,8 @@ method: probed
 name: Clarify Health Scopes
 name_suffix: OAuth Scopes
 note: Clarify Health publishes no scope or permission reference page — there is no developer portal to publish one on. These are the scopes the two live OIDC issuers advertise in their own discovery documents. They are ALL standard OpenID Connect / OAuth 2.0 identity scopes; not one Clarify-specific resource scope is advertised anywhere, which is the finding. A custom Okta authorization server may carry product scopes, but /oauth2/default/.well-known/openid-configuration returns 401 (E0000015) so they are not anonymously discoverable.
-overview: 'Clarify Health uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Clarify Health, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -27,7 +28,7 @@ source_yaml: "generated: '2026-08-15'\nmethod: probed\nsource: >-\n  scopes_supp
   \ ID token (OpenID Connect core).\n    standard: true\n  - name: profile\n    description: Basic profile claims for the authenticated user.\n    standard: true\n  - name: offline_access\n    description: Issue a refresh token.\n    standard: true\n  - name: name\n    description: Full name claim.\n    standard: true\n  - name: given_name\n    description: Given name claim.\n    standard: true\n  - name: family_name\n    description: Family name claim.\n    standard: true\n  - name: nickname\n    description: Nickname claim.\n    standard: true\n  - name: email\n    description: Email address claim.\n    standard: true\n  - name: email_verified\n    description: Email verification status claim.\n    standard: true\n  - name: picture\n    description: Profile picture claim.\n    standard: true\n  - name: created_at\n    description: Account creation timestamp claim (Auth0 extension).\n    standard: false\n  - name: identities\n    description: Linked identity provider records (Auth0 extension).\n\
   \    standard: false\n  - name: phone\n    description: Phone number claim.\n    standard: true\n  - name: address\n    description: Address claim.\n    standard: true\n- issuer: https://okta.clarifyhealth.com\n  platform: Okta\n  scope_count: 7\n  scopes:\n  - name: openid\n    description: Request an ID token (OpenID Connect core).\n    standard: true\n  - name: email\n    description: Email address claim.\n    standard: true\n  - name: profile\n    description: Basic profile claims.\n    standard: true\n  - name: address\n    description: Address claim.\n    standard: true\n  - name: phone\n    description: Phone number claim.\n    standard: true\n  - name: offline_access\n    description: Issue a refresh token.\n    standard: true\n  - name: groups\n    description: Group memberships of the authenticated user (Okta org server).\n    standard: false\nsummary:\n  total_scopes: 21\n  resource_scopes: 0\n  identity_scopes: 21\n"
 source_yaml_url: https://artifacts.apis.io/clarify-health/scopes/clarify-health-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Health Tech

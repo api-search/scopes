@@ -708,6 +708,7 @@ method: derived
 name: Canonical Scopes
 name_suffix: OAuth Scopes
 note: The only OAuth2 surface in the Canonical portfolio is the Identity Platform API, which is software a customer deploys rather than a Canonical-hosted service; its spec declares the standard OIDC scopes against https://example.com placeholder endpoints. The Snap Store and Charmhub use macaroons and Launchpad uses OAuth 1.0a — neither has a scope reference to search for. No scopes documentation page exists to upgrade this file with; method stays derived.
+oauth_evidence: true
 overview: 'Canonical publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Canonical API on a user''s behalf.
 
 

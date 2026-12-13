@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: linear-app-openapi-generated.yml
+  format: yaml
+  label: Linear API
+  slug: linear-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linear-app/openapi/_ae-authored/linear-app-openapi-generated.yml
 authorization_urls:
 - https://linear.app/oauth/authorize
 description: ''
@@ -11,6 +18,7 @@ method: derived
 name: Linear Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Linear publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Linear API on a user''s behalf.
 
 

@@ -85,6 +85,7 @@ method: probed
 name: Elemental Machines Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Elemental Machines uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 
@@ -140,14 +141,14 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: >-\n  openapi/ele
 source_yaml_url: https://artifacts.apis.io/elemental-machines/scopes/elemental-machines-scopes.yml
 summary_line: OAuth 2.0 · no documented scopes
 tags:
-- lab-operations
-- laboratory-monitoring
+- Lab Operations
+- Laboratory Monitoring
 - IoT
 - Sensors
 - Life Sciences
 - Cold Chain
 - Environmental Monitoring
-- equipment-utilization
+- Equipment Utilization
 - Asset Management
 - Alerting
 - Compliance

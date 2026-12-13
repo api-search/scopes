@@ -89,6 +89,7 @@ method: derived
 name: Airship Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Airship publishes 11 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Airship API on a user''s behalf.
 
 

@@ -419,6 +419,7 @@ method: searched
 name: Mangopay Scopes
 name_suffix: OAuth Scopes
 note: Mangopay uses OAuth 2.0 client_credentials, but access is governed by permission scopes assigned to the API key (not requested in the token call); each scope grants READ (GET) and/or WRITE (POST/PUT) access to a fixed group of endpoints (https://docs.mangopay.com/api-reference/overview/api-keys).
+oauth_evidence: true
 overview: 'Mangopay publishes 20 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Mangopay API on a user''s behalf.
 
 

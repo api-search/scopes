@@ -11,6 +11,7 @@ method: probed
 name: Engrail Therapeutics Scopes
 name_suffix: OAuth Scopes
 note: Not derivable from OpenAPI — the content API declares no oauth2 security scheme. The single scope below is published verbatim in the provider's own RFC 8414 Authorization Server Metadata and corroborated by its RFC 9728 Protected Resource Metadata. Engrail publishes no scopes/permissions reference page; `mcp` is the entire scope surface as advertised.
+oauth_evidence: true
 overview: 'Engrail Therapeutics publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Engrail Therapeutics API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: searched
 name: Buildingconnected Scopes
 name_suffix: OAuth Scopes
 note: These are the OAuth 2.0 scopes advertised by the shared Autodesk Platform Services (APS) authorization server (scopes_supported) that fronts the BuildingConnected API. The list is platform-wide; the BuildingConnected /v2 endpoints consume the data:* and account:* scopes. Captured verbatim from the live authorization-server metadata — not a per-operation mapping.
+oauth_evidence: true
 overview: 'Buildingconnected publishes 16 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Buildingconnected API on a user''s behalf.
 
 

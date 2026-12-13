@@ -120,6 +120,7 @@ method: probed
 name: Anomalo Scopes
 name_suffix: OAuth Scopes
 note: 'IMPORTANT SCOPE BOUNDARY: these OAuth 2.0 / OIDC scopes govern USER SIGN-ON to the Anomalo web application, not access to the Anomalo Public API. The Public API authenticates with an `X-Anomalo-Token` API secret token and has NO scope model at all — no OAuth flow, no token endpoint, no per-scope authorization. API authorization is instead enforced through access groups and policies (see the Access Groups operations in openapi/anomalo-public-api-openapi.yml). This file exists because the OIDC discovery document is real and anonymously retrievable, not because the API is OAuth-secured. Nothing here was derived from the OpenAPI, which declares no oauth2 security scheme.'
+oauth_evidence: true
 overview: 'Anomalo publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Anomalo API on a user''s behalf.
 
 

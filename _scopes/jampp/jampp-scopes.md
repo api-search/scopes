@@ -12,6 +12,7 @@ method: probed
 name: Jampp Scopes
 name_suffix: OAuth Scopes
 note: 'Jampp runs OAuth 2.0 but publishes no scope vocabulary. The authorization-server metadata at auth.jampp.com omits scopes_supported entirely, and both protected-resource metadata documents advertise a single scope value of "." — a wildcard placeholder, not a named permission. The developer documentation never mentions a scope parameter: the client-credentials request carries only grant_type, client_id and client_secret, and authorization is bound to the user account that issued the credential pair rather than to a requested scope. Recorded as an honest zero-scope surface; nothing was inferred.'
+oauth_evidence: true
 overview: 'Jampp publishes 1 OAuth 2.0 scope via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Jampp API on a user''s behalf.
 
 

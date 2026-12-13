@@ -30,6 +30,7 @@ method: derived
 name: FastDrop Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'FastDrop publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the FastDrop API on a user''s behalf.
 
 
@@ -64,7 +65,7 @@ slug: fastdrop-dev-scopes
 source_filename: fastdrop-dev-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-11-07'\nmethod: derived\nsource: openapi/fastdrop-dev-openapi.json\nschemes:\n- name: FastDropOAuth\n  source: openapi/fastdrop-dev-openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://fastdrop.dev/api/auth/oauth2/authorize\n    tokenUrl: https://fastdrop.dev/api/auth/oauth2/token\n  description: OAuth 2 for MCP clients (RFC 8414 metadata at /.well-known/oauth-authorization-server,\n    protected-resource metadata at /.well-known/oauth-protected-resource/mcp). Public clients\n    supported (empty client secret on the token endpoint).\nscopes:\n- scope: mcp\n  description: Call the FastDrop MCP server (/mcp) on behalf of the signed-in user. Read tools\n    plus their own submissions, votes, reviews, and comments - nothing else.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/fastdrop-dev-openapi.json\n- scope: offline_access\n  description: Receive refresh tokens so a long-lived agent session can renew access without\n\
+source_yaml: "generated: '2026-11-08'\nmethod: derived\nsource: openapi/fastdrop-dev-openapi.json\nschemes:\n- name: FastDropOAuth\n  source: openapi/fastdrop-dev-openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://fastdrop.dev/api/auth/oauth2/authorize\n    tokenUrl: https://fastdrop.dev/api/auth/oauth2/token\n  description: OAuth 2 for MCP clients (RFC 8414 metadata at /.well-known/oauth-authorization-server,\n    protected-resource metadata at /.well-known/oauth-protected-resource/mcp). Public clients\n    supported (empty client secret on the token endpoint).\nscopes:\n- scope: mcp\n  description: Call the FastDrop MCP server (/mcp) on behalf of the signed-in user. Read tools\n    plus their own submissions, votes, reviews, and comments - nothing else.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/fastdrop-dev-openapi.json\n- scope: offline_access\n  description: Receive refresh tokens so a long-lived agent session can renew access without\n\
   \    re-consent.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/fastdrop-dev-openapi.json\n"
 source_yaml_url: https://artifacts.apis.io/fastdrop-dev/scopes/fastdrop-dev-scopes.yml
 summary_line: 2 scopes · authorizationCode

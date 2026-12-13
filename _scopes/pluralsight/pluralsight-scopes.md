@@ -88,7 +88,8 @@ method: probed
 name: Pluralsight Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Pluralsight uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Pluralsight, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -106,7 +107,7 @@ source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: https://mcp.plura
   \  flow: authorization_code\n  pkce: S256\n  bearer_methods_supported:\n  - header\n  scopes:\n  - name: invoke:gateway\n    description: Call tools exposed through the gateway.\n    inferred: true\n  - name: author:gateway\n    description: Authoring-level access to gateway tools.\n    inferred: true\n  - name: employee:gateway\n    description: Pluralsight-employee-level access to gateway tools.\n    inferred: true\n  - name: admin:gateway\n    description: Administrative access to the gateway.\n    inferred: true\n  note: >-\n    Pluralsight publishes the scope STRINGS but not their meanings. The descriptions above are read\n    from the names and are flagged inferred; none is quoted from Pluralsight documentation.\n- name: Skills GraphQL API\n  resource: https://paas-api.pluralsight.com/graphql\n  scheme: apiKey\n  scopes: []\n  note: >-\n    No OAuth. Access is gated by (a) whether the plan has the API entitlement\n    (https://developer.pluralsight.com/plan-permissions) and (b) the\
   \ release stage attached to the\n    individual API key (GR / Beta / Alpha). That is an entitlement model, not a scope model - an\n    agent cannot request a narrower grant than the key already carries.\nx-evidence:\n- fetched: '2026-08-29'\n  url: https://mcp.pluralsight.com/.well-known/oauth-protected-resource\n  http_status: 200\n  file: ../well-known/pluralsight-mcp-oauth-protected-resource.json\n- fetched: '2026-08-29'\n  url: https://mcp.pluralsight.com/.well-known/oauth-authorization-server\n  http_status: 200\n  file: ../well-known/pluralsight-mcp-oauth-authorization-server.json\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/pluralsight/scopes/pluralsight-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Courses
 - Education

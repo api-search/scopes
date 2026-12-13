@@ -132,6 +132,18 @@ api_specs:
   slug: dnsofmoney-com-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-system-api-openapi.yml
+- filename: dnsofmoney-com-health-api-openapi.yml
+  format: yaml
+  label: DNS://Money Health API
+  slug: dnsofmoney-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-health-api-openapi.yml
+- filename: dnsofmoney-com-nft-api-openapi.yml
+  format: yaml
+  label: DNS://Money Nft API
+  slug: dnsofmoney-com-nft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-nft-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -142,7 +154,8 @@ method: none
 name: DNS://Money Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'DNS://Money uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for DNS://Money, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -164,12 +177,12 @@ source_yaml: 'generated: ''2026-10-30''
 
   '
 source_yaml_url: https://artifacts.apis.io/dnsofmoney-com/scopes/dnsofmoney-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Fintech
 - Payments
 - Blockchain
-- FinancialAddressResolution
+- Financial Address Resolution
 token_bound: false
 token_urls: []
 ---

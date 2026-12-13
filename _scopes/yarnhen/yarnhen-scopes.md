@@ -40,6 +40,7 @@ method: harvested
 name: Yarnhen Scopes
 name_suffix: OAuth Scopes
 note: 'API keys (ak_…) are not scoped: they keep full access to their account. Scopes apply to OAuth access tokens (at_…).'
+oauth_evidence: true
 overview: 'Yarnhen publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Yarnhen API on a user''s behalf.
 
 

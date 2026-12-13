@@ -52,6 +52,7 @@ method: searched
 name: TaskHawk Systems Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares ONLY an apiKey scheme (X-API-Key), so derive-oauth-scopes.py found nothing to derive. These scopes come from the provider's published authorization-server metadata. No scopes reference page exists; descriptions below are limited to what the scope name plus the matching REST operation make evident, and are marked accordingly. The scopes are NOT referenced by any operation's security requirement in the contract.
+oauth_evidence: true
 overview: 'TaskHawk Systems publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the TaskHawk Systems API on a user''s behalf.
 
 

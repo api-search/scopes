@@ -11,6 +11,7 @@ method: probed
 name: Ingredion Scopes
 name_suffix: OAuth Scopes
 note: Read verbatim from scopes_supported in the OpenID Connect discovery document Ingredion serves on its MyIngredion customer portal. Ingredion publishes no OpenAPI and no scope reference page, so there is nothing to derive from and nothing to cross-check against. These are the SALESFORCE PLATFORM scope names advertised by Ingredion's Experience Cloud org (00D30000000MNMR) — they are not an Ingredion-authored permission model, and the descriptions below are the standard Salesforce meanings, not Ingredion copy. grant_types_supported offers only authorization_code and refresh_token, so every scope here requires an interactive customer sign-in.
+oauth_evidence: true
 overview: 'Ingredion publishes 36 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ingredion API on a user''s behalf.
 
 

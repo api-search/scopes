@@ -10,6 +10,7 @@ method: searched
 name: Bishop Fox Scopes
 name_suffix: OAuth Scopes
 note: Bishop Fox publishes no public scope reference — the Cosmos API documentation lives inside the authenticated portal. The scope set below is the one granted to a Cosmos API key/secret pair as documented by Brinqa's published Cosmos connector documentation, which records the scopes returned on the client-credentials token for the cosmos_public audience. Not derived from an OpenAPI (none is published) and not exhaustive — a Cosmos customer with portal access should confirm against the in-portal reference.
+oauth_evidence: true
 overview: 'Bishop Fox publishes 7 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bishop Fox API on a user''s behalf.
 
 

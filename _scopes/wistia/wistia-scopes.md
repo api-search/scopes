@@ -5,7 +5,7 @@ api_specs:
   label: Wistia Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/wistia/asyncapi/wistia-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/wistia/refs/heads/main/asyncapi/wistia-asyncapi.yml
 - filename: wistia-account-api-openapi.yml
   format: yaml
   label: Wistia Account API
@@ -292,6 +292,7 @@ method: searched
 name: Wistia Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Wistia publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Wistia API on a user''s behalf.
 
 

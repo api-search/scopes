@@ -28,7 +28,8 @@ method: generated
 name: University of Göttingen Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Göttingen uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Göttingen, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -45,7 +46,7 @@ source_url: ''
 source_yaml: "specification: API Commons Scopes\nspecificationVersion: '0.1'\nprovider: University of Göttingen\nproviderId: university-of-gottingen\ngenerated: '2026-08-30'\nmethod: generated\nx-evidence-method: probed\nsource: Live probes of the institution's endpoints on 2026-08-30.\ndescription: >-\n  The University of Göttingen defines no API scopes. Its three verified institution-operated\n  surfaces are read-only and anonymous, so there is nothing to scope; the authorisation that does\n  exist is SAML attribute release through DFN-AAI, which is an entitlement model rather than an\n  OAuth scope model. This file exists so that the absence is recorded rather than inferred.\nscopes: []\nauthorization_model:\n  type: saml-attribute-release\n  detail: >-\n    Access decisions for institutional services are made from SAML attributes released by\n    entityID https://shibboleth-idp.uni-goettingen.de/uni/shibboleth under DFN-AAI policy —\n    eduPersonScopedAffiliation and entitlement rather\
   \ than named API scopes. The entity carries\n    entity categories 4;11;76;112 in the eduGAIN technical database, which is where the\n    release policy is expressed.\n  evidence:\n  - url: https://technical.edugain.org/api.php?action=list_entities&format=json\n    status: 200\nnotes: >-\n  The Stud.IP deployment's REST API uses OAuth consumer credentials issued by the institution but\n  publishes no scope list and no registration flow; anonymous callers receive\n  \"401 Unauthorized (no consumer)\".\n"
 source_yaml_url: https://artifacts.apis.io/university-of-gottingen/scopes/university-of-gottingen-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

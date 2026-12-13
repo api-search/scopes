@@ -109,6 +109,7 @@ method: searched
 name: Sun Life Scopes
 name_suffix: OAuth Scopes
 note: SMART App Launch 1.0.0 scopes published by the DentaQuest FHIR Patient Access API (Sun Life U.S. dental).
+oauth_evidence: true
 overview: 'Sun Life publishes 5 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sun Life API on a user''s behalf.
 
 
@@ -181,7 +182,7 @@ tags:
 - Provider Directory
 - Interoperability
 - CMS-9115-F
-- DentaQuest
+- Denta Quest
 - SMART on FHIR
 - Dental Benefits
 token_bound: false

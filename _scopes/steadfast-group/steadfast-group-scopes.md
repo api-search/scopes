@@ -27,6 +27,7 @@ method: searched
 name: Steadfast Group Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read from the anonymously-published OpenID Connect discovery document of Steadfast Group's Okta identity provider. Steadfast publishes no scopes or permissions reference page - this is the complete advertised scope set for the tenant's default authorization server, not a documented API permission model. The public Flood Risk Tracker API uses no OAuth and therefore has no scopes.
+oauth_evidence: true
 overview: 'Steadfast Group publishes 7 OAuth 2.0 scopes via the authorizationCode, implicit, deviceCode, and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Steadfast Group API on a user''s behalf.
 
 

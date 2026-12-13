@@ -77,6 +77,7 @@ method: searched
 name: Ryder System Scopes
 name_suffix: OAuth Scopes
 note: Ryder uses a fixed-scope OAuth model — the authentication docs document only the single scope APIM, with no granular per-permission scopes published (https://developer.ryder.com/docs/authentication).
+oauth_evidence: true
 overview: 'Ryder System publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Ryder System API on a user''s behalf.
 
 

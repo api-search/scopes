@@ -12,12 +12,6 @@ api_specs:
   slug: slack-access-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-access-api-openapi.yml
-- filename: slack-add-api-openapi.yml
-  format: yaml
-  label: Slack Add API
-  slug: slack-add-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-add-api-openapi.yml
 - filename: slack-administrative-api-openapi.yml
   format: yaml
   label: Slack Administrative API
@@ -126,12 +120,6 @@ api_specs:
   slug: slack-create-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-create-api-openapi.yml
-- filename: slack-deletes-api-openapi.yml
-  format: yaml
-  label: Slack Deletes API
-  slug: slack-deletes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-deletes-api-openapi.yml
 - filename: slack-disables-api-openapi.yml
   format: yaml
   label: Slack Disables API
@@ -174,12 +162,6 @@ api_specs:
   slug: slack-files-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-files-api-openapi.yml
-- filename: slack-get-api-openapi.yml
-  format: yaml
-  label: Slack Get API
-  slug: slack-get-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-get-api-openapi.yml
 - filename: slack-groups-api-openapi.yml
   format: yaml
   label: Slack Groups API
@@ -198,12 +180,6 @@ api_specs:
   slug: slack-pins-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-pins-api-openapi.yml
-- filename: slack-post-api-openapi.yml
-  format: yaml
-  label: Slack Post API
-  slug: slack-post-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-post-api-openapi.yml
 - filename: slack-reactions-api-openapi.yml
   format: yaml
   label: Slack Reactions API
@@ -246,6 +222,30 @@ api_specs:
   slug: slack-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-workflows-api-openapi.yml
+- filename: slack-add-api-openapi.yml
+  format: yaml
+  label: Slack Add API
+  slug: slack-add-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-add-api-openapi.yml
+- filename: slack-deletes-api-openapi.yml
+  format: yaml
+  label: Slack Deletes API
+  slug: slack-deletes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-deletes-api-openapi.yml
+- filename: slack-get-api-openapi.yml
+  format: yaml
+  label: Slack Get API
+  slug: slack-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-get-api-openapi.yml
+- filename: slack-post-api-openapi.yml
+  format: yaml
+  label: Slack Post API
+  slug: slack-post-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-post-api-openapi.yml
 - filename: slack-user-groups-api-openapi.yml
   format: yaml
   label: Slack User Groups API
@@ -265,7 +265,8 @@ method: derived
 name: Slack Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Slack publishes 13 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Slack API on a user''s behalf.
+oauth_evidence: true
+overview: 'Slack publishes 12 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Slack API on a user''s behalf.
 
 
   Tokens are issued from https://slack.com/api/oauth.v2.access.
@@ -280,44 +281,38 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://slack.com/api/oauth.v2.access
   name: slackAuth
-  source: openapi/slack-assistant-openapi.yml
-- flows:
-  - authorizationUrl: https://slack.com/oauth/v2/authorize
-    flow: authorizationCode
-    tokenUrl: https://slack.com/api/oauth.v2.access
-  name: slackAuth
-  source: openapi/slack-bookmarks-openapi.yml
-- flows:
-  - authorizationUrl: https://slack.com/oauth/v2/authorize
-    flow: authorizationCode
-    tokenUrl: https://slack.com/api/oauth.v2.access
-  name: slackAuth
-  source: openapi/slack-canvases-openapi.yml
-- flows:
-  - authorizationUrl: https://slack.com/oauth/v2/authorize
-    flow: authorizationCode
-    tokenUrl: https://slack.com/api/oauth.v2.access
-  name: slackAuth
-  source: openapi/slack-emoji-openapi.yml
-- flows:
-  - authorizationUrl: https://slack.com/oauth/v2/authorize
-    flow: authorizationCode
-    tokenUrl: https://slack.com/api/oauth.v2.access
-  name: slackAuth
-  source: openapi/slack-functions-openapi.yml
-- flows:
-  - authorizationUrl: https://slack.com/oauth/v2/authorize
-    flow: authorizationCode
-    tokenUrl: https://slack.com/api/oauth.v2.access
-  name: slackAuth
-  source: openapi/slack-lists-openapi.yml
+  source: openapi/slack-ai-api-openapi.yml
 - flows:
   - authorizationUrl: https://slack.com/openid/connect/authorize
     flow: authorizationCode
     tokenUrl: https://slack.com/api/openid.connect.token
   name: slackAuth
-  source: openapi/slack-openid-connect-openapi.yml
-scope_count: 13
+  source: openapi/slack-authentication-api-openapi.yml
+- flows:
+  - authorizationUrl: https://slack.com/oauth/v2/authorize
+    flow: authorizationCode
+    tokenUrl: https://slack.com/api/oauth.v2.access
+  name: slackAuth
+  source: openapi/slack-automation-api-openapi.yml
+- flows:
+  - authorizationUrl: https://slack.com/oauth/v2/authorize
+    flow: authorizationCode
+    tokenUrl: https://slack.com/api/oauth.v2.access
+  name: slackAuth
+  source: openapi/slack-bookmarks-api-openapi.yml
+- flows:
+  - authorizationUrl: https://slack.com/oauth/v2/authorize
+    flow: authorizationCode
+    tokenUrl: https://slack.com/api/oauth.v2.access
+  name: slackAuth
+  source: openapi/slack-canvases-api-openapi.yml
+- flows:
+  - authorizationUrl: https://slack.com/oauth/v2/authorize
+    flow: authorizationCode
+    tokenUrl: https://slack.com/api/oauth.v2.access
+  name: slackAuth
+  source: openapi/slack-lists-api-openapi.yml
+scope_count: 12
 scope_names:
 - assistant:write
 - bookmarks:read
@@ -325,7 +320,6 @@ scope_names:
 - canvases:read
 - canvases:write
 - email
-- emoji:read
 - functions:read
 - functions:write
 - lists:read
@@ -357,10 +351,6 @@ scopes:
   flows:
   - authorizationCode
   scope: email
-- description: Access emoji data
-  flows:
-  - authorizationCode
-  scope: emoji:read
 - description: Read function data
   flows:
   - authorizationCode
@@ -389,12 +379,12 @@ slug: slack-scopes
 source_filename: slack-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/slack-assistant-openapi.yml, openapi/slack-bookmarks-openapi.yml, openapi/slack-canvases-openapi.yml,\n  openapi/slack-emoji-openapi.yml, openapi/slack-functions-openapi.yml, openapi/slack-lists-openapi.yml,\n  openapi/slack-openid-connect-openapi.yml\nschemes:\n- name: slackAuth\n  source: openapi/slack-assistant-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-bookmarks-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-canvases-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n\
-  \  source: openapi/slack-emoji-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-functions-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-lists-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-openid-connect-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/openid/connect/authorize\n    tokenUrl: https://slack.com/api/openid.connect.token\nscopes:\n- scope: assistant:write\n  description: Write access to assistant threads\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-assistant-openapi.yml\n\
-  - scope: bookmarks:read\n  description: Read bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-bookmarks-openapi.yml\n- scope: bookmarks:write\n  description: Write bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-bookmarks-openapi.yml\n- scope: canvases:read\n  description: Read canvases\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-canvases-openapi.yml\n- scope: canvases:write\n  description: Write canvases\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-canvases-openapi.yml\n- scope: email\n  description: Access user email address\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-openid-connect-openapi.yml\n- scope: emoji:read\n  description: Access emoji data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-emoji-openapi.yml\n- scope: functions:read\n  description: Read function data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-functions-openapi.yml\n-\
-  \ scope: functions:write\n  description: Write function data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-functions-openapi.yml\n- scope: lists:read\n  description: Read lists data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-lists-openapi.yml\n- scope: lists:write\n  description: Write lists data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-lists-openapi.yml\n- scope: openid\n  description: Authenticate using Sign in with Slack\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-openid-connect-openapi.yml\n- scope: profile\n  description: Access user profile information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-openid-connect-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/slack-ai-api-openapi.yml, openapi/slack-authentication-api-openapi.yml, openapi/slack-automation-api-openapi.yml,\n  openapi/slack-bookmarks-api-openapi.yml, openapi/slack-canvases-api-openapi.yml, openapi/slack-lists-api-openapi.yml\nschemes:\n- name: slackAuth\n  source: openapi/slack-ai-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-authentication-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/openid/connect/authorize\n    tokenUrl: https://slack.com/api/openid.connect.token\n- name: slackAuth\n  source: openapi/slack-automation-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n\
+  \  source: openapi/slack-bookmarks-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-canvases-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\n- name: slackAuth\n  source: openapi/slack-lists-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://slack.com/oauth/v2/authorize\n    tokenUrl: https://slack.com/api/oauth.v2.access\nscopes:\n- scope: assistant:write\n  description: Write access to assistant threads\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-ai-api-openapi.yml\n- scope: bookmarks:read\n  description: Read bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-bookmarks-api-openapi.yml\n- scope: bookmarks:write\n  description: Write\
+  \ bookmarks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-bookmarks-api-openapi.yml\n- scope: canvases:read\n  description: Read canvases\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-canvases-api-openapi.yml\n- scope: canvases:write\n  description: Write canvases\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-canvases-api-openapi.yml\n- scope: email\n  description: Access user email address\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-authentication-api-openapi.yml\n- scope: functions:read\n  description: Read function data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-automation-api-openapi.yml\n- scope: functions:write\n  description: Write function data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-automation-api-openapi.yml\n- scope: lists:read\n  description: Read lists data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-lists-api-openapi.yml\n- scope: lists:write\n\
+  \  description: Write lists data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-lists-api-openapi.yml\n- scope: openid\n  description: Authenticate using Sign in with Slack\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-authentication-api-openapi.yml\n- scope: profile\n  description: Access user profile information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/slack-authentication-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/slack/scopes/slack-scopes.yml
-summary_line: 13 scopes · authorizationCode
+summary_line: 12 scopes · authorizationCode
 tags:
 - Bots
 - Chat

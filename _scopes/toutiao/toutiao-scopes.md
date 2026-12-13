@@ -10,6 +10,7 @@ method: searched
 name: Toutiao Scopes
 name_suffix: OAuth Scopes
 note: Toutiao does not publish a public scopes reference page. ByteDance documents the naming convention and where the list lives, but the enumerated list itself is rendered only inside the authenticated open-platform console (管理中心 → 应用详情 → 接口权限). What follows is exactly what the provider states publicly — the convention plus the individual permissions named in the docs. It is deliberately NOT a guessed enumeration.
+oauth_evidence: true
 overview: 'Toutiao publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Toutiao API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: searched
 name: The Folklore Scopes
 name_suffix: OAuth Scopes
 note: OAuth/OIDC scopes advertised by the Shopify Customer Account authorization server that fronts The Folklore's storefront. Captured verbatim from the live discovery document's scopes_supported.
+oauth_evidence: true
 overview: 'The Folklore publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the The Folklore API on a user''s behalf.
 
 

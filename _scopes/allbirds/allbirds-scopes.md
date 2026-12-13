@@ -11,6 +11,7 @@ method: searched
 name: Allbirds Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Allbirds publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Allbirds API on a user''s behalf.
 
 

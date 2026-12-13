@@ -600,6 +600,12 @@ api_specs:
   slug: microsoft-azure-migrate-webserverscontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-migrate/openapi/microsoft-azure-migrate-webserverscontroller-api-openapi.yml
+- filename: microsoft-azure-migrate-projects-api-openapi.yml
+  format: yaml
+  label: Azure Migrate Projects API
+  slug: microsoft-azure-migrate-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-migrate/openapi/microsoft-azure-migrate-projects-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -612,6 +618,7 @@ method: derived
 name: Azure Migrate Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Migrate publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Migrate API on a user''s behalf.
 
 

@@ -9,6 +9,7 @@ method: searched
 name: Cortex Gateway Scopes
 name_suffix: OAuth Scopes
 note: Scopes are deployment-defined. Each backend may only declare scopes under its own prefix (default mcp:<id>:); tools/list is filtered by the token's scopes. The two demo scopes below come from the demo authorization server.
+oauth_evidence: true
 overview: 'Cortex Gateway publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cortex Gateway API on a user''s behalf.
 
 

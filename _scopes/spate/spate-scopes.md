@@ -9,6 +9,7 @@ method: probed
 name: Spate Scopes
 name_suffix: OAuth Scopes
 note: Spate's authorization server advertises exactly one scope. There is no published scope/permissions reference page on spate.nyc or the help center, and no OpenAPI oauth2 securityScheme to derive a richer set from — so this is the complete, real scope surface as the provider advertises it, not a partial harvest.
+oauth_evidence: true
 overview: 'Spate publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Spate API on a user''s behalf.
 
 

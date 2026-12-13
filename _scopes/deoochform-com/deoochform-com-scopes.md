@@ -9,7 +9,8 @@ method: none
 name: Deoochform Scopes
 name_suffix: OAuth Scopes
 note: The OAuth 2.0 docs describe no scope parameter or scope list. Every token is scoped to the account that owns it ("Every endpoint below is scoped to the account that owns the token"). The four Slack permissions on /help/slack (commands, chat:write, im:history, im:write) are Slack's scopes for the Deoochform Slack app, not Deoochform API scopes.
-overview: 'Deoochform uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Deoochform, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -39,7 +40,7 @@ source_yaml: 'name: Deoochform OAuth scopes
 
   '
 source_yaml_url: https://artifacts.apis.io/deoochform-com/scopes/deoochform-com-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Forms

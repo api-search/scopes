@@ -130,6 +130,7 @@ method: searched
 name: Moneyhub Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes read live from the Moneyhub OIDC discovery document (995 scopes_supported total). 887 of these are per-institution "id:<bank_id>" connection scopes (excluded here); 108 functional/permission scopes are catalogued below. Individual deployments enable a subset. Scope reference: https://docs.moneyhubenterprise.com/docs/scopes'
+oauth_evidence: true
 overview: 'Moneyhub publishes 108 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Moneyhub API on a user''s behalf.
 
 

@@ -22,6 +22,7 @@ method: searched
 name: King Saud University Scopes
 name_suffix: OAuth Scopes
 note: 'These are the university''s declared scopes, not a reconstruction. Three are standard OpenID Connect scopes and three are deployment-specific to KSU''s e-portal. Scope grants are not self-service: the discovery document advertises a registration_endpoint at https://iam.ksu.edu.sa/as/clients.oauth2, but that URL returned HTTP 404 to an anonymous request on 2026-09-01, so a third-party developer cannot obtain a client — and therefore cannot obtain any of these scopes — without going through the university directly.'
+oauth_evidence: true
 overview: 'King Saud University publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the King Saud University API on a user''s behalf.
 
 

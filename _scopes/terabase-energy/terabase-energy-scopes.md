@@ -155,6 +155,7 @@ method: searched
 name: Terabase Energy Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only a `bearerAuth` HTTP bearer scheme, so a purely spec-derived pass finds no OAuth surface. The scopes below are taken from the provider's own written authentication section and the published Agent Skill, which both name the Cognito token endpoint and the two scopes explicitly.
+oauth_evidence: true
 overview: 'Terabase Energy publishes 2 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Terabase Energy API on a user''s behalf.
 
 
@@ -202,7 +203,7 @@ tags:
 - Photovoltaics
 - Construction Technology
 - Geospatial
-- terrain-analysis
+- Terrain Analysis
 - Climate Tech
 - MCP
 - Energy Storage

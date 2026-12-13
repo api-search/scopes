@@ -12,6 +12,7 @@ method: probed
 name: Atolls Scopes
 name_suffix: OAuth Scopes
 note: Scopes are taken verbatim from the `scopes_supported` array of the published OIDC discovery documents on the Pepper community hosts. There is no OpenAPI with oauth2 securitySchemes to derive from, and Atolls publishes no scopes/permissions reference page, so descriptions below are the standard OpenID Connect Core 1.0 definitions — marked as such — not text Atolls wrote.
+oauth_evidence: true
 overview: 'Atolls publishes 3 OAuth 2.0 scopes via the authorization_code, client_credentials, and refresh_token flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Atolls API on a user''s behalf.
 
 

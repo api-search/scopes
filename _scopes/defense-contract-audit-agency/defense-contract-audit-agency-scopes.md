@@ -11,6 +11,7 @@ method: probed
 name: Defense Contract Audit Agency Scopes
 name_suffix: OAuth Scopes
 note: DCAA publishes no scope or permission reference. The only OAuth scopes observable anywhere on a DCAA host are the two standard OpenID Connect scopes the Contractor Submission Portal requests from DoD PIEE. The public Branch Locator API has no OAuth surface at all. This is a two-scope sign-in, not a developer authorization model.
+oauth_evidence: true
 overview: 'Defense Contract Audit Agency publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Defense Contract Audit Agency API on a user''s behalf.
 
 

@@ -41,6 +41,7 @@ method: derived
 name: Allianz Future Cloud Platform Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Allianz Future Cloud Platform publishes 6 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Allianz Future Cloud Platform API on a user''s behalf.
 
 

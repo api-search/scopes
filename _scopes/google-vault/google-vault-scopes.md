@@ -24,6 +24,7 @@ method: searched
 name: Google Vault Scopes
 name_suffix: OAuth Scopes
 note: Google publishes exactly two OAuth 2.0 scopes for the Vault API and no more. The docs page names them and their descriptions but does not say which method needs which — so the per-method binding below was read from the provider's own Discovery document (id vault:v1, revision 20260905), where every one of the 33 methods carries its own scopes[] array. Descriptions are the provider's verbatim strings from that document.
+oauth_evidence: true
 overview: 'Google Vault publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Vault API on a user''s behalf.
 
 

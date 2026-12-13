@@ -14,6 +14,7 @@ method: probed
 name: Warmly Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Warmly publishes 4 OAuth 2.0 scopes via the authorizationCode, deviceCode, refreshToken, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Warmly API on a user''s behalf.
 
 

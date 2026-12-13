@@ -256,6 +256,7 @@ method: probed
 name: Cubi Estate Scopes
 name_suffix: OAuth Scopes
 note: Scopes are listed in scopes_supported of both the protected-resource metadata and the authorization-server metadata (HTTP 200, 2026-11-04). The provider publishes no scope descriptions and no scopes reference page; the OpenAPI declares no oauth2 securityScheme.
+oauth_evidence: true
 overview: 'Cubi Estate publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cubi Estate API on a user''s behalf.
 
 

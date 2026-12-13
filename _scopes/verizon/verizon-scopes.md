@@ -41,6 +41,7 @@ method: derived
 name: Verizon Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Verizon publishes 3 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Verizon API on a user''s behalf.
 
 

@@ -374,7 +374,8 @@ method: probed
 name: Impact Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Impact uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Impact, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -393,7 +394,7 @@ source_yaml: "name: Impact OAuth Scopes and Token Scoping\ndescription: The OAut
   \ is minted,\n    so the full scope set can only be enumerated from an authenticated account. No OpenAPI\n    document declares an oauth2 securityScheme with a scopes map.\n  categories_observed_from_published_endpoint_groups:\n    - Accounts\n    - Actions\n    - Action Inquiries\n    - Ads\n    - Call Data\n    - Catalogs\n    - Clicks\n    - Contacts\n    - Contracts\n    - Conversions\n    - Deals\n    - Exception Lists\n    - Invoices\n    - Jobs\n    - Notes\n    - Partners\n    - Partner Groups\n    - Programs\n    - Promo Codes\n    - Promo Code Exception Lists\n    - Reports\n    - Routing Rules\n    - Submissions\n    - Tasks\n    - Tracking Links\n    - Tracking Value Requests\n  categories_note: Derived from the tag/endpoint groups in the 69 published OpenAPI documents,\n    not from a published scope registry. Treat as the shape of the scope surface, not as\n    literal scope strings.\nfindings:\n  - Only the MCP surface has a published, machine-readable scope vocabulary,\
   \ and it is exactly\n    two scopes - mcp:read and mcp:write - covering every one of the fifteen documented tools.\n  - The REST surface has genuinely fine-grained scoping but publishes no scope registry, so an\n    integrator cannot request or document least-privilege access without logging in.\nprovider_action: Publish the scoped-token category and endpoint vocabulary as data, and declare\n  it as an oauth2 or apiKey securityScheme with a scopes map in the OpenAPI documents.\n"
 source_yaml_url: https://artifacts.apis.io/impact/scopes/impact-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Affiliates
 - Partnerships

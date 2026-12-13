@@ -16,6 +16,7 @@ method: searched
 name: Fasten Health Scopes
 name_suffix: OAuth Scopes
 note: 'The Fasten Connect REST API itself is NOT OAuth-protected — it uses HTTP Basic auth with public/private key pairs, and derive-oauth-scopes.py correctly found zero oauth2 security schemes in the published OpenAPI. Two genuine OAuth scope surfaces exist alongside it, and both are documented rather than specified: the OAuth 2.0 Pushed Authorization Request flow on Fasten''s identity service, and the SMART on FHIR scopes that the patient''s own EHR grants and that Fasten reports back on connection events. Neither appears in any machine-readable artifact.'
+oauth_evidence: true
 overview: 'Fasten Health publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fasten Health API on a user''s behalf.
 
 

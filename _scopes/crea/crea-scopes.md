@@ -49,6 +49,7 @@ method: searched
 name: CREA (REALTOR.ca) Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'CREA (REALTOR.ca) publishes 5 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the CREA (REALTOR.ca) API on a user''s behalf.
 
 

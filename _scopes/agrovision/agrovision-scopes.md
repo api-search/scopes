@@ -9,6 +9,7 @@ method: probed
 name: Agrovision Scopes
 name_suffix: OAuth Scopes
 note: The anonymous UCP MCP endpoint at /api/ucp/mcp requires none of these scopes for catalog, cart or checkout construction; they gate shopper-identity-bound operations only.
+oauth_evidence: true
 overview: 'Agrovision publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agrovision API on a user''s behalf.
 
 

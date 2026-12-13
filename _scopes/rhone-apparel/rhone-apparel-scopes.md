@@ -9,6 +9,7 @@ method: probed
 name: Rhone Apparel Scopes
 name_suffix: OAuth Scopes
 note: Scopes read verbatim from scopes_supported in the OIDC discovery document served on Rhone's customer-account host. Descriptions are the platform meaning of each scope; Rhone publishes no scope reference of its own.
+oauth_evidence: true
 overview: 'Rhone Apparel publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Rhone Apparel API on a user''s behalf.
 
 

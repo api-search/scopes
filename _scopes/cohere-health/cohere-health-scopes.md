@@ -11,6 +11,7 @@ method: searched
 name: Cohere Health Scopes
 name_suffix: OAuth Scopes
 note: These are the standard OIDC scopes advertised by the Cohere platform login host (login.coherehealth.com, an Okta-backed identity tenant) that governs access to the Cohere Unify platform / provider portal. They are NOT the per-health-plan SMART-on-FHIR API scopes for the CRD/DTR/PAS FHIR APIs, which are provisioned per tenant and not published anonymously (SMART on FHIR patient/*, user/*, system/* scopes per the Da Vinci implementation guides).
+oauth_evidence: true
 overview: 'Cohere Health publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cohere Health API on a user''s behalf.
 
 

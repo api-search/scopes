@@ -19,6 +19,7 @@ method: searched
 name: Google Indexing Scopes
 name_suffix: OAuth Scopes
 note: 'Upgraded from derived to searched on 2026-08-13. The scope string and its description were read from Google''s live Discovery Document (revision 20260805), which is the authoritative publisher of this API''s auth.oauth2.scopes block — Google''s own description is "Submit data to Google for indexing", which the derived baseline had paraphrased. There is exactly ONE scope, it is coarse, and it covers both operations: there is no read-only scope for getMetadata.'
+oauth_evidence: true
 overview: 'Google Indexing publishes 1 OAuth 2.0 scope via the jwt-bearer and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Indexing API on a user''s behalf.
 
 

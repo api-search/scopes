@@ -40,7 +40,8 @@ method: derived
 name: University of Leeds Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Leeds uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Leeds, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -56,7 +57,7 @@ source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "scopes_version: '0.1'\nprovider: university-of-leeds\ngenerated: '2026-08-30'\nmethod: derived\nevidence_method: probed\nprobed: '2026-08-30'\nx-operator: institution\nsource: >-\n  Determined by probing every institution-operated surface unauthenticated on 2026-08-30 and finding\n  no authorization layer to scope.\nscopes: []\ndetail: >-\n  NONE, and this is a finding rather than a gap. All four institution-operated surfaces are anonymous\n  read-only (see authentication/). With no credential there is no authorization boundary and\n  therefore no scope vocabulary to publish. Scopes would only become meaningful if Leeds put a key\n  or an OAuth flow in front of these endpoints. The one surface that DOES carry scopes — Ex Libris\n  Alma/Primo — is vendor-operated under a tenancy, and its scope model belongs in the Ex Libris\n  profile, not this one.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-leeds/scopes/university-of-leeds-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

@@ -504,6 +504,7 @@ method: searched
 name: Talkdesk Scopes
 name_suffix: OAuth Scopes
 note: Scopes constrain the endpoints and read/write access; the docs page tabulates scopes per API and each API reference page names its required scope. Scope list derived from the OpenAPI securitySchemes.
+oauth_evidence: true
 overview: 'Talkdesk publishes 268 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Talkdesk API on a user''s behalf.
 
 
@@ -1942,7 +1943,7 @@ tags:
 - Telephony
 - Customer Experience
 - Digital Connect
-- AppConnect
+- App Connect
 - Customer Service
 token_bound: false
 token_urls:

@@ -30,6 +30,7 @@ method: searched
 name: Lacuna Scopes
 name_suffix: OAuth Scopes
 note: The published OpenAPI declares only `bearerAuth` (http bearer), so no scopes are derivable from the spec. The OAuth scope surface is published instead in the RFC 8414 authorization-server metadata, the RFC 9728 protected-resource metadata, the A2A agent card, and the MCP server card — all four agree.
+oauth_evidence: true
 overview: 'Lacuna publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Lacuna API on a user''s behalf.
 
 

@@ -152,6 +152,7 @@ method: searched
 name: Airtm Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Airtm publishes 8 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Airtm API on a user''s behalf.
 
 

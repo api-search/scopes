@@ -738,6 +738,18 @@ api_specs:
   slug: linode-rulesets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linode/openapi/linode-rulesets-api-openapi.yml
+- filename: linode-credentials-api-openapi.yml
+  format: yaml
+  label: Linode Credentials API
+  slug: linode-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linode/openapi/linode-credentials-api-openapi.yml
+- filename: linode-ssl-certificates-api-openapi.yml
+  format: yaml
+  label: Linode SSL certificates API
+  slug: linode-ssl-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linode/openapi/linode-ssl-certificates-api-openapi.yml
 authorization_urls:
 - https://login.linode.com/oauth/authorize
 description: ''
@@ -750,6 +762,7 @@ method: searched
 name: Linode Scopes
 name_suffix: OAuth Scopes
 note: 'Union of the scopes Akamai documents in the OAuth reference table and the scopes the first-party OpenAPI declares on its oauth securityScheme. They do not agree in either direction, which is the finding: the documented table carries databases:read_only and databases:read_write, which the contract does not declare, and the contract declares vpc:read_only, which the table does not list. An application requesting scopes from either source alone gets an incomplete or invalid set.'
+oauth_evidence: true
 overview: 'Linode publishes 30 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Linode API on a user''s behalf.
 
 

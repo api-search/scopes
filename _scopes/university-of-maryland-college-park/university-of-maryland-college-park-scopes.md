@@ -40,7 +40,8 @@ method: probed
 name: University of Maryland College Park Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'University of Maryland College Park uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for University of Maryland College Park, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -58,7 +59,7 @@ source_yaml: "generated: '2026-08-30'\nmethod: probed\nsource: live requests plu
   \ and no credential accepted or required on any of the 13\n    GET operations.\n- surface: OAI-PMH endpoints (fcrepo, av, archives)\n  scopes_declared: 0\n  reason: protocol_has_no_scopes\n  detail: >-\n    OAI-PMH 2.0 partitions harvesting by setSpec, not by authorisation scope. ListSets is open\n    on all three endpoints.\n- surface: UMD Enterprise GIS — ArcGIS REST Services\n  scopes_declared: 0\n  reason: token_not_scoped\n  detail: >-\n    ArcGIS Server tokens carry the privileges of the Portal account that requested them; there is no\n    scope parameter on generateToken and no per-service scope vocabulary to enumerate. The service\n    catalog root is readable with no token at all, and every folder beneath it returns error 499.\n- surface: UMD Shibboleth Identity Provider\n  scopes_declared: 0\n  reason: not_an_oauth_server\n  detail: >-\n    SAML 2.0 releases attributes under entity categories, not OAuth scopes. UMD asserts the\n    InCommon and REFEDS Research and Scholarship\
   \ categories, which govern attribute release to\n    federated service providers rather than API authorisation.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-maryland-college-park/scopes/university-of-maryland-college-park-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

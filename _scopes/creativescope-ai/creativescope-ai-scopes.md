@@ -9,6 +9,7 @@ method: probed
 name: CreativeScope Scopes
 name_suffix: OAuth Scopes
 note: The authorization-server and protected-resource metadata both publish scopes_supported ["mcp:use"]; the docs describe consent only as "creative intelligence under your account". Tool-level access (Free vs Pro/Team) is governed by plan, not scope.
+oauth_evidence: true
 overview: 'CreativeScope publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CreativeScope API on a user''s behalf.
 
 

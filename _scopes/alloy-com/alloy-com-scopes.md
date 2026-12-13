@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: alloy-com-bank-accounts-api-openapi.yml
-  format: yaml
-  label: Alloy Bank Accounts API
-  slug: alloy-com-bank-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-bank-accounts-api-openapi.yml
 - filename: alloy-com-batches-api-openapi.yml
   format: yaml
   label: Alloy Batches API
@@ -24,48 +18,12 @@ api_specs:
   slug: alloy-com-custom-lists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-custom-lists-api-openapi.yml
-- filename: alloy-com-documents-api-openapi.yml
-  format: yaml
-  label: Alloy Documents API
-  slug: alloy-com-documents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-documents-api-openapi.yml
-- filename: alloy-com-entities-api-openapi.yml
-  format: yaml
-  label: Alloy Entities API
-  slug: alloy-com-entities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-entities-api-openapi.yml
-- filename: alloy-com-evaluations-api-openapi.yml
-  format: yaml
-  label: Alloy Evaluations API
-  slug: alloy-com-evaluations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-evaluations-api-openapi.yml
-- filename: alloy-com-events-api-openapi.yml
-  format: yaml
-  label: Alloy Events API
-  slug: alloy-com-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-events-api-openapi.yml
 - filename: alloy-com-groups-api-openapi.yml
   format: yaml
   label: Alloy Groups API
   slug: alloy-com-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-groups-api-openapi.yml
-- filename: alloy-com-investigations-api-openapi.yml
-  format: yaml
-  label: Alloy Investigations API
-  slug: alloy-com-investigations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-investigations-api-openapi.yml
-- filename: alloy-com-journeys-api-openapi.yml
-  format: yaml
-  label: Alloy Journeys API
-  slug: alloy-com-journeys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-journeys-api-openapi.yml
 - filename: alloy-com-lists-api-openapi.yml
   format: yaml
   label: Alloy Lists API
@@ -108,9 +66,51 @@ api_specs:
   slug: alloy-com-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-transactions-api-openapi.yml
+- filename: alloy-com-bank-accounts-api-openapi.yml
+  format: yaml
+  label: Alloy Bank Accounts API
+  slug: alloy-com-bank-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-bank-accounts-api-openapi.yml
+- filename: alloy-com-documents-api-openapi.yml
+  format: yaml
+  label: Alloy Documents API
+  slug: alloy-com-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-documents-api-openapi.yml
+- filename: alloy-com-entities-api-openapi.yml
+  format: yaml
+  label: Alloy Entities API
+  slug: alloy-com-entities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-entities-api-openapi.yml
+- filename: alloy-com-evaluations-api-openapi.yml
+  format: yaml
+  label: Alloy Evaluations API
+  slug: alloy-com-evaluations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-evaluations-api-openapi.yml
+- filename: alloy-com-events-api-openapi.yml
+  format: yaml
+  label: Alloy Events API
+  slug: alloy-com-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-events-api-openapi.yml
+- filename: alloy-com-investigations-api-openapi.yml
+  format: yaml
+  label: Alloy Investigations API
+  slug: alloy-com-investigations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-investigations-api-openapi.yml
+- filename: alloy-com-journeys-api-openapi.yml
+  format: yaml
+  label: Alloy Journeys API
+  slug: alloy-com-journeys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-journeys-api-openapi.yml
 - filename: alloy-com-oauth-api-openapi.yml
   format: yaml
-  label: Alloy O Auth API
+  label: Alloy OAuth API
   slug: alloy-com-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-oauth-api-openapi.yml
@@ -125,6 +125,7 @@ method: none
 name: Alloy Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Alloy uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

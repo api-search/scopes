@@ -485,6 +485,7 @@ method: searched
 name: Connecteam Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Connecteam publishes 62 OAuth 2.0 scopes via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Connecteam API on a user''s behalf.
 
 

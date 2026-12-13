@@ -10,6 +10,7 @@ method: searched
 name: InFact Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'InFact publishes 2 OAuth 2.0 scopes via the oauth2 client_credentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the InFact API on a user''s behalf.
 
 

@@ -462,6 +462,30 @@ api_specs:
   slug: microsoft-intune-users-devicemanagementtroubleshootingevent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-users-devicemanagementtroubleshootingevent-api-openapi.yml
+- filename: microsoft-intune-device-compliance-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Device Compliance Policies API
+  slug: microsoft-intune-device-compliance-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-compliance-policies-api-openapi.yml
+- filename: microsoft-intune-device-configurations-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Device Configurations API
+  slug: microsoft-intune-device-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-configurations-api-openapi.yml
+- filename: microsoft-intune-managed-devices-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Managed Devices API
+  slug: microsoft-intune-managed-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-managed-devices-api-openapi.yml
+- filename: microsoft-intune-remote-actions-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Remote Actions API
+  slug: microsoft-intune-remote-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-remote-actions-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
 description: ''
@@ -474,6 +498,7 @@ method: derived
 name: Microsoft Intune Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Intune publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Intune API on a user''s behalf.
 
 

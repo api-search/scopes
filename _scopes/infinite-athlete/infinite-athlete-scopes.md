@@ -11,6 +11,7 @@ method: searched
 name: Infinite Athlete Scopes
 name_suffix: OAuth Scopes
 note: FusionFeed authenticates OAuth2/OIDC bearer tokens issued by an external Okta tenant (https://tempus-ex.okta.com). The scopes below are the OIDC scopes the FusionFeed docs request during the Okta Authorization Code + PKCE flow, plus the additional scopes advertised by the Okta org authorization server discovery document. FusionFeed does not document its own API-resource scope namespace publicly; authorization to specific data is governed by the invited client's access policy embedded in the JWT.
+oauth_evidence: true
 overview: 'Infinite Athlete publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Infinite Athlete API on a user''s behalf.
 
 

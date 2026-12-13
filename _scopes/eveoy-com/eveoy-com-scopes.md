@@ -24,6 +24,7 @@ method: derived
 name: Eveoy Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Eveoy publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Eveoy API on a user''s behalf.
 
 
@@ -66,9 +67,9 @@ source_yaml: "generated: '2026-11-07'\nmethod: derived\nsource: openapi/eveoy-co
 source_yaml_url: https://artifacts.apis.io/eveoy-com/scopes/eveoy-com-scopes.yml
 summary_line: 3 scopes · authorizationCode
 tags:
-- CustomerPhotos
-- InStoreSampling
-- BuyAndTry
+- Customer Photos
+- In Store Sampling
+- Buy and Try
 - Marketing
 - Retail
 token_bound: false

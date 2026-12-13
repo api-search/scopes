@@ -66,6 +66,18 @@ api_specs:
   slug: azure-health-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-health/openapi/azure-health-private-endpoint-connections-api-openapi.yml
+- filename: azure-health-deid-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Health Data Services Deid API
+  slug: azure-health-deid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-health/openapi/azure-health-deid-api-openapi.yml
+- filename: azure-health-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Health Data Services Jobs API
+  slug: azure-health-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-health/openapi/azure-health-jobs-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
@@ -80,6 +92,7 @@ method: derived
 name: Microsoft Azure Health Data Services Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure Health Data Services publishes 2 OAuth 2.0 scopes via the implicit and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Health Data Services API on a user''s behalf.
 
 

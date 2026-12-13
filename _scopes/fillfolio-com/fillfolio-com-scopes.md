@@ -16,6 +16,7 @@ method: searched
 name: Fillfolio Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Fillfolio publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fillfolio API on a user''s behalf.
 
 
@@ -45,7 +46,7 @@ tags:
 - Bank Aggregation
 - Crypto Wallet Tracking
 - MCP
-- Google Sheets Add-on
+- Google Sheets Add‑on
 token_bound: false
 token_urls: []
 ---

@@ -48,6 +48,7 @@ method: searched
 name: Halifax Scopes
 name_suffix: OAuth Scopes
 note: OBIE Read/Write standard scopes for the FAPI-secured AIS/PIS/CBPII APIs. Not derivable from the captured Open Data swagger (which is public and declares no oauth2 securityScheme); sourced from the OBIE Read/Write standard and the Lloyds Banking Group Developer Portal. The Open Data APIs require no scopes.
+oauth_evidence: true
 overview: 'Halifax publishes 4 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Halifax API on a user''s behalf.
 
 

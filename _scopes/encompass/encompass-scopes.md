@@ -71,6 +71,7 @@ method: searched
 name: Encompass Scopes
 name_suffix: OAuth Scopes
 note: Encompass Developer Connect uses a single OAuth 2.0 scope, lp (Lending Platform), across all grant types; fine-grained permissions are governed by token claims, the Encompass instance, and user personas/roles rather than granular scopes (https://developer.icemortgagetechnology.com/developer-connect/docs/authentication-and-authorization-in-the-encompass-lending-platform).
+oauth_evidence: true
 overview: 'Encompass publishes 1 OAuth 2.0 scope via the clientCredentials flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Encompass API on a user''s behalf.
 
 

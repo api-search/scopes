@@ -258,6 +258,60 @@ api_specs:
   slug: oracle-health-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-system-api-openapi.yml
+- filename: oracle-health-allergies-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Allergies API
+  slug: oracle-health-allergies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-allergies-api-openapi.yml
+- filename: oracle-health-chief-complaints-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Chief Complaints API
+  slug: oracle-health-chief-complaints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-chief-complaints-api-openapi.yml
+- filename: oracle-health-code-system-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Code System API
+  slug: oracle-health-code-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-code-system-api-openapi.yml
+- filename: oracle-health-conditions-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Conditions API
+  slug: oracle-health-conditions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-conditions-api-openapi.yml
+- filename: oracle-health-locations-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Locations API
+  slug: oracle-health-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-locations-api-openapi.yml
+- filename: oracle-health-messages-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Messages API
+  slug: oracle-health-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-messages-api-openapi.yml
+- filename: oracle-health-nomenclatures-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Nomenclatures API
+  slug: oracle-health-nomenclatures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-nomenclatures-api-openapi.yml
+- filename: oracle-health-personnel-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Personnel API
+  slug: oracle-health-personnel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-personnel-api-openapi.yml
+- filename: oracle-health-recipients-api-openapi.yml
+  format: yaml
+  label: Oracle Health (Cerner) Recipients API
+  slug: oracle-health-recipients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-health/openapi/oracle-health-recipients-api-openapi.yml
 - filename: oracle-health-allergy-intolerance-api-openapi.yml
   format: yaml
   label: Oracle Health (Cerner) Allergy Intolerance API
@@ -313,6 +367,7 @@ method: probed
 name: Cerner Scopes
 name_suffix: OAuth Scopes
 note: 'The full scope set is read live from the SMART on FHIR discovery document Oracle Health serves at the tenant service root. It is tenant-scoped: this capture is the public sandbox tenant (ec2458f2-1e24-41c8-b71b-0e701af7583d), and a production tenant advertises its own — always re-read /.well-known/smart-configuration for the tenant you are integrating with. Scope prefixes follow SMART App Launch: patient/ and user/ scopes are only obtainable through the authorization-code flow, system/ scopes only through client-credentials (backend services). The tenant advertises both SMART v1 (.read/.write) and SMART v2 (.crus granular) permission forms.'
+oauth_evidence: true
 overview: 'Oracle Health (Cerner) publishes 303 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Oracle Health (Cerner) API on a user''s behalf.
 
 
@@ -1893,8 +1948,8 @@ source_yaml_url: https://artifacts.apis.io/oracle-health/scopes/cerner-scopes.ym
 summary_line: 303 scopes · authorizationCode/clientCredentials
 tags:
 - Bulk FHIR
-- CapabilityStatement
-- CareAware
+- Capability Statement
+- Care Aware
 - Cerner Millennium
 - Clinical Data
 - Code Console
@@ -1907,7 +1962,7 @@ tags:
 - Interoperability
 - Millennium Platform
 - Multi-Tenant
-- OAuth
+- Authentication
 - Oracle
 - Oracle Health
 - Patient Access
@@ -1915,7 +1970,6 @@ tags:
 - SMART Backend Services
 - SMART on FHIR
 - US Core
-- Authentication
 token_bound: false
 token_urls:
 - https://authorization.cerner.com/tenants/{tenant}/hosts/fhir-ehr-code.cerner.com/protocols/oauth2/profiles/smart-v1/token

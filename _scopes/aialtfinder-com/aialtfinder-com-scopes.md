@@ -240,6 +240,7 @@ method: derived
 name: AI Alt Finder Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'AI Alt Finder publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the AI Alt Finder API on a user''s behalf.
 
 

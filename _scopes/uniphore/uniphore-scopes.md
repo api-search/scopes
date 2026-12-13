@@ -13,6 +13,7 @@ method: searched
 name: Uniphore Scopes
 name_suffix: OAuth Scopes
 note: Uniphore publishes no OpenAPI, so no product/API scopes could be derived from oauth2 securitySchemes. The scopes below are the ones actually advertised by Uniphore's dedicated Auth0 identity tenant in its anonymous OIDC discovery document (scopes_supported) — the standard OIDC identity scope set. Any Business AI Cloud resource-server scopes are provisioned per tenant/audience and are not published anonymously; do not assume additional scopes exist.
+oauth_evidence: true
 overview: 'Uniphore publishes 14 OAuth 2.0 scopes via the authorizationCode, clientCredentials, and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Uniphore API on a user''s behalf.
 
 

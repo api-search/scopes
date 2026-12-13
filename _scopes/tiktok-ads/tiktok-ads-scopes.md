@@ -118,7 +118,8 @@ method: searched
 name: TikTok Marketing API Scopes
 name_suffix: OAuth Scopes
 note: 'TikTok''s Marketing API does not use string OAuth scopes. Permissions are NUMERIC scope IDs returned in the `scope` array of the /oauth2/access_token/ response, organised in a three-level hierarchy: granting a first-level ID implies every second- and third-level permission beneath it. The developer selects the permission set when creating the developer app; the advertiser approves it at authorization time, and the token carries only what the advertiser actually approved — not what the developer requested. This artifact is method: searched because derive-oauth-scopes.py found zero oauth2 securitySchemes in the first-party OpenAPI set (the specs declare only the Access-Token header), so the scope model exists only in the docs.'
-overview: 'TikTok Marketing API uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for TikTok Marketing API, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -157,7 +158,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: https://busines
   - scope: '14020100'\n  name: Get Creator Media\n  endpoints:\n  - /tcm/creator/public/video/list/\n  - /tcm/creator/authorized/video/list/\n  parent: '14020000'\n- scope: '15010100'\n  name: Read Comments\n  endpoints:\n  - /comment/list/\n  - /comment/reference/\n  - /comment/task/create/\n  - /comment/task/check/\n  - /comment/task/download/\n  parent: '15010000'\n- scope: '15010200'\n  name: Write Comments\n  endpoints:\n  - /comment/status/update/\n  - /comment/delete/\n  - /comment/post/\n  parent: '15010000'\n- scope: '15020100'\n  name: Read Blocked Words\n  endpoints:\n  - /blockedword/list/\n  - /blockedword/task/create/\n  - /blockedword/task/check/\n  - /blockedword/task/download/\n  - /blockedword/check/\n  parent: '15020000'\n- scope: '15020200'\n  name: Write Blocked Words\n  endpoints:\n  - /blockedword/create/\n  - /blockedword/update/\n  - /blockedword/delete/\n  parent: '15020000'\n- scope: '18010100'\n  name: Get Business User Basic Info\n  endpoints:\n  - /business/get/\n\
   \  parent: '18010000'\n- scope: '18030100'\n  name: Get Business Comment\n  endpoints:\n  - /business/comment/reply/list/\n  - /business/comment/list/\n  parent: '18030000'\n- scope: '18030200'\n  name: Manage Business Comment\n  endpoints:\n  - /business/comment/create/\n  - /business/comment/delete/\n  - /business/comment/hide/\n  - /business/comment/reply/create/\n  - /business/comment/like/\n  parent: '18030000'\n- scope: '7050363942433996801'\n  name: Video Publish\n  endpoints:\n  - /business/video/publish/\n  - /business/hashtag/suggestion/\n  parent: '7044139020472942593'\n"
 source_yaml_url: https://artifacts.apis.io/tiktok-ads/scopes/tiktok-ads-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Advertising
 - Marketing

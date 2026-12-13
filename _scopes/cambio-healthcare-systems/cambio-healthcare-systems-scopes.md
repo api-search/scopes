@@ -41,6 +41,7 @@ method: probed
 name: Cambio Healthcare Systems Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes read verbatim from scopes_supported in the Cambio Open Services OpenID Connect discovery document (HTTP 200, anonymous). Cambio uses SMART-on-FHIR scope syntax — <context>/<Resource>.<permissions> where context is user, patient or system — over both the FHIR R4 server and the COSMIC REST APIs. Permission letters follow SMART v2: c=create, r=read, u=update, d=delete, s=search; the legacy .read/.write/-read/-write forms are also published.'
+oauth_evidence: true
 overview: 'Cambio Healthcare Systems uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

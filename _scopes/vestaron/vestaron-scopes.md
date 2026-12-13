@@ -11,6 +11,7 @@ method: probed
 name: Vestaron Scopes
 name_suffix: OAuth Scopes
 note: Derived from the anonymous RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata that vestaron.com serves for its WordPress MCP endpoint. Vestaron publishes no scope reference page; the single scope below is the complete set the server advertises. Nothing beyond the advertised value is asserted.
+oauth_evidence: true
 overview: 'Vestaron publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Vestaron API on a user''s behalf.
 
 

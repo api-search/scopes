@@ -265,6 +265,7 @@ method: derived
 name: Twitch Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Twitch publishes 42 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Twitch API on a user''s behalf.
 
 

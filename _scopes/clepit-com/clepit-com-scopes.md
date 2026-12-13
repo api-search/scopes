@@ -9,6 +9,7 @@ method: probed
 name: Clepit Scopes
 name_suffix: OAuth Scopes
 note: No scopes/permissions reference page is published in the clepit.com docs.
+oauth_evidence: true
 overview: 'Clepit publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Clepit API on a user''s behalf.
 
 

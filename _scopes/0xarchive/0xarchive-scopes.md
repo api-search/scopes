@@ -432,6 +432,54 @@ api_specs:
   slug: 0xarchive-webhooks-watched-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-webhooks-watched-addresses-api-openapi.yml
+- filename: 0xarchive-feedback-api-openapi.yml
+  format: yaml
+  label: 0xArchive Feedback API
+  slug: 0xarchive-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-feedback-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Positioning API
+  slug: 0xarchive-hip-3-builder-perps-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Trade Intent API
+  slug: 0xarchive-hip-3-builder-perps-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-factors-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Factors API
+  slug: 0xarchive-hyperliquid-factors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-factors-api-openapi.yml
+- filename: 0xarchive-hyperliquid-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Positioning API
+  slug: 0xarchive-hyperliquid-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-positioning-api-openapi.yml
+- filename: 0xarchive-hyperliquid-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Trade Intent API
+  slug: 0xarchive-hyperliquid-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - USDC Flows API
+  slug: 0xarchive-hyperliquid-usdc-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+- filename: 0xarchive-sports-odds-api-openapi.yml
+  format: yaml
+  label: 0xArchive Sports Odds API
+  slug: 0xarchive-sports-odds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sports-odds-api-openapi.yml
 authorization_urls:
 - https://auth.0xarchive.io/oauth/authorize
 description: ''
@@ -444,6 +492,7 @@ name: 0xArchive Scopes
 name_suffix: OAuth Scopes
 note: 'These scopes govern the hosted MCP surface ONLY, not the REST API. The REST API uses an X-API-Key header with no scope model at all - 0-working/derive-oauth-scopes.py correctly found zero oauth2 securitySchemes in the OpenAPI, because there are none. The scopes below are read from the provider''s live RFC 8414 authorization-server metadata, which is why this file is method: searched rather than derived. Two facts about this list are worth reading together. First, the authorization server advertises SIX scopes covering market data, account bootstrap and creation, key read and revoke, and billing subscription - a full self-serve account-lifecycle scope set. Second, the MCP resource itself advertises exactly ONE of them: scopes_supported is ["mcp:market.read"] in the protected-resource metadata, and both the docs and llms.txt state twice that "the server advertises mcp:market.read only". So an agent connecting to the hosted MCP today gets read-only market data and nothing else; the remaining
   five scopes exist at the authorization server but are not reachable through the MCP resource. That is a deliberately narrow blast radius for an autonomous client, and it should be described as such rather than as five missing capabilities.'
+oauth_evidence: true
 overview: '0xArchive publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 0xArchive API on a user''s behalf.
 
 
@@ -506,7 +555,7 @@ tags:
 - Prediction Markets
 - WebSocket
 - Streaming
-- historical-replay
+- Historical Replay
 - Parquet
 - Bulk Data
 - MCP

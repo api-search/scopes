@@ -19,6 +19,7 @@ method: searched
 name: Nasdaq Data Link Scopes
 name_suffix: OAuth Scopes
 note: Nasdaq Data Link publishes no user-facing scopes reference; scopes below are the scopes_supported advertised by the live RFC 8414 authorization-server metadata (Okta org signin.nasdaq.com) that data.nasdaq.com's RFC 9728 protected-resource metadata points at. The core Tables REST API uses api_key query-parameter auth (no scopes); OAuth applies to the Nasdaq Cloud Data Service streaming/real-time surface, whose credentials are provisioned by Nasdaq sales.
+oauth_evidence: true
 overview: 'Nasdaq Data Link publishes 9 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Nasdaq Data Link API on a user''s behalf.
 
 

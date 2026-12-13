@@ -37,6 +37,7 @@ method: probed
 name: Leia Scopes
 name_suffix: OAuth Scopes
 note: The published Immersity OpenAPI documents declare a plain bearer scheme and carry no oauth2 flow object, so no scopes could be derived from the specs. These scopes were read from the live OIDC discovery document of the Immersity Keycloak realm (scopes_supported), which is served anonymously. Descriptions are our own reading of each scope name against the platform's documented services; Immersity does not publish a scope reference page. Which scopes a given client-credentials client is actually granted is set per client in the Immersity account console.
+oauth_evidence: true
 overview: 'Leia publishes 20 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Leia API on a user''s behalf.
 
 
@@ -153,7 +154,7 @@ tags:
 - 3D
 - Spatial Computing
 - Computer Vision
-- depth-estimation
+- Depth Estimation
 - Image Processing
 - Video Processing
 - Generative AI

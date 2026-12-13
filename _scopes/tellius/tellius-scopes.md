@@ -9,6 +9,7 @@ method: probed
 name: Tellius Scopes
 name_suffix: OAuth Scopes
 note: Read from the RFC 8414 authorization server metadata a Tellius deployment serves anonymously, probed 2026-08-30 (HTTP 200). Tellius publishes no scope reference page and no OpenAPI securitySchemes, so this metadata document is the only machine-readable statement of the scope surface. It declares exactly ONE scope. The derive-oauth-scopes.py baseline was not runnable here because there is no OpenAPI in the repo to derive from.
+oauth_evidence: true
 overview: 'Tellius publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Tellius API on a user''s behalf.
 
 

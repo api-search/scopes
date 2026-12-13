@@ -65,6 +65,7 @@ method: searched
 name: CodeQR Scopes
 name_suffix: OAuth Scopes
 note: Scopes are not declared in the OpenAPI (bearer only); MCP connection uses scope mcp:tools per https://docs.codeqr.io/mcp/introduction.md
+oauth_evidence: true
 overview: 'CodeQR publishes 17 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CodeQR API on a user''s behalf.
 
 

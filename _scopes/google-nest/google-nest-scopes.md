@@ -18,6 +18,7 @@ method: derived
 name: Google Nest Smart Device Management Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Google Nest Smart Device Management publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Nest Smart Device Management API on a user''s behalf.
 
 

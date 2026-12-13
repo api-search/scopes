@@ -16,7 +16,8 @@ method: searched
 name: Skyvia Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Skyvia uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Skyvia, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -38,7 +39,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: searched\nsource: https://docs.sk
   \    - POST /v1/workspaces/{workspaceId}/integrations/{integrationId}/schedule/disable\n- resource: Workspace\n  scopes:\n  - scope: Workspace / Read\n    description: View workspace information.\n    governs:\n    - GET /v1/workspaces\n    - GET /v1/workspaces/{workspaceId}\n  - scope: Workspace / Read Users\n    description: Access workspace user lists.\n    governs:\n    - GET /v1/workspaces/{workspaceId}/users\n  - scope: Workspace / Modify Users\n    description: Manage user workspace access.\n    governs:\n    - POST /v1/workspaces/{workspaceId}/users\n    - DELETE /v1/workspaces/{workspaceId}/users/{userId}\nunmapped:\n- scope: Automation / Execute\n  reason: >-\n    Documented as a token permission, but the v1 API publishes no operation that starts an automation —\n    automations are started by their own trigger (manual, schedule, connection polling, or webhook). Recorded\n    as published-but-unbound rather than mapped to a guess. Backup schedule enable/disable and snapshot\n\
   \    creation, conversely, appear in the spec but are not named as a distinct Backup permission on the API\n    Settings page.\ngaps:\n- The scope model is prose-only; no scope strings appear in the OpenAPI, so per-operation authorization is not machine-readable.\n- No scope-to-operation table is published by Skyvia; the mapping above is derived by API Evangelist from resource names and is marked as such.\n"
 source_yaml_url: https://artifacts.apis.io/skyvia/scopes/skyvia-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Data Integration
 - iPaaS

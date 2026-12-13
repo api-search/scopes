@@ -78,6 +78,7 @@ method: derived
 name: Wiktionary Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Wiktionary publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Wiktionary API on a user''s behalf.
 
 
@@ -132,7 +133,7 @@ tags:
 - Dictionaries
 - Open Source
 - Wikimedia
-- MediaWiki
+- Media Wiki
 - Linguistics
 - Open Data
 - Public APIs

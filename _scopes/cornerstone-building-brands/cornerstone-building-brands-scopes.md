@@ -11,6 +11,7 @@ method: probed
 name: Cornerstone Building Brands Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Cornerstone Building Brands publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cornerstone Building Brands API on a user''s behalf.
 
 

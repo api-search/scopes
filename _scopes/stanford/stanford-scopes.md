@@ -106,7 +106,8 @@ method: derived
 name: Stanford University Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Stanford University uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Stanford University, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -125,7 +126,7 @@ source_yaml: "name: Stanford University — authorization scopes\ndescription: >
   \ pattern, not a vendor's.\n    evidence:\n      - url: https://uit.stanford.edu/developers/apis/privilege\n        status: 200\n      - url: https://uit.stanford.edu/developers/apis/workgroup\n        status: 200\n  - id: shibboleth-attribute-release\n    name: Shibboleth attribute release\n    method: probed\n    source: https://idp.stanford.edu/metadata.xml\n    note: >-\n      At the federation layer, authorization is carried by released SAML attributes scoped to\n      stanford.edu (shibmd:Scope). The metadata declares the IdP side; the attribute release\n      policy itself is not published.\n    evidence:\n      - url: https://idp.stanford.edu/metadata.xml\n        status: 200\n  - id: ai-gateway-key\n    name: AI API Gateway key\n    method: searched\n    source: https://uit.stanford.edu/service/ai-api-gateway\n    note: >-\n      Authorization is per-key and per-PTA (billing account), with usage queryable by key. No\n      scope vocabulary is published; a key is all-or-nothing\
   \ against the models in the gateway.\n    evidence:\n      - url: https://uit.stanford.edu/service/ai-api-gateway\n        status: 200\n"
 source_yaml_url: https://artifacts.apis.io/stanford/scopes/stanford-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - University
 - Higher Education

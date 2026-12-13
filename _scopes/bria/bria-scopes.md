@@ -104,6 +104,7 @@ method: probed
 name: Bria Scopes
 name_suffix: OAuth Scopes
 note: No OpenAPI in this repo declares an oauth2 securityScheme, so nothing was derivable from the specs. These scopes come from Bria's own RFC 8414 authorization-server metadata, probed live on both the engine and MCP hosts. Bria publishes no scopes/permissions reference page; the three scopes below are the complete advertised set and are identity scopes only — Bria's API authorization is carried by the api_token key, not by OAuth scope.
+oauth_evidence: true
 overview: 'Bria publishes 3 OAuth 2.0 scopes via the authorizationCode and deviceCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bria API on a user''s behalf.
 
 

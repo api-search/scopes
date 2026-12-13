@@ -11,6 +11,7 @@ method: probed
 name: Stagwell Scopes
 name_suffix: OAuth Scopes
 note: No OpenAPI is published anywhere in this profile, so derive-oauth-scopes.py has no spec to read. The scope surface recorded here comes straight from the anonymous RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata served by influencermarketing.ai (IMAI, a Stagwell company). Exactly one scope is advertised. The IMAI Discovery and Raw product APIs use an API key, not OAuth, and therefore have no scope surface at all.
+oauth_evidence: true
 overview: 'Stagwell publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Stagwell API on a user''s behalf.
 
 

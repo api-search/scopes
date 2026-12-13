@@ -166,7 +166,8 @@ method: searched
 name: vitagroup Scopes
 name_suffix: OAuth Scopes
 note: derive-oauth-scopes.py returned zero scopes because none of vitagroup's published OpenAPI documents declare an oauth2 securityScheme — the enterprise spec declares only http/bearer. OAuth 2.0 IS documented, but EHRbase does not model authorization as a scope catalogue. It reads a single role value out of the JWT's realm_access.roles or scope claim and maps it to one of two authorization levels. The role NAMES are operator-configurable, so what is recorded below is the vendor default and the claim path, not a fixed scope vocabulary.
-overview: 'vitagroup uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for vitagroup, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -184,7 +185,7 @@ source_yaml: "generated: '2026-09-02'\nmethod: searched\nsource: https://docs.eh
   \ openEHR REST API surface — EHR, EHR_STATUS, COMPOSITION, DIRECTORY,\n    CONTRIBUTION, versioned objects, template definitions and AQL query execution.\n  source: https://docs.ehrbase.org/docs/EHRbase/Explore/Security\n- name: ADMIN\n  claim_paths:\n  - realm_access.roles\n  - scope\n  configurable_via_env: SECURITY_OAUTH2ADMINROLE\n  configurable_via_property: security.oauth2AdminRole\n  default: ADMIN\n  grants: >-\n    Everything USER grants, plus the Admin API under /rest/admin/** (hard delete and\n    update of EHRs, compositions, contributions, directories, stored queries and\n    templates; Merge EHR) and, under the default ADMIN_ONLY management access policy,\n    the Spring Actuator management endpoints.\n  source: https://docs.ehrbase.org/docs/EHRbase/Explore/Admin-REST\nauthorization_server:\n  vendor_hosted: false\n  note: >-\n    The issuer is supplied by the operator via\n    SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUERURI. In the HIP platform this is\n    Keycloak,\
   \ with one realm per tenant. vitagroup publishes no\n    /.well-known/openid-configuration of its own — probed and 404 on every vitagroup\n    and ehrbase host (see well-known/vitagroup-well-known.yml).\n  example_issuer_default: http://localhost:8081/auth/realms/ehrbase\ngaps:\n- No per-operation or per-resource scope vocabulary exists; authorization is coarse,\n  two-level (user / admin), so an agent cannot request least privilege beyond\n  \"not admin\".\n- Because role names are deployment-configurable, a client cannot learn the correct\n  role value from any vitagroup-published contract.\n"
 source_yaml_url: https://artifacts.apis.io/vitagroup/scopes/vitagroup-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Healthcare

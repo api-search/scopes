@@ -11,6 +11,7 @@ method: searched
 name: Everytable Scopes
 name_suffix: OAuth Scopes
 note: Derived from the live authorization-server metadata Everytable's storefront serves anonymously (scopes_supported), not from an OpenAPI securityScheme — Everytable publishes no OpenAPI. Scope descriptions are the standard OIDC meanings; Everytable publishes no scope reference page of its own.
+oauth_evidence: true
 overview: 'Everytable publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Everytable API on a user''s behalf.
 
 

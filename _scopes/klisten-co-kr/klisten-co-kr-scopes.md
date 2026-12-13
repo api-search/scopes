@@ -106,26 +106,55 @@ method: searched
 name: klisten-co-kr Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'klisten-co-kr uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: true
+overview: 'klisten-co-kr publishes 7 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the klisten-co-kr API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: klisten-co-kr
 provider_slug: klisten-co-kr
 schemes: []
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 7
+scope_names:
+- gate:check
+- tools:read
+- tools:select
+- attestations:read
+- meter:read
+- escrow:write
+- escrow:read
+scopes:
+- description: ''
+  flows: []
+  scope: gate:check
+- description: ''
+  flows: []
+  scope: tools:read
+- description: ''
+  flows: []
+  scope: tools:select
+- description: ''
+  flows: []
+  scope: attestations:read
+- description: ''
+  flows: []
+  scope: meter:read
+- description: ''
+  flows: []
+  scope: escrow:write
+- description: ''
+  flows: []
+  scope: escrow:read
 slug: klisten-co-kr-scopes
 source_filename: klisten-co-kr-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
 source_yaml: "generated: '2026-10-29'\nmethod: searched\nsource: https://klisten.co.kr/docs\nscopes:\n  - gate:check\n  - tools:read\n  - tools:select\n  - attestations:read\n  - meter:read\n  - escrow:write\n  - escrow:read\n"
 source_yaml_url: https://artifacts.apis.io/klisten-co-kr/scopes/klisten-co-kr-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 7 scopes
 tags:
 - Artificial Intelligence
-- ToolGuard
+- Tool Guard
 - MCP
 - Policy
 - Prepaid

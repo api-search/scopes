@@ -134,6 +134,7 @@ method: derived
 name: Axway Scopes
 name_suffix: OAuth Scopes
 note: Axway does not publish OAuth scopes for the Amplify Platform API; authorization is handled through org roles assigned to client-secret service accounts, and tokens carry only generic OIDC scopes (see https://blog.axway.com/product-insights/amplify-platform/axway-amplify-platform-api-calls).
+oauth_evidence: true
 overview: 'Axway publishes 1 OAuth 2.0 scope via the clientCredentials, authorizationCode, and implicit flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Axway API on a user''s behalf.
 
 

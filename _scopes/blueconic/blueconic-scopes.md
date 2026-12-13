@@ -181,6 +181,7 @@ method: derived
 name: BlueConic Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'BlueConic publishes 27 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the BlueConic API on a user''s behalf.
 
 

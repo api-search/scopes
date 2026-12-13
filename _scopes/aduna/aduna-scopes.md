@@ -9,17 +9,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: searched
-name: Aduna Scopes
+name: Aduna Global Scopes
 name_suffix: OAuth Scopes
 note: Aduna publishes no OpenAPI and its scope reference sits behind the portal login wall. These scopes are read verbatim from the default values in Aduna's own source-available Java SDK configuration class and are restated in the SDK README configuration table. They follow the CAMARA convention of pairing an OIDC scope with a W3C DPV purpose and a per-operation API scope. Only the Number Verification API's scopes are publicly visible; the SIM Swap, KYC Match and roadmap APIs will have their own CAMARA scopes but none are published.
-overview: 'Aduna publishes 4 OAuth 2.0 scopes via the authorizationCode, urn:ietf:params:oauth:grant-type:jwt-bearer, and ciba flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aduna API on a user''s behalf.
+oauth_evidence: true
+overview: 'Aduna Global publishes 4 OAuth 2.0 scopes via the authorizationCode, urn:ietf:params:oauth:grant-type:jwt-bearer, and ciba flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Aduna Global API on a user''s behalf.
 
 
   Tokens are issued from {baseURL}/auth/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Aduna
+provider_name: Aduna Global
 provider_slug: aduna
 schemes:
 - flows:

@@ -90,6 +90,12 @@ api_specs:
   slug: microsoft-azure-maps-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-operations-api-openapi.yml
+- filename: microsoft-azure-maps-geocoding-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geocoding API
+  slug: microsoft-azure-maps-geocoding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocoding-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -102,6 +108,7 @@ method: derived
 name: Azure Maps Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Maps publishes 2 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Maps API on a user''s behalf.
 
 

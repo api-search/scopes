@@ -64,7 +64,8 @@ method: searched
 name: toksta Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'toksta uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for toksta, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -83,7 +84,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: searched\nsource: https://help.to
   \  - GET /v1/jobs/{id}\n  - POST /v1/jobs/results\n  - 'POST /v1/jobs/results:bulk'\n  - POST /v1/jobs/{id}/cancel\n  available_to: [dedicated-api plans, 'SaaS plans when api_access_enabled']\n- family: account\n  description: Metering and plan entitlement read-out.\n  routes:\n  - GET /v1/account/usage\n  available_to: [dedicated-api plans, 'SaaS plans when api_access_enabled']\n- family: workspace\n  description: Campaign and creator-list management inside a Toksta workspace.\n  routes:\n  - GET /v1/campaigns\n  - POST /v1/campaigns\n  - GET /v1/campaigns/{id}\n  - GET /v1/creator-lists\n  - POST /v1/creator-lists\n  - POST /v1/creator-lists/{id}/creators\n  available_to: ['SaaS plans when workspace_endpoints_enabled']\n  denied_to: [dedicated-api plans]\n  denial_response: 403 FORBIDDEN\nentitlement_flags:\n- flag: api_access_enabled\n  effect: Permits a SaaS plan to create API keys and call data/job/account families.\n- flag: workspace_endpoints_enabled\n  effect: Permits API access\
   \ to the workspace family.\n- flag: rate_limit_per_minute\n  effect: Sets the per-key request ceiling; default fallback 60 req/min on SaaS.\nkey_scoping:\n  supported: true\n  granularity: endpoint family\n  set_at: key creation\n  changeable: 'Not documented — rotation is the documented path to a new secret, not to new scope.'\n  violation_response: 403 FORBIDDEN\n  enumerated_scope_strings: null\n  enumerated_scope_strings_note: >-\n    The docs describe scope restriction as choosing \"which endpoint families\" a key may\n    call, but do not publish the literal scope identifiers used in the UI. The four\n    family names above come from the endpoint_family field the API itself returns on\n    GET /v1/, which is the authoritative machine-readable source.\ncross_links:\n  authentication: authentication/toksta-authentication.yml\n  conventions: conventions/toksta-conventions.yml\n  plans: plans/toksta-plans-pricing.yml\n  mcp: mcp/toksta-mcp.yml\n"
 source_yaml_url: https://artifacts.apis.io/toksta/scopes/toksta-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Influencer Marketing

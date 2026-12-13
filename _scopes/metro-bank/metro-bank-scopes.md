@@ -48,6 +48,7 @@ method: searched
 name: Metro Bank Scopes
 name_suffix: OAuth Scopes
 note: These are the standardised OBIE UK Open Banking Read/Write scopes that Metro Bank's FAPI-secured AIS/PIS/CBPII APIs use. Live introspection of Metro's own authorization server is mTLS/edge-gated and could not be performed anonymously; scopes are captured from the OBIE standard the bank conforms to.
+oauth_evidence: true
 overview: 'Metro Bank publishes 4 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Metro Bank API on a user''s behalf.
 
 

@@ -42,6 +42,7 @@ method: searched
 name: Coupondroid México Scopes
 name_suffix: OAuth Scopes
 note: 'auth.md: the scopes are read, write and delete; what a token can do is the smaller of its scopes and the role of the person behind it. Applies only to the team-only management MCP server at /mcp.'
+oauth_evidence: true
 overview: 'Coupondroid México publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupondroid México API on a user''s behalf.
 
 

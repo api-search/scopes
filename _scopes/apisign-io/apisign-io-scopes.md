@@ -47,6 +47,7 @@ method: searched
 name: APISign Scopes
 name_suffix: OAuth Scopes
 note: These scopes govern the hosted MCP server. The REST API authenticates with an x-api-key header and declares no oauth2 securityScheme, so the REST contract carries no scope model.
+oauth_evidence: true
 overview: 'APISign publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the APISign API on a user''s behalf.
 
 

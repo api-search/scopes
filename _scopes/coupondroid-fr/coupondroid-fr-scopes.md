@@ -42,6 +42,7 @@ method: searched
 name: Coupondroid France Scopes
 name_suffix: OAuth Scopes
 note: Scopes confirmed by scopes_supported in /.well-known/oauth-protected-resource and /.well-known/oauth-authorization-server (both HTTP 200 on 2026-11-04). Effective permission is the smaller of the token scopes and the role of the team member behind it (auth.md).
+oauth_evidence: true
 overview: 'Coupondroid France publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Coupondroid France API on a user''s behalf.
 
 

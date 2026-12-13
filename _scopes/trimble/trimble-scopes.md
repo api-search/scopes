@@ -2389,6 +2389,7 @@ method: searched
 name: Trimble Scopes
 name_suffix: OAuth Scopes
 note: 'Docs: "Include only the scopes needed to enable intended functionality when performing an access token call." The read/write scopes come from the TMT integration spec, whose tokenUrl is a placeholder (example.com).'
+oauth_evidence: true
 overview: 'Trimble publishes 6 OAuth 2.0 scopes via the authorizationCode and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Trimble API on a user''s behalf.
 
 

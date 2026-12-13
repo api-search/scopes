@@ -11,6 +11,7 @@ method: searched
 name: Dolls Kill Scopes
 name_suffix: OAuth Scopes
 note: Not derived from OpenAPI — Dolls Kill publishes none. These scopes were read verbatim from the scopes_supported array of the live OpenID Connect discovery document the storefront serves, confirmed identical on the RFC 8414 authorization-server metadata document and observed again in the live login redirect from https://account.dollskill.com/.
+oauth_evidence: true
 overview: 'Dolls Kill publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Dolls Kill API on a user''s behalf.
 
 

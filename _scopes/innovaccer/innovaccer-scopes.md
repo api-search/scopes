@@ -9,6 +9,7 @@ method: searched
 name: Innovaccer Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Innovaccer publishes 9 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Innovaccer API on a user''s behalf.
 
 

@@ -190,6 +190,7 @@ method: probed
 name: CoraPilot Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI declares only HTTPBearer; the OAuth 2.1 scope comes from the provider's own authorization-server and protected-resource metadata (both HTTP 200 on 2026-11-04), which list scopes_supported ["whatsapp"] for the MCP resource https://corapilot.com/mcp.
+oauth_evidence: true
 overview: 'CoraPilot publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the CoraPilot API on a user''s behalf.
 
 

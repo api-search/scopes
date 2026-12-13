@@ -14,6 +14,7 @@ method: searched
 name: Also Scopes
 name_suffix: OAuth Scopes
 note: Scopes are published live in ALSO's own OIDC / RFC 8414 discovery documents at ridealso.com. No OpenAPI on this provider declares oauth2 security schemes, so these were harvested from the discovery surface rather than derived from a spec.
+oauth_evidence: true
 overview: 'Also publishes 5 OAuth 2.0 scopes via the authorizationCode, refreshToken, and urn:ietf:params:oauth:grant-type:jwt-bearer flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Also API on a user''s behalf.
 
 

@@ -64,6 +64,7 @@ method: searched
 name: Agentic Control Plane Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Agentic Control Plane publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Agentic Control Plane API on a user''s behalf.
 
 

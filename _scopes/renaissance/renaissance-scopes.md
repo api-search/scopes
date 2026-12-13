@@ -64,6 +64,7 @@ method: probed
 name: Renaissance Scopes
 name_suffix: OAuth Scopes
 note: Renaissance publishes no scope reference page. None of the three OpenAPI contracts declares an oauth2 securityScheme with a flows/scopes block, so nothing could be derived from the specs by derive-oauth-scopes.py (it reported 0 providers with oauth2). What IS published is the authorization server's own scopes_supported list plus one product scope named in prose inside the Lexile API securityScheme description. Both are recorded below with their exact evidence. The full product scope namespace is not public and would require authenticated client registration to enumerate.
+oauth_evidence: true
 overview: 'Renaissance publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Renaissance API on a user''s behalf.
 
 

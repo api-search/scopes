@@ -109,6 +109,7 @@ method: searched
 name: Allica Bank Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI specs declare OBIE oauth2 security schemes (TPP client-credentials + PSU authorization-code) with placeholder authserver.example URLs. Real flow endpoints and the full scope set were confirmed live from Allica's production FAPI OIDC discovery document (scopes_supported), captured verbatim in well-known/allica-bank-openid-configuration.json. These are OBIE Read/Write Open Banking scopes; access is FAPI/mTLS-gated and requires OBIE Directory onboarding.
+oauth_evidence: true
 overview: 'Allica Bank publishes 17 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Allica Bank API on a user''s behalf.
 
 

@@ -42,6 +42,7 @@ method: derived
 name: RedReplier Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'RedReplier publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the RedReplier API on a user''s behalf.
 
 
@@ -92,8 +93,8 @@ source_yaml_url: https://artifacts.apis.io/redreplier-com/scopes/redreplier-com-
 summary_line: 4 scopes · authorizationCode
 tags:
 - Reddit
-- Lead-Generation
-- AI
+- Lead Generation
+- Artificial Intelligence
 - Marketing
 - Sales
 token_bound: false

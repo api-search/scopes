@@ -9,6 +9,7 @@ method: searched
 name: Airspace Link Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Airspace Link publishes 15 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Airspace Link API on a user''s behalf.
 
 

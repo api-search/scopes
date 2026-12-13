@@ -100,7 +100,8 @@ method: searched
 name: Chili Piper Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Chili Piper uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Chili Piper, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -119,7 +120,7 @@ source_yaml: "generated: '2026-08-09'\nmethod: searched\nsource: https://help.ch
   \ Availability, description: Available slots of assignees in round-robin meetings.}\n  - {section: User, description: Read/find users, invite users, update licenses.}\n  - {section: CRM, description: Activity, cancel and no-show by CRM event ID.}\n  - {section: Meetings, description: Query, get, cancel, no-show, activity and CSV export.}\n  - {section: Concierge, description: Routers, routing, scheduling and logs.}\n  - {section: 'Scheduling Links', description: List, initialize and schedule across link types.}\n  - {section: Handoff, description: Initialize a handoff flow and schedule from a handoff session.}\nnamed_scopes_documented:\n  - scope: Concierge.schedule\n    description: >-\n      Required to run a Concierge router from outside the UI via the Edge API.\n    source: https://help.chilipiper.com/hc/en-us/articles/30935152032275-Using-Concierge-via-the-Edge-API\noauth:\n  used_by: MCP server (https://fire.chilipiper.com/api/fire-edge/v1/org/mcp)\n  flow: browser-based authorization,\
   \ Admin on a paid account only\n  dynamic_client_registration: 'Client ID and secret are left blank by the client; no registration step is documented.'\n  protected_resource_metadata: well-known/chili-piper-oauth-protected-resource.json\n  published_scope_list: none\n  note: >-\n    Chili Piper publishes no OAuth scope list for the MCP OAuth path. The documentation states the\n    OAuth grant carries the signing-in Admin's org-wide permissions, and recommends the API-key path\n    when a narrower permission scope than the Admin OAuth grant is needed.\n"
 source_yaml_url: https://artifacts.apis.io/chili-piper/scopes/chili-piper-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Scheduling
 - Lead Routing

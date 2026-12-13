@@ -11,6 +11,7 @@ method: searched
 name: PremiaLab Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'PremiaLab publishes 7 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the PremiaLab API on a user''s behalf.
 
 

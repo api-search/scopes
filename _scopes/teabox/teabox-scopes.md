@@ -11,6 +11,7 @@ method: searched
 name: Teabox Scopes
 name_suffix: OAuth Scopes
 note: OAuth/OIDC scopes advertised by the Teabox (Shopify Customer Account API) authorization server. Includes the customer-account MCP scope that gates the UCP agent-commerce MCP endpoint.
+oauth_evidence: true
 overview: 'Teabox publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Teabox API on a user''s behalf.
 
 

@@ -390,6 +390,7 @@ method: searched
 name: Wger Scopes
 name_suffix: OAuth Scopes
 note: Baseline derived from the oidcAuth securityScheme in openapi/wger-openapi.yml, then upgraded from the live OIDC discovery document at https://wger.de/.well-known/openid-configuration (HTTP 200, probed 2026-08-27), which advertises three scopes the OpenAPI securityScheme does not list (openid, profile, email). wger acts as its own OAuth2/OIDC provider (django-oauth-toolkit); the provider is off by default on a self-hosted instance until configured.
+oauth_evidence: true
 overview: 'Wger publishes 5 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Wger API on a user''s behalf.
 
 

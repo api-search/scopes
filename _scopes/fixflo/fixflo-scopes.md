@@ -154,6 +154,7 @@ method: searched
 name: Fixflo Scopes
 name_suffix: OAuth Scopes
 note: The documented Fixflo v2 REST API has NO scope surface — it is authorised by a single opaque bearer token whose privileges are those of the Fixflo user who generated it, and the published OpenAPI declares no oauth2 security scheme. The scopes below are the real, anonymously published scopes of the SEPARATE Fixflo application authorization server at api.fixflo.com (RFC 8414 metadata + OIDC discovery). They govern the Fixflo web application login, not v2 REST authorisation. Recorded because they are genuinely published; not presented as API scopes.
+oauth_evidence: true
 overview: 'Fixflo publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fixflo API on a user''s behalf.
 
 

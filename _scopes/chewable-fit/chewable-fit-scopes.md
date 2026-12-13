@@ -9,6 +9,7 @@ method: probed
 name: Chewable Scopes
 name_suffix: OAuth Scopes
 note: Single scope advertised in scopes_supported of both the protected-resource and authorization-server metadata. No scope reference page is published.
+oauth_evidence: true
 overview: 'Chewable publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chewable API on a user''s behalf.
 
 

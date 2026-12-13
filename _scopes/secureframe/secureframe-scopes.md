@@ -256,6 +256,7 @@ method: probed
 name: Secureframe Scopes
 name_suffix: OAuth Scopes
 note: A single scope named "mcp" grants the whole surface. There is no read-only scope, no per-resource scope and no way to grant an agent a subset — even though the provider labels 63 of its 112 tools read and 49 write. Effective permissions are whatever the authorizing user's RBAC role allows, which the agent cannot enumerate through the API.
+oauth_evidence: true
 overview: 'Secureframe publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Secureframe API on a user''s behalf.
 
 

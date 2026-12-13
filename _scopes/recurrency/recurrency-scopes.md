@@ -25,6 +25,7 @@ method: searched
 name: Recurrency Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Recurrency publishes 4 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Recurrency API on a user''s behalf.
 
 

@@ -36,6 +36,7 @@ method: searched
 name: Weatherbys Bank Scopes
 name_suffix: OAuth Scopes
 note: The OBIE Read/Write standard this ASPSP conforms to defines a fixed set of OAuth2 scopes for the AIS/PIS/CBPII surfaces. The Open Data APIs are public and have no scopes. Scopes are standardised by Open Banking Ltd, not bank-proprietary.
+oauth_evidence: true
 overview: 'Weatherbys Bank publishes 4 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Weatherbys Bank API on a user''s behalf.
 
 

@@ -258,6 +258,7 @@ method: searched
 name: Netlify Scopes
 name_suffix: OAuth Scopes
 note: 'Netlify OAuth2 declares NO granular scopes. The securityDefinitions entry in Netlify''s own OpenAPI carries an empty scopes object across all 35 refined specs and in upstream 2.57.0, and Netlify staff have confirmed only a single public scope exists (https://answers.netlify.com/t/netlify-oauth-scopes/112113). A personal access token or an OAuth token therefore carries the full authority of the account it was issued for: an agent given a token to read deploys can also delete the site. There is no read-only token and no way to scope a token to one project.'
+oauth_evidence: true
 overview: 'Netlify uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

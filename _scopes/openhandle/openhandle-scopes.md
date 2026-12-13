@@ -48,6 +48,7 @@ method: searched
 name: Openhandle Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Openhandle publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Openhandle API on a user''s behalf.
 
 
@@ -103,9 +104,9 @@ tags:
 - Twitter
 - Reddit
 - Public Data
-- social-media-api
+- Social Media API
 - MCP
-- creator-analytics
+- Creator Analytics
 - Social Listening
 token_bound: false
 token_urls:

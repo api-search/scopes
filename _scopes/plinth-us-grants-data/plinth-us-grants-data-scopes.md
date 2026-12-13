@@ -64,6 +64,7 @@ method: probed
 name: Plinth US Grants Data Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Plinth US Grants Data publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Plinth US Grants Data API on a user''s behalf.
 
 

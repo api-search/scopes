@@ -290,6 +290,7 @@ method: searched
 name: Cloud Foundry Scopes
 name_suffix: OAuth Scopes
 note: 'Scopes are issued by the target foundation''s UAA and are read verbatim from the Cloud Foundry Foundation''s own CAPI OpenAPI. THE SCOPE IS ONLY HALF THE AUTHORIZATION. Cloud Foundry authorizes on two axes: a UAA scope gates the VERB, and a Cloud Foundry ROLE on the target organization or space gates the OBJECT. A token carrying cloud_controller.write still gets 403 on a space where the user has no role. The roles (org manager, org auditor, org billing manager, space developer, space manager, space auditor, space supporter) are Cloud Controller data, not UAA scopes, and appear nowhere in the securitySchemes block — which is why a client built purely from the spec''s scope list will misdiagnose its own 403s. The authorizationUrl above (uaa.cloudfoundry.local) is a placeholder: the real value is uaa.<system-domain> for the foundation you are calling.'
+oauth_evidence: true
 overview: 'Cloud Foundry publishes 7 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cloud Foundry API on a user''s behalf.
 
 

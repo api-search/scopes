@@ -11,6 +11,7 @@ method: probed
 name: 100 Thieves Scopes
 name_suffix: OAuth Scopes
 note: No OpenAPI exists, so derive-oauth-scopes.py found nothing. These scopes are read verbatim from the scopes_supported array of the live OIDC/OAuth discovery documents served on the 100 Thieves host by Shopify Customer Accounts. Descriptions are ours; the scope strings are the provider's.
+oauth_evidence: true
 overview: '100 Thieves publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the 100 Thieves API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Flying Embers Scopes
 name_suffix: OAuth Scopes
 note: Derived from the store-scoped OIDC/OAuth 2.0 discovery documents served at the merchant's own domain. The UCP/MCP commerce endpoint itself is anonymous and declares no scopes; these scopes govern customer-account access only.
+oauth_evidence: true
 overview: 'Flying Embers publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Flying Embers API on a user''s behalf.
 
 

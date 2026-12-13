@@ -11,6 +11,7 @@ method: searched
 name: Enterprise Mobility Scopes
 name_suffix: OAuth Scopes
 note: Enterprise Mobility publishes no scopes reference page. This list is the literal scope set the EHI API Marketplace requests when a developer signs in — extracted from the provider's own published authorize link, not inferred. It scopes the MARKETPLACE's own management surface (browse the catalog, manage client applications, request authorization, manage favorites), not the Rental / Replacement Rental / Commute business APIs, whose scopes are behind the gate and are NOT asserted here. Note the OIDC discovery document advertises only "openid" in scopes_supported — Azure AD B2C does not enumerate resource scopes in discovery, so the authorize link is the authoritative published source.
+oauth_evidence: true
 overview: 'Enterprise Mobility publishes 14 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Enterprise Mobility API on a user''s behalf.
 
 

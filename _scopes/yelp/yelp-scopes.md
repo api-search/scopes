@@ -205,6 +205,7 @@ method: searched
 name: Yelp Scopes
 name_suffix: OAuth Scopes
 note: The two sec0 clientCredentials schemes in the syndication specs carry a placeholder tokenUrl (example.com) from the authored contract; the docs name no client-credentials flow for those APIs. OAuth access is "reserved for contracted Yelp partners" (https://docs.developer.yelp.com/docs/oauth-authorization).
+oauth_evidence: true
 overview: 'Yelp publishes 3 OAuth 2.0 scopes via the authorizationCode and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Yelp API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: searched
 name: Therabody Scopes
 name_suffix: OAuth Scopes
 note: Scopes are published by the customer-account authorization server discovery document, not by an OpenAPI securityScheme — Therabody publishes no OpenAPI. The UCP commerce MCP server is not scope-gated; it gates checkout completion on explicit buyer approval instead.
+oauth_evidence: true
 overview: 'Therabody publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Therabody API on a user''s behalf.
 
 

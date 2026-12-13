@@ -16,7 +16,8 @@ method: probed
 name: Ibotta Scopes
 name_suffix: OAuth Scopes
 note: ''
-overview: 'Ibotta uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+oauth_evidence: false
+overview: 'No OAuth 2.0 scopes were found for Ibotta, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -34,7 +35,7 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: https://auth.dash
   \ description: Standard OIDC scope requesting an ID token.\n  - name: profile\n    description: Basic profile claims for the signed-in partner user.\n  - name: offline_access\n    description: Issues a refresh token for long-lived portal sessions.\n  - name: name\n    description: name claim.\n  - name: given_name\n    description: given_name claim.\n  - name: family_name\n    description: family_name claim.\n  - name: nickname\n    description: nickname claim.\n  - name: email\n    description: email claim.\n  - name: email_verified\n    description: email_verified claim.\n  - name: picture\n    description: picture claim.\n  - name: created_at\n    description: created_at claim (Auth0 extension).\n  - name: identities\n    description: Linked identity providers for the account (Auth0 extension).\n  - name: phone\n    description: phone_number claim.\n  - name: address\n    description: address claim.\n  claims_supported:\n  - aud\n  - auth_time\n  - created_at\n  - email\n  - email_verified\n\
   \  - exp\n  - family_name\n  - given_name\n  - iat\n  - identities\n  - iss\n  - name\n  - nickname\n  - phone_number\n  - picture\n  - sub\napi_scopes:\n  documented: false\n  note: >-\n    No API authorization scopes are published for either the Ibotta Product API (bearer token,\n    no scopes) or the IPN partner APIs (documentation is behind the partner portal login).\n"
 source_yaml_url: https://artifacts.apis.io/ibotta/scopes/ibotta-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: no OAuth scopes found
 tags:
 - Company
 - Consumer

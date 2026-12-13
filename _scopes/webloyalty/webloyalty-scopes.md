@@ -10,6 +10,7 @@ method: probed
 name: Webloyalty Scopes
 name_suffix: OAuth Scopes
 note: The authorization server advertises exactly one scope. There is no published scope reference page — Webloyalty has no developer documentation of any kind — so this is the complete, machine-advertised scope surface and nothing more is inferred.
+oauth_evidence: true
 overview: 'Webloyalty publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Webloyalty API on a user''s behalf.
 
 

@@ -30,6 +30,7 @@ method: searched
 name: Cometeer Scopes
 name_suffix: OAuth Scopes
 note: Scopes are read verbatim from the `scopes_supported` array published by the authorization-server metadata served on Cometeer's own apex host. Cometeer publishes no separate scope reference page — it is a direct-to-consumer storefront, so the OAuth surface exists for shopper sign-in to the Cometeer account/subscription portal rather than for third-party API authorization. Descriptions below are the standard meanings of these identifiers; the provider does not publish prose for them.
+oauth_evidence: true
 overview: 'Cometeer publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cometeer API on a user''s behalf.
 
 

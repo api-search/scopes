@@ -307,6 +307,7 @@ method: searched
 name: Audatex Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Audatex publishes 27 OAuth 2.0 scopes via the implicit and password flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Audatex API on a user''s behalf.
 
 

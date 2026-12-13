@@ -28,6 +28,7 @@ method: searched
 name: Contracko Scopes
 name_suffix: OAuth Scopes
 note: Contracko does not declare oauth2 in its OpenAPI; these are API-key scopes named in the published API reference and changelog (v1 0.3.0, 2026-10-22). The key's granted scopes are returned by GET /health. The MCP server's OAuth grant uses separate Read and Write permissions (https://contracko.com/docs/mcp-server).
+oauth_evidence: true
 overview: 'Contracko publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Contracko API on a user''s behalf.
 
 

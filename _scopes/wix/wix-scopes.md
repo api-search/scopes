@@ -5,7 +5,7 @@ api_specs:
   label: Wix Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/wix/asyncapi/wix-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/wix/refs/heads/main/asyncapi/wix-asyncapi.yml
 - filename: wix-cart-api-openapi.yml
   format: yaml
   label: Wix Cart API
@@ -48,6 +48,7 @@ method: none
 name: Wix Scopes
 name_suffix: OAuth Scopes
 note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
 overview: 'Wix uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
 
 

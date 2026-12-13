@@ -16,6 +16,7 @@ method: probed
 name: Perfect Corp Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Perfect Corp publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Perfect Corp API on a user''s behalf.
 
 
@@ -61,13 +62,13 @@ tags:
 - Artificial Intelligence
 - Machine Learning
 - Video Generation
-- skin-analysis
+- Skin Analysis
 - MCP
 - Agents
 - Photo Editing
 - Beauty Tech
 - Retail
-- ar-try-on
+- AR Try on
 - A2A
 token_bound: false
 token_urls: []

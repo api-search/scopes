@@ -2824,6 +2824,7 @@ method: searched
 name: Adobe Suite Scopes
 name_suffix: OAuth Scopes
 note: 'None of the 70 harvested Adobe OpenAPI documents declares an `oauth2` securityScheme — every spec models auth as an apiKey header (`x-api-key`) plus an HTTP bearer token, so a spec-only derivation would report zero scopes. The scopes below are real: they are quoted from Adobe''s own Firefly Services getting-started guide and corroborated by the live OIDC discovery document at ims-na1.adobelogin.com. This is the gap worth naming — Adobe runs a full OAuth 2.0 / OIDC authorization server (IMS) but does not express it in any published contract.'
+oauth_evidence: true
 overview: 'Adobe Suite publishes 10 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Adobe Suite API on a user''s behalf.
 
 

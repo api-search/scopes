@@ -52,6 +52,7 @@ method: searched
 name: Createya Scopes
 name_suffix: OAuth Scopes
 note: These are API-key scopes, not OAuth scopes in the OpenAPI (which declares only http bearer). The error reference names them in the insufficient_scope remediation; no dedicated scopes page was found on docs.createya.ai.
+oauth_evidence: true
 overview: 'Createya publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Createya API on a user''s behalf.
 
 

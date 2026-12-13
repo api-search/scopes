@@ -48,6 +48,12 @@ api_specs:
   slug: microsoft-azure-data-lake-firewall-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-firewall-rules-api-openapi.yml
+- filename: microsoft-azure-data-lake-filesystems-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Filesystems API
+  slug: microsoft-azure-data-lake-filesystems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-filesystems-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -60,6 +66,7 @@ method: derived
 name: Azure Data Lake Storage Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure Data Lake Storage publishes 2 OAuth 2.0 scopes via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure Data Lake Storage API on a user''s behalf.
 
 

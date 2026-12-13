@@ -11,6 +11,7 @@ method: searched
 name: Buffer Scopes
 name_suffix: OAuth Scopes
 note: Two sources disagree in a useful way and both are recorded. Buffer's published Scopes table in the authentication guide lists SEVEN scopes. The live RFC 8414 / OIDC discovery documents advertise TEN — the same seven plus insights:read, engagements:read and engagements:write, which are undocumented in the guide. The MCP server's RFC 9728 protected-resource metadata advertises nine (the ten minus offline_access, which is not a resource permission). Every scope below carries which source names it. Personal API keys have NO scope model at all — Buffer states the key is account-based and reaches everything the account can see — so scopes apply only to the OAuth path.
+oauth_evidence: true
 overview: 'Buffer publishes 11 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Buffer API on a user''s behalf.
 
 

@@ -52,6 +52,7 @@ method: searched
 name: Delivery Hero Scopes
 name_suffix: OAuth Scopes
 note: ODR OpenAPI declares only an apiKey Bearer scheme; OAuth2 client_credentials + scopes are documented in the auth guide, not the spec. Scopes are provisioned per client by ODR representatives.
+oauth_evidence: true
 overview: 'Delivery Hero publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Delivery Hero API on a user''s behalf.
 
 

@@ -11,6 +11,7 @@ method: probed
 name: Cvent Community Scopes
 name_suffix: OAuth Scopes
 note: These are the OAuth 2.0 / OIDC scopes advertised by the Cvent support + knowledge base portal at support.cvent.com, read verbatim from its OpenID Connect discovery document. They are Salesforce Experience Cloud's STANDARD scope vocabulary as exposed by Cvent's Salesforce org — not a scope taxonomy Cvent authored for a Cvent Community API. Cvent Community publishes no API contract; this file records the identity surface that actually answers, and nothing more. The scopes governing the callable Cvent Platform REST API are a different set and live at all/cvent/scopes/cvent-scopes.yml.
+oauth_evidence: true
 overview: 'Cvent Community publishes 36 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cvent Community API on a user''s behalf.
 
 

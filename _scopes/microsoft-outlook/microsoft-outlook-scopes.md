@@ -204,6 +204,24 @@ api_specs:
   slug: microsoft-outlook-users-team-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-users-team-api-openapi.yml
+- filename: microsoft-outlook-attachments-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Attachments API
+  slug: microsoft-outlook-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-attachments-api-openapi.yml
+- filename: microsoft-outlook-mail-folders-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Mail Folders API
+  slug: microsoft-outlook-mail-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-mail-folders-api-openapi.yml
+- filename: microsoft-outlook-messages-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Messages API
+  slug: microsoft-outlook-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-messages-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/v2.0/authorize
 description: ''
@@ -216,6 +234,7 @@ method: searched
 name: Microsoft Outlook Scopes
 name_suffix: OAuth Scopes
 note: Microsoft identity platform (Entra ID) OAuth 2.0 permissions. Scopes exist in delegated (user-consented) and application (app-only) forms; the strings below are the delegated names. The OpenAPI declares only the mail subset — the wider Outlook surface (calendar, contacts, tasks, mailbox settings) is enriched from the Microsoft Graph permissions reference.
+oauth_evidence: true
 overview: 'Microsoft Outlook publishes 20 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Outlook API on a user''s behalf.
 
 

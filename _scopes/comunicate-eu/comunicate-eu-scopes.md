@@ -78,6 +78,7 @@ method: searched
 name: Comunicate.eu Scopes
 name_suffix: OAuth Scopes
 note: Scope names match the docs "Permisiuni" section verbatim; descriptions are the docs Romanian text. The same scopes are attached to bk_live_ API keys when issued from Integrations.
+oauth_evidence: true
 overview: 'Comunicate.eu publishes 10 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Comunicate.eu API on a user''s behalf.
 
 

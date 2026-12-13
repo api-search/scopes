@@ -13,6 +13,7 @@ method: probed
 name: Plotly Scopes
 name_suffix: OAuth Scopes
 note: 'Read directly from the Plotly Cloud authorization server''s own discovery documents (RFC 8414 and OpenID Connect Discovery), both fetched 2026-08-26. Plotly publishes no scopes reference page and declares no product- or resource-specific scopes: the advertised set is the standard OIDC quartet only. That is the finding - the Dash Docs MCP server is protected by authentication rather than by scoped authorization.'
+oauth_evidence: true
 overview: 'Plotly publishes 4 OAuth 2.0 scopes via the authorization_code, refresh_token, device_code, and client_credentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Plotly API on a user''s behalf.
 
 

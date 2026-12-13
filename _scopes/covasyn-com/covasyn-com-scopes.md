@@ -9,6 +9,7 @@ method: probed
 name: CovaSyn Scopes
 name_suffix: OAuth Scopes
 note: The docs do not publish a scopes reference page; scope names come from the documented RFC 9728 / RFC 8414 discovery documents (HTTP 200).
+oauth_evidence: true
 overview: 'CovaSyn publishes 2 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the CovaSyn API on a user''s behalf.
 
 

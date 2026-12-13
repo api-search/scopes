@@ -9,6 +9,7 @@ method: probed
 name: Scimar Scopes
 name_suffix: OAuth Scopes
 note: 'The OpenAPI derived for the wp/v2 content surface declares no oauth2 securityScheme — that surface uses WordPress Application Passwords over HTTP Basic and has no scope model. The OAuth surface on this domain belongs to the WordPress MCP Adapter, and its scope inventory is published, machine readable and anonymous: both RFC 8414 and RFC 9728 metadata documents return 200 and both declare the same single scope. That is the whole scope surface — one scope, taken verbatim from the provider''s own documents. Nothing is expanded, split or inferred.'
+oauth_evidence: true
 overview: 'Scimar publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Scimar API on a user''s behalf.
 
 

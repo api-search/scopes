@@ -11,6 +11,7 @@ method: probed
 name: Kotzilla Scopes
 name_suffix: OAuth Scopes
 note: Scopes were read live from the provider's own RFC 8414 authorization-server metadata and RFC 9728 protected-resource metadata, not derived from an OpenAPI (Kotzilla publishes none). Kotzilla does NOT publish a scopes / permissions reference page in its documentation; the metadata documents are the only published scope surface, so descriptions below state the standard meaning of each scope rather than a provider-authored one, and are marked accordingly.
+oauth_evidence: true
 overview: 'Kotzilla publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Kotzilla API on a user''s behalf.
 
 

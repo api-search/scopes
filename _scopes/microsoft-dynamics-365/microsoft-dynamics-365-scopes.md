@@ -126,6 +126,7 @@ method: derived
 name: Microsoft Dynamics 365 Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Dynamics 365 publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Dynamics 365 API on a user''s behalf.
 
 

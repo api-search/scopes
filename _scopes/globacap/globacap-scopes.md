@@ -11,6 +11,7 @@ method: probed
 name: Globacap Scopes
 name_suffix: OAuth Scopes
 note: These are the scopes the Globacap identity provider advertises in its anonymous OpenID Connect discovery document. They are the standard OIDC scope set — Globacap publishes no API-specific or product-specific permission reference, and no scopes/permissions documentation page exists to enrich this from. Do not read this as an API authorization model; it is the login surface only.
+oauth_evidence: true
 overview: 'Globacap publishes 6 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Globacap API on a user''s behalf.
 
 

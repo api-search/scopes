@@ -11,6 +11,7 @@ method: searched
 name: Deskera Scopes
 name_suffix: OAuth Scopes
 note: Deskera publishes no OpenAPI document, so these scopes are read from the provider's own OAuth documentation and from the per-operation Security tables in the developer docs — not derived from securitySchemes. Deskera does not publish a granular scopes/permissions reference page; the OAuth surface is coarse-grained.
+oauth_evidence: true
 overview: 'Deskera publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Deskera API on a user''s behalf.
 
 

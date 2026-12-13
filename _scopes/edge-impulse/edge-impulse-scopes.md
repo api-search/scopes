@@ -237,6 +237,7 @@ method: searched
 name: Edge Impulse Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Edge Impulse publishes 3 OAuth 2.0 scopes via the authorizationCode, implicit, password, and clientCredentials flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Edge Impulse API on a user''s behalf.
 
 

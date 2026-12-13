@@ -160,6 +160,7 @@ method: searched
 name: Cash App Scopes
 name_suffix: OAuth Scopes
 note: Cash App Pay is not OAuth2 - permissions are attached to API keys as scopes at key-creation time (via the Management API create-api-key). Cash App recommends provisioning multiple least-privilege keys. An INSUFFICIENT_SCOPES (HTTP 403) error is returned when a key lacks the scope for an action. The docs enumerate the read/write scope pairs by resource family; the full set follows the {RESOURCE}_READ / {RESOURCE}_WRITE convention.
+oauth_evidence: true
 overview: 'Cash App publishes 4 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cash App API on a user''s behalf.
 
 

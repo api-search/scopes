@@ -11,6 +11,7 @@ method: probed
 name: Slingshot Biosciences Scopes
 name_suffix: OAuth Scopes
 note: There is no OpenAPI to derive scopes from. These are the scopes the store's own OAuth 2.0 / OIDC authorization server advertises in its RFC 8414 discovery document, captured verbatim at well-known/slingshot-biosciences-oauth-authorization-server.json. They govern customer-scoped access to the Customer Account API and the customer-scoped half of the MCP server; anonymous storefront reads need no scope at all.
+oauth_evidence: true
 overview: 'Slingshot Biosciences publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Slingshot Biosciences API on a user''s behalf.
 
 

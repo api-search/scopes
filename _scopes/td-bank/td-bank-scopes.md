@@ -30,12 +30,6 @@ api_specs:
   slug: notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/td-bank/openapi/td-bank-notifications-api-openapi.yml
-- filename: td-bank-accounts-api-openapi.yml
-  format: yaml
-  label: TD Bank Accounts API
-  slug: td-bank-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/td-bank/openapi/td-bank-accounts-api-openapi.yml
 - filename: td-bank-apps-api-openapi.yml
   format: yaml
   label: TD Bank Apps API
@@ -90,6 +84,12 @@ api_specs:
   slug: td-bank-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/td-bank/openapi/td-bank-tokens-api-openapi.yml
+- filename: td-bank-accounts-api-openapi.yml
+  format: yaml
+  label: TD Bank Accounts API
+  slug: td-bank-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/td-bank/openapi/td-bank-accounts-api-openapi.yml
 authorization_urls:
 - https://api.openbanking.amcb.developer.td.com/oauth/v1/authorize
 description: ''
@@ -102,6 +102,7 @@ method: derived
 name: TD Bank Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'TD Bank publishes 9 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the TD Bank API on a user''s behalf.
 
 

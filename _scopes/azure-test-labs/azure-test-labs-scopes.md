@@ -150,6 +150,12 @@ api_specs:
   slug: azure-test-labs-virtual-networks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-test-labs/openapi/azure-test-labs-virtual-networks-api-openapi.yml
+- filename: azure-test-labs-provideroperations-api-openapi.yml
+  format: yaml
+  label: Azure DevTest Labs Provider Operations API
+  slug: azure-test-labs-provideroperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-test-labs/openapi/azure-test-labs-provideroperations-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -162,6 +168,7 @@ method: derived
 name: Azure DevTest Labs Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Azure DevTest Labs publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Azure DevTest Labs API on a user''s behalf.
 
 

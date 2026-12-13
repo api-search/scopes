@@ -180,6 +180,12 @@ api_specs:
   slug: microsoft-azure-integration-services-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-integration-services/openapi/microsoft-azure-integration-services-topics-api-openapi.yml
+- filename: microsoft-azure-integration-services-services-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Integration Services Services API
+  slug: microsoft-azure-integration-services-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-integration-services/openapi/microsoft-azure-integration-services-services-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
@@ -192,6 +198,7 @@ method: derived
 name: Microsoft Azure Integration Services Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Microsoft Azure Integration Services publishes 1 OAuth 2.0 scope via the implicit flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Microsoft Azure Integration Services API on a user''s behalf.
 
 

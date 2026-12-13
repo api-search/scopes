@@ -22,6 +22,7 @@ method: probed
 name: Unified Scopes
 name_suffix: OAuth Scopes
 note: Unified's authorization server advertises exactly one scope. Both the RFC 8414 authorization server metadata and the RFC 9728 protected-resource descriptor for the MCP endpoint list scopes_supported as ["openid"] and nothing else. There is no anonymous permissions or scope reference page to enrich from — docs.unified.com is behind SSO — so this is the complete published scope surface, not a partial read. Fine-grained authorization, if any, is expressed inside the customer's Unified connection rather than in OAuth scope strings.
+oauth_evidence: true
 overview: 'Unified publishes 1 OAuth 2.0 scope. Scopes are the fine-grained permissions an application requests at authorization time to act against the Unified API on a user''s behalf.
 
 

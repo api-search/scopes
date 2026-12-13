@@ -106,6 +106,7 @@ method: searched
 name: Fieldguide Scopes
 name_suffix: OAuth Scopes
 note: Fieldguide authenticates with bearer API tokens (JWT); each token is granted a set of resource-level scopes of the form `<resource>:read` / `<resource>:write`. The live, unauthenticated /v1/scopes endpoint returns the authoritative scope registry captured verbatim below. This is an API-token permission model, not an OAuth 2.0 authorization-server flow — no oauth2 securityScheme is declared in the OpenAPI (auth is http bearer JWT).
+oauth_evidence: true
 overview: 'Fieldguide publishes 21 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Fieldguide API on a user''s behalf.
 
 

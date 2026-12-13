@@ -13,6 +13,7 @@ method: searched
 name: Cardless Scopes
 name_suffix: OAuth Scopes
 note: The only OAuth scope surface Cardless publishes anonymously belongs to the documentation MCP server at docs.cardless.com/mcp, not to the partner API. The partner API's own token response reports a fixed scope value of "partner" (see authentication/cardless-authentication.yml); it is not a delegated-consent scope system and Cardless publishes no scope reference page.
+oauth_evidence: true
 overview: 'Cardless publishes 1 OAuth 2.0 scope via the authorizationCode, clientCredentials, and refreshToken flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cardless API on a user''s behalf.
 
 

@@ -16,6 +16,7 @@ method: searched
 name: 0bull Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: '0bull publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 0bull API on a user''s behalf.
 
 
@@ -54,7 +55,7 @@ source_yaml: "generated: '2026-10-31'\nmethod: searched\nsource:\n  - https://do
 source_yaml_url: https://artifacts.apis.io/0bull-net/scopes/0bull-net-scopes.yml
 summary_line: 5 scopes
 tags:
-- iPhone
+- I Phone
 - Rentals
 - Social Media
 - Automation

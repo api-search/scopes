@@ -42,6 +42,7 @@ method: searched
 name: Arccos Golf Scopes
 name_suffix: OAuth Scopes
 note: ''
+oauth_evidence: true
 overview: 'Arccos Golf publishes 4 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Arccos Golf API on a user''s behalf.
 
 
@@ -97,7 +98,7 @@ tags:
 - Sports Technology
 - Wearables
 - IoT
-- shot-tracking
+- Shot Tracking
 - Sports Analytics
 - Performance Analytics
 - Geospatial

@@ -24,6 +24,7 @@ method: searched
 name: Northern Powergrid Scopes
 name_suffix: OAuth Scopes
 note: The OpenAPI for this API declares no oauth2 security scheme — it only carries the apikey query parameter — so the mechanical derivation returned nothing. The platform documentation does document a full OAuth 2.0 authorization-code flow for this API, and it publishes exactly one scope. That single scope is recorded here verbatim; no scope taxonomy was invented. Both endpoints were confirmed live on this portal host on 2026-07-27 (/oauth2/authorize/ -> 302, /oauth2/token/ -> 405 to a GET, i.e. POST-only).
+oauth_evidence: true
 overview: 'Northern Powergrid publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Northern Powergrid API on a user''s behalf.
 
 
