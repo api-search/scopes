@@ -46,7 +46,9 @@ layout: default
   </div>
   <h1 class="title">{{ page.provider_name }} OAuth Scopes</h1>
   <div style="margin-bottom: 0.75rem;">
-    <span class="kind-chip">OAuth 2.0</span>
+    {% comment %} roadmap#1218: build.py writes oauth_evidence: false when no flow, authorization server,
+       token endpoint or OAuth scheme is on record. Older pages without the field keep the chip. {% endcomment %}
+    {% unless page.oauth_evidence == false %}<span class="kind-chip">OAuth 2.0</span>{% endunless %}
     {% if page.method %}<span class="method-chip method-{{ page.method }}">{{ page.method }}</span>{% endif %}
   </div>
   {% if page.overview %}
@@ -95,7 +97,7 @@ layout: default
 </table>
 {% else %}
 <div class="empty-note">
-  {% if page.token_bound %}{{ page.provider_name }} uses a bearer token, not OAuth 2.0, and publishes no discrete scopes.{% else %}{{ page.provider_name }} implements OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (client-credentials or role-based authorization) rather than per-scope consent.{% endif %}
+  {% if page.token_bound %}{{ page.provider_name }} uses a bearer token, not OAuth 2.0, and publishes no discrete scopes.{% elsif page.oauth_evidence == false %}No OAuth 2.0 scopes were found for {{ page.provider_name }}, and nothing on record shows it using OAuth 2.0.{% else %}{{ page.provider_name }} implements OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (client-credentials or role-based authorization) rather than per-scope consent.{% endif %}
   {% if page.note %}<br><br>{{ page.note }}{% endif %}
 </div>
 {% endif %}
