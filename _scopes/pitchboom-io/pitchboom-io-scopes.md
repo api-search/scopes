@@ -71,7 +71,7 @@ tags:
 - Video Generation
 - Advertising
 - Marketing
-- Motion Design
+- Motion Graphics
 - MCP
 token_bound: false
 token_urls: []

@@ -41,7 +41,7 @@ source_yaml_url: https://artifacts.apis.io/goodesign-io/scopes/goodesign-io-scop
 summary_line: 3 scopes
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Interior Design
 - Virtual Staging
 - Real Estate

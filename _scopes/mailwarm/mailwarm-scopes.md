@@ -93,7 +93,7 @@ tags:
 - Company
 - Email
 - Email Deliverability
-- Email Warmup
+- Email Warm-up
 - Sender Reputation
 - Spam Prevention
 - Y Combinator

@@ -62,8 +62,8 @@ tags:
 - AI Agents
 - Web Monitoring
 - Change Detection
-- Feeds
-- Events
+- Feed
+- Event
 token_bound: false
 token_urls: []
 ---

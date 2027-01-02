@@ -107,7 +107,7 @@ tags:
 - Tap to Pay
 - Payment Terminals
 - In-Store Payments
-- Pci Mpoc
+- PCI MPoC
 - Certification Testing
 - Retail Payments
 - Estate Management

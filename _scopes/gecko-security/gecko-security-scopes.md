@@ -143,7 +143,7 @@ summary_line: 17 scopes
 tags:
 - Company
 - Application Security
-- AI
+- Artificial Intelligence
 - Code Scanning
 - Vulnerability Management
 - DevSecOps

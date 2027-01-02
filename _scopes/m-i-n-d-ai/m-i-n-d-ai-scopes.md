@@ -42,7 +42,7 @@ tags:
 - Second Brain
 - Personal Knowledge Management
 - Agent Memory
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

@@ -99,7 +99,7 @@ source_yaml_url: https://artifacts.apis.io/jobstarling/scopes/jobstarling-scopes
 summary_line: 5 scopes · authorizationCode
 tags:
 - Company
-- Jobs
+- Job
 - Job Board
 - Hiring
 - Pay Transparency

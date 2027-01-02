@@ -96,7 +96,7 @@ tags:
 - Productivity
 - Calendar
 - Scheduling
-- Model Context Protocol
+- MCP
 - Y Combinator
 token_bound: false
 token_urls: []

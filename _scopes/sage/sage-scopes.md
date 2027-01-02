@@ -63,18 +63,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: derived
-name: Sage Scopes
+name: Sage Group plc Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: true
-overview: 'Sage publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sage API on a user''s behalf.
+overview: 'Sage Group plc publishes 2 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Sage Group plc API on a user''s behalf.
 
 
   Tokens are issued from https://oauth.accounting.sage.com/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Sage
+provider_name: Sage Group plc
 provider_slug: sage
 schemes:
 - flows:

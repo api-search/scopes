@@ -124,8 +124,9 @@ summary_line: OAuth 2.0 · no documented scopes
 tags:
 - Logistics
 - Shipping
-- Fortune 500
 - Supply Chain
+- Package Delivery
+- Freight
 token_bound: false
 token_urls:
 - https://onlinetools.ups.com/api/security/v1/oauth/token

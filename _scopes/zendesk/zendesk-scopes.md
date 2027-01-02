@@ -18,24 +18,6 @@ api_specs:
   slug: zendesk-activity-stream-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-activity-stream-api-openapi.yml
-- filename: zendesk-approval-requests-api-openapi.yml
-  format: yaml
-  label: Zendesk Approval Requests API
-  slug: zendesk-approval-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-approval-requests-api-openapi.yml
-- filename: zendesk-assigneefieldassignableagents-api-openapi.yml
-  format: yaml
-  label: Zendesk AssigneeFieldAssignableAgents API
-  slug: zendesk-assigneefieldassignableagents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignableagents-api-openapi.yml
-- filename: zendesk-assigneefieldassignablegroups-api-openapi.yml
-  format: yaml
-  label: Zendesk AssigneeFieldAssignableGroups API
-  slug: zendesk-assigneefieldassignablegroups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignablegroups-api-openapi.yml
 - filename: zendesk-attachments-api-openapi.yml
   format: yaml
   label: Zendesk Attachments API
@@ -60,12 +42,6 @@ api_specs:
   slug: zendesk-automations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-automations-api-openapi.yml
-- filename: zendesk-basics-api-openapi.yml
-  format: yaml
-  label: Zendesk Basics API
-  slug: zendesk-basics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-basics-api-openapi.yml
 - filename: zendesk-bookmarks-api-openapi.yml
   format: yaml
   label: Zendesk Bookmarks API
@@ -102,12 +78,6 @@ api_specs:
   slug: zendesk-custom-object-fields-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-fields-api-openapi.yml
-- filename: zendesk-custom-object-records-api-openapi.yml
-  format: yaml
-  label: Zendesk Custom Object Records API
-  slug: zendesk-custom-object-records-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-records-api-openapi.yml
 - filename: zendesk-custom-objects-api-openapi.yml
   format: yaml
   label: Zendesk Custom Objects API
@@ -120,12 +90,6 @@ api_specs:
   slug: zendesk-custom-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-roles-api-openapi.yml
-- filename: zendesk-custom-ticket-statuses-api-openapi.yml
-  format: yaml
-  label: Zendesk Custom Ticket Statuses API
-  slug: zendesk-custom-ticket-statuses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-ticket-statuses-api-openapi.yml
 - filename: zendesk-deletion-schedules-api-openapi.yml
   format: yaml
   label: Zendesk Deletion Schedules API
@@ -186,18 +150,6 @@ api_specs:
   slug: zendesk-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-groups-api-openapi.yml
-- filename: zendesk-incremental-export-api-openapi.yml
-  format: yaml
-  label: Zendesk Incremental Export API
-  slug: zendesk-incremental-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-export-api-openapi.yml
-- filename: zendesk-incremental-skill-based-routing-api-openapi.yml
-  format: yaml
-  label: Zendesk Incremental Skill Based Routing API
-  slug: zendesk-incremental-skill-based-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-skill-based-routing-api-openapi.yml
 - filename: zendesk-job-statuses-api-openapi.yml
   format: yaml
   label: Zendesk Job Statuses API
@@ -234,12 +186,6 @@ api_specs:
   slug: zendesk-oauth-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-oauth-tokens-api-openapi.yml
-- filename: zendesk-object-triggers-api-openapi.yml
-  format: yaml
-  label: Zendesk Object Triggers API
-  slug: zendesk-object-triggers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-object-triggers-api-openapi.yml
 - filename: zendesk-omnichannel-routing-queues-api-openapi.yml
   format: yaml
   label: Zendesk Omnichannel Routing Queues API
@@ -324,12 +270,6 @@ api_specs:
   slug: zendesk-sharing-agreements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-sharing-agreements-api-openapi.yml
-- filename: zendesk-skill-based-routing-api-openapi.yml
-  format: yaml
-  label: Zendesk Skill Based Routing API
-  slug: zendesk-skill-based-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-skill-based-routing-api-openapi.yml
 - filename: zendesk-sla-policies-api-openapi.yml
   format: yaml
   label: Zendesk SLA Policies API
@@ -372,12 +312,6 @@ api_specs:
   slug: zendesk-ticket-audits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-audits-api-openapi.yml
-- filename: zendesk-ticket-comments-api-openapi.yml
-  format: yaml
-  label: Zendesk Ticket Comments API
-  slug: zendesk-ticket-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-comments-api-openapi.yml
 - filename: zendesk-ticket-content-pins-api-openapi.yml
   format: yaml
   label: Zendesk Ticket Content Pins API
@@ -420,12 +354,6 @@ api_specs:
   slug: zendesk-ticket-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-metrics-api-openapi.yml
-- filename: zendesk-ticket-skips-api-openapi.yml
-  format: yaml
-  label: Zendesk Ticket Skips API
-  slug: zendesk-ticket-skips-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-skips-api-openapi.yml
 - filename: zendesk-tickets-api-openapi.yml
   format: yaml
   label: Zendesk Tickets API
@@ -480,6 +408,78 @@ api_specs:
   slug: zendesk-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-workspaces-api-openapi.yml
+- filename: zendesk-approval-requests-api-openapi.yml
+  format: yaml
+  label: Zendesk Approval Requests API
+  slug: zendesk-approval-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-approval-requests-api-openapi.yml
+- filename: zendesk-assigneefieldassignableagents-api-openapi.yml
+  format: yaml
+  label: Zendesk Assignee Field Assignable Agents API
+  slug: zendesk-assigneefieldassignableagents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignableagents-api-openapi.yml
+- filename: zendesk-assigneefieldassignablegroups-api-openapi.yml
+  format: yaml
+  label: Zendesk Assignee Field Assignable Groups API
+  slug: zendesk-assigneefieldassignablegroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignablegroups-api-openapi.yml
+- filename: zendesk-basics-api-openapi.yml
+  format: yaml
+  label: Zendesk Basics API
+  slug: zendesk-basics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-basics-api-openapi.yml
+- filename: zendesk-custom-object-records-api-openapi.yml
+  format: yaml
+  label: Zendesk Custom Object Records API
+  slug: zendesk-custom-object-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-records-api-openapi.yml
+- filename: zendesk-custom-ticket-statuses-api-openapi.yml
+  format: yaml
+  label: Zendesk Custom Ticket Statuses API
+  slug: zendesk-custom-ticket-statuses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-ticket-statuses-api-openapi.yml
+- filename: zendesk-incremental-export-api-openapi.yml
+  format: yaml
+  label: Zendesk Incremental Export API
+  slug: zendesk-incremental-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-export-api-openapi.yml
+- filename: zendesk-incremental-skill-based-routing-api-openapi.yml
+  format: yaml
+  label: Zendesk Incremental Skill Based Routing API
+  slug: zendesk-incremental-skill-based-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-skill-based-routing-api-openapi.yml
+- filename: zendesk-object-triggers-api-openapi.yml
+  format: yaml
+  label: Zendesk Object Triggers API
+  slug: zendesk-object-triggers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-object-triggers-api-openapi.yml
+- filename: zendesk-skill-based-routing-api-openapi.yml
+  format: yaml
+  label: Zendesk Skill Based Routing API
+  slug: zendesk-skill-based-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-skill-based-routing-api-openapi.yml
+- filename: zendesk-ticket-comments-api-openapi.yml
+  format: yaml
+  label: Zendesk Ticket Comments API
+  slug: zendesk-ticket-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-comments-api-openapi.yml
+- filename: zendesk-ticket-skips-api-openapi.yml
+  format: yaml
+  label: Zendesk Ticket Skips API
+  slug: zendesk-ticket-skips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-skips-api-openapi.yml
 - filename: zendesk-x-channel-api-openapi.yml
   format: yaml
   label: Zendesk X Channel API
@@ -497,7 +497,7 @@ name: Zendesk Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: true
-overview: 'Zendesk uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+overview: 'Zendesk publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Zendesk API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -510,18 +510,30 @@ schemes:
   source: docs
   tokenUrl: https://{subdomain}.zendesk.com/oauth/tokens
   type: oauth2
-scope_count: 0
-scope_names: []
-scopes: []
+scope_count: 3
+scope_names:
+- read
+- write
+- impersonate
+scopes:
+- description: ''
+  flows: []
+  scope: read
+- description: ''
+  flows: []
+  scope: write
+- description: ''
+  flows: []
+  scope: impersonate
 slug: zendesk-scopes
 source_filename: zendesk-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-06-20'\nmethod: searched\nsource: https://developer.zendesk.com/api-reference/ticketing/oauth/oauth_tokens/\ndocs: https://developer.zendesk.com/documentation/api-basics/authentication/creating-and-using-oauth-tokens-with-the-api/\nnotes: >-\n  The curated Zendesk Support OpenAPI declares HTTP basic + bearer security\n  schemes rather than an inline oauth2 flow object, so the automated\n  derive-oauth-scopes pass found no scopes. Zendesk does document a full OAuth\n  2.0 scope model, captured here from the docs. Scopes come in two shapes: broad\n  access scopes (read, write, impersonate) and resource-qualified scopes\n  (<resource>[:read|:write]). If no resource is specified, all resources are\n  assumed; if no access level is specified, both read and write are assumed. The\n  OAuth Tokens API takes scopes as a JSON array ([\"read\",\"write\"]); the\n  grant-type token endpoint takes a space-separated string (\"read write\").\nschemes:\n  - name: OAuth2\n \
-  \   type: oauth2\n    flow: authorizationCode\n    authorizationUrl: https://{subdomain}.zendesk.com/oauth/authorizations/new\n    tokenUrl: https://{subdomain}.zendesk.com/oauth/tokens\n    source: docs\naccess_scopes:\n  - scope: read\n    description: Access to GET endpoints, including permission to sideload related resources.\n  - scope: write\n    description: Access to POST, PUT, and DELETE endpoints.\n  - scope: impersonate\n    description: >-\n      Lets Zendesk Support admins make API requests on behalf of end users\n      (impersonation), useful for customer-facing apps that create tickets or\n      read request history without exposing admin credentials.\nresource_scopes:\n  format: \"<resource>[:read|:write]\"\n  example: tickets:read\n  resources:\n    - name: tickets\n      access: [read, write]\n    - name: users\n      access: [read, write]\n    - name: organizations\n      access: [read, write]\n    - name: auditlogs\n      access: [read]\n      note: read only\n    -\
-  \ name: hc\n      access: [read, write]\n      note: Help Center\n    - name: apps\n      access: [read, write]\n    - name: triggers\n      access: [read, write]\n    - name: automations\n      access: [read, write]\n    - name: targets\n      access: [read, write]\n    - name: webhooks\n      access: [read, write]\n"
+source_yaml: "generated: '2026-06-20'\nmethod: searched\nscopes: [read, write, impersonate]\nsource: https://developer.zendesk.com/api-reference/ticketing/oauth/oauth_tokens/\ndocs: https://developer.zendesk.com/documentation/api-basics/authentication/creating-and-using-oauth-tokens-with-the-api/\nnotes: >-\n  The curated Zendesk Support OpenAPI declares HTTP basic + bearer security\n  schemes rather than an inline oauth2 flow object, so the automated\n  derive-oauth-scopes pass found no scopes. Zendesk does document a full OAuth\n  2.0 scope model, captured here from the docs. Scopes come in two shapes: broad\n  access scopes (read, write, impersonate) and resource-qualified scopes\n  (<resource>[:read|:write]). If no resource is specified, all resources are\n  assumed; if no access level is specified, both read and write are assumed. The\n  OAuth Tokens API takes scopes as a JSON array ([\"read\",\"write\"]); the\n  grant-type token endpoint takes a space-separated string (\"read write\"\
+  ).\nschemes:\n  - name: OAuth2\n    type: oauth2\n    flow: authorizationCode\n    authorizationUrl: https://{subdomain}.zendesk.com/oauth/authorizations/new\n    tokenUrl: https://{subdomain}.zendesk.com/oauth/tokens\n    source: docs\naccess_scopes:\n  - scope: read\n    description: Access to GET endpoints, including permission to sideload related resources.\n  - scope: write\n    description: Access to POST, PUT, and DELETE endpoints.\n  - scope: impersonate\n    description: >-\n      Lets Zendesk Support admins make API requests on behalf of end users\n      (impersonation), useful for customer-facing apps that create tickets or\n      read request history without exposing admin credentials.\nresource_scopes:\n  format: \"<resource>[:read|:write]\"\n  example: tickets:read\n  resources:\n    - name: tickets\n      access: [read, write]\n    - name: users\n      access: [read, write]\n    - name: organizations\n      access: [read, write]\n    - name: auditlogs\n      access: [read]\n\
+  \      note: read only\n    - name: hc\n      access: [read, write]\n      note: Help Center\n    - name: apps\n      access: [read, write]\n    - name: triggers\n      access: [read, write]\n    - name: automations\n      access: [read, write]\n    - name: targets\n      access: [read, write]\n    - name: webhooks\n      access: [read, write]\n"
 source_yaml_url: https://artifacts.apis.io/zendesk/scopes/zendesk-scopes.yml
-summary_line: OAuth 2.0 · no documented scopes
+summary_line: 3 scopes
 tags:
 - Chat
 - CRM

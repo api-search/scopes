@@ -197,8 +197,8 @@ summary_line: 1 scope
 tags:
 - Company
 - AI Agents
-- Model Context Protocol
-- Human in the Loop
+- MCP
+- Human-in-the-loop
 - Expert Network
 - Developer Tools
 - Y Combinator

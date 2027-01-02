@@ -85,7 +85,7 @@ tags:
 - Credentialing
 - Professional Network
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

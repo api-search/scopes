@@ -38,7 +38,7 @@ summary_line: 2 scopes
 tags:
 - Company
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - AI Agents
 - Browser Automation
 - Desktop Automation

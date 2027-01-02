@@ -42,7 +42,7 @@ tags:
 - Attribution
 - B2B Marketing
 - Conversion Tracking
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

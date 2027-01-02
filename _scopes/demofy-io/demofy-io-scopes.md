@@ -88,7 +88,7 @@ tags:
 - Screen Recording
 - AI Agents
 - MCP
-- SaaS
+- Software-as-a-Service
 - Marketing
 token_bound: false
 token_urls: []

@@ -138,11 +138,11 @@ tags:
 - Company
 - Automotive
 - Vehicle Images
-- Images
+- Image
 - Car Data
 - VIN Decoding
 - Dealers
-- Marketplaces
+- Marketplace
 - MCP
 token_bound: false
 token_urls: []

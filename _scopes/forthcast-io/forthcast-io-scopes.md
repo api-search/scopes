@@ -33,12 +33,12 @@ source_yaml_url: https://artifacts.apis.io/forthcast-io/scopes/forthcast-io-scop
 summary_line: 1 scope
 tags:
 - Company
-- Inventory Management
+- Inventory
 - Demand Forecasting
 - Shopify
 - E-Commerce
 - Purchase Orders
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

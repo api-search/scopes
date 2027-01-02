@@ -36,7 +36,7 @@ tags:
 - Artificial Intelligence
 - Dream Interpretation
 - Dream Dictionary
-- Consumer Apps
+- Consumer App
 - MCP
 - Lifestyle
 token_bound: false

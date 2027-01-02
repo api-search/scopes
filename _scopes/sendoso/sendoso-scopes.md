@@ -147,6 +147,11 @@ tags:
 - SCIM Provisioning
 - Webhook
 - A2A
+- Gifting
+- B2B
+- Sales Enablement
+- Artificial Intelligence
+- Personalization
 token_bound: false
 token_urls:
 - https://app.sendoso.com/oauth/token

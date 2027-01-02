@@ -175,6 +175,12 @@ tags:
 - Fintech
 - Mobile Payments
 - Online Payments
+- Loyalty
+- Rewards
+- Customer Engagement
+- Marketing
+- Small Business
+- Loyalty & Incentives
 token_bound: false
 token_urls:
 - https://api.sumup.com/token

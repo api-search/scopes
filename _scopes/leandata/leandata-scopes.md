@@ -131,7 +131,7 @@ tags:
 - Meeting Booking
 - Account Based Marketing
 - Buying Groups
-- Signal Orchestration
+- Signal-Orchestration
 - Go-To-Market
 - CRM
 - App Exchange

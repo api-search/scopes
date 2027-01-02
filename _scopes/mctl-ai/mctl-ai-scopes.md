@@ -221,12 +221,12 @@ summary_line: 1 scope
 tags:
 - Company
 - MCP
-- AI Assistants
+- AI Assistant
 - AI Agents
 - Telegram
 - Smart Home
 - Education
-- Jobs
+- Job
 token_bound: false
 token_urls: []
 ---

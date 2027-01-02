@@ -150,12 +150,6 @@ api_specs:
   slug: ory-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-workspace-api-openapi.yml
-- filename: ory-api-keys-api-openapi.yml
-  format: yaml
-  label: Ory API Keys API
-  slug: ory-api-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ory/openapi/ory-api-keys-api-openapi.yml
 - filename: ory-courier-api-openapi.yml
   format: yaml
   label: Ory Courier API
@@ -168,6 +162,12 @@ api_specs:
   slug: ory-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-metadata-api-openapi.yml
+- filename: ory-api-keys-api-openapi.yml
+  format: yaml
+  label: Ory API Keys API
+  slug: ory-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-api-keys-api-openapi.yml
 authorization_urls:
 - https://hydra.demo.ory.sh/oauth2/auth
 description: ''

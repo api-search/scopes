@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: toutiao-openapi-generated.yml
+  format: yaml
+  label: Toutiao API
+  slug: toutiao-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/toutiao/openapi/_ae-authored/toutiao-openapi-generated.yml
 authorization_urls: []
 description: ''
 docs: https://open.douyin.com/platform/resource/docs/develop/permission/toutiao-or-xigua/OAuth2.0/

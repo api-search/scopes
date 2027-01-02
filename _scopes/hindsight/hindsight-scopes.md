@@ -111,7 +111,7 @@ tags:
 - Competitive Intelligence
 - AI Agents
 - MCP
-- GTM
+- Go-To-Market
 token_bound: false
 token_urls: []
 ---

@@ -41,8 +41,6 @@ tags:
 - Agent Skills
 - Marketplace
 - MCP
-- Model Context Protocol
-- SKILL.md
 - Developer Tools
 token_bound: false
 token_urls: []

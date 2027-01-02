@@ -45,7 +45,7 @@ tags:
 - AI Agents
 - MCP
 - Inbox
-- Webhooks
+- Webhook
 - Bulk Email
 token_bound: false
 token_urls: []

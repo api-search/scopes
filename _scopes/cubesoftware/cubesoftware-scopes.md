@@ -230,25 +230,25 @@ api_specs:
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-workflow-api-openapi.yml
 - filename: cubesoftware-chat-messages-api-openapi.yml
   format: yaml
-  label: Cube Chat Messages API
+  label: Cube Planning, Inc. Chat Messages API
   slug: cubesoftware-chat-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-messages-api-openapi.yml
 - filename: cubesoftware-chat-sessions-api-openapi.yml
   format: yaml
-  label: Cube Chat Sessions API
+  label: Cube Planning, Inc. Chat Sessions API
   slug: cubesoftware-chat-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-sessions-api-openapi.yml
 - filename: cubesoftware-content-type-api-openapi.yml
   format: yaml
-  label: Cube Content Type API
+  label: Cube Planning, Inc. Content Type API
   slug: cubesoftware-content-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-content-type-api-openapi.yml
 - filename: cubesoftware-permission-sets-api-openapi.yml
   format: yaml
-  label: Cube Permission Sets API
+  label: Cube Planning, Inc. Permission Sets API
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
@@ -261,18 +261,18 @@ flows:
 kind: oauth-scopes
 layout: scope
 method: searched
-name: Cube Scopes
+name: Cube Planning, Inc. Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: true
-overview: 'Cube publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cube API on a user''s behalf.
+overview: 'Cube Planning, Inc. publishes 3 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Cube Planning, Inc. API on a user''s behalf.
 
 
   Tokens are issued from https://api.cubesoftware.com/o/token/.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Cube
+provider_name: Cube Planning, Inc.
 provider_slug: cubesoftware
 schemes:
 - description: Standard Cube OAuth 2.0 flow (authorization code + PKCE S256, refresh_token supported)

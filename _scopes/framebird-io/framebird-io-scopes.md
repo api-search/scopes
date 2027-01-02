@@ -105,7 +105,7 @@ tags:
 - Client Galleries
 - Photography
 - Cloud Storage
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

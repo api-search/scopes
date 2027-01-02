@@ -13,15 +13,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: searched
-name: Chop it Scopes
+name: Chop it AI Ltd Scopes
 name_suffix: OAuth Scopes
 note: 'Docs: "These are OAuth identity/session scopes, not separate read/write permissions." Protected-resource metadata additionally lists mcp.'
 oauth_evidence: true
-overview: 'Chop it publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chop it API on a user''s behalf.
+overview: 'Chop it AI Ltd publishes 5 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Chop it AI Ltd API on a user''s behalf.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: Chop it
+provider_name: Chop it AI Ltd
 provider_slug: chopit-app
 schemes: []
 scope_count: 5

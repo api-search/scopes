@@ -611,6 +611,12 @@ tags:
 - AI Agents
 - Payroll
 - Employee Benefits
+- Applicative Saas
+- Equity Compensation
+- Stock Options
+- Legal Operations
+- Global Compliance
+- Cap Table
 token_bound: false
 token_urls:
 - https://gateway.remote.com/auth/oauth2/token

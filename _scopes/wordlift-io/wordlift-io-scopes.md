@@ -1,5 +1,47 @@
 ---
 api_specs:
+- filename: wordlift-io-resolve-api-openapi.yml
+  format: yaml
+  label: WordLift resolve()
+  slug: wordlift-io-resolve-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-resolve-api-openapi.yml
+- filename: wordlift-io-agent-api-openapi.yml
+  format: yaml
+  label: WordLift Agent API
+  slug: wordlift-io-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-agent-api-openapi.yml
+- filename: wordlift-io-audit-api-openapi.yml
+  format: yaml
+  label: WordLift Audit API
+  slug: wordlift-io-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-audit-api-openapi.yml
+- filename: wordlift-io-query-fan-out-api-openapi.yml
+  format: yaml
+  label: WordLift Query Fan-Out API
+  slug: wordlift-io-query-fan-out-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-query-fan-out-api-openapi.yml
+- filename: wordlift-io-content-evaluations-api-openapi.yml
+  format: yaml
+  label: WordLift Content Evaluations API
+  slug: wordlift-io-content-evaluations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-content-evaluations-api-openapi.yml
+- filename: wordlift-io-fact-check-api-openapi.yml
+  format: yaml
+  label: WordLift Fact-Checking API
+  slug: wordlift-io-fact-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-fact-check-api-openapi.yml
+- filename: wordlift-io-sitemap-generator-api-openapi.yml
+  format: yaml
+  label: WordLift Sitemap Generator API
+  slug: wordlift-io-sitemap-generator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-sitemap-generator-api-openapi.yml
 - filename: wordlift-io-content-generation-completion-api-openapi.yml
   format: yaml
   label: WordLift Content Generation Completion API
@@ -90,11 +132,342 @@ api_specs:
   slug: wordlift-io-smartcontents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-smartcontents-api-openapi.yml
+- filename: wordlift-io-account-api-openapi.yml
+  format: yaml
+  label: WordLift Account API
+  slug: wordlift-io-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-api-openapi.yml
+- filename: wordlift-io-account-chunksets-api-openapi.yml
+  format: yaml
+  label: WordLift Account Chunksets API
+  slug: wordlift-io-account-chunksets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-chunksets-api-openapi.yml
+- filename: wordlift-io-account-connector-field-controller-api-openapi.yml
+  format: yaml
+  label: WordLift Account Connector Field Controller API
+  slug: wordlift-io-account-connector-field-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-connector-field-controller-api-openapi.yml
+- filename: wordlift-io-account-graph-kpis-api-openapi.yml
+  format: yaml
+  label: WordLift Account Graph KPIs API
+  slug: wordlift-io-account-graph-kpis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-graph-kpis-api-openapi.yml
+- filename: wordlift-io-account-o-auth-2-connector-controller-api-openapi.yml
+  format: yaml
+  label: WordLift Account O Auth 2 Connector Controller API
+  slug: wordlift-io-account-o-auth-2-connector-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-o-auth-2-connector-controller-api-openapi.yml
+- filename: wordlift-io-account-stats-api-openapi.yml
+  format: yaml
+  label: WordLift Account Stats API
+  slug: wordlift-io-account-stats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-account-stats-api-openapi.yml
+- filename: wordlift-io-accounts-api-openapi.yml
+  format: yaml
+  label: WordLift Accounts API
+  slug: wordlift-io-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-accounts-api-openapi.yml
+- filename: wordlift-io-analytics-imports-api-openapi.yml
+  format: yaml
+  label: WordLift Analytics Imports API
+  slug: wordlift-io-analytics-imports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-analytics-imports-api-openapi.yml
+- filename: wordlift-io-analytics-syncs-api-openapi.yml
+  format: yaml
+  label: WordLift Analytics syncs API
+  slug: wordlift-io-analytics-syncs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-analytics-syncs-api-openapi.yml
+- filename: wordlift-io-api-keys-api-openapi.yml
+  format: yaml
+  label: WordLift API keys API
+  slug: wordlift-io-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-api-keys-api-openapi.yml
+- filename: wordlift-io-authors-api-openapi.yml
+  format: yaml
+  label: WordLift Authors API
+  slug: wordlift-io-authors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-authors-api-openapi.yml
+- filename: wordlift-io-botify-crawl-imports-api-openapi.yml
+  format: yaml
+  label: WordLift Botify Crawl Imports API
+  slug: wordlift-io-botify-crawl-imports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-botify-crawl-imports-api-openapi.yml
+- filename: wordlift-io-custom-domains-api-openapi.yml
+  format: yaml
+  label: WordLift Custom Domains API
+  slug: wordlift-io-custom-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-custom-domains-api-openapi.yml
+- filename: wordlift-io-data-uri-api-openapi.yml
+  format: yaml
+  label: WordLift Data URI API
+  slug: wordlift-io-data-uri-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-data-uri-api-openapi.yml
+- filename: wordlift-io-embedding-api-openapi.yml
+  format: yaml
+  label: WordLift Embedding API
+  slug: wordlift-io-embedding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-embedding-api-openapi.yml
+- filename: wordlift-io-google-merchants-api-openapi.yml
+  format: yaml
+  label: WordLift Google Merchants API
+  slug: wordlift-io-google-merchants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-google-merchants-api-openapi.yml
+- filename: wordlift-io-google-search-console-api-openapi.yml
+  format: yaml
+  label: WordLift Google Search Console API
+  slug: wordlift-io-google-search-console-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-google-search-console-api-openapi.yml
+- filename: wordlift-io-google-search-console-searches-api-openapi.yml
+  format: yaml
+  label: WordLift Google Search Console Searches API
+  slug: wordlift-io-google-search-console-searches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-google-search-console-searches-api-openapi.yml
+- filename: wordlift-io-graph-sync-controller-api-openapi.yml
+  format: yaml
+  label: WordLift Graph Sync Controller API
+  slug: wordlift-io-graph-sync-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-graph-sync-controller-api-openapi.yml
+- filename: wordlift-io-include-excludes-api-openapi.yml
+  format: yaml
+  label: WordLift Include Excludes API
+  slug: wordlift-io-include-excludes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-include-excludes-api-openapi.yml
+- filename: wordlift-io-internal-links-api-openapi.yml
+  format: yaml
+  label: WordLift Internal Links API
+  slug: wordlift-io-internal-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-internal-links-api-openapi.yml
+- filename: wordlift-io-link-groups-api-openapi.yml
+  format: yaml
+  label: WordLift Link Groups API
+  slug: wordlift-io-link-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-link-groups-api-openapi.yml
+- filename: wordlift-io-merchant-syncs-api-openapi.yml
+  format: yaml
+  label: WordLift Merchant Syncs API
+  slug: wordlift-io-merchant-syncs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-merchant-syncs-api-openapi.yml
+- filename: wordlift-io-merchants-api-openapi.yml
+  format: yaml
+  label: WordLift Merchants API
+  slug: wordlift-io-merchants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-merchants-api-openapi.yml
+- filename: wordlift-io-o-auth-2-connector-controller-api-openapi.yml
+  format: yaml
+  label: WordLift O Auth 2 Connector Controller API
+  slug: wordlift-io-o-auth-2-connector-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-o-auth-2-connector-controller-api-openapi.yml
+- filename: wordlift-io-oauth2-authorized-clients-api-openapi.yml
+  format: yaml
+  label: WordLift OAuth2 Authorized Clients API
+  slug: wordlift-io-oauth2-authorized-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-oauth2-authorized-clients-api-openapi.yml
+- filename: wordlift-io-platform-consumptions-api-openapi.yml
+  format: yaml
+  label: WordLift Platform Consumptions API
+  slug: wordlift-io-platform-consumptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-platform-consumptions-api-openapi.yml
+- filename: wordlift-io-platform-limits-api-openapi.yml
+  format: yaml
+  label: WordLift Platform Limits API
+  slug: wordlift-io-platform-limits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-platform-limits-api-openapi.yml
+- filename: wordlift-io-plugin-diagnostics-api-openapi.yml
+  format: yaml
+  label: WordLift Plugin Diagnostics API
+  slug: wordlift-io-plugin-diagnostics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-plugin-diagnostics-api-openapi.yml
+- filename: wordlift-io-redeem-codes-api-openapi.yml
+  format: yaml
+  label: WordLift Redeem Codes API
+  slug: wordlift-io-redeem-codes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-redeem-codes-api-openapi.yml
+- filename: wordlift-io-sitemap-imports-api-openapi.yml
+  format: yaml
+  label: WordLift Sitemap Imports API
+  slug: wordlift-io-sitemap-imports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-sitemap-imports-api-openapi.yml
+- filename: wordlift-io-subscriptions-api-openapi.yml
+  format: yaml
+  label: WordLift Subscriptions API
+  slug: wordlift-io-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-subscriptions-api-openapi.yml
+- filename: wordlift-io-token-exchange-api-openapi.yml
+  format: yaml
+  label: WordLift Token exchange API
+  slug: wordlift-io-token-exchange-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-token-exchange-api-openapi.yml
+- filename: wordlift-io-tokens-api-openapi.yml
+  format: yaml
+  label: WordLift Tokens API
+  slug: wordlift-io-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-tokens-api-openapi.yml
+- filename: wordlift-io-vector-search-nodes-api-openapi.yml
+  format: yaml
+  label: WordLift Vector Search Nodes API
+  slug: wordlift-io-vector-search-nodes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-vector-search-nodes-api-openapi.yml
+- filename: wordlift-io-vector-search-queries-api-openapi.yml
+  format: yaml
+  label: WordLift Vector Search Queries API
+  slug: wordlift-io-vector-search-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-vector-search-queries-api-openapi.yml
+- filename: wordlift-io-web-page-scrape-api-openapi.yml
+  format: yaml
+  label: WordLift Web Page Scrape API
+  slug: wordlift-io-web-page-scrape-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-web-page-scrape-api-openapi.yml
+- filename: wordlift-io-web-pages-api-openapi.yml
+  format: yaml
+  label: WordLift Web pages API
+  slug: wordlift-io-web-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-web-pages-api-openapi.yml
+- filename: wordlift-io-web-pages-imports-api-openapi.yml
+  format: yaml
+  label: WordLift Web Pages Imports API
+  slug: wordlift-io-web-pages-imports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-web-pages-imports-api-openapi.yml
+- filename: wordlift-io-workload-identity-api-openapi.yml
+  format: yaml
+  label: WordLift Workload identity API
+  slug: wordlift-io-workload-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-workload-identity-api-openapi.yml
+- filename: wordlift-io-analyses-api-openapi.yml
+  format: yaml
+  label: WordLift Analyses API
+  slug: wordlift-io-analyses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-analyses-api-openapi.yml
+- filename: wordlift-io-autocomplete-api-openapi.yml
+  format: yaml
+  label: WordLift Autocomplete API
+  slug: wordlift-io-autocomplete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-autocomplete-api-openapi.yml
+- filename: wordlift-io-classifications-api-openapi.yml
+  format: yaml
+  label: WordLift Classifications API
+  slug: wordlift-io-classifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-classifications-api-openapi.yml
+- filename: wordlift-io-dataset-api-openapi.yml
+  format: yaml
+  label: WordLift Dataset API
+  slug: wordlift-io-dataset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-dataset-api-openapi.yml
+- filename: wordlift-io-entities-api-openapi.yml
+  format: yaml
+  label: WordLift Entities API
+  slug: wordlift-io-entities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-entities-api-openapi.yml
+- filename: wordlift-io-entity-gaps-api-openapi.yml
+  format: yaml
+  label: WordLift Entity Gaps API
+  slug: wordlift-io-entity-gaps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-entity-gaps-api-openapi.yml
+- filename: wordlift-io-jobs-api-openapi.yml
+  format: yaml
+  label: WordLift Jobs API
+  slug: wordlift-io-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-jobs-api-openapi.yml
+- filename: wordlift-io-long-tails-api-openapi.yml
+  format: yaml
+  label: WordLift Long Tails API
+  slug: wordlift-io-long-tails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-long-tails-api-openapi.yml
+- filename: wordlift-io-plugin-events-api-openapi.yml
+  format: yaml
+  label: WordLift Plugin Events API
+  slug: wordlift-io-plugin-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-plugin-events-api-openapi.yml
+- filename: wordlift-io-snapshots-api-openapi.yml
+  format: yaml
+  label: WordLift Snapshots API
+  slug: wordlift-io-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-snapshots-api-openapi.yml
+- filename: wordlift-io-summarizations-api-openapi.yml
+  format: yaml
+  label: WordLift Summarizations API
+  slug: wordlift-io-summarizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-summarizations-api-openapi.yml
+- filename: wordlift-io-web-asyncs-metadata-api-openapi.yml
+  format: yaml
+  label: WordLift Web Asyncs metadata API
+  slug: wordlift-io-web-asyncs-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-web-asyncs-metadata-api-openapi.yml
+- filename: wordlift-io-web-asyncs-responses-api-openapi.yml
+  format: yaml
+  label: WordLift Web Asyncs responses API
+  slug: wordlift-io-web-asyncs-responses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-web-asyncs-responses-api-openapi.yml
+- filename: wordlift-io-add-ons-api-openapi.yml
+  format: yaml
+  label: WordLift Add Ons API
+  slug: wordlift-io-add-ons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-add-ons-api-openapi.yml
+- filename: wordlift-io-graph-ql-api-openapi.yml
+  format: yaml
+  label: WordLift Graph QL API
+  slug: wordlift-io-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wordlift-io/openapi/wordlift-io-graph-ql-api-openapi.yml
 authorization_urls:
 - https://s.wordlift.io/oauth/authorize/
 description: ''
 docs: ''
 flows:
+- clientCredentials
 - authorizationCode
 kind: oauth-scopes
 layout: scope
@@ -103,10 +476,10 @@ name: WordLift Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: true
-overview: 'WordLift publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the WordLift API on a user''s behalf.
+overview: 'WordLift publishes 3 OAuth 2.0 scopes via the clientCredentials and authorizationCode flows. Scopes are the fine-grained permissions an application requests at authorization time to act against the WordLift API on a user''s behalf.
 
 
-  Tokens are issued from https://s.wordlift.io/oauth/token/.
+  Tokens are issued from https://auth.wordlift.io/oauth2/token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
@@ -114,26 +487,46 @@ provider_name: WordLift
 provider_slug: wordlift-io
 schemes:
 - flows:
+  - flow: clientCredentials
+    tokenUrl: https://auth.wordlift.io/oauth2/token
+  name: ClientCredentials
+  source: openapi/wordlift-io-account-api-openapi.yml
+- flows:
   - authorizationUrl: https://s.wordlift.io/oauth/authorize/
     flow: authorizationCode
     tokenUrl: https://s.wordlift.io/oauth/token/
-  name: security_oauth2
-  source: openapi/wordlift-io-content-generation.yml
-scope_count: 1
+  name: OAuth2
+  source: openapi/wordlift-io-account-api-openapi.yml
+scope_count: 3
 scope_names:
 - basic
+- keys.write
+- subscriptions.write
 scopes:
 - description: basic scope
   flows:
   - authorizationCode
   scope: basic
+- description: ''
+  flows: []
+  scope: keys.write
+- description: Provision subscriptions
+  flows:
+  - clientCredentials
+  scope: subscriptions.write
 slug: wordlift-io-scopes
 source_filename: wordlift-io-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-11-29'\nmethod: derived\nsource: openapi/wordlift-io-content-generation.yml\nschemes:\n- name: security_oauth2\n  source: openapi/wordlift-io-content-generation.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://s.wordlift.io/oauth/authorize/\n    tokenUrl: https://s.wordlift.io/oauth/token/\nscopes:\n- scope: basic\n  description: basic scope\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/wordlift-io-content-generation.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: derived\nsource: openapi/\nschemes:\n- name: ClientCredentials\n  source: openapi/wordlift-io-account-api-openapi.yml\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://auth.wordlift.io/oauth2/token\n- name: OAuth2\n  source: openapi/wordlift-io-account-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://s.wordlift.io/oauth/authorize/\n    tokenUrl: https://s.wordlift.io/oauth/token/\nscopes:\n- scope: basic\n  description: basic scope\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/wordlift-io-account-api-openapi.yml\n  - openapi/wordlift-io-account-chunksets-api-openapi.yml\n  - openapi/wordlift-io-account-connector-field-controller-api-openapi.yml\n  - openapi/wordlift-io-account-graph-kpis-api-openapi.yml\n  - openapi/wordlift-io-account-o-auth-2-connector-controller-api-openapi.yml\n  - openapi/wordlift-io-account-stats-api-openapi.yml\n  - openapi/wordlift-io-accounts-api-openapi.yml\n\
+  \  - openapi/wordlift-io-add-ons-api-openapi.yml\n  - openapi/wordlift-io-analytics-imports-api-openapi.yml\n  - openapi/wordlift-io-analytics-syncs-api-openapi.yml\n  - openapi/wordlift-io-api-keys-api-openapi.yml\n  - openapi/wordlift-io-authors-api-openapi.yml\n  - openapi/wordlift-io-botify-crawl-imports-api-openapi.yml\n  - openapi/wordlift-io-content-generation-completion-api-openapi.yml\n  - openapi/wordlift-io-content-generation-fields-api-openapi.yml\n  - openapi/wordlift-io-content-generation-models-api-openapi.yml\n  - openapi/wordlift-io-content-generation-presets-api-openapi.yml\n  - openapi/wordlift-io-content-generation-records-api-openapi.yml\n  - openapi/wordlift-io-content-generation-records-export-api-openapi.yml\n  - openapi/wordlift-io-content-generation-renders-api-openapi.yml\n  - openapi/wordlift-io-content-generation-stats-api-openapi.yml\n  - openapi/wordlift-io-content-generation-syncs-api-openapi.yml\n  - openapi/wordlift-io-content-generation-word-biases-api-openapi.yml\n\
+  \  - openapi/wordlift-io-content-generations-api-openapi.yml\n  - openapi/wordlift-io-custom-domains-api-openapi.yml\n  - openapi/wordlift-io-data-uri-api-openapi.yml\n  - openapi/wordlift-io-embedding-api-openapi.yml\n  - openapi/wordlift-io-google-merchants-api-openapi.yml\n  - openapi/wordlift-io-google-search-console-api-openapi.yml\n  - openapi/wordlift-io-google-search-console-searches-api-openapi.yml\n  - openapi/wordlift-io-graph-kpi-api-openapi.yml\n  - openapi/wordlift-io-graph-sync-controller-api-openapi.yml\n  - openapi/wordlift-io-include-excludes-api-openapi.yml\n  - openapi/wordlift-io-internal-links-api-openapi.yml\n  - openapi/wordlift-io-link-groups-api-openapi.yml\n  - openapi/wordlift-io-merchant-syncs-api-openapi.yml\n  - openapi/wordlift-io-merchants-api-openapi.yml\n  - openapi/wordlift-io-o-auth-2-connector-controller-api-openapi.yml\n  - openapi/wordlift-io-oauth2-authorized-clients-api-openapi.yml\n  - openapi/wordlift-io-platform-consumptions-api-openapi.yml\n\
+  \  - openapi/wordlift-io-platform-limits-api-openapi.yml\n  - openapi/wordlift-io-plugin-diagnostics-api-openapi.yml\n  - openapi/wordlift-io-question-and-answer-sets-api-openapi.yml\n  - openapi/wordlift-io-questions-and-answers-api-openapi.yml\n  - openapi/wordlift-io-redeem-codes-api-openapi.yml\n  - openapi/wordlift-io-rules-api-openapi.yml\n  - openapi/wordlift-io-sitemap-imports-api-openapi.yml\n  - openapi/wordlift-io-smartcontents-api-openapi.yml\n  - openapi/wordlift-io-subscriptions-api-openapi.yml\n  - openapi/wordlift-io-token-exchange-api-openapi.yml\n  - openapi/wordlift-io-tokens-api-openapi.yml\n  - openapi/wordlift-io-vector-search-nodes-api-openapi.yml\n  - openapi/wordlift-io-vector-search-queries-api-openapi.yml\n  - openapi/wordlift-io-web-page-scrape-api-openapi.yml\n  - openapi/wordlift-io-web-pages-api-openapi.yml\n  - openapi/wordlift-io-web-pages-imports-api-openapi.yml\n  - openapi/wordlift-io-workload-identity-api-openapi.yml\n- scope: keys.write\n  sources:\n\
+  \  - openapi/wordlift-io-api-keys-api-openapi.yml\n- scope: subscriptions.write\n  description: Provision subscriptions\n  flows:\n  - clientCredentials\n  sources:\n  - openapi/wordlift-io-account-api-openapi.yml\n  - openapi/wordlift-io-account-chunksets-api-openapi.yml\n  - openapi/wordlift-io-account-connector-field-controller-api-openapi.yml\n  - openapi/wordlift-io-account-graph-kpis-api-openapi.yml\n  - openapi/wordlift-io-account-o-auth-2-connector-controller-api-openapi.yml\n  - openapi/wordlift-io-account-stats-api-openapi.yml\n  - openapi/wordlift-io-accounts-api-openapi.yml\n  - openapi/wordlift-io-add-ons-api-openapi.yml\n  - openapi/wordlift-io-analytics-imports-api-openapi.yml\n  - openapi/wordlift-io-analytics-syncs-api-openapi.yml\n  - openapi/wordlift-io-api-keys-api-openapi.yml\n  - openapi/wordlift-io-authors-api-openapi.yml\n  - openapi/wordlift-io-botify-crawl-imports-api-openapi.yml\n  - openapi/wordlift-io-custom-domains-api-openapi.yml\n  - openapi/wordlift-io-data-uri-api-openapi.yml\n\
+  \  - openapi/wordlift-io-embedding-api-openapi.yml\n  - openapi/wordlift-io-google-merchants-api-openapi.yml\n  - openapi/wordlift-io-google-search-console-api-openapi.yml\n  - openapi/wordlift-io-google-search-console-searches-api-openapi.yml\n  - openapi/wordlift-io-graph-sync-controller-api-openapi.yml\n  - openapi/wordlift-io-include-excludes-api-openapi.yml\n  - openapi/wordlift-io-internal-links-api-openapi.yml\n  - openapi/wordlift-io-link-groups-api-openapi.yml\n  - openapi/wordlift-io-merchant-syncs-api-openapi.yml\n  - openapi/wordlift-io-merchants-api-openapi.yml\n  - openapi/wordlift-io-o-auth-2-connector-controller-api-openapi.yml\n  - openapi/wordlift-io-oauth2-authorized-clients-api-openapi.yml\n  - openapi/wordlift-io-platform-consumptions-api-openapi.yml\n  - openapi/wordlift-io-platform-limits-api-openapi.yml\n  - openapi/wordlift-io-plugin-diagnostics-api-openapi.yml\n  - openapi/wordlift-io-redeem-codes-api-openapi.yml\n  - openapi/wordlift-io-sitemap-imports-api-openapi.yml\n\
+  \  - openapi/wordlift-io-subscriptions-api-openapi.yml\n  - openapi/wordlift-io-token-exchange-api-openapi.yml\n  - openapi/wordlift-io-tokens-api-openapi.yml\n  - openapi/wordlift-io-vector-search-nodes-api-openapi.yml\n  - openapi/wordlift-io-vector-search-queries-api-openapi.yml\n  - openapi/wordlift-io-web-page-scrape-api-openapi.yml\n  - openapi/wordlift-io-web-pages-api-openapi.yml\n  - openapi/wordlift-io-web-pages-imports-api-openapi.yml\n  - openapi/wordlift-io-workload-identity-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/wordlift-io/scopes/wordlift-io-scopes.yml
-summary_line: 1 scope · authorizationCode
+summary_line: 3 scopes · clientCredentials/authorizationCode
 tags:
 - Artificial Intelligence
 - SEO
@@ -141,7 +534,10 @@ tags:
 - Knowledge Graph
 - Content Optimization
 - Company
+- Entity Linking
+- MCP
 token_bound: false
 token_urls:
+- https://auth.wordlift.io/oauth2/token
 - https://s.wordlift.io/oauth/token/
 ---

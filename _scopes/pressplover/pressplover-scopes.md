@@ -105,7 +105,7 @@ tags:
 - AI Agents
 - MCP
 - Content Moderation
-- User-Generated Content
+- User Generated Content
 token_bound: false
 token_urls:
 - https://pressplover.com/v1/oauth/token

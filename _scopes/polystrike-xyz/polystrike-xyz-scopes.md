@@ -2,58 +2,40 @@
 api_specs:
 - filename: polystrike-xyz-bulk-api-openapi.yml
   format: yaml
-  label: polystrike-xyz Bulk API
+  label: Polystrike Bulk API
   slug: polystrike-xyz-bulk-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-bulk-api-openapi.yml
 - filename: polystrike-xyz-history-api-openapi.yml
   format: yaml
-  label: polystrike-xyz History API
+  label: Polystrike History API
   slug: polystrike-xyz-history-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-history-api-openapi.yml
 - filename: polystrike-xyz-metadata-api-openapi.yml
   format: yaml
-  label: polystrike-xyz Metadata API
+  label: Polystrike Metadata API
   slug: polystrike-xyz-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-metadata-api-openapi.yml
 - filename: polystrike-xyz-performance-api-openapi.yml
   format: yaml
-  label: polystrike-xyz Performance API
+  label: Polystrike Performance API
   slug: polystrike-xyz-performance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-performance-api-openapi.yml
-- filename: polystrike-xyz-portfolio-api-openapi.yml
-  format: yaml
-  label: polystrike-xyz Portfolio API
-  slug: polystrike-xyz-portfolio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-portfolio-api-openapi.yml
 - filename: polystrike-xyz-predictions-api-openapi.yml
   format: yaml
-  label: polystrike-xyz Predictions API
+  label: Polystrike Bucket Prices API
   slug: polystrike-xyz-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-predictions-api-openapi.yml
-- filename: polystrike-xyz-signals-api-openapi.yml
-  format: yaml
-  label: polystrike-xyz Signals API
-  slug: polystrike-xyz-signals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-signals-api-openapi.yml
 - filename: polystrike-xyz-system-api-openapi.yml
   format: yaml
-  label: polystrike-xyz System API
+  label: Polystrike System API
   slug: polystrike-xyz-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-system-api-openapi.yml
-- filename: polystrike-xyz-usage-api-openapi.yml
-  format: yaml
-  label: polystrike-xyz Usage API
-  slug: polystrike-xyz-usage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/polystrike-xyz/openapi/polystrike-xyz-usage-api-openapi.yml
 authorization_urls: []
 description: ''
 docs: ''
@@ -61,15 +43,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: none
-name: polystrike-xyz Scopes
+name: Polystrike Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: false
-overview: 'No OAuth 2.0 scopes were found for polystrike-xyz, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
+overview: 'No OAuth 2.0 scopes were found for Polystrike, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: polystrike-xyz
+provider_name: Polystrike
 provider_slug: polystrike-xyz
 schemes: []
 scope_count: 0
@@ -94,6 +76,8 @@ tags:
 - Data
 - Prediction-Market
 - Cryptocurrency
+- Social Media
+- Market Data
 token_bound: false
 token_urls: []
 ---

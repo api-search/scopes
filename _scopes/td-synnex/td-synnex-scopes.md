@@ -116,6 +116,11 @@ tags:
 - Stream One
 - Fortune 100
 - B2B
+- Cloud Marketplace
+- Supply Chain
+- Distribution
+- Information Technology
+- Partners
 token_bound: false
 token_urls:
 - https://ion.tdsynnex.com/oauth/token

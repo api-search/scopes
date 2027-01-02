@@ -45,7 +45,7 @@ source_yaml_url: https://artifacts.apis.io/oasisapp-io/scopes/oasisapp-io-scopes
 summary_line: 4 scopes
 tags:
 - Company
-- Ecommerce
+- E-Commerce
 - Analytics
 - Shopify
 - Marketing Attribution

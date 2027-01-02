@@ -1326,12 +1326,6 @@ api_specs:
   slug: mist-ai-sites-zone-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-zone-policies-api-openapi.yml
-- filename: mist-ai-mist-api-api-openapi.yml
-  format: yaml
-  label: Juniper Mist AI Mist API
-  slug: mist-ai-mist-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-mist-api-api-openapi.yml
 authorization_urls:
 - /api/v1/orgs/oauth/authorize
 description: ''

@@ -49,7 +49,7 @@ tags:
 - Ad Tracking
 - Conversion API
 - Marketing
-- Webhooks
+- Webhook
 - MCP
 token_bound: false
 token_urls: []

@@ -47,9 +47,9 @@ summary_line: 4 scopes
 tags:
 - Company
 - AI App Builder
-- Low Code
-- Mobile Apps
-- Web Apps
+- Low-Code
+- Mobile App
+- Web App
 - Visual Development
 - MCP
 - Developer Tools

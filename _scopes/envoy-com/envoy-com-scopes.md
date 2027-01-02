@@ -332,8 +332,8 @@ tags:
 - Workplace Management
 - Facilities
 - Security
-- Webhooks
-- Integrations
+- Webhook
+- Integration
 token_bound: false
 token_urls:
 - /token

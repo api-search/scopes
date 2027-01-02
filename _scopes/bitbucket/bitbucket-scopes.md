@@ -132,6 +132,12 @@ api_specs:
   slug: bitbucket-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-workspaces-api-openapi.yml
+- filename: bitbucket-merge-queues-api-openapi.yml
+  format: yaml
+  label: Bitbucket Merge queues API
+  slug: bitbucket-merge-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-merge-queues-api-openapi.yml
 - filename: bitbucket-pull-requests-api-openapi.yml
   format: yaml
   label: Bitbucket Pull Requests API
@@ -141,17 +147,17 @@ api_specs:
 authorization_urls:
 - https://bitbucket.org/site/oauth2/authorize
 description: ''
-docs: ''
+docs: https://developer.atlassian.com/cloud/bitbucket/rest/intro/#bitbucket-oauth-2-0-scopes
 flows:
 - authorizationCode
 kind: oauth-scopes
 layout: scope
-method: derived
+method: searched
 name: Bitbucket Scopes
 name_suffix: OAuth Scopes
-note: ''
+note: Classic OAuth 2.0 scopes (spec) apply to OAuth consumers, access tokens and Connect apps; granular *:bitbucket scopes apply to Forge apps and API tokens (docs). Deployment-environment mutations require repository:admin / admin:pipeline:bitbucket per changelog 2026-12-16.
 oauth_evidence: true
-overview: 'Bitbucket publishes 26 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bitbucket API on a user''s behalf.
+overview: 'Bitbucket publishes 62 OAuth 2.0 scopes via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Bitbucket API on a user''s behalf.
 
 
   Tokens are issued from https://bitbucket.org/site/oauth2/access_token.
@@ -168,7 +174,7 @@ schemes:
     tokenUrl: https://bitbucket.org/site/oauth2/access_token
   name: oauth2
   source: openapi/bitbucket-cloud-rest-api-openapi.json
-scope_count: 26
+scope_count: 62
 scope_names:
 - account
 - account:write
@@ -196,6 +202,42 @@ scope_names:
 - test:write
 - webhook
 - wiki
+- admin:pipeline:bitbucket
+- admin:project:bitbucket
+- admin:repository:bitbucket
+- admin:workspace:bitbucket
+- delete:gpg-key:bitbucket
+- delete:issue:bitbucket
+- delete:permission:bitbucket
+- delete:repository:bitbucket
+- delete:snippet:bitbucket
+- delete:ssh-key:bitbucket
+- delete:webhook:bitbucket
+- read:gpg-key:bitbucket
+- read:issue:bitbucket
+- read:permission:bitbucket
+- read:pipeline:bitbucket
+- read:project:bitbucket
+- read:pullrequest:bitbucket
+- read:repository:bitbucket
+- read:runner:bitbucket
+- read:runners:bitbucket
+- read:snippet:bitbucket
+- read:ssh-key:bitbucket
+- read:user:bitbucket
+- read:webhook:bitbucket
+- read:workspace:bitbucket
+- write:gpg-key:bitbucket
+- write:issue:bitbucket
+- write:permission:bitbucket
+- write:pipeline:bitbucket
+- write:pullrequest:bitbucket
+- write:repository:bitbucket
+- write:runner:bitbucket
+- write:snippet:bitbucket
+- write:ssh-key:bitbucket
+- write:user:bitbucket
+- write:webhook:bitbucket
 scopes:
 - description: Read your account information
   flows:
@@ -301,17 +343,131 @@ scopes:
   flows:
   - authorizationCode
   scope: wiki
+- description: ''
+  flows: []
+  scope: admin:pipeline:bitbucket
+- description: ''
+  flows: []
+  scope: admin:project:bitbucket
+- description: ''
+  flows: []
+  scope: admin:repository:bitbucket
+- description: ''
+  flows: []
+  scope: admin:workspace:bitbucket
+- description: ''
+  flows: []
+  scope: delete:gpg-key:bitbucket
+- description: ''
+  flows: []
+  scope: delete:issue:bitbucket
+- description: ''
+  flows: []
+  scope: delete:permission:bitbucket
+- description: ''
+  flows: []
+  scope: delete:repository:bitbucket
+- description: ''
+  flows: []
+  scope: delete:snippet:bitbucket
+- description: ''
+  flows: []
+  scope: delete:ssh-key:bitbucket
+- description: ''
+  flows: []
+  scope: delete:webhook:bitbucket
+- description: ''
+  flows: []
+  scope: read:gpg-key:bitbucket
+- description: ''
+  flows: []
+  scope: read:issue:bitbucket
+- description: ''
+  flows: []
+  scope: read:permission:bitbucket
+- description: ''
+  flows: []
+  scope: read:pipeline:bitbucket
+- description: ''
+  flows: []
+  scope: read:project:bitbucket
+- description: ''
+  flows: []
+  scope: read:pullrequest:bitbucket
+- description: ''
+  flows: []
+  scope: read:repository:bitbucket
+- description: ''
+  flows: []
+  scope: read:runner:bitbucket
+- description: ''
+  flows: []
+  scope: read:runners:bitbucket
+- description: ''
+  flows: []
+  scope: read:snippet:bitbucket
+- description: ''
+  flows: []
+  scope: read:ssh-key:bitbucket
+- description: ''
+  flows: []
+  scope: read:user:bitbucket
+- description: ''
+  flows: []
+  scope: read:webhook:bitbucket
+- description: ''
+  flows: []
+  scope: read:workspace:bitbucket
+- description: ''
+  flows: []
+  scope: write:gpg-key:bitbucket
+- description: ''
+  flows: []
+  scope: write:issue:bitbucket
+- description: ''
+  flows: []
+  scope: write:permission:bitbucket
+- description: ''
+  flows: []
+  scope: write:pipeline:bitbucket
+- description: ''
+  flows: []
+  scope: write:pullrequest:bitbucket
+- description: ''
+  flows: []
+  scope: write:repository:bitbucket
+- description: ''
+  flows: []
+  scope: write:runner:bitbucket
+- description: ''
+  flows: []
+  scope: write:snippet:bitbucket
+- description: ''
+  flows: []
+  scope: write:ssh-key:bitbucket
+- description: ''
+  flows: []
+  scope: write:user:bitbucket
+- description: ''
+  flows: []
+  scope: write:webhook:bitbucket
 slug: bitbucket-scopes
 source_filename: bitbucket-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/bitbucket-cloud-rest-api-openapi.json\nschemes:\n- name: oauth2\n  source: openapi/bitbucket-cloud-rest-api-openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://bitbucket.org/site/oauth2/authorize\n    tokenUrl: https://bitbucket.org/site/oauth2/access_token\n  description: OAuth 2 as per [RFC-6749](https://tools.ietf.org/html/rfc6749).\nscopes:\n- scope: account\n  description: Read your account information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: account:write\n  description: Read and modify your account information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: email\n  description: Read your account's primary email address\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: issue\n  description: Read your repositories'\
-  \ issues\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: issue:write\n  description: Read and modify your repositories' issues\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline\n  description: Access your repositories' build pipelines\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline:variable\n  description: Access your repositories' build pipelines and configure their variables\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline:write\n  description: Access and rerun your repositories' build pipelines\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: project\n  description: Read your workspace's project settings and read repositories contained within\n    your workspace's projects\n\
-  \  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: project:admin\n  description: Read and modify settings for projects in your workspace\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pullrequest\n  description: Read your repositories and their pull requests\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pullrequest:write\n  description: Read and modify your repositories and their pull requests\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository\n  description: Read your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository:admin\n  description: Administer your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope:\
-  \ repository:delete\n  description: Delete your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository:write\n  description: Read and modify your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: runner\n  description: Access your workspaces/repositories' runners\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: runner:write\n  description: Access and edit your workspaces/repositories' runners\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: snippet\n  description: Read your snippets\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: snippet:write\n  description: Read and modify your snippets\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n\
-  - scope: team\n  description: Read your team membership information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: team:write\n  description: Read and modify your team membership information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: test\n  description: Access your workspaces/repositories' test\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: test:write\n  description: Access and edit your workspaces/repositories' test\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: webhook\n  description: Read and modify your repositories' webhooks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: wiki\n  description: Read and modify your repositories' wikis\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\nschemes:\n- name: oauth2\n  source: openapi/bitbucket-cloud-rest-api-openapi.json\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://bitbucket.org/site/oauth2/authorize\n    tokenUrl: https://bitbucket.org/site/oauth2/access_token\n  description: OAuth 2 as per [RFC-6749](https://tools.ietf.org/html/rfc6749).\nscopes:\n- scope: account\n  description: Read your account information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: account:write\n  description: Read and modify your account information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: email\n  description: Read your account's primary email address\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: issue\n  description:\
+  \ Read your repositories' issues\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: issue:write\n  description: Read and modify your repositories' issues\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline\n  description: Access your repositories' build pipelines\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline:variable\n  description: Access your repositories' build pipelines and configure their variables\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pipeline:write\n  description: Access and rerun your repositories' build pipelines\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: project\n  description: Read your workspace's project settings and read repositories contained within your workspace's\
+  \ projects\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: project:admin\n  description: Read and modify settings for projects in your workspace\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pullrequest\n  description: Read your repositories and their pull requests\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: pullrequest:write\n  description: Read and modify your repositories and their pull requests\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository\n  description: Read your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository:admin\n  description: Administer your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n\
+  - scope: repository:delete\n  description: Delete your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: repository:write\n  description: Read and modify your repositories\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: runner\n  description: Access your workspaces/repositories' runners\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: runner:write\n  description: Access and edit your workspaces/repositories' runners\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: snippet\n  description: Read your snippets\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: snippet:write\n  description: Read and modify your snippets\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n\
+  - scope: team\n  description: Read your team membership information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: team:write\n  description: Read and modify your team membership information\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: test\n  description: Access your workspaces/repositories' test\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: test:write\n  description: Access and edit your workspaces/repositories' test\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: webhook\n  description: Read and modify your repositories' webhooks\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- scope: wiki\n  description: Read and modify your repositories' wikis\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n\
+  - scope: admin:pipeline:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: admin:project:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: admin:repository:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: admin:workspace:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:gpg-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:issue:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:permission:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n\
+  - scope: delete:repository:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:snippet:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:ssh-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: delete:webhook:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:gpg-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:issue:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:permission:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n\
+  - scope: read:pipeline:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:project:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:pullrequest:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:repository:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:runner:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:runners:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:snippet:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n\
+  - scope: read:ssh-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:user:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:webhook:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: read:workspace:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:gpg-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:issue:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:permission:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n\
+  - scope: write:pipeline:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:pullrequest:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:repository:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:runner:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:snippet:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:ssh-key:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n- scope: write:user:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\n\
+  - scope: write:webhook:bitbucket\n  family: Forge app and API token scopes\n  source: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\ndocs: https://developer.atlassian.com/cloud/bitbucket/rest/intro/#bitbucket-oauth-2-0-scopes\nnote: Classic OAuth 2.0 scopes (spec) apply to OAuth consumers, access tokens and Connect apps; granular *:bitbucket\n  scopes apply to Forge apps and API tokens (docs). Deployment-environment mutations require repository:admin /\n  admin:pipeline:bitbucket per changelog 2026-12-16.\n"
 source_yaml_url: https://artifacts.apis.io/bitbucket/scopes/bitbucket-scopes.yml
-summary_line: 26 scopes · authorizationCode
+summary_line: 62 scopes · authorizationCode
 tags:
 - Atlassian
 - CI/CD

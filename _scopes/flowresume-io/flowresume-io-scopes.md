@@ -431,11 +431,11 @@ source_yaml_url: https://artifacts.apis.io/flowresume-io/scopes/flowresume-io-sc
 summary_line: 7 scopes
 tags:
 - Company
-- Resumes
+- Resume
 - Careers
 - Job Search
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - Cover Letters
 - Productivity
 token_bound: false

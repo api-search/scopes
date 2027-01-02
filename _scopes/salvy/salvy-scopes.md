@@ -240,7 +240,7 @@ tags:
 - eSIM
 - Virtual Numbers
 - SMS
-- Webhooks
+- Webhook
 - Brazil
 token_bound: false
 token_urls: []

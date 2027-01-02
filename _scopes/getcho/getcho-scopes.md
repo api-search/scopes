@@ -36,7 +36,7 @@ tags:
 - Delivery
 - Last Mile Delivery
 - Logistics
-- Same Day Delivery
+- Same-Day Delivery
 - Shipping
 - E-Commerce
 - Dispatch

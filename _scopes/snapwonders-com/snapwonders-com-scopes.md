@@ -55,15 +55,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: none
-name: snapwonders-com Scopes
+name: snapWONDERS Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: false
-overview: 'No OAuth 2.0 scopes were found for snapwonders-com, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
+overview: 'No OAuth 2.0 scopes were found for snapWONDERS, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: snapwonders-com
+provider_name: snapWONDERS
 provider_slug: snapwonders-com
 schemes: []
 scope_count: 0

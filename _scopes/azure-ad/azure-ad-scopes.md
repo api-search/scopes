@@ -1667,6 +1667,7 @@ tags:
 - OpenID Connect
 - SSO
 - Identity Federation
+- Identity and Access Management
 token_bound: false
 token_urls:
 - https://login.microsoftonline.com/{tenant}/oauth2/v2.0/token

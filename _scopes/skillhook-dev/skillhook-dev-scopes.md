@@ -98,7 +98,7 @@ summary_line: 3 scopes
 tags:
 - Company
 - AI Agents
-- Webhooks
+- Webhook
 - Agent Skills
 - Claude Code
 - Codex

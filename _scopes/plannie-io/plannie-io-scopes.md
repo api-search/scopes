@@ -173,8 +173,8 @@ tags:
 - Calendar Sync
 - Household Organization
 - Productivity
-- Model Context Protocol
-- AI Assistants
+- MCP
+- AI Assistant
 token_bound: false
 token_urls:
 - https://api.plannie.io/oauth/token

@@ -6,12 +6,6 @@ api_specs:
   slug: twitch-eventsub
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/twitch/asyncapi/twitch-eventsub-asyncapi.yml
-- filename: twitch-chat-api-openapi.yml
-  format: yaml
-  label: Twitch Chat API
-  slug: twitch-chat-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/twitch/openapi/twitch-chat-api-openapi.yml
 - filename: twitch-ads-api-openapi.yml
   format: yaml
   label: Twitch Ads API
@@ -90,12 +84,6 @@ api_specs:
   slug: twitch-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/twitch/openapi/twitch-configuration-api-openapi.yml
-- filename: twitch-entitlements-api-openapi.yml
-  format: yaml
-  label: Twitch Entitlements API
-  slug: twitch-entitlements-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/twitch/openapi/twitch-entitlements-api-openapi.yml
 - filename: twitch-eventsub-api-openapi.yml
   format: yaml
   label: Twitch EventSub API
@@ -120,12 +108,6 @@ api_specs:
   slug: twitch-game-analytics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/twitch/openapi/twitch-game-analytics-api-openapi.yml
-- filename: twitch-games-api-openapi.yml
-  format: yaml
-  label: Twitch Games API
-  slug: twitch-games-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/twitch/openapi/twitch-games-api-openapi.yml
 - filename: twitch-genres-api-openapi.yml
   format: yaml
   label: Twitch Genres API
@@ -198,12 +180,6 @@ api_specs:
   slug: twitch-schedule-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/twitch/openapi/twitch-schedule-api-openapi.yml
-- filename: twitch-search-api-openapi.yml
-  format: yaml
-  label: Twitch Search API
-  slug: twitch-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/twitch/openapi/twitch-search-api-openapi.yml
 - filename: twitch-streams-api-openapi.yml
   format: yaml
   label: Twitch Streams API
@@ -252,6 +228,24 @@ api_specs:
   slug: twitch-whispers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/twitch/openapi/twitch-whispers-api-openapi.yml
+- filename: twitch-entitlements-api-openapi.yml
+  format: yaml
+  label: Twitch Entitlements API
+  slug: twitch-entitlements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/twitch/openapi/twitch-entitlements-api-openapi.yml
+- filename: twitch-games-api-openapi.yml
+  format: yaml
+  label: Twitch Games API
+  slug: twitch-games-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/twitch/openapi/twitch-games-api-openapi.yml
+- filename: twitch-search-api-openapi.yml
+  format: yaml
+  label: Twitch Search API
+  slug: twitch-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/twitch/openapi/twitch-search-api-openapi.yml
 authorization_urls:
 - https://id.twitch.tv/oauth2/authorize
 description: ''

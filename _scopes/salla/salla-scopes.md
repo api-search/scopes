@@ -78,12 +78,6 @@ api_specs:
   slug: salla-shipments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salla/openapi/salla-shipments-api-openapi.yml
-- filename: salla-shipping-api-openapi.yml
-  format: yaml
-  label: Salla Shipping API
-  slug: salla-shipping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/salla/openapi/salla-shipping-api-openapi.yml
 - filename: salla-store-api-openapi.yml
   format: yaml
   label: Salla Store API
@@ -102,6 +96,12 @@ api_specs:
   slug: salla-zones-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salla/openapi/salla-zones-api-openapi.yml
+- filename: salla-shipping-api-openapi.yml
+  format: yaml
+  label: Salla Shipping API
+  slug: salla-shipping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salla/openapi/salla-shipping-api-openapi.yml
 authorization_urls:
 - https://accounts.salla.sa/oauth2/auth
 description: ''

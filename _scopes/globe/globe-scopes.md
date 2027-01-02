@@ -72,12 +72,12 @@ summary_line: 5 scopes
 tags:
 - Company
 - Cryptocurrency
-- Crypto Exchange
+- Cryptocurrency Exchange
 - Derivatives
 - Perpetual Futures
 - Trading
 - Market Data
-- WebSockets
+- WebSocket
 token_bound: false
 token_urls: []
 ---

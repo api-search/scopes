@@ -33,7 +33,7 @@ source_yaml_url: https://artifacts.apis.io/mydesigns-io/scopes/mydesigns-io-scop
 summary_line: 1 scope
 tags:
 - Company
-- Print On Demand
+- Print on Demand
 - E-Commerce
 - Digital Products
 - Generative AI

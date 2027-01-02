@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: convika-com-openapi-generated.yml
+  format: yaml
+  label: Convika API
+  slug: convika-com-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/convika-com/openapi/_ae-authored/convika-com-openapi-generated.yml
 authorization_urls: []
 description: ''
 docs: https://convika.com/docs/
@@ -32,7 +39,7 @@ slug: convika-com-scopes
 source_filename: convika-com-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: https://mcp.convika.com/.well-known/oauth-authorization-server\ndocs: https://convika.com/docs/\nscopes:\n- name: mcp:connect\n  description: Scope advertised in scopes_supported of the authorization-server and protected-resource metadata; grants an MCP client access to the Convika MCP tools. No per-tool scope breakdown is documented.\n- name: offline_access\n  description: Advertised in scopes_supported; enables refresh tokens (refresh_token grant is supported).\nnote: Read from published OAuth discovery metadata (HTTP 200); the docs publish no scopes reference page.\n"
+source_yaml: "generated: '2026-12-24'\nmethod: probed\nsource: https://mcp.convika.com/.well-known/oauth-authorization-server\ndocs: https://convika.com/docs/\nscopes:\n- name: mcp:connect\n  description: Scope advertised in scopes_supported of the authorization-server and protected-resource metadata;\n    grants an MCP client access to the Convika MCP tools. No per-tool scope breakdown is documented.\n- name: offline_access\n  description: Advertised in scopes_supported; enables refresh tokens (refresh_token grant is supported).\nnote: Read from published OAuth discovery metadata (HTTP 200); the docs publish no scopes reference page.\n"
 source_yaml_url: https://artifacts.apis.io/convika-com/scopes/convika-com-scopes.yml
 summary_line: 2 scopes
 tags:

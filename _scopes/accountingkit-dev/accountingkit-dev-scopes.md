@@ -109,8 +109,8 @@ tags:
 - Invoicing
 - MCP
 - Financial Data
-- Integrations
-- SaaS
+- Integration
+- Software-as-a-Service
 token_bound: false
 token_urls: []
 ---

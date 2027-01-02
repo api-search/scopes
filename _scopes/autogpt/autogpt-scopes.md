@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: autogpt-platform-v2-openapi.yml
+  format: yaml
+  label: AutoGPT Platform API v2
+  slug: autogpt-platform-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/autogpt/openapi/autogpt-platform-v2-openapi.yml
 - filename: autogpt-analytics-api-openapi.yml
   format: yaml
   label: AutoGPT Analytics API
@@ -248,8 +254,8 @@ api_specs:
   url: https://artifacts.apis.io/autogpt/openapi/autogpt-transfers-api-openapi.yml
 authorization_urls:
 - https://platform.agpt.co/auth/authorize
-description: 'The ten OAuth 2.0 scopes AutoGPT Platform publishes for third-party applications. NOTE ON PROVENANCE: these are read from the AutoGPT docs, NOT from the OpenAPI. The authorization server at https://backend.agpt.co/api/oauth/* declares no oauth2 securityScheme and no scopes[] in either published spec — every protected operation is documented as plain HTTP bearer — so derive-oauth-scopes.py found nothing and this file is entirely docs-sourced. That gap is the finding: an agent reading the contract cannot discover the permission model.'
-docs: https://agpt.co/docs/platform/api-and-integrations/api-guide.md
+description: The permissions AutoGPT grants to API keys and OAuth tokens. The same names serve both. The v2 OpenAPI names the permission each operation needs in its security requirements, and the authorization server lists them in its RFC 8414 metadata.
+docs: https://agpt.co/docs/platform/api-and-integrations/api-guide/authentication#permissions
 flows:
 - authorization_code
 kind: oauth-scopes
@@ -259,7 +265,7 @@ name: AutoGPT Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: true
-overview: 'AutoGPT publishes 10 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the AutoGPT API on a user''s behalf.
+overview: 'AutoGPT publishes 26 OAuth 2.0 scopes via the authorization_code flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the AutoGPT API on a user''s behalf.
 
 
   Tokens are issued from https://backend.agpt.co/api/oauth/token.
@@ -269,58 +275,126 @@ overview: 'AutoGPT publishes 10 OAuth 2.0 scopes via the authorization_code flow
 provider_name: AutoGPT
 provider_slug: autogpt
 schemes: []
-scope_count: 10
+scope_count: 26
 scope_names:
 - IDENTITY
 - EXECUTE_GRAPH
 - READ_GRAPH
+- WRITE_GRAPH
 - EXECUTE_BLOCK
 - READ_BLOCK
-- READ_STORE
+- WRITE_LIBRARY
 - USE_TOOLS
 - MANAGE_INTEGRATIONS
 - READ_INTEGRATIONS
 - DELETE_INTEGRATIONS
+- READ_SCHEDULE
+- WRITE_SCHEDULE
+- READ_STORE
+- WRITE_STORE
+- READ_LIBRARY
+- RUN_AGENT
+- READ_RUN
+- WRITE_RUN
+- SHARE_RUN
+- READ_RUN_REVIEW
+- WRITE_RUN_REVIEW
+- READ_CREDITS
+- READ_FILES
+- WRITE_FILES
+- CONNECT_LOCAL_EXECUTOR
 scopes:
-- description: Read user ID, e-mail, and timezone.
+- description: '`GET /me`: the user, organization, team and permissions of the credentials.'
   flows: []
   scope: IDENTITY
-- description: Run agents.
+- description: Belongs to the deprecated v1 API; v2 and the MCP server do not use it.
   flows: []
   scope: EXECUTE_GRAPH
-- description: Read agent run results.
+- description: '`GET /graphs`, `GET /graphs/{graph_id}`, its versions and the blocks it uses.'
   flows: []
   scope: READ_GRAPH
-- description: Run individual blocks.
+- description: '`POST /graphs`, `PUT /graphs/{graph_id}` (new version), set the active version, change graph settings.'
+  flows: []
+  scope: WRITE_GRAPH
+- description: Belongs to the deprecated v1 API; v2 and the MCP server do not use it.
   flows: []
   scope: EXECUTE_BLOCK
-- description: Read block definitions.
+- description: '`GET /blocks`: list blocks with their input and output schemas and costs.'
   flows: []
   scope: READ_BLOCK
-- description: Access the agent store.
+- description: Update, fork and remove library agents; add marketplace agents to the library; create, move and delete folders; create, update and delete presets.
   flows: []
-  scope: READ_STORE
-- description: Use platform tools.
+  scope: WRITE_LIBRARY
+- description: Belongs to the deprecated v1 API; v2 and the MCP server do not use it.
   flows: []
   scope: USE_TOOLS
-- description: Create and update user integrations.
+- description: Add API-key, username/password and host-scoped credentials.
   flows: []
   scope: MANAGE_INTEGRATIONS
-- description: Read user integration status.
+- description: List your third-party credentials; list the credentials an agent needs.
   flows: []
   scope: READ_INTEGRATIONS
-- description: Remove user integrations.
+- description: Delete credentials.
   flows: []
   scope: DELETE_INTEGRATIONS
+- description: '`GET /schedules`.'
+  flows: []
+  scope: READ_SCHEDULE
+- description: '`POST /schedules` (also needs `RUN_AGENT`), `DELETE /schedules/{schedule_id}`.'
+  flows: []
+  scope: WRITE_SCHEDULE
+- description: Read your marketplace profile and submissions.
+  flows: []
+  scope: READ_STORE
+- description: Edit your marketplace profile; create, edit and delete submissions; upload their media.
+  flows: []
+  scope: WRITE_STORE
+- description: List and get library agents, folders and presets; `GET /graphs/{graph_id}/library-agent`.
+  flows: []
+  scope: READ_LIBRARY
+- description: '`POST /library/agents/{agent_id}/runs` and `POST /library/presets/{preset_id}/execute`: start a run.'
+  flows: []
+  scope: RUN_AGENT
+- description: '`GET /runs`, `GET /runs/{run_id}`: list runs and read their status and outputs.'
+  flows: []
+  scope: READ_RUN
+- description: '`POST /runs/{run_id}/stop`, `DELETE /runs/{run_id}`.'
+  flows: []
+  scope: WRITE_RUN
+- description: Turn a run's public share link on and off (also needs `READ_RUN`).
+  flows: []
+  scope: SHARE_RUN
+- description: '`GET /runs/reviews`: list human-in-the-loop reviews.'
+  flows: []
+  scope: READ_RUN_REVIEW
+- description: '`POST /runs/{run_id}/reviews`: approve or reject them.'
+  flows: []
+  scope: WRITE_RUN_REVIEW
+- description: Read the credit balance, transactions, invoices, subscription and cost summary.
+  flows: []
+  scope: READ_CREDITS
+- description: List workspace files, read their metadata, download them.
+  flows: []
+  scope: READ_FILES
+- description: Upload and delete workspace files.
+  flows: []
+  scope: WRITE_FILES
+- description: Listed in the authorization server metadata; not described in the permissions reference.
+  flows: []
+  scope: CONNECT_LOCAL_EXECUTOR
 slug: autogpt-scopes
 source_filename: autogpt-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-08-29'\nmethod: searched\nsource: https://agpt.co/docs/platform/api-and-integrations/api-guide.md\ndocs: https://agpt.co/docs/platform/api-and-integrations/api-guide.md\noauth_guide: https://agpt.co/docs/platform/api-and-integrations/oauth-guide.md\ndescription: >-\n  The ten OAuth 2.0 scopes AutoGPT Platform publishes for third-party\n  applications. NOTE ON PROVENANCE: these are read from the AutoGPT docs, NOT\n  from the OpenAPI. The authorization server at\n  https://backend.agpt.co/api/oauth/* declares no oauth2 securityScheme and no\n  scopes[] in either published spec — every protected operation is documented as\n  plain HTTP bearer — so derive-oauth-scopes.py found nothing and this file is\n  entirely docs-sourced. That gap is the finding: an agent reading the contract\n  cannot discover the permission model.\nauthorization_endpoint: https://platform.agpt.co/auth/authorize\ntoken_endpoint: https://backend.agpt.co/api/oauth/token\nintrospection_endpoint:\
-  \ https://backend.agpt.co/api/oauth/introspect\nrevocation_endpoint: https://backend.agpt.co/api/oauth/revoke\nflow: authorization_code\npkce:\n  required: true\n  method: S256\nscope_delimiter: space\ntoken_prefix: agpt_xt_\nregistration: >-\n  No self-service OAuth app registration. The docs say to \"contact the platform\n  administrator\" to obtain a client_id, client_secret and registered redirect\n  URIs. There is a /api/oauth/apps/mine surface in the platform API, but app\n  creation is not documented as public.\nscopes:\n  - name: IDENTITY\n    description: Read user ID, e-mail, and timezone.\n    use: \"Sign in with AutoGPT / SSO.\"\n  - name: EXECUTE_GRAPH\n    description: Run agents.\n  - name: READ_GRAPH\n    description: Read agent run results.\n  - name: EXECUTE_BLOCK\n    description: Run individual blocks.\n  - name: READ_BLOCK\n    description: Read block definitions.\n  - name: READ_STORE\n    description: Access the agent store.\n  - name: USE_TOOLS\n    description:\
-  \ Use platform tools.\n  - name: MANAGE_INTEGRATIONS\n    description: Create and update user integrations.\n  - name: READ_INTEGRATIONS\n    description: Read user integration status.\n  - name: DELETE_INTEGRATIONS\n    description: Remove user integrations.\nscope_count: 10\ngaps:\n  - >-\n    No securitySchemes.oauth2 block in either OpenAPI, so no per-operation scope\n    requirement is machine-readable. A client cannot compute which scopes an\n    operation needs.\n  - >-\n    No RFC 8414 metadata document at\n    https://backend.agpt.co/.well-known/oauth-authorization-server (404 probed\n    2026-08-29).\nmaintainers:\n  - FN: Kin Lane\n    email: kin@apievangelist.com\n"
+source_yaml: "generated: '2026-12-25'\nmethod: searched\nsource:\n- https://agpt.co/docs/platform/api-and-integrations/api-guide/authentication#permissions\n- https://backend.agpt.co/.well-known/oauth-authorization-server\n- openapi/autogpt-platform-v2-openapi.yml\ndocs: https://agpt.co/docs/platform/api-and-integrations/api-guide/authentication#permissions\noauth_guide: https://agpt.co/docs/platform/api-and-integrations/oauth-guide\ndescription: The permissions AutoGPT grants to API keys and OAuth tokens. The same names serve both. The\n  v2 OpenAPI names the permission each operation needs in its security requirements, and the authorization\n  server lists them in its RFC 8414 metadata.\nauthorization_endpoint: https://platform.agpt.co/auth/authorize\ntoken_endpoint: https://backend.agpt.co/api/oauth/token\nregistration_endpoint: https://backend.agpt.co/api/oauth/register\nintrospection_endpoint: https://backend.agpt.co/api/oauth/introspect\nrevocation_endpoint: https://backend.agpt.co/api/oauth/revoke\n\
+  flow: authorization_code\ngrant_types:\n- authorization_code\n- refresh_token\npkce:\n  required: true\n  methods:\n  - S256\n  - plain\nscope_delimiter: space\nscopes:\n- name: IDENTITY\n  description: '`GET /me`: the user, organization, team and permissions of the credentials.'\n  operations:\n  - getIdentity\n- name: EXECUTE_GRAPH\n  description: Belongs to the deprecated v1 API; v2 and the MCP server do not use it.\n- name: READ_GRAPH\n  description: '`GET /graphs`, `GET /graphs/{graph_id}`, its versions and the blocks it uses.'\n  operations:\n  - listGraphs\n  - getGraphDetails\n  - listBlocksInGraph\n  - listGraphVersions\n- name: WRITE_GRAPH\n  description: '`POST /graphs`, `PUT /graphs/{graph_id}` (new version), set the active version, change\n    graph settings.'\n  operations:\n  - createGraph\n  - updateGraphCreateVersion\n  - updateGraphSettings\n  - updateGraphSetActiveVersion\n  mcp: true\n- name: EXECUTE_BLOCK\n  description: Belongs to the deprecated v1 API; v2 and the\
+  \ MCP server do not use it.\n- name: READ_BLOCK\n  description: '`GET /blocks`: list blocks with their input and output schemas and costs.'\n  operations:\n  - listAvailableBlocks\n- name: WRITE_LIBRARY\n  description: Update, fork and remove library agents; add marketplace agents to the library; create,\n    move and delete folders; create, update and delete presets.\n  operations:\n  - deleteLibraryAgent\n  - updateLibraryAgent\n  - forkLibraryAgent\n  - createLibraryFolder\n  - deleteLibraryFolder\n  - updateLibraryFolder\n  - moveLibraryFolder\n  - createAgentRunPreset\n  - setupAgentRunTrigger\n  - deleteAgentRunPreset\n  - updateAgentRunPreset\n  - addMarketplaceAgentToLibrary\n  mcp: true\n- name: USE_TOOLS\n  description: Belongs to the deprecated v1 API; v2 and the MCP server do not use it.\n- name: MANAGE_INTEGRATIONS\n  description: Add API-key, username/password and host-scoped credentials.\n  operations:\n  - createIntegrationCredential\n- name: READ_INTEGRATIONS\n  description:\
+  \ List your third-party credentials; list the credentials an agent needs.\n  operations:\n  - getCredentialRequirementsForGraph\n  - listIntegrationCredentials\n  - getCredentialRequirementsForLibraryAgent\n- name: DELETE_INTEGRATIONS\n  description: Delete credentials.\n  operations:\n  - deleteIntegrationCredential\n- name: READ_SCHEDULE\n  description: '`GET /schedules`.'\n  operations:\n  - listGraphRunSchedules\n  mcp: true\n- name: WRITE_SCHEDULE\n  description: '`POST /schedules` (also needs `RUN_AGENT`), `DELETE /schedules/{schedule_id}`.'\n  operations:\n  - createGraphRunSchedule\n  - deleteGraphRunSchedule\n  mcp: true\n- name: READ_STORE\n  description: Read your marketplace profile and submissions.\n  operations:\n  - getMarketplaceListingForGraph\n  - getMarketplaceMyProfile\n  - listMarketplaceSubmissions\n- name: WRITE_STORE\n  description: Edit your marketplace profile; create, edit and delete submissions; upload their media.\n  operations:\n  - updateMarketplaceMyProfile\n\
+  \  - createMarketplaceSubmission\n  - uploadMarketplaceSubmissionMedia\n  - deleteMarketplaceSubmission\n  - updateMarketplaceSubmission\n- name: READ_LIBRARY\n  description: List and get library agents, folders and presets; `GET /graphs/{graph_id}/library-agent`.\n  operations:\n  - getLibraryAgentForGraph\n  - listLibraryAgents\n  - getLibraryAgent\n  - listLibraryFolders\n  - getLibraryFolderTree\n  - getLibraryFolder\n  - listAgentRunPresets\n  - getAgentRunPreset\n  mcp: true\n- name: RUN_AGENT\n  description: '`POST /library/agents/{agent_id}/runs` and `POST /library/presets/{preset_id}/execute`:\n    start a run.'\n  operations:\n  - executeLibraryAgent\n  - setupAgentRunTrigger\n  - executeAgentRunPreset\n  - createGraphRunSchedule\n  mcp: true\n- name: READ_RUN\n  description: '`GET /runs`, `GET /runs/{run_id}`: list runs and read their status and outputs.'\n  operations:\n  - listAgentRuns\n  - getAgentRunDetails\n  - disableAgentRunShare\n  - enableAgentRunShare\n  mcp: true\n\
+  - name: WRITE_RUN\n  description: '`POST /runs/{run_id}/stop`, `DELETE /runs/{run_id}`.'\n  operations:\n  - deleteAgentRun\n  - stopAgentRun\n- name: SHARE_RUN\n  description: Turn a run's public share link on and off (also needs `READ_RUN`).\n  operations:\n  - disableAgentRunShare\n  - enableAgentRunShare\n- name: READ_RUN_REVIEW\n  description: '`GET /runs/reviews`: list human-in-the-loop reviews.'\n  operations:\n  - listAgentRunReviews\n- name: WRITE_RUN_REVIEW\n  description: '`POST /runs/{run_id}/reviews`: approve or reject them.'\n  operations:\n  - submitAgentRunReviews\n- name: READ_CREDITS\n  description: Read the credit balance, transactions, invoices, subscription and cost summary.\n  operations:\n  - getCreditBalance\n  - getAutomationCostSummary\n  - listCreditInvoices\n  - getSubscriptionStatus\n  - listCreditTransactions\n  mcp: true\n- name: READ_FILES\n  description: List workspace files, read their metadata, download them.\n  operations:\n  - listWorkspaceFiles\n \
+  \ - getWorkspaceFileInfo\n  - getWorkspaceFileDownload\n  mcp: true\n- name: WRITE_FILES\n  description: Upload and delete workspace files.\n  operations:\n  - uploadWorkspaceFile\n  - deleteWorkspaceFile\n  mcp: true\n- name: CONNECT_LOCAL_EXECUTOR\n  description: Listed in the authorization server metadata; not described in the permissions reference.\nscope_count: 26\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
 source_yaml_url: https://artifacts.apis.io/autogpt/scopes/autogpt-scopes.yml
-summary_line: 10 scopes · authorization_code
+summary_line: 26 scopes · authorization_code
 tags:
 - AI Agents
 - AI Automation

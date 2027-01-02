@@ -33,7 +33,7 @@ tags:
 - Automation
 - Workflows
 - MCP
-- Integrations
+- Integration
 - Y Combinator
 token_bound: false
 token_urls: []

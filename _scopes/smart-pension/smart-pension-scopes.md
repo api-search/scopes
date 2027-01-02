@@ -1151,7 +1151,7 @@ tags:
 - Pensions
 - Retirement
 - Workplace Pension
-- Auto Enrolment
+- Auto-Enrolment
 - Payroll
 - Fintech
 - Financial Services

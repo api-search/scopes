@@ -37,9 +37,9 @@ source_yaml_url: https://artifacts.apis.io/dripos/scopes/dripos-scopes.yml
 summary_line: 2 scopes
 tags:
 - Company
-- Point of Sale
+- Point-of-Sale
 - Coffee Shops
-- Restaurants
+- Restaurant
 - Online Ordering
 - Kitchen Display System
 - Hospitality

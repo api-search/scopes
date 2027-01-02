@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: app-avots-ai-openapi.json
-  format: json
-  label: OpenAI-compatible API
-  slug: openai-compatible-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avots-ai/openapi/app-avots-ai-openapi.json
 authorization_urls: []
 description: ''
 docs: ''

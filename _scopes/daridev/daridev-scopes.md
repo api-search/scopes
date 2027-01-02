@@ -40,13 +40,13 @@ source_yaml_url: https://artifacts.apis.io/daridev/scopes/daridev-scopes.yml
 summary_line: 1 scope
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - LLM Routing
 - Model Router
 - Coding Agents
 - AI Gateway
 - Developer Tools
-- OpenAI Compatible
+- OpenAI-Compatible
 token_bound: false
 token_urls: []
 ---

@@ -13,15 +13,15 @@ flows: []
 kind: oauth-scopes
 layout: scope
 method: none
-name: srezai-ru Scopes
+name: срезAI Scopes
 name_suffix: OAuth Scopes
 note: ''
 oauth_evidence: false
-overview: 'No OAuth 2.0 scopes were found for srezai-ru, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
+overview: 'No OAuth 2.0 scopes were found for срезAI, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
-provider_name: srezai-ru
+provider_name: срезAI
 provider_slug: srezai-ru
 schemes: []
 scope_count: 0
@@ -45,6 +45,10 @@ tags:
 - Search
 - Artificial Intelligence
 - Russia
+- MCP
+- Web Search
+- RAG
+- Web Scraping
 token_bound: false
 token_urls: []
 ---

@@ -346,11 +346,11 @@ source_yaml_url: https://artifacts.apis.io/hyre-io/scopes/hyre-io-scopes.yml
 summary_line: 1 scope
 tags:
 - Company
-- Recruitment
+- Recruiting
 - Applicant Tracking
 - Artificial Intelligence
 - AI Agents
-- Model Context Protocol
+- MCP
 - CRM
 - Netherlands
 token_bound: false

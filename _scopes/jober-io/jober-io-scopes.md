@@ -103,8 +103,8 @@ source_yaml_url: https://artifacts.apis.io/jober-io/scopes/jober-io-scopes.yml
 summary_line: 10 scopes
 tags:
 - Company
-- KakaoTalk
-- AlimTalk
+- Kakao Talk
+- Alim Talk
 - Messaging
 - Email
 - Electronic Contracts

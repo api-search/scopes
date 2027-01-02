@@ -231,7 +231,7 @@ summary_line: 18 scopes
 tags:
 - Company
 - Expert Marketplace
-- Pay Per Minute
+- Pay-per-minute
 - Video Calls
 - Voice Calls
 - Paid Meetings

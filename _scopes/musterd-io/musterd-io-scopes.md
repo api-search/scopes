@@ -38,10 +38,10 @@ summary_line: 2 scopes
 tags:
 - Company
 - AI Agents
-- Multi-Agent Coordination
+- Multi‑Agent Coordination
 - Agent Collaboration
 - Open Source
-- Protocols
+- Protocol
 - CLI
 token_bound: false
 token_urls: []

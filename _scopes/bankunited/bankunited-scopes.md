@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: bankunited-openapi-generated.yml
+  format: yaml
+  label: BankUnited API
+  slug: bankunited-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bankunited/openapi/_ae-authored/bankunited-openapi-generated.yml
 authorization_urls:
 - https://developer.bankunited.com/aeh/services/oauth2/authorize
 description: ''

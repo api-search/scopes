@@ -125,6 +125,9 @@ summary_line: OAuth 2.0 · no documented scopes
 tags:
 - Company
 - E-Commerce
+- Retail
+- Latin America
+- Software-as-a-Service
 token_bound: false
 token_urls:
 - https://api.zubale.com/oauth2/token

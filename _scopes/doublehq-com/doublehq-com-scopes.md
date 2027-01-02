@@ -178,7 +178,7 @@ tags:
 - Month-End Close
 - Practice Management
 - Fintech
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls:
 - /oauth/token

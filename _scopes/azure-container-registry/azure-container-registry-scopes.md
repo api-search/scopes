@@ -102,18 +102,6 @@ api_specs:
   slug: azure-container-registry-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-tokens-api-openapi.yml
-- filename: azure-container-registry-private-endpoint-connections-api-openapi.yml
-  format: yaml
-  label: Azure Container Registry Private Endpoint Connections API
-  slug: azure-container-registry-private-endpoint-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml
-- filename: azure-container-registry-operation-api-openapi.yml
-  format: yaml
-  label: Azure Container Registry Operation API
-  slug: azure-container-registry-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-operation-api-openapi.yml
 - filename: azure-container-registry-repositories-api-openapi.yml
   format: yaml
   label: Azure Container Registry Repositories API
@@ -126,15 +114,21 @@ api_specs:
   slug: azure-container-registry-tags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-tags-api-openapi.yml
+- filename: azure-container-registry-private-endpoint-connections-api-openapi.yml
+  format: yaml
+  label: Azure Container Registry Private Endpoint Connections API
+  slug: azure-container-registry-private-endpoint-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-container-registry/openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''
-docs: ''
+docs: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-repository-scoped-permissions
 flows:
 - implicit
 kind: oauth-scopes
 layout: scope
-method: derived
+method: searched
 name: Azure Container Registry Scopes
 name_suffix: OAuth Scopes
 note: ''
@@ -150,37 +144,111 @@ schemes:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: OAuth2Auth
-  source: openapi/azure-container-registry-data-plane-api-openapi.yml
+  source: openapi/azure-container-registry-acr-api-openapi.yml
+- flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: OAuth2Auth
+  source: openapi/azure-container-registry-azure-container-registry-api-openapi.yml
+- flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: OAuth2Auth
+  source: openapi/azure-container-registry-blobs-api-openapi.yml
 - description: Azure Active Directory OAuth2 Flow.
   flows:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: azure_auth
-  source: openapi/azure-container-registry-management-api-openapi.yml
+  source: openapi/azure-container-registry-cacherules-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-connectedregistries-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-credentialsets-api-openapi.yml
+- flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: OAuth2Auth
+  source: openapi/azure-container-registry-manifests-api-openapi.yml
+- flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: OAuth2Auth
+  source: openapi/azure-container-registry-oauth2-api-openapi.yml
 - description: Azure Active Directory OAuth2 Flow
   flows:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: azure_auth
   source: openapi/azure-container-registry-operation-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-operations-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-privatelinkresources-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-registries-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-replications-api-openapi.yml
 - description: Azure Active Directory OAuth2 Flow
   flows:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: azure_auth
-  source: openapi/_superseded/azure-container-registry-registries-api-openapi.yml
+  source: openapi/azure-container-registry-runs-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-scopemaps-api-openapi.yml
 - description: Azure Active Directory OAuth2 Flow
   flows:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: azure_auth
-  source: openapi/_superseded/azure-container-registry-replications-api-openapi.yml
-- description: Azure Active Directory OAuth2 Flow
+  source: openapi/azure-container-registry-tasks-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
   flows:
   - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
     flow: implicit
   name: azure_auth
-  source: openapi/_superseded/azure-container-registry-webhooks-api-openapi.yml
+  source: openapi/azure-container-registry-tokens-api-openapi.yml
+- description: Azure Active Directory OAuth2 Flow.
+  flows:
+  - authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize
+    flow: implicit
+  name: azure_auth
+  source: openapi/azure-container-registry-webhooks-api-openapi.yml
 scope_count: 2
 scope_names:
 - https://containerregistry.azure.net/.default
@@ -198,9 +266,14 @@ slug: azure-container-registry-scopes
 source_filename: azure-container-registry-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: derived\nsource: openapi/azure-container-registry-data-plane-api-openapi.yml, openapi/azure-container-registry-management-api-openapi.yml,\n  openapi/azure-container-registry-operation-api-openapi.yml, openapi/_superseded/azure-container-registry-registries-api-openapi.yml,\n  openapi/_superseded/azure-container-registry-replications-api-openapi.yml, openapi/_superseded/azure-container-registry-webhooks-api-openapi.yml\nschemes:\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-data-plane-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: azure_auth\n  source: openapi/azure-container-registry-management-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-operation-api-openapi.yml\n\
-  \  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/_superseded/azure-container-registry-registries-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/_superseded/azure-container-registry-replications-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/_superseded/azure-container-registry-webhooks-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\nscopes:\n- scope: https://containerregistry.azure.net/.default\n\
-  \  flows:\n  - implicit\n  sources:\n  - openapi/azure-container-registry-data-plane-api-openapi.yml\n- scope: user_impersonation\n  description: impersonate your user account\n  flows:\n  - implicit\n  sources:\n  - openapi/azure-container-registry-management-api-openapi.yml\n  - openapi/azure-container-registry-operation-api-openapi.yml\n  - openapi/_superseded/azure-container-registry-registries-api-openapi.yml\n  - openapi/_superseded/azure-container-registry-replications-api-openapi.yml\n  - openapi/_superseded/azure-container-registry-webhooks-api-openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-repository-scoped-permissions\nschemes:\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-acr-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-azure-container-registry-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-blobs-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: azure_auth\n  source: openapi/azure-container-registry-cacherules-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description:\
+  \ Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-connectedregistries-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-credentialsets-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-manifests-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: OAuth2Auth\n  source: openapi/azure-container-registry-oauth2-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n- name: azure_auth\n  source: openapi/azure-container-registry-operation-api-openapi.yml\n\
+  \  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/azure-container-registry-operations-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-privatelinkresources-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-registries-api-openapi.yml\n\
+  \  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-replications-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-runs-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/azure-container-registry-scopemaps-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-tasks-api-openapi.yml\n\
+  \  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow\n- name: azure_auth\n  source: openapi/azure-container-registry-tokens-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\n- name: azure_auth\n  source: openapi/azure-container-registry-webhooks-api-openapi.yml\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n  description: Azure Active Directory OAuth2 Flow.\nscopes:\n- scope: https://containerregistry.azure.net/.default\n  flows:\n  - implicit\n  sources:\n  - openapi/azure-container-registry-acr-api-openapi.yml\n  - openapi/azure-container-registry-azure-container-registry-api-openapi.yml\n  - openapi/azure-container-registry-blobs-api-openapi.yml\n  - openapi/azure-container-registry-manifests-api-openapi.yml\n\
+  \  - openapi/azure-container-registry-oauth2-api-openapi.yml\n- scope: user_impersonation\n  description: impersonate your user account\n  flows:\n  - implicit\n  sources:\n  - openapi/azure-container-registry-cacherules-api-openapi.yml\n  - openapi/azure-container-registry-connectedregistries-api-openapi.yml\n  - openapi/azure-container-registry-credentialsets-api-openapi.yml\n  - openapi/azure-container-registry-operation-api-openapi.yml\n  - openapi/azure-container-registry-operations-api-openapi.yml\n  - openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml\n  - openapi/azure-container-registry-privatelinkresources-api-openapi.yml\n  - openapi/azure-container-registry-registries-api-openapi.yml\n  - openapi/azure-container-registry-replications-api-openapi.yml\n  - openapi/azure-container-registry-runs-api-openapi.yml\n  - openapi/azure-container-registry-scopemaps-api-openapi.yml\n  - openapi/azure-container-registry-tasks-api-openapi.yml\n  - openapi/azure-container-registry-tokens-api-openapi.yml\n\
+  \  - openapi/azure-container-registry-webhooks-api-openapi.yml\ndocs: https://learn.microsoft.com/en-us/azure/container-registry/container-registry-repository-scoped-permissions\nderived_from: openapi/azure-container-registry-acr-api-openapi.yml, openapi/azure-container-registry-azure-container-registry-api-openapi.yml, openapi/azure-container-registry-blobs-api-openapi.yml, openapi/azure-container-registry-cacherules-api-openapi.yml,\n  openapi/azure-container-registry-connectedregistries-api-openapi.yml, openapi/azure-container-registry-credentialsets-api-openapi.yml, openapi/azure-container-registry-manifests-api-openapi.yml, openapi/azure-container-registry-oauth2-api-openapi.yml,\n  openapi/azure-container-registry-operation-api-openapi.yml, openapi/azure-container-registry-operations-api-openapi.yml, openapi/azure-container-registry-private-endpoint-connections-api-openapi.yml,\n  openapi/azure-container-registry-privatelinkresources-api-openapi.yml, openapi/azure-container-registry-registries-api-openapi.yml,\
+  \ openapi/azure-container-registry-replications-api-openapi.yml, openapi/azure-container-registry-runs-api-openapi.yml,\n  openapi/azure-container-registry-scopemaps-api-openapi.yml, openapi/azure-container-registry-tasks-api-openapi.yml, openapi/azure-container-registry-tokens-api-openapi.yml, openapi/azure-container-registry-webhooks-api-openapi.yml\nrepository_permissions:\n  note: Actions grantable to non-Microsoft Entra tokens through scope maps, per repository (wildcards supported).\n  actions:\n  - action: content/delete\n    description: Remove data from the repository\n  - action: content/read\n    description: Read data from the repository\n  - action: content/write\n    description: Write data to the repository\n  - action: metadata/read\n    description: Read metadata from the repository\n  - action: metadata/write\n    description: Write metadata to the repository\n"
 source_yaml_url: https://artifacts.apis.io/azure-container-registry/scopes/azure-container-registry-scopes.yml
 summary_line: 2 scopes · implicit
 tags:

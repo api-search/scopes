@@ -38,7 +38,7 @@ tags:
 - Escrow
 - MCP
 - A2A
-- Agent Commerce
+- Agentic Commerce
 - Python
 token_bound: false
 token_urls: []

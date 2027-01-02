@@ -12,35 +12,90 @@ api_specs:
   slug: rokwire-gateway-building-block
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-client-api-openapi.yml
-authorization_urls: []
+- filename: university-of-illinois-urbana-champaign-app-configuration-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign App Configuration API
+  slug: university-of-illinois-urbana-champaign-app-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-app-configuration-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-capabilities-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Capabilities API
+  slug: university-of-illinois-urbana-champaign-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-capabilities-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-catalog-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Catalog API
+  slug: university-of-illinois-urbana-champaign-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-catalog-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-contributions-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Contributions API
+  slug: university-of-illinois-urbana-champaign-contributions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-contributions-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-schedule-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Schedule API
+  slug: university-of-illinois-urbana-champaign-schedule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-schedule-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-talents-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Talents API
+  slug: university-of-illinois-urbana-champaign-talents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-talents-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-admin-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Admin API
+  slug: university-of-illinois-urbana-champaign-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-admin-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-bbs-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign BBs API
+  slug: university-of-illinois-urbana-champaign-bbs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-bbs-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-system-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign System API
+  slug: university-of-illinois-urbana-champaign-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-system-api-openapi.yml
+authorization_urls:
+- https://github.com/login/oauth/authorize
 description: ''
 docs: ''
-flows: []
+flows:
+- authorizationCode
 kind: oauth-scopes
 layout: scope
-method: derived
+method: none
 name: University of Illinois Urbana-Champaign Scopes
 name_suffix: OAuth Scopes
-note: UIUC publishes NO enumerated scope list. The Core building block's OIDC discovery document returns only issuer and jwks_uri — there is no scopes_supported array to read — so nothing here is a scope string the institution has advertised. What IS published, in the Core OpenAPI that UIUC authors, is the scope GRAMMAR and the objects that carry scopes; that grammar and the worked examples in the spec are recorded below. Individual scope strings are per-deployment, minted when a service registers, and are NOT enumerable from outside. Do not read this file as a catalog of grantable scopes.
-oauth_evidence: false
-overview: 'No OAuth 2.0 scopes were found for University of Illinois Urbana-Champaign, and nothing on record shows it using OAuth 2.0: no flow, authorization server or token endpoint appears in its published security definitions or documentation.
+note: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement references one.
+oauth_evidence: true
+overview: 'University of Illinois Urbana-Champaign uses OAuth 2.0 but publishes no discrete scopes — access is governed by the grant itself (e.g. client-credentials or role-based authorization) rather than per-scope consent.
+
+
+  Tokens are issued from https://github.com/login/oauth/access_token.
 
 
   This index is generated from the provider''s OpenAPI security definitions (and, where available, its documented scope reference) and refreshes on every APIs.io network build. Browse every provider''s scopes at [scopes.apis.io](https://apis.io/scopes/).'
 provider_name: University of Illinois Urbana-Champaign
 provider_slug: university-of-illinois-urbana-champaign
 schemes:
-- bearerFormat: JWT
-  discovery: https://api.rokwire.illinois.edu/core/.well-known/openid-configuration
-  discovery_completeness: Minimal — issuer and jwks_uri only. No authorization_endpoint, token_endpoint or scopes_supported.
-  issuer: https://api.rokwire.illinois.edu/core
-  jwks_uri: https://api.rokwire.illinois.edu/core/tps/auth-keys
-  name: bearerAuth
-  scheme: bearer
-  sources:
-  - openapi/_original/university-of-illinois-urbana-champaign-rokwire-core.yaml
-  - openapi/_original/university-of-illinois-urbana-champaign-rokwire-gateway.yaml
-  type: http
+- description: The client must send a unexpired GitHub OAuth2 access_token in the Authorization header when making requests to API endpoints that require GitHub authentication.
+  flows:
+  - authorizationUrl: https://github.com/login/oauth/authorize
+    flow: authorizationCode
+    tokenUrl: https://github.com/login/oauth/access_token
+  name: GitHubAuth
+  source: openapi/university-of-illinois-urbana-champaign-rokwire-contributions-api-openapi.yml
 scope_count: 0
 scope_names: []
 scopes: []
@@ -48,13 +103,9 @@ slug: university-of-illinois-urbana-champaign-scopes
 source_filename: university-of-illinois-urbana-champaign-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-08-19'\nmethod: derived\nsource: >-\n  openapi/_original/university-of-illinois-urbana-champaign-rokwire-core.yaml,\n  openapi/_original/university-of-illinois-urbana-champaign-rokwire-gateway.yaml,\n  probed https://api.rokwire.illinois.edu/core/.well-known/openid-configuration\nnote: >-\n  UIUC publishes NO enumerated scope list. The Core building block's OIDC discovery document\n  returns only issuer and jwks_uri — there is no scopes_supported array to read — so nothing here\n  is a scope string the institution has advertised. What IS published, in the Core OpenAPI that\n  UIUC authors, is the scope GRAMMAR and the objects that carry scopes; that grammar and the\n  worked examples in the spec are recorded below. Individual scope strings are per-deployment,\n  minted when a service registers, and are NOT enumerable from outside. Do not read this file as a\n  catalog of grantable scopes.\noperator: institution\nschemes:\n- name: bearerAuth\n  type: http\n\
-  \  scheme: bearer\n  bearerFormat: JWT\n  issuer: https://api.rokwire.illinois.edu/core\n  jwks_uri: https://api.rokwire.illinois.edu/core/tps/auth-keys\n  discovery: https://api.rokwire.illinois.edu/core/.well-known/openid-configuration\n  discovery_completeness: >-\n    Minimal — issuer and jwks_uri only. No authorization_endpoint, token_endpoint or\n    scopes_supported.\n  sources:\n  - openapi/_original/university-of-illinois-urbana-champaign-rokwire-core.yaml\n  - openapi/_original/university-of-illinois-urbana-champaign-rokwire-gateway.yaml\ngrammar:\n  pattern: '<service_id>:<resource>[.<sub-resource>]:<operation>'\n  examples_in_spec:\n  - core:resource.value:get\n  - core:resource.value2.get\n  detail: >-\n    A scope names the owning service (service_id), the resource path within it, and the operation.\n    Scopes are attached to three objects in the Core data model — AppOrgRole.scopes[],\n    ServiceAccount.scopes[] and ServiceReg.scopes[] — and are granted alongside, not instead\
-  \ of,\n    the named Permission objects.\ncarriers:\n- object: ServiceScope\n  where: components.schemas.ServiceScope\n  fields:\n    scope: the scope string itself\n    required: whether the registering service demands it rather than requests it\n    explanation: the human-readable justification shown to the user at consent time\n  detail: >-\n    ServiceScope is the consent-facing unit. A service registration declares the scopes it needs,\n    marks each required or optional, and supplies the explanation a person sees before approving.\n- object: ServiceReg.scopes[]\n  where: components.schemas.ServiceReg\n  detail: >-\n    The full service registration record — service_id, host, first_party, pub_key and the\n    ServiceScope[] the service asks for. This is where a scope enters the system.\n- object: ServiceAccount.scopes[]\n  where: components.schemas.ServiceAccount\n  detail: >-\n    A machine identity scoped to an app_id/org_id pair, carrying both permissions[] and scopes[].\n   \
-  \ Third-party service accounts are distinguished from first-party by ServiceAccount.first_party.\n- object: AppOrgRole.scopes[]\n  where: components.schemas.AppOrgRole\n  detail: >-\n    A role within one application/organization, carrying permissions[] (Permission objects with\n    assigners[]) and scopes[]. Roles are granted to accounts through\n    POST /admin/application/accounts/{id}/roles.\nconsent_surface:\n  detail: >-\n    POST /services/auth/authorize-service returns either an access_token with approved_scopes[]\n    or, when the service is not yet authorized, the service_reg record including its\n    ScopeService[] — so the calling client can render the consent screen. This is a real,\n    machine-readable consent handshake and is the strongest agent-facing property in the estate.\nadministration:\n  paths:\n  - /admin/application/permissions\n  - /admin/application/roles\n  - /admin/application/roles/{id}/permissions\n  - /admin/application/accounts/{id}/permissions\n  - /admin/application/accounts/{id}/roles\n\
-  \  - /system/permissions\n  detail: >-\n    Permissions and roles are administered through the Core Admin and System APIs. Every one of\n    these paths is bearer-gated; an unauthenticated call returns 401 with the Rokwire error\n    envelope.\n"
+source_yaml: "generated: '2026-12-24'\nmethod: none\nsource: openapi/university-of-illinois-urbana-champaign-rokwire-contributions-api-openapi.yml\nschemes:\n- name: GitHubAuth\n  source: openapi/university-of-illinois-urbana-champaign-rokwire-contributions-api-openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://github.com/login/oauth/authorize\n    tokenUrl: https://github.com/login/oauth/access_token\n  description: The client must send a unexpired GitHub OAuth2 access_token in the Authorization\n    header when making requests to API endpoints that require GitHub authentication.\nscopes: []\nnote: The OAuth2 security scheme(s) in the OpenAPI declare no scopes, and no security requirement\n  references one.\n"
 source_yaml_url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/scopes/university-of-illinois-urbana-champaign-scopes.yml
-summary_line: no OAuth scopes found
+summary_line: OAuth 2.0 · no documented scopes
 tags:
 - University
 - Higher Education
@@ -74,5 +125,6 @@ tags:
 - Research Computing
 - Open Source
 token_bound: false
-token_urls: []
+token_urls:
+- https://github.com/login/oauth/access_token
 ---

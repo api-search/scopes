@@ -40,7 +40,7 @@ tags:
 - CRM
 - E-Commerce
 - MCP
-- AI Assistants
+- AI Assistant
 token_bound: false
 token_urls: []
 ---

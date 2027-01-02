@@ -38,7 +38,7 @@ summary_line: 2 scopes
 tags:
 - Company
 - MCP
-- GoHighLevel
+- Go High Level
 - CRM
 - AI Agents
 - Marketing Automation

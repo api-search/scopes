@@ -12,12 +12,6 @@ api_specs:
   slug: google-search-ads-360-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-conversion-api-openapi.yml
-- filename: google-search-ads-360-customers-api-openapi.yml
-  format: yaml
-  label: Google Search Ads 360 Reporting Customers API
-  slug: google-search-ads-360-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 - filename: google-search-ads-360-geotargetconstants-api-openapi.yml
   format: yaml
   label: Google Search Ads 360 Reporting Geo Target Constants API
@@ -108,18 +102,30 @@ api_specs:
   slug: google-search-ads-360-v23-listplannableuserlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-v23-listplannableuserlists-api-openapi.yml
+- filename: google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Google Search Ads 360 Reporting API
+  slug: google-search-ads-360-google-search-ads-360-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+- filename: google-search-ads-360-customers-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Customers API
+  slug: google-search-ads-360-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 authorization_urls:
 - https://accounts.google.com/o/oauth2/auth
 description: ''
-docs: ''
+docs: https://developers.google.com/search-ads/reporting/concepts/oauth-playground
 flows:
 - authorizationCode
 kind: oauth-scopes
 layout: scope
-method: derived
+method: searched
 name: Google Search Ads 360 Reporting Scopes
 name_suffix: OAuth Scopes
-note: ''
+note: Apps requesting this scope need Google OAuth verification (https://support.google.com/cloud/answer/9110914).
 oauth_evidence: true
 overview: 'Google Search Ads 360 Reporting publishes 1 OAuth 2.0 scope via the authorizationCode flow. Scopes are the fine-grained permissions an application requests at authorization time to act against the Google Search Ads 360 Reporting API on a user''s behalf.
 
@@ -136,12 +142,11 @@ schemes:
     flow: authorizationCode
     tokenUrl: https://oauth2.googleapis.com/token
   name: oauth2
-  source: openapi/openapi.yml
 scope_count: 1
 scope_names:
 - https://www.googleapis.com/auth/doubleclicksearch
 scopes:
-- description: Manage DoubleClick Search data
+- description: Manage DoubleClick Search data. The single scope the docs tell you to select for the Search Ads 360 Reporting API in the OAuth 2.0 Playground; it also covers the legacy DoubleClick Search v2 API.
   flows:
   - authorizationCode
   scope: https://www.googleapis.com/auth/doubleclicksearch
@@ -149,11 +154,13 @@ slug: google-search-ads-360-scopes
 source_filename: google-search-ads-360-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.yml\nschemes:\n- name: oauth2\n  source: openapi/openapi.yml\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.google.com/o/oauth2/auth\n    tokenUrl: https://oauth2.googleapis.com/token\nscopes:\n- scope: https://www.googleapis.com/auth/doubleclicksearch\n  description: Manage DoubleClick Search data\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developers.google.com/search-ads/reporting/concepts/oauth-playground\ndocs: https://developers.google.com/search-ads/reporting/concepts/oauth-playground\nschemes:\n- name: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.google.com/o/oauth2/auth\n    tokenUrl: https://oauth2.googleapis.com/token\nscopes:\n- scope: https://www.googleapis.com/auth/doubleclicksearch\n  description: Manage DoubleClick Search data. The single scope the docs tell you to select for the Search Ads 360 Reporting API in the OAuth 2.0 Playground; it also covers the legacy DoubleClick Search v2 API.\n  flows:\n  - authorizationCode\n  sources:\n  - openapi/ (discovery-generated)\n  - https://developers.google.com/search-ads/reporting/concepts/oauth-playground\nnote: Apps requesting this scope need Google OAuth verification (https://support.google.com/cloud/answer/9110914).\n"
 source_yaml_url: https://artifacts.apis.io/google-search-ads-360/scopes/google-search-ads-360-scopes.yml
 summary_line: 1 scope · authorizationCode
 tags:
+- Advertising
 - Campaign Management
+- Google Marketing Platform
 - Conversion
 - Keywords
 - Reporting

@@ -474,6 +474,12 @@ api_specs:
   slug: 0xarchive-hyperliquid-usdc-flows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+- filename: 0xarchive-sec-filings-api-openapi.yml
+  format: yaml
+  label: 0xArchive SEC Filings API
+  slug: 0xarchive-sec-filings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sec-filings-api-openapi.yml
 - filename: 0xarchive-sports-odds-api-openapi.yml
   format: yaml
   label: 0xArchive Sports Odds API
@@ -490,10 +496,9 @@ layout: scope
 method: searched
 name: 0xArchive Scopes
 name_suffix: OAuth Scopes
-note: 'These scopes govern the hosted MCP surface ONLY, not the REST API. The REST API uses an X-API-Key header with no scope model at all - 0-working/derive-oauth-scopes.py correctly found zero oauth2 securitySchemes in the OpenAPI, because there are none. The scopes below are read from the provider''s live RFC 8414 authorization-server metadata, which is why this file is method: searched rather than derived. Two facts about this list are worth reading together. First, the authorization server advertises SIX scopes covering market data, account bootstrap and creation, key read and revoke, and billing subscription - a full self-serve account-lifecycle scope set. Second, the MCP resource itself advertises exactly ONE of them: scopes_supported is ["mcp:market.read"] in the protected-resource metadata, and both the docs and llms.txt state twice that "the server advertises mcp:market.read only". So an agent connecting to the hosted MCP today gets read-only market data and nothing else; the remaining
-  five scopes exist at the authorization server but are not reachable through the MCP resource. That is a deliberately narrow blast radius for an autonomous client, and it should be described as such rather than as five missing capabilities.'
+note: These scopes govern the hosted MCP surface, not the REST API, which uses an X-API-Key header. Read live on 2026-12-24 from the RFC 8414 authorization-server metadata and the RFC 9728 protected-resource metadata. The MCP resource advertises market-data read plus optional webhook, feedback and Terminal scopes; the account, key and billing scopes exist at the authorization server only.
 oauth_evidence: true
-overview: '0xArchive publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 0xArchive API on a user''s behalf.
+overview: '0xArchive publishes 12 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the 0xArchive API on a user''s behalf.
 
 
   Tokens are issued from https://auth.0xarchive.io/oauth/token.
@@ -503,7 +508,7 @@ overview: '0xArchive publishes 6 OAuth 2.0 scopes. Scopes are the fine-grained p
 provider_name: 0xArchive
 provider_slug: 0xarchive
 schemes: []
-scope_count: 6
+scope_count: 12
 scope_names:
 - mcp:market.read
 - mcp:account.bootstrap
@@ -511,6 +516,12 @@ scope_names:
 - mcp:keys.read
 - mcp:keys.revoke
 - mcp:billing.subscribe
+- mcp:webhooks.read
+- mcp:webhooks.write
+- mcp:feedback.write
+- mcp:terminal.read
+- mcp:terminal.write
+- mcp:terminal.backtest
 scopes:
 - description: Read market data through the hosted MCP server - instruments, order books (L2/L3/L4), trades, candles, funding, open interest, liquidations, outcome markets, spot and data-quality routes.
   flows: []
@@ -530,16 +541,34 @@ scopes:
 - description: Start a paid subscription. Spends money - see the reversibility block in conventions/.
   flows: []
   scope: mcp:billing.subscribe
+- description: Read your webhook configuration. Offered when the webhook configuration tools are enabled on the server.
+  flows: []
+  scope: mcp:webhooks.read
+- description: Create and change your webhook configuration. Changes account state.
+  flows: []
+  scope: mcp:webhooks.write
+- description: Let the connected agent call submit_feedback.
+  flows: []
+  scope: mcp:feedback.write
+- description: See how your open Terminal is set up.
+  flows: []
+  scope: mcp:terminal.read
+- description: Change your Terminal views, drawings and price alerts; it never places orders or touches trading keys.
+  flows: []
+  scope: mcp:terminal.write
+- description: Run backtests in the Terminal.
+  flows: []
+  scope: mcp:terminal.backtest
 slug: 0xarchive-scopes
 source_filename: 0xarchive-scopes.yml
 source_heading: OAuth Scopes
 source_url: https://api.0xarchive.io/.well-known/oauth-authorization-server
-source_yaml: "generated: '2026-09-01'\nmethod: searched\nsource: https://api.0xarchive.io/.well-known/oauth-authorization-server\ndocs: https://docs.0xarchive.io/mcp-server\nsources:\n- https://api.0xarchive.io/.well-known/oauth-authorization-server\n- https://mcp.0xarchive.io/.well-known/oauth-protected-resource\n- https://docs.0xarchive.io/mcp-server\n- https://0xarchive.io/llms.txt\nnote: >-\n  These scopes govern the hosted MCP surface ONLY, not the REST API. The REST API uses an\n  X-API-Key header with no scope model at all - 0-working/derive-oauth-scopes.py correctly found\n  zero oauth2 securitySchemes in the OpenAPI, because there are none. The scopes below are read\n  from the provider's live RFC 8414 authorization-server metadata, which is why this file is\n  method: searched rather than derived.\n  Two facts about this list are worth reading together. First, the authorization server advertises\n  SIX scopes covering market data, account bootstrap and creation, key read and revoke,\
-  \ and\n  billing subscription - a full self-serve account-lifecycle scope set. Second, the MCP resource\n  itself advertises exactly ONE of them: scopes_supported is [\"mcp:market.read\"] in the\n  protected-resource metadata, and both the docs and llms.txt state twice that \"the server\n  advertises mcp:market.read only\". So an agent connecting to the hosted MCP today gets read-only\n  market data and nothing else; the remaining five scopes exist at the authorization server but\n  are not reachable through the MCP resource. That is a deliberately narrow blast radius for an\n  autonomous client, and it should be described as such rather than as five missing capabilities.\nissuer: https://auth.0xarchive.io\nauthorization_endpoint: https://auth.0xarchive.io/oauth/authorize\ntoken_endpoint: https://auth.0xarchive.io/oauth/token\nrevocation_endpoint: https://auth.0xarchive.io/oauth/revoke\nregistration_endpoint: https://auth.0xarchive.io/oauth/register\njwks_uri: https://auth.0xarchive.io/.well-known/jwks.json\n\
-  grant_types:\n- authorization_code\n- refresh_token\nresponse_types:\n- code\npkce:\n  required_methods:\n  - S256\ntoken_endpoint_auth_methods:\n- none\ndynamic_client_registration: true\nresource: https://mcp.0xarchive.io/mcp\nresource_scopes_supported:\n- mcp:market.read\nscopes:\n- name: mcp:market.read\n  description: >-\n    Read market data through the hosted MCP server - instruments, order books (L2/L3/L4), trades,\n    candles, funding, open interest, liquidations, outcome markets, spot and data-quality routes.\n  reachable_via_mcp: true\n  grants: read\n- name: mcp:account.bootstrap\n  description: Bootstrap an account for a caller that does not yet have one.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:account.create\n  description: Create a 0xArchive account.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:keys.read\n  description: List the API keys on the account.\n  reachable_via_mcp: false\n  grants: read\n- name: mcp:keys.revoke\n  description: Revoke\
-  \ an API key. Irreversible - see the reversibility block in conventions/.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:billing.subscribe\n  description: Start a paid subscription. Spends money - see the reversibility block in conventions/.\n  reachable_via_mcp: false\n  grants: write\nservice_documentation: https://0xarchive.io/docs/mcp\nextras:\n  authorization_response_iss_parameter_supported: true\n  note: RFC 9207 issuer identification is enabled, which defends against mix-up attacks on a multi-AS client.\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://api.0xarchive.io/.well-known/oauth-authorization-server\ndocs: https://docs.0xarchive.io/mcp-server\nsources:\n- https://api.0xarchive.io/.well-known/oauth-authorization-server\n- https://mcp.0xarchive.io/.well-known/oauth-protected-resource\n- https://docs.0xarchive.io/mcp-server\n- https://0xarchive.io/llms.txt\nnote: These scopes govern the hosted MCP surface, not the REST API, which uses an X-API-Key header. Read live on 2026-12-24 from the RFC 8414\n  authorization-server metadata and the RFC 9728 protected-resource metadata. The MCP resource advertises market-data read plus optional webhook,\n  feedback and Terminal scopes; the account, key and billing scopes exist at the authorization server only.\nissuer: https://auth.0xarchive.io\nauthorization_endpoint: https://auth.0xarchive.io/oauth/authorize\ntoken_endpoint: https://auth.0xarchive.io/oauth/token\nrevocation_endpoint: https://auth.0xarchive.io/oauth/revoke\n\
+  registration_endpoint: https://auth.0xarchive.io/oauth/register\njwks_uri: https://auth.0xarchive.io/.well-known/jwks.json\ngrant_types:\n- authorization_code\n- refresh_token\nresponse_types:\n- code\npkce:\n  required_methods:\n  - S256\ntoken_endpoint_auth_methods:\n- none\ndynamic_client_registration: true\nresource: https://mcp.0xarchive.io/mcp\nresource_scopes_supported:\n- mcp:market.read\n- mcp:webhooks.read\n- mcp:webhooks.write\n- mcp:feedback.write\n- mcp:terminal.read\n- mcp:terminal.write\n- mcp:terminal.backtest\nscopes:\n- name: mcp:market.read\n  description: Read market data through the hosted MCP server - instruments, order books (L2/L3/L4), trades, candles, funding, open interest,\n    liquidations, outcome markets, spot and data-quality routes.\n  reachable_via_mcp: true\n  grants: read\n- name: mcp:account.bootstrap\n  description: Bootstrap an account for a caller that does not yet have one.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:account.create\n\
+  \  description: Create a 0xArchive account.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:keys.read\n  description: List the API keys on the account.\n  reachable_via_mcp: false\n  grants: read\n- name: mcp:keys.revoke\n  description: Revoke an API key. Irreversible - see the reversibility block in conventions/.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:billing.subscribe\n  description: Start a paid subscription. Spends money - see the reversibility block in conventions/.\n  reachable_via_mcp: false\n  grants: write\n- name: mcp:webhooks.read\n  description: Read your webhook configuration. Offered when the webhook configuration tools are enabled on the server.\n  reachable_via_mcp: true\n  grants: read\n- name: mcp:webhooks.write\n  description: Create and change your webhook configuration. Changes account state.\n  reachable_via_mcp: true\n  grants: write\n- name: mcp:feedback.write\n  description: Let the connected agent call submit_feedback.\n  reachable_via_mcp:\
+  \ true\n  grants: write\n- name: mcp:terminal.read\n  description: See how your open Terminal is set up.\n  reachable_via_mcp: true\n  grants: read\n- name: mcp:terminal.write\n  description: Change your Terminal views, drawings and price alerts; it never places orders or touches trading keys.\n  reachable_via_mcp: true\n  grants: write\n- name: mcp:terminal.backtest\n  description: Run backtests in the Terminal.\n  reachable_via_mcp: true\n  grants: read\nservice_documentation: https://docs.0xarchive.io/mcp-server\nextras:\n  authorization_response_iss_parameter_supported: true\n  note: RFC 9207 issuer identification is enabled, which defends against mix-up attacks on a multi-AS client.\n"
 source_yaml_url: https://artifacts.apis.io/0xarchive/scopes/0xarchive-scopes.yml
-summary_line: 6 scopes
+summary_line: 12 scopes
 tags:
 - Market Data
 - Historical Data

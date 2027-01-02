@@ -258,7 +258,7 @@ summary_line: 3 scopes · authorizationCode
 tags:
 - Company
 - Accounting
-- Crypto
+- Cryptocurrency
 - Finance Operations
 - Bookkeeping
 - Reconciliation

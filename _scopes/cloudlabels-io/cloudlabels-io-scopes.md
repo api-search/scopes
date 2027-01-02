@@ -89,7 +89,6 @@ tags:
 - QR Codes
 - Inventory
 - MCP
-- Model Context Protocol
 token_bound: false
 token_urls: []
 ---

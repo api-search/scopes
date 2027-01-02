@@ -59,7 +59,7 @@ tags:
 - Data Warehouse
 - Business Intelligence
 - MCP
-- Text To SQL
+- Text-to-SQL
 token_bound: false
 token_urls: []
 ---

@@ -87,7 +87,7 @@ summary_line: 14 scopes
 tags:
 - Company
 - Legal
-- Legal Intelligence
+- Legal-Intelligence
 - Litigation
 - Artificial Intelligence
 - Compliance

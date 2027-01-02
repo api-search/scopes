@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/atomiccss-dev/scopes/atomiccss-dev-sc
 summary_line: no OAuth scopes found
 tags:
 - CSS
-- Utility First
+- Utility-First
 - Framework
 - atomic
 - Open Source

@@ -107,7 +107,7 @@ tags:
 - Artificial Intelligence
 - Conversational Intelligence
 - Roleplay
-- Webhooks
+- Webhook
 token_bound: false
 token_urls:
 - https://api.hyperbound.ai/oauth/token

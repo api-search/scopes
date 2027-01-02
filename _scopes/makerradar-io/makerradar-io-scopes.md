@@ -132,7 +132,7 @@ tags:
 - Company
 - Product Launches
 - Startup Directory
-- SaaS
+- Software-as-a-Service
 - Developer Tools
 - Community
 - MCP

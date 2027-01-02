@@ -48,6 +48,12 @@ api_specs:
   slug: taskade-com-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-workspace-api-openapi.yml
+- filename: taskade-com-action-api-openapi.yml
+  format: yaml
+  label: Taskade Action API (v2, Beta)
+  slug: taskade-com-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-action-api-openapi.yml
 authorization_urls:
 - https://www.taskade.com/oauth2/authorize
 description: ''

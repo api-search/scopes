@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: intrinio-openapi-generated.yml
+  format: yaml
+  label: Intrinio API
+  slug: intrinio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intrinio/openapi/_ae-authored/intrinio-openapi-generated.yml
 authorization_urls:
 - https://intrinio-mcp.intrinio.com/authorize
 description: ''

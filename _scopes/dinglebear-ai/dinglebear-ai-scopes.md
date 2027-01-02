@@ -162,8 +162,7 @@ summary_line: 5 scopes · authorizationCode
 tags:
 - Company
 - MCP
-- Model Context Protocol
-- Notifications
+- Notification
 - Apprise
 - Rust
 - CLI

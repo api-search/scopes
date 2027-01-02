@@ -45,7 +45,7 @@ layout: scope
 method: searched
 name: Hookpie Scopes
 name_suffix: OAuth Scopes
-note: Scopes and descriptions read from the published scopes document (HTTP 200, 2026-12-18), linked from apis.json as X-OAuthScopes-JSON; they match scopes_supported in the RFC 8414 metadata. The OpenAPI declares only bearer auth. "API keys are not scoped." A token missing a scope answers insufficient_scope with required_scope (https://hookpie.com/problems/).
+note: Scopes are published in the RFC 8414 metadata (scopes_supported) and the api-onboarding descriptor; the OpenAPI declares only bearer API-key auth. The descriptor says "API keys are not scoped. OAuth tokens carry these scopes and work only on this site." No per-scope descriptions are published.
 oauth_evidence: true
 overview: 'Hookpie publishes 3 OAuth 2.0 scopes. Scopes are the fine-grained permissions an application requests at authorization time to act against the Hookpie API on a user''s behalf.
 
@@ -60,21 +60,20 @@ scope_names:
 - inbox:manage
 - account:read
 scopes:
-- description: List your Hookpie inboxes and read, wait for and acknowledge the webhooks they captured.
+- description: ''
   flows: []
   scope: inbox:read
-- description: Create, change, relay and delete inboxes. Events beyond the free allowance spend your prepaid balance.
+- description: ''
   flows: []
   scope: inbox:manage
-- description: See your balance, strikes and settings, turn auto-recharge off, and fetch links for you to manage the account.
+- description: ''
   flows: []
   scope: account:read
 slug: hookpie-scopes
 source_filename: hookpie-scopes.yml
 source_heading: OAuth Scopes
 source_url: ''
-source_yaml: "generated: '2026-12-18'\nmethod: searched\nsource: https://hookpie.com/oauth/scopes.json\ndocs: https://hookpie.com/.well-known/api-onboarding\nauthorization_server: https://hookpie.com/.well-known/oauth-authorization-server\nnote: Scopes and descriptions read from the published scopes document (HTTP 200, 2026-12-18), linked from apis.json as X-OAuthScopes-JSON; they match scopes_supported in the RFC 8414 metadata. The OpenAPI declares only bearer auth. \"API keys are not scoped.\" A token missing a scope answers insufficient_scope with required_scope (https://hookpie.com/problems/).\nscopes:\n- name: inbox:read\n  description: List your Hookpie inboxes and read, wait for and acknowledge the webhooks they captured.\n- name: inbox:manage\n  description: Create, change, relay and delete inboxes. Events beyond the free allowance spend your prepaid balance.\n- name: account:read\n  description: See your balance, strikes and settings, turn auto-recharge off, and fetch links for\
-  \ you to manage the account.\n"
+source_yaml: "generated: '2026-11-13'\nmethod: searched\nsource: https://hookpie.com/.well-known/oauth-authorization-server\ndocs: https://hookpie.com/.well-known/api-onboarding\nnote: Scopes are published in the RFC 8414 metadata (scopes_supported) and the api-onboarding descriptor; the OpenAPI declares only bearer API-key auth. The descriptor says \"API keys are not scoped. OAuth tokens carry these scopes and work only on this site.\" No per-scope descriptions are published.\nscopes:\n- name: inbox:read\n  description: null\n- name: inbox:manage\n  description: null\n- name: account:read\n  description: null\n"
 source_yaml_url: https://artifacts.apis.io/hookpie/scopes/hookpie-scopes.yml
 summary_line: 3 scopes
 tags:

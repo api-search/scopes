@@ -54,7 +54,7 @@ tags:
 - Deal Flow
 - Pitch Decks
 - Fundraising
-- Investors
+- Investor
 - MCP
 - Artificial Intelligence
 token_bound: false

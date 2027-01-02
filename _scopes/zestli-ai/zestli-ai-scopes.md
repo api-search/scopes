@@ -59,7 +59,7 @@ tags:
 - Travel
 - Booking
 - Hospitality
-- Tours And Activities
+- Tours and Activities
 - MCP
 - AI Agents
 - Commerce

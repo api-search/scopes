@@ -86,7 +86,7 @@ tags:
 - Product Demos
 - Sales
 - Lead Generation
-- SaaS
+- Software-as-a-Service
 - MCP
 token_bound: false
 token_urls: []

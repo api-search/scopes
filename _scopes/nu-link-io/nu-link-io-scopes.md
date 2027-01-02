@@ -125,9 +125,8 @@ tags:
 - Link Tracking
 - Commissions
 - MCP
-- Model Context Protocol
 - AI Agents
-- eCommerce
+- E-Commerce
 token_bound: false
 token_urls: []
 ---

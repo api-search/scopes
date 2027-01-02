@@ -180,12 +180,6 @@ api_specs:
   slug: microsoft-azure-integration-services-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-integration-services/openapi/microsoft-azure-integration-services-topics-api-openapi.yml
-- filename: microsoft-azure-integration-services-services-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Integration Services Services API
-  slug: microsoft-azure-integration-services-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-integration-services/openapi/microsoft-azure-integration-services-services-api-openapi.yml
 authorization_urls:
 - https://login.microsoftonline.com/common/oauth2/authorize
 description: ''

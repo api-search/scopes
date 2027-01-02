@@ -89,7 +89,7 @@ tags:
 - Platform
 - AI Agents
 - Agent Skills
-- Model Context Protocol
+- MCP
 token_bound: false
 token_urls: []
 ---

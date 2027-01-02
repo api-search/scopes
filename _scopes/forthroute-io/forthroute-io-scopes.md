@@ -38,7 +38,7 @@ summary_line: 2 scopes
 tags:
 - Company
 - Returns Management
-- Exchanges
+- Exchange
 - Shopify
 - E-Commerce
 - Shipping Labels

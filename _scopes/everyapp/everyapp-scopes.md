@@ -38,7 +38,7 @@ summary_line: 2 scopes
 tags:
 - Company
 - Open Source
-- Self Hosting
+- Self-Hosting
 - Cloudflare
 - AI Agents
 - Business Software

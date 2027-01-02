@@ -42,7 +42,7 @@ summary_line: 3 scopes
 tags:
 - Company
 - Advertising
-- Ad Tech
+- AdTech
 - AI Agents
 - AdCP
 - MCP

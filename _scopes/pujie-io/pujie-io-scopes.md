@@ -36,9 +36,9 @@ tags:
 - Wear OS
 - Watch Faces
 - Android
-- Smartwatches
+- Smart Watches
 - Design Tools
-- AI Assistants
+- AI Assistant
 - MCP
 token_bound: false
 token_urls: []
